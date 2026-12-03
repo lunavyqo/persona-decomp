@@ -8,4 +8,4 @@ Every contributor and every AI agent must follow this rule while working on this
 
 When an AI agent opens a pull request, the description must mention the actual model, reasoning level, and harness that were used:
 
-Made with assistance of <model> <reasoning level>, <harness>
+Made with assistance of `<model>` `<reasoning level>`, `<harness>`
