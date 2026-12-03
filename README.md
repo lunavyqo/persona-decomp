@@ -10,4 +10,4 @@ Byte-matching decompilation of *Revelations: Persona* / *Megami Ibunroku Persona
 > Strict clean-room hygiene applies to every contributor and AI agent: do not open, read, or reference GPL-licensed decompilation repositories when working on this project.
 
 > [!IMPORTANT]
-> This repository does **not** contain any ROM, ISO, disc image, or game assets whatsoever. An existing copy of the game is required.
+> This repository does **not** contain any disc image or game assets whatsoever. An existing copy of the game is required.
