@@ -6,6 +6,10 @@ No GPL-licensed code, build scripts, headers, configs, or documentation may be c
 
 Every contributor and every AI agent must follow this rule while working on this project: do not search for, open, clone, read, glance at, or reference any GPL-licensed decompilation repository, or any other GPL-licensed repository, or their contents. Never even glance at a GPL-licensed repository. Do not name, link, or list one.
 
+# Original game assets
+
+Every contributor and every AI agent must not commit, include, or distribute the original game disc, ISO, or extracted original assets. An existing copy of the game is required, and that copy stays local, outside this repository.
+
 When an AI agent opens a pull request, the description must mention the actual model, reasoning level, and harness that were used:
 
 Made with assistance of `<model>` `<reasoning level>`, `<harness>`
