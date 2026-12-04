@@ -13,3 +13,5 @@ Every contributor and every AI agent must not commit, include, or distribute the
 When an AI agent opens a pull request, the description must mention the actual model, reasoning level, and harness that were used:
 
 Made with assistance of `<model>` `<reasoning level>`, `<harness>`
+
+Do not add the Cursor "Open in Web" or "Open in Cursor" buttons to pull request descriptions.
