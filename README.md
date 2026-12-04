@@ -1,5 +1,10 @@
 # persona-decomp
 
+[![Discord Server][discord-badge]][discord]
+
+[discord]: https://discord.gg/T3gdjsCF5X
+[discord-badge]: https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FT3gdjsCF5X%3Fwith_counts%3Dtrue&query=%24.approximate_presence_count&suffix=+online&label=chat&logo=discord&logoColor=ffffff&color=7289DA
+
 Byte-matching decompilation of *Revelations: Persona* / *Megami Ibunroku Persona* (PS1).
 
 > [!IMPORTANT]
