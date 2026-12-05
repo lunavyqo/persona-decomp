@@ -19,3 +19,7 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local tool executables.
+tools/bin/*
+!tools/bin/.gitkeep
