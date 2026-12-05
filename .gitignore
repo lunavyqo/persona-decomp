@@ -19,3 +19,7 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local tool executables. The directory stays; psd.exe does not.
+tools/bin/*
+!tools/bin/.gitkeep
