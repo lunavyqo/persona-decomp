@@ -9,6 +9,9 @@
 *.img
 disk/
 
+# Files extracted from the disc
+extracted/
+
 # Editors
 .vscode/
 .idea/
