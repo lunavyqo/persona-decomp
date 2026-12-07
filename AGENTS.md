@@ -10,6 +10,4 @@ Every contributor and every AI agent must follow this rule while working on this
 
 Every contributor and every AI agent must not commit, include, or distribute the original game disc, ISO, or extracted original assets. An existing copy of the game is required, and that copy stays local, outside this repository.
 
-When an AI agent opens a pull request, the description must mention the actual model, reasoning level, and harness that were used:
-
-Made with assistance of `<model>` `<reasoning level>`, `<harness>`
+Do not add advertisement lines to pull request descriptions, like "Made with Cursor", "Made with Devin", etc.
