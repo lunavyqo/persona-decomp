@@ -12,4 +12,12 @@ Run `tools/bin/psd disc extract disk/game.cue -o extracted --verify-ecc --strict
 
 Run `tools/bin/psd exe disasm -o asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
 
+`exe check` needs `mipsel-linux-gnu-as`, `mipsel-linux-gnu-ld`, and `mipsel-linux-gnu-objcopy`. psd does not include them.
+
+On Linux, run `sudo apt-get update && sudo apt-get install -y binutils-mipsel-linux-gnu`.
+
+On macOS, run `brew install mipsel-linux-gnu-binutils`.
+
+On Windows, in PowerShell, run `wsl --cd $env:TEMP -e bash -lc 'sudo apt-get update && apt-get download binutils-mipsel-linux-gnu && mkdir -p mipsel-tools && dpkg-deb -x binutils-mipsel-linux-gnu*.deb mipsel-tools && rm -f binutils-mipsel-linux-gnu*.deb'`.
+
 Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
