@@ -12,7 +12,7 @@ Run `tools/bin/psd disc extract disk/game.cue -o extracted --verify-ecc --strict
 
 Run `tools/bin/psd exe disasm -o asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
 
-That writes `functions.txt` in each directory. A line is the address, the size, and the name.
+That writes `functions.txt` and `data.txt` in each directory. A line is the address, the size, and the name.
 
 `exe check` needs `mipsel-linux-gnu-as`, `mipsel-linux-gnu-ld`, and `mipsel-linux-gnu-objcopy`. psd does not include them.
 
