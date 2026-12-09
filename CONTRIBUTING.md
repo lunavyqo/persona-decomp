@@ -18,12 +18,12 @@ Run `tools/bin/psd exe disasm -o asm extracted/files/SLUS_003.39 extracted/files
 
 That writes `functions.txt` and `data.txt` in each directory. A line is the address, the size, and the name.
 
-`exe check` needs `mipsel-linux-gnu-as`, `mipsel-linux-gnu-ld`, and `mipsel-linux-gnu-objcopy`. psd does not include them.
+`exe check` needs `mipsel-linux-gnu-as`, `mipsel-linux-gnu-ld`, and `mipsel-linux-gnu-objcopy`. psd does not include them. It reads `MIPSEL_PREFIX` and looks for `bin/mipsel-linux-gnu-as` there.
 
-On Linux, run `sudo apt-get update && sudo apt-get install -y binutils-mipsel-linux-gnu`.
+On Linux, run `sudo apt-get update && sudo apt-get install -y binutils-mipsel-linux-gnu` and `export MIPSEL_PREFIX=/usr`.
 
-On macOS, run `brew install mipsel-linux-gnu-binutils`.
+On macOS, run `brew install mipsel-linux-gnu-binutils` and `export MIPSEL_PREFIX="$(brew --prefix)"`.
 
-On Windows, in PowerShell, run `wsl --cd $env:TEMP -e bash -lc 'sudo apt-get update && apt-get download binutils-mipsel-linux-gnu && mkdir -p mipsel-tools && dpkg-deb -x binutils-mipsel-linux-gnu*.deb mipsel-tools && rm -f binutils-mipsel-linux-gnu*.deb'`.
+On Windows, in PowerShell, run `wsl --cd $env:TEMP -e bash -lc 'sudo apt-get update && apt-get download binutils-mipsel-linux-gnu && mkdir -p mipsel-tools && dpkg-deb -x binutils-mipsel-linux-gnu*.deb mipsel-tools && rm -f binutils-mipsel-linux-gnu*.deb'` and leave `MIPSEL_PREFIX` unset. psd looks in `%TEMP%\mipsel-tools\usr`.
 
 Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
