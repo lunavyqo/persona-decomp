@@ -4,6 +4,10 @@ Download the build for your system from the [PSD releases](https://github.com/lu
 
 Place the executable in `tools/bin`.
 
+On Windows, rename the downloaded build to `psd.exe`.
+
+On Linux and macOS, rename the downloaded build to `psd` and run `chmod +x psd`.
+
 Put your own cue and bin in `disk/`.
 
 Rename the cue to `disk/game.cue`.
