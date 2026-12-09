@@ -12,6 +12,8 @@ Put your own cue and bin in `disk/`.
 
 Rename the cue to `disk/game.cue`.
 
+For now the decompilation needs the North American copy.
+
 Run `tools/bin/psd disc extract disk/game.cue -o extracted --verify-ecc --strict`.
 
 Run `tools/bin/psd exe disasm -o asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
