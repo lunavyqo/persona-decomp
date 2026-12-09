@@ -1,5 +1,7 @@
 # Contributing
 
+Do not use GPL-licensed code for anything.
+
 Download the build for your system from the [PSD releases](https://github.com/lunavyqo/PSD/releases).
 
 Place the executable in `tools/bin`.
