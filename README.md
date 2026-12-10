@@ -16,3 +16,6 @@ Byte-matching decompilation of *Revelations: Persona* / *Megami Ibunroku Persona
 
 > [!IMPORTANT]
 > This repository does **not** contain any disc image or game assets whatsoever. An existing copy of the game is required.
+
+> [!IMPORTANT]
+> Never commit or open a pull request that adds proprietary software — SDKs, compilers, tools, headers, or libraries — or links and download sources for it.
