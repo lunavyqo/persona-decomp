@@ -32,6 +32,6 @@ On Windows, in PowerShell, run `wsl --cd $env:TEMP -e bash -lc 'sudo apt-get upd
 
 Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
 
-The C compiler is `CC1PSX.EXE` from the PsyQ 3.5 SDK or from the PsyQ 3.6 SDK.
+The C compiler is `CC1PSX.EXE`, the assembler is `ASPSX.EXE`, and the linker is `PSYLINK.EXE`, all from the PsyQ 3.5 SDK or from the PsyQ 3.6 SDK.
 
 When one function compiles to different instructions under those two `CC1PSX.EXE` programs, add it to `docs/compiler-diffs.json`. `name` is the function name. `changes` says what differs between the two programs.
