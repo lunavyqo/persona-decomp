@@ -31,3 +31,7 @@ On macOS, run `brew install mipsel-linux-gnu-binutils` and `export MIPSEL_PREFIX
 On Windows, in PowerShell, run `wsl --cd $env:TEMP -e bash -lc 'sudo apt-get update && apt-get download binutils-mipsel-linux-gnu && mkdir -p mipsel-tools && dpkg-deb -x binutils-mipsel-linux-gnu*.deb mipsel-tools && rm -f binutils-mipsel-linux-gnu*.deb'` and leave `MIPSEL_PREFIX` unset. psd looks in `%TEMP%\mipsel-tools\usr`.
 
 Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
+
+The C compiler is `CC1PSX.EXE` from the PsyQ 3.5 SDK or from the PsyQ 3.6 SDK.
+
+When one function compiles to different instructions under those two `CC1PSX.EXE` programs, add it to `docs/compiler-diffs.json`. `name` is the function name. `changes` says what differs between the two programs.

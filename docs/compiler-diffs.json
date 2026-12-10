@@ -1,0 +1,8 @@
+{
+  "functions": [
+    {
+      "name": "probe",
+      "changes": "Unsigned division by 10. CC1PSX.EXE from PsyQ 3.5 shifts the same register that mfhi wrote. CC1PSX.EXE from PsyQ 3.6 writes mfhi to one register and shifts a different register. The split is the same at -O1 -G8 and at -O2 -G8."
+    }
+  ]
+}
