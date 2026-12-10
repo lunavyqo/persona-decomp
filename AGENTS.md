@@ -16,3 +16,7 @@ Made with assistance of `<model>` `<reasoning level>`, `<harness>`
 
 Do not add advertisement lines to pull request descriptions, like "Made with Cursor", "Made with Devin", etc.
 
+# Proprietary software
+
+Every contributor and every AI agent must not commit, or include in a pull request, proprietary software — SDKs, compilers, tools, headers, or libraries — or links and download sources for it.
+
