@@ -26,13 +26,6 @@ That writes `functions.txt` and `data.txt` in each directory. A line is the addr
 
 `tools/bin/psd.json` is next to the psd executable. Set `psyq` to the PsyQ directory on your machine.
 
-```json
-{
-  "toolchain": "psyq",
-  "psyq": "C:/psyq"
-}
-```
-
 On Windows, psd runs them directly.
 
 On Linux and macOS, psd runs them with Wine.
