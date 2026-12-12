@@ -24,7 +24,14 @@ That writes `functions.txt` and `data.txt` in each directory. A line is the addr
 
 `exe check` needs `ASPSX.EXE` and `PSYLINK.EXE` from the PsyQ SDK. psd does not include them.
 
-`tools/bin/psd.json` is next to the psd executable. Set `psyq` to the PsyQ directory on your machine.
+Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to the PsyQ directory on your machine.
+
+```json
+{
+  "toolchain": "psyq",
+  "psyq": "C:/psyq"
+}
+```
 
 On Windows, psd runs them directly.
 
