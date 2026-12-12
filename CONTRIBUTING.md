@@ -33,7 +33,7 @@ Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to the Psy
 }
 ```
 
-`ASPSX.EXE` and `PSYLINK.EXE` are DOS programs. ASPSX is Psy-Q version 2.34. PSYLINK is version 2.37 and requires DOS 3.1 or later.
+`ASPSX.EXE` and `PSYLINK.EXE` are DOS programs.
 
 Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
 
