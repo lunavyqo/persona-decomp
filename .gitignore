@@ -27,3 +27,4 @@ desktop.ini
 # Local tool executables.
 tools/bin/*
 !tools/bin/.gitkeep
+!tools/bin/psd.json
