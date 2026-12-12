@@ -22,18 +22,17 @@ Run `tools/bin/psd exe disasm -o asm extracted/files/SLUS_003.39 extracted/files
 
 That writes `functions.txt` and `data.txt` in each directory. A line is the address, the size, and the name.
 
-`exe check` needs `ASPSX.EXE` and `PSYLINK.EXE` from the PsyQ SDK. psd does not include them.
+`exe check` needs `ASPSX.EXE` and `PSYLINK.EXE` from the PsyQ SDK, and a DOS emulator. psd does not include them.
 
-Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to the PsyQ directory on your machine.
+Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to the PsyQ directory on your machine. Set `dosbox` to the DOS emulator.
 
 ```json
 {
   "toolchain": "psyq",
-  "psyq": "C:/psyq"
+  "psyq": "C:/psyq",
+  "dosbox": "C:/DOSBox-X/dosbox-x.exe"
 }
 ```
-
-`ASPSX.EXE` and `PSYLINK.EXE` run in a DOS emulator.
 
 Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/EXE/OPEN.EXE extracted/files/EXE/END.EXE extracted/files/EXE/MOVIE.EXE extracted/files/EXE/ATLUS.EXE`.
 
