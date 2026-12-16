@@ -34,15 +34,15 @@ jobs:
           cc -std=c99 -O2 -Wall -Wextra -Werror tools/sync_lagoon.c -o /tmp/sync_lagoon
           /tmp/sync_lagoon build.json /tmp/lagoon-data/lagoon-db.json
 
-      - name: Push updated lagoon-db.json
+      - name: Push updated lagoon-db.json and details
         run: |
           cd /tmp/lagoon-data
-          if git diff --quiet lagoon-db.json; then
-            echo "lagoon-db.json is already up to date."
+          git add lagoon-db.json details
+          if git diff --cached --quiet; then
+            echo "lagoon-db.json and details are already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add lagoon-db.json
-          git commit -m "Sync lagoon-db.json with main (${GITHUB_SHA::7})"
+          git commit -m "Sync lagoon-db.json and details with main (${GITHUB_SHA::7})"
           git push origin lagoon-data
