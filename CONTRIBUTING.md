@@ -91,3 +91,17 @@ tools/bin/lagoon generate --asm asm \
 ```
 
 Once the remote repository is set up, publish updated atlases as `lagoon-db.json` on a `lagoon-data` branch.
+
+### Author and model attribution (`config/match_provenance.jsonl`)
+
+`tools/sync_lagoon.c` populates each matched function's `author` (GitHub login) and `matchProvenance` (`kind`, `model`, `reasoning`, `harness`) in `lagoon-db.json` when syncing `main` to `lagoon-data`:
+
+1. Explicit entries in `config/match_provenance.jsonl` (one JSON object per line, keyed by function `id`) take precedence and survive future reformatting or translation-unit consolidation.
+2. Existing attribution already recorded in `lagoon-db.json` is preserved on re-sync.
+3. Newly matched functions are attributed from the earliest commit introducing their `.text` range in `config/<module>.delinks.txt` (falling back to the associated pull request's author and body when squash-merged).
+
+For AI-assisted matches, include the assistance line in every match commit message as well as the pull request description:
+
+```text
+Made with assistance of `<model>` `<reasoning level>`, `<harness>`
+```

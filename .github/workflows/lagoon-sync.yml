@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: read
 
 concurrency:
   group: lagoon-sync
@@ -23,16 +24,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Checkout lagoon-data worktree
         run: |
           git fetch origin lagoon-data
           git worktree add -B lagoon-data /tmp/lagoon-data origin/lagoon-data
 
+      - name: Fetch associated PR provenance metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          PR_JSON=$(gh api "repos/${{ github.repository }}/commits/${{ github.sha }}/pulls" 2>/dev/null || echo "[]")
+          PR_AUTHOR=$(printf '%s' "$PR_JSON" | jq -r '.[0].user.login // empty')
+          printf '%s' "$PR_JSON" | jq -r '.[0].body // empty' > /tmp/pr-body.txt
+          echo "PR_AUTHOR=$PR_AUTHOR" >> "$GITHUB_ENV"
+
       - name: Build and run sync_lagoon
         run: |
           cc -std=c99 -O2 -Wall -Wextra -Werror tools/sync_lagoon.c -o /tmp/sync_lagoon
-          /tmp/sync_lagoon build.json /tmp/lagoon-data/lagoon-db.json
+          SYNC_ARGS=(build.json /tmp/lagoon-data/lagoon-db.json --provenance config/match_provenance.jsonl)
+          if [ -n "${PR_AUTHOR:-}" ]; then
+            SYNC_ARGS+=(--fallback-author "$PR_AUTHOR")
+          fi
+          if [ -s /tmp/pr-body.txt ]; then
+            SYNC_ARGS+=(--fallback-pr-body /tmp/pr-body.txt)
+          fi
+          /tmp/sync_lagoon "${SYNC_ARGS[@]}"
 
       - name: Push updated lagoon-db.json and details
         run: |
