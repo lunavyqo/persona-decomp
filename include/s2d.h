@@ -253,6 +253,7 @@ typedef struct S2dLoadQueueEntry {
 
 extern S2dSeqEntry D_800BACE4[];
 extern int D_800BA7E0;
+extern u_char D_800BA7E4[];
 extern S2dLoadQueueEntry D_800BA834[];
 
 void func_80066EA4(u_char index);
@@ -285,6 +286,7 @@ extern u_short D_800BAC48[];
 extern short D_800BAC62;
 extern u_short D_800BAC82[];
 extern short D_800BAC86;
+extern u_char *D_8009F3C8[];
 extern int D_800BAE28;
 extern u_char D_800BAEAC[];
 
@@ -297,6 +299,7 @@ void func_8007764C(short *arg0);
 void func_8007D248(void);
 void func_8007D270(void);
 int func_8007D45C(void);
+void func_8007D68C(short arg0, short arg1, short arg2);
 void func_8007B0A0(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
 void func_8007B360(u_short *arg0, u_char arg1);
 void func_8007B398(u_short *arg0, short arg1, short arg2, short arg3);
