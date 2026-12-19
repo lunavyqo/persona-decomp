@@ -3,13 +3,6 @@
 
 #include "types.h"
 
-typedef struct RECT {
-    /* 0x00 */ short x;
-    /* 0x02 */ short y;
-    /* 0x04 */ short w;
-    /* 0x06 */ short h;
-} RECT;
-
 typedef struct NameSlot {
     /* 0x00 */ short value;
     /* 0x02 */ u_char pad_02[34];

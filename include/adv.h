@@ -153,16 +153,20 @@ typedef struct AdvEntry44 {
     /* 0x40 */ int unk_40;
 } AdvEntry44;
 
-/* Field views of one 0x14-byte slot. Separate symbols keep HI/LO addends at 0. */
-typedef struct AdvWord20 {
-    /* 0x00 */ int val;
-    /* 0x04 */ u_char pad_04[16];
-} AdvWord20;
+typedef struct AdvSeqEntry {
+    /* 0x00 */ int *command;
+    /* 0x04 */ void *data;
+    /* 0x08 */ int delay;
+    /* 0x0C */ u_short x;
+    /* 0x0E */ u_short y;
+    /* 0x10 */ u_short w;
+    /* 0x12 */ u_short h;
+} AdvSeqEntry;
 
-typedef struct AdvShort20 {
-    /* 0x00 */ short val;
-    /* 0x02 */ u_char pad_02[18];
-} AdvShort20;
+typedef struct AdvLoadQueueEntry {
+    /* 0x00 */ void *data;
+    /* 0x04 */ RECT rect;
+} AdvLoadQueueEntry;
 
 typedef struct AdvEntry60 {
     /* 0x00 */ int unk_00;
@@ -171,16 +175,16 @@ typedef struct AdvEntry60 {
     /* 0x23 */ u_char pad_23[61];
 } AdvEntry60;
 
-extern AdvWord20 D_800BD8B8[];
-extern AdvWord20 D_800BD8C0[];
-extern AdvShort20 D_800BD8C4[];
-extern AdvShort20 D_800BD8C6[];
-extern AdvShort20 D_800BD8C8[];
-extern AdvShort20 D_800BD8CA[];
+extern int D_800BD3D8;
+extern AdvLoadQueueEntry D_800BD42C[];
+extern AdvSeqEntry D_800BD8B8[16];
 
 void func_800673B4(u_char arg0);
 void func_80067540(void *arg0, u_char arg1, u_short arg2, short arg3, u_short arg4);
 void func_80069844(int arg0, int arg1, short arg2, short arg3, u_short arg4, u_short arg5);
+void func_800698A8(void);
+void func_80069A38(RECT *rect, void *data);
+void func_80069AB0(void);
 
 typedef struct AdvUnk8 {
     /* 0x00 */ u_char unk_00;

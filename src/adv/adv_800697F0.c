@@ -2,5 +2,5 @@
 #include "adv.h"
 
 void func_800697F0(int arg0) {
-    D_800BD8B8[arg0].val = -1;
+    D_800BD8B8[arg0].command = (int *)-1;
 }
