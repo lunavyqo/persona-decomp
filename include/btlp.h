@@ -638,7 +638,7 @@ extern void *D_800F6DF8;
 void func_8008C888(u_int *arg0);
 void func_800ABBEC(void);
 int func_80082798(BtlUnkB8 *arg0, BtlUnk8 *arg1);
-void func_80082E5C(BtlUnk10 *arg0, int arg1, int arg2);
+int func_80082E5C(BtlUnk10 *arg0, int arg1, int arg2);
 void func_80093990(void);
 void func_80094718(void);
 void func_80081CFC(void);
@@ -1059,6 +1059,8 @@ void func_80087020(void *arg0);
 extern int D_800CD120[];
 extern BtlpUnkEC *D_800CEDC8;
 extern void *D_800F6F1C[];
+extern u_char D_800F6CAC[];
+extern short D_800F7E24[];
 extern short D_800F7F10[];
 
 int func_800688C4(int arg0);

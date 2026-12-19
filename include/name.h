@@ -161,7 +161,7 @@ int func_8001C2DC(void);
 int func_8001CCDC(int arg0);
 int func_8001CEF8(int arg0, short arg1, short arg2);
 short func_8001E430(int arg0, short arg1);
-void func_8001EBD8(int arg0, short arg1);
+short func_8001EBD8(int arg0, short arg1);
 int func_8001F418(int arg0);
 int func_80020200(void);
 int func_80020280(short arg0, short arg1);

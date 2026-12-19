@@ -328,7 +328,7 @@ extern u_char D_800A9D7E;
 extern u_char D_800A9D7F;
 
 short func_8001E430(int arg0, short arg1);
-void func_8001EBD8(int arg0, short arg1);
+short func_8001EBD8(int arg0, short arg1);
 short func_8001EF18(short arg0);
 void func_8001D304(short arg0, u_char arg1, short arg2);
 void func_8001D964(short arg0);
