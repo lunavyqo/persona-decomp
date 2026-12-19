@@ -648,6 +648,10 @@ typedef struct DngPartySlot {
  * linker reloc). */
 #define D_801E001F ((u_char *)0x801E001F)
 
+/* Fixed non-linked NAME.BIN work buffer and copy source. */
+#define D_801F29A0 ((u_char *)0x801F29A0)
+#define D_801F1C0B ((u_char *)0x801F1C0B)
+
 /* Fixed non-linked END work RAM and staging buffers. */
 #define D_80180000 ((u_char *)0x80180000)
 #define D_80180004 ((void *)0x80180004)

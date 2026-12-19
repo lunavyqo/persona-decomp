@@ -1,5 +1,7 @@
 .text start:0x80065A84 end:0x800683AC kind:code align:4
 .data start:0x800683AC end:0x8007AF0C kind:data align:4
+src/name/name_80065A88.c:
+    .text start:0x80065A88 end:0x80065DA4
 src/name/name_80065DA4.c:
     .text start:0x80065DA4 end:0x8006657C
 src/name/name_8006657C.c:

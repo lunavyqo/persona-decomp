@@ -1,3 +1,4 @@
+func_80065A88 kind:function(size=0x31C) addr:0x80065A88
 func_80065DA4 kind:function(size=0x7D8) addr:0x80065DA4
 func_8006657C kind:function(size=0x34) addr:0x8006657C
 func_800665B0 kind:function(size=0x38) addr:0x800665B0
@@ -68,6 +69,7 @@ D_8007A1F4 kind:data(byte[16]) addr:0x8007A1F4
 D_8007A204 kind:data(byte[16]) addr:0x8007A204
 D_8007A215 kind:data(byte[1]) addr:0x8007A215
 D_8007A224 kind:data(byte[36]) addr:0x8007A224
+D_8007A234 kind:data(byte[3]) addr:0x8007A234
 D_8007A248 kind:data(byte[1]) addr:0x8007A248
 D_8007A24C kind:data(byte[1408]) addr:0x8007A24C
 D_8007A7CC kind:data(byte[16]) addr:0x8007A7CC

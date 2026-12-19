@@ -98,6 +98,7 @@ extern SlusUnk20 D_800448CA[];
 extern u_char D_800448CC[][0x20];
 extern u_char D_80041C6A[];
 extern u_char D_80041C6B[];
+extern u_char D_80044772[];
 extern u_short D_8005FB7C[];
 
 int func_8001779C(int arg0);
@@ -196,6 +197,7 @@ void func_80016044(void);
 void func_8004181C(void *arg0, int arg1);
 int func_8004184C(void);
 void func_8004185C(int arg0);
+void func_8004180C(void *arg0, void *arg1, int arg2);
 int func_80041948(u_int event, int spec, int mode, void (*callback)(void));
 int func_80041958(int event);
 int func_80041978(int event);

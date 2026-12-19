@@ -565,6 +565,7 @@
       "base": "0x80065A84",
       "small_data": "G0",
       "sources": [
+        "src/name/name_80065A88.c",
         "src/name/name_80065DA4.c",
         "src/name/name_8006657C.c",
         "src/name/name_800665E8.c",
