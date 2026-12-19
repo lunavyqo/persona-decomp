@@ -14,6 +14,9 @@ void func_80082FA0(int arg0);
 
 void func_80067FC4(void);
 void func_8006AD38(short arg0, short arg1, int arg2);
+void func_8006AD80(short arg0, short arg1, short arg2, short arg3, u_short arg4, u_short arg5,
+                   u_short arg6, u_short arg7, int arg8);
+void func_8006AFB4(void);
 void func_8007D0A4(void);
 typedef struct SVECTOR {
     /* 0x00 */ short vx;
@@ -399,11 +402,63 @@ typedef struct CasinoTrail {
 } CasinoTrail;
 
 typedef struct CasinoPoolEntry {
-    /* 0x00 */ u_char pad_00[0x0E];
+    /* 0x00 */ u_char pad_00[0x08];
+    /* 0x08 */ short unk_08;
+    /* 0x0A */ short unk_0A;
+    /* 0x0C */ u_char unk_0C;
+    /* 0x0D */ u_char unk_0D;
     /* 0x0E */ u_short unk_0E;
-    /* 0x10 */ u_char pad_10[0x18];
+    /* 0x10 */ short unk_10;
+    /* 0x12 */ short unk_12;
+    /* 0x14 */ u_char unk_14;
+    /* 0x15 */ u_char unk_15;
+    /* 0x16 */ u_short unk_16;
+    /* 0x18 */ short unk_18;
+    /* 0x1A */ short unk_1A;
+    /* 0x1C */ u_char unk_1C;
+    /* 0x1D */ u_char unk_1D;
+    /* 0x1E */ u_char pad_1E[2];
+    /* 0x20 */ short unk_20;
+    /* 0x22 */ short unk_22;
+    /* 0x24 */ u_char unk_24;
+    /* 0x25 */ u_char unk_25;
+    /* 0x26 */ u_char pad_26[2];
 } CasinoPoolEntry;
 
+typedef struct CasinoQueueEntry16 {
+    /* 0x00 */ short unk_00;
+    /* 0x02 */ short unk_02;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ short unk_06;
+    /* 0x08 */ short unk_08;
+    /* 0x0A */ short unk_0A;
+    /* 0x0C */ short unk_0C;
+    /* 0x0E */ short unk_0E;
+} CasinoQueueEntry16;
+
+typedef struct CasinoQueue16 {
+    /* 0x00 */ CasinoQueueEntry16 *unk_00[2];
+    /* 0x08 */ short *unk_08[2];
+    /* 0x10 */ short unk_10[2];
+} CasinoQueue16;
+
+typedef struct CasinoQueueEntry8 {
+    /* 0x00 */ u_short unk_00;
+    /* 0x02 */ u_short unk_02;
+    /* 0x04 */ u_short unk_04;
+    /* 0x06 */ u_short unk_06;
+} CasinoQueueEntry8;
+
+typedef struct CasinoQueue8 {
+    /* 0x00 */ CasinoQueueEntry8 *unk_00[2];
+    /* 0x08 */ u_short *unk_08[2];
+    /* 0x10 */ u_short *unk_10[2];
+    /* 0x18 */ short *unk_18[2];
+    /* 0x20 */ short unk_20[2];
+} CasinoQueue8;
+
+extern CasinoQueue16 D_800B5D58;
+extern CasinoQueue8 D_800A9964;
 extern CasinoPool D_800A9C88;
 extern CasinoTrail D_800B1FE4;
 extern CasinoPoolEntry *D_800B1748[2];
