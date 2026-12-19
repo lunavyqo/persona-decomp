@@ -98,6 +98,7 @@ D_8005FB7C kind:bss(size=160) addr:0x8005FB7C
 D_8005FC80 kind:bss(size=2) addr:0x8005FC80
 D_8005FD38 kind:data addr:0x8005FD38
 D_8005FD3C kind:data addr:0x8005FD3C
+D_8005FD94 kind:data addr:0x8005FD94
 D_8005FE20 kind:bss(size=8) addr:0x8005FE20
 func_8003404C kind:function(size=0x78) addr:0x8003404C
 D_8005F1D4 kind:bss(size=2124) addr:0x8005F1D4

@@ -136,6 +136,28 @@ typedef struct DngMemory {
 
 extern DngMemory *D_800A1EE4;
 
+typedef struct SVECTOR {
+    /* 0x00 */ short vx;
+    /* 0x02 */ short vy;
+    /* 0x04 */ short vz;
+    /* 0x06 */ short pad;
+} SVECTOR;
+
+typedef struct MATRIX {
+    /* 0x00 */ short m[3][3];
+    /* 0x14 */ long t[3];
+} MATRIX;
+
+typedef struct DngObject {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ MATRIX coord;
+} DngObject;
+
+extern MATRIX D_8005FD94;
+
+void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
+void func_80071068(SVECTOR *arg0, DngObject *arg1);
+
 void func_8001D304(short arg0, u_char arg1, short arg2);
 void func_8001D964(short arg0);
 

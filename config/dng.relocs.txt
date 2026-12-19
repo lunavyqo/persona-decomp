@@ -179,6 +179,9 @@ from:0x8006E998 kind:hi to:0x80057048 module:slus
 from:0x8006E99C kind:lo to:0x80057048 module:slus
 from:0x8006E9B4 kind:hi to:0x800A1B7C module:dng
 from:0x8006E9B8 kind:lo to:0x800A1B7C module:dng
+from:0x80071078 kind:hi to:0x8005FD94 module:slus
+from:0x8007107C kind:lo to:0x8005FD94 module:slus
+from:0x80071108 kind:jump to:0x8002A9A8 module:slus
 from:0x80071178 kind:jump to:0x8003404C module:slus
 from:0x800711AC kind:jump to:0x80034C50 module:slus
 from:0x800711D8 kind:jump to:0x8002D2E4 module:slus
