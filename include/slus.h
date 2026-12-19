@@ -90,6 +90,8 @@ typedef struct SlusUnk2C {
     /* 0x27 */ u_char pad_27[5];
 } SlusUnk2C;
 
+extern u_char *D_8004B060[];
+extern u_char *D_8004B428[];
 extern SlusUnk2C D_8004B6B4[];
 extern SlusUnk20Value D_800448C4[];
 extern SlusUnk20 D_800448CA[];
@@ -182,6 +184,7 @@ void func_80034888(int arg0);
 void func_80015470(void);
 void func_80015CE0(void);
 void func_80016044(void);
+void func_8004181C(void *arg0, int arg1);
 int func_8004184C(void);
 void func_8004185C(int arg0);
 int func_80041948(u_int event, int spec, int mode, void (*callback)(void));

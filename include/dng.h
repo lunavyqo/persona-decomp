@@ -29,6 +29,8 @@ extern u_int D_8009B4B8;
 extern u_int D_8009C040;
 extern u_int D_8009C1F0;
 extern u_int D_8009C668;
+extern u_char *D_8009C818[];
+extern u_char D_800A149C[];
 
 void func_80074730(void);
 typedef struct DngUnk10 {
@@ -217,6 +219,8 @@ void func_800943A0(void);
 void func_8008CB8C(void);
 void func_8008CC94(void);
 int func_8008CEA8(void);
+void func_8008D0D8(short arg0, short arg1, short arg2);
+u_char *func_8008D3EC(u_char *arg0, u_char *arg1);
 void func_8009436C(void);
 void func_80094568(DngPair8 *arg0, u_char arg1);
 void func_80094598(DngPair8 *arg0, u_char *arg1, u_short arg2);
