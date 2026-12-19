@@ -196,6 +196,7 @@ extern short D_800BACB0;
 extern short D_800BACB4;
 
 void func_8006715C(u_char arg0, int arg1, int arg2, int arg3);
+void func_80067324(u_char arg0, u_char arg1);
 void func_80067378(u_char arg0, u_char arg1);
 extern short D_800A652C[][2];
 extern short D_800A652E[][2];
@@ -269,6 +270,7 @@ typedef struct S2dCell {
 
 extern u_char D_800A090C[];
 
+extern u_int D_8009E068;
 extern u_char D_8009E69C[];
 extern u_char D_8009E6B4[];
 extern u_char D_8009E7D8[];
@@ -295,6 +297,7 @@ void func_8007764C(short *arg0);
 void func_8007D248(void);
 void func_8007D270(void);
 int func_8007D45C(void);
+void func_8007B0A0(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
 void func_8007B360(u_short *arg0, u_char arg1);
 void func_8007B398(u_short *arg0, short arg1, short arg2, short arg3);
 void func_8007B58C(u_short *arg0, u_char arg1);
@@ -307,6 +310,7 @@ u_char func_800774E4(short arg0);
 u_char func_80077568(short arg0);
 void func_80076C78(void);
 void func_80076D50(void);
+void func_80076DD4(void);
 void func_80076FA8(u_char arg0);
 void func_8006B80C(short index);
 void func_8007D75C(int arg0, int arg1, int arg2);
