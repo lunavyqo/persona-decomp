@@ -198,6 +198,7 @@ void func_80066AD8(void);
 int func_80066B50(u_char arg0);
 void func_80066D9C(short arg0, short arg1);
 int func_80066F70(int chr, signed char kind);
+int func_800671EC(int arg0, int arg1);
 void func_80067340(u_char arg0);
 void func_80067420(void);
 int func_800678F0(void);
