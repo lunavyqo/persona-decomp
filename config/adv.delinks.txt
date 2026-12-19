@@ -51,7 +51,8 @@ src/adv/adv_8007C590.c:
 src/adv/adv_8007E790.c:
     .text start:0x8007E790 end:0x8007E7B8
 src/adv/adv_8007E9A4.c:
-    .text start:0x8007E9A4 end:0x8007E9D0
+    .rodata start:0x80065BFC end:0x80065C10
+    .text start:0x8007E9A4 end:0x8007ECA4
 src/adv/adv_8007EEE8.c:
     .text start:0x8007EEE8 end:0x8007EF28
 src/adv/adv_8007FCEC.c:

@@ -8,16 +8,16 @@ void func_80077C0C(void) {
     state = D_800BD100;
     switch (state->unk_1D0) {
     case 0:
-        func_800693F4(&state->unk_3D0, D_801F2AC9, 0, 1, 0x1A);
+        func_800693F4(state->unk_3D0, D_801F2AC9, 0, 1, 0x1A);
         break;
     case 1:
-        func_800693F4(&state->unk_3D0, D_801F2ACA, 0, 2, 0x1A);
+        func_800693F4(state->unk_3D0, D_801F2ACA, 0, 2, 0x1A);
         break;
     case 2:
-        func_800693F4(&state->unk_3D0, D_801F2AEB, 0, 1, 0x1A);
+        func_800693F4(state->unk_3D0, D_801F2AEB, 0, 1, 0x1A);
         break;
     case 3:
-        func_800693F4(&state->unk_3D0, 0, 0, 0, 0);
+        func_800693F4(state->unk_3D0, 0, 0, 0, 0);
         break;
     }
 }
@@ -29,15 +29,15 @@ void func_80077CE4(void) {
     state = D_800BD100;
     switch (state->unk_1D0) {
     case 0:
-        value = state->unk_3D0.unk_00;
+        value = state->unk_3D0[0].unk_00;
         D_801F2AC9 = value;
         break;
     case 1:
-        value = state->unk_3D0.unk_00;
+        value = state->unk_3D0[0].unk_00;
         D_801F2ACA = value;
         break;
     case 2:
-        value = state->unk_3D0.unk_00;
+        value = state->unk_3D0[0].unk_00;
         D_801F2AEB = value;
         break;
     }

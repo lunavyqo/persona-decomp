@@ -81,7 +81,7 @@ typedef struct AdvUnk3E0 {
     /* 0x1D4 */ u_char pad_1D4[0x1C];
     /* 0x1F0 */ int unk_1F0;
     /* 0x1F4 */ u_char pad_1F4[0x1DC];
-    /* 0x3D0 */ AdvUnk10 unk_3D0;
+    /* 0x3D0 */ AdvUnk10 unk_3D0[3];
 } AdvUnk3E0;
 
 extern AdvUnk3E0 *D_800BD100;
@@ -216,6 +216,7 @@ typedef struct AdvUnk34 {
 #define D_80100000 ((AdvUnk34 *)0x80100000)
 
 extern u_char D_800BA8AC[];
+extern int D_800BD9FC;
 extern short D_800BCFAC;
 extern short D_800BD144;
 extern u_char D_800BD2EC;
@@ -226,6 +227,8 @@ extern short D_800BD3CC;
 void func_80069228(u_char *arg0, u_short *arg1, int arg2, int arg3);
 short func_8008FF24(u_short arg0);
 int func_8008FF84(u_short arg0);
+
+int func_80069414(AdvUnk10 *arg0);
 
 void func_80069B38(void);
 void func_80069B40(void);
@@ -238,6 +241,8 @@ void func_800785B8(short *arg0);
 void func_800785E0(short *arg0);
 void func_8007E7B8(void);
 u_char func_8007E9A4(void);
+int func_8007E9D0(int *arg0, u_char arg1);
+void func_8007EBD4(short arg0, short arg1, short arg2);
 u_char func_800845F4(u_char arg0, u_char arg1);
 void func_8007C034(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
 void func_8007C2F4(u_short *arg0, u_char arg1);
