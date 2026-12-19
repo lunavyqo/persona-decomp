@@ -8,6 +8,8 @@ src/name/name_8006657C.c:
     .text start:0x8006657C end:0x800665E8
 src/name/name_800665E8.c:
     .text start:0x800665E8 end:0x8006692C
+src/name/name_8006692C.c:
+    .text start:0x8006692C end:0x80066A24
 src/name/name_80066A24.c:
     .text start:0x80066A24 end:0x80066B50
 src/name/name_80067340.c:
