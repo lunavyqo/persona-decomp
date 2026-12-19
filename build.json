@@ -571,6 +571,10 @@
         "src/name/name_800665E8.c",
         "src/name/name_8006692C.c",
         "src/name/name_80066A24.c",
+        {
+          "file": "src/name/name_80066B50.c",
+          "compiler": "psyq40"
+        },
         "src/name/name_80067340.c",
         "src/name/name_800674CC.c",
         "src/name/name_800678F0.c",

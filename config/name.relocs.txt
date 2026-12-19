@@ -182,6 +182,41 @@ from:0x80066B38 kind:hi to:0x8007A134 module:name
 from:0x80066B3C kind:lo to:0x8007A134 module:name
 from:0x80066B40 kind:hi to:0x8007A1CC module:name
 from:0x80066B44 kind:lo to:0x8007A1CC module:name
+from:0x80066B54 kind:hi to:0x8007AEE4 module:name
+from:0x80066B58 kind:lo to:0x8007AEE4 module:name
+from:0x80066BB8 kind:hi to:0x8007A215 module:name
+from:0x80066BC0 kind:lo to:0x8007A215 module:name
+from:0x80066BC4 kind:hi to:0x8007A214 module:name
+from:0x80066BCC kind:lo to:0x8007A214 module:name
+from:0x80066BE8 kind:jump to:0x80066B50 add:0xBC module:name
+from:0x80066BF0 kind:hi to:0x80069F18 module:name
+from:0x80066BF8 kind:lo to:0x80069F18 module:name
+from:0x80066C0C kind:hi to:0x80069F18 module:name
+from:0x80066C14 kind:lo to:0x80069F18 module:name
+from:0x80066C18 kind:jump to:0x80066B50 add:0x168 module:name
+from:0x80066C4C kind:hi to:0x8007A214 module:name
+from:0x80066C54 kind:lo to:0x8007A214 module:name
+from:0x80066C58 kind:hi to:0x8007A215 module:name
+from:0x80066C60 kind:lo to:0x8007A215 module:name
+from:0x80066C64 kind:hi to:0x80069F18 module:name
+from:0x80066C6C kind:lo to:0x80069F18 module:name
+from:0x80066C90 kind:jump to:0x80066B50 add:0x164 module:name
+from:0x80066C98 kind:hi to:0x80069F18 module:name
+from:0x80066CA0 kind:lo to:0x80069F18 module:name
+from:0x80066CC0 kind:jump to:0x80066B50 add:0x17C module:name
+from:0x80066CCC kind:hi to:0x8007A24C module:name
+from:0x80066CD0 kind:lo to:0x8007A24C module:name
+from:0x80066CD4 kind:jump to:0x800681A8 module:name
+from:0x80066CE0 kind:hi to:0x80069F44 module:name
+from:0x80066CE4 kind:lo to:0x80069F44 module:name
+from:0x80066D04 kind:hi to:0x8007A24C module:name
+from:0x80066D08 kind:lo to:0x8007A24C module:name
+from:0x80066D24 kind:jump to:0x800681A8 module:name
+from:0x80066D4C kind:jump to:0x80067C74 module:name
+from:0x80066D58 kind:hi to:0x8007A214 module:name
+from:0x80066D60 kind:lo to:0x8007A214 module:name
+from:0x80066D64 kind:hi to:0x8007A215 module:name
+from:0x80066D6C kind:lo to:0x8007A215 module:name
 from:0x80067340 kind:hi to:0x800683B0 module:name
 from:0x80067344 kind:lo to:0x800683B0 module:name
 from:0x8006734C kind:hi to:0x800683B0 module:name
