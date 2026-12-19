@@ -184,6 +184,8 @@ void func_80034920(int arg0, int arg1, u_long *arg2);
 void func_80034C50(u_long *src, ImageInfo *info);
 int func_80067E5C(u_char *arg0, u_char *arg1, NameGfxData *arg2, NameGfx *arg3, short arg4,
                   short arg5);
+void func_80067F64(u_short arg0, u_short arg1, u_short arg2, u_short arg3, u_short arg4,
+                   u_short arg5, u_short arg6, u_short arg7, u_long arg8);
 int func_800680AC(u_char arg0);
 void func_80034D34(void *arg0);
 void func_800681A8(int arg0, void *arg1, int arg2);

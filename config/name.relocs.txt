@@ -816,3 +816,40 @@ from:0x80066ED4 kind:hi to:0x8007A214 module:name
 from:0x80066EDC kind:lo to:0x8007A214 module:name
 from:0x80066F0C kind:hi to:0x80069F18 module:name
 from:0x80066F14 kind:lo to:0x80069F18 module:name
+from:0x80067F74 kind:hi to:0x8007A108 module:name
+from:0x80067F7C kind:lo to:0x8007A108 module:name
+from:0x80067FA8 kind:hi to:0x8007A7DC module:name
+from:0x80067FB0 kind:lo to:0x8007A7DC module:name
+from:0x80067FB4 kind:jump to:0x80067F64 add:0x68 module:name
+from:0x80067FBC kind:hi to:0x8007A7DC module:name
+from:0x80067FC4 kind:lo to:0x8007A7DC module:name
+from:0x80067FE0 kind:hi to:0x8007A7DC add:0x18 module:name
+from:0x80067FE8 kind:lo to:0x8007A7DC add:0x18 module:name
+from:0x80067FF4 kind:hi to:0x8007A7DC add:0x1A module:name
+from:0x80067FFC kind:lo to:0x8007A7DC add:0x1A module:name
+from:0x80068004 kind:hi to:0x8007A7DC add:0x14 module:name
+from:0x8006800C kind:lo to:0x8007A7DC add:0x14 module:name
+from:0x80068010 kind:hi to:0x8007A7DC add:0x15 module:name
+from:0x80068018 kind:lo to:0x8007A7DC add:0x15 module:name
+from:0x8006801C kind:hi to:0x8007A7DC add:0x16 module:name
+from:0x80068024 kind:lo to:0x8007A7DC add:0x16 module:name
+from:0x8006802C kind:hi to:0x8007A7DC add:0x08 module:name
+from:0x80068034 kind:lo to:0x8007A7DC add:0x08 module:name
+from:0x80068038 kind:hi to:0x8007A7DC add:0x0A module:name
+from:0x80068040 kind:lo to:0x8007A7DC add:0x0A module:name
+from:0x80068044 kind:hi to:0x8007A7DC add:0x0C module:name
+from:0x8006804C kind:lo to:0x8007A7DC add:0x0C module:name
+from:0x80068050 kind:hi to:0x8007A7DC add:0x0E module:name
+from:0x80068058 kind:lo to:0x8007A7DC add:0x0E module:name
+from:0x8006805C kind:hi to:0x8007A7DC add:0x0F module:name
+from:0x80068064 kind:lo to:0x8007A7DC add:0x0F module:name
+from:0x80068068 kind:hi to:0x8007A7DC add:0x10 module:name
+from:0x80068070 kind:lo to:0x8007A7DC add:0x10 module:name
+from:0x80068074 kind:hi to:0x8007A7DC add:0x12 module:name
+from:0x8006807C kind:lo to:0x8007A7DC add:0x12 module:name
+from:0x80068080 kind:hi to:0x8007A7DC add:0x20 module:name
+from:0x80068088 kind:lo to:0x8007A7DC add:0x20 module:name
+from:0x8006808C kind:hi to:0x8007A7DC add:0x1C module:name
+from:0x80068094 kind:lo to:0x8007A7DC add:0x1C module:name
+from:0x80068098 kind:hi to:0x8007A7DC add:0x1E module:name
+from:0x800680A0 kind:lo to:0x8007A7DC add:0x1E module:name
