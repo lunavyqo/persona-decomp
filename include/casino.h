@@ -485,6 +485,7 @@ void func_80083B10(u_char arg0, u_char arg1, short arg2, short arg3);
 void func_80083BE4(u_char arg0, short arg1);
 void func_8006B130(short arg0, short arg1, short arg2, short arg3, u_short arg4, u_short arg5,
                    int arg6);
+void func_8006B2F4(void);
 void func_8006BE80(CasinoCardSet *arg0);
 
 typedef struct CasinoUnk18 {
@@ -514,6 +515,7 @@ extern u_char D_800971D8[];
 extern u_char D_800972A4[];
 void func_80069FD8(u_char *arg0, u_char arg1);
 void func_8006B51C(int arg0, short arg1, u_short arg2);
+void func_8006B590(short arg0, u_short arg1);
 void func_8006D230(short arg0, short arg1, u_char arg2, u_char arg3, u_char arg4, u_short arg5);
 int func_8006D9D8(CasinoUnk18 *arg0);
 void func_8006E9FC(void);
