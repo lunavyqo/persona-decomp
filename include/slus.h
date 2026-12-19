@@ -100,6 +100,9 @@ extern u_char D_80041C6A[];
 extern u_char D_80041C6B[];
 extern u_short D_8005FB7C[];
 
+int func_8001779C(int arg0);
+int func_80018B64(int arg0);
+void func_8001901C(short arg0, short arg1);
 short func_80019AC4(int arg0, short arg1);
 void func_8001BE58(short arg0);
 void func_8001D75C(short arg0, short arg1, short arg2);
@@ -160,6 +163,7 @@ void func_800191B0(u_char arg0, u_char arg1, u_char arg2);
 short func_8001EF18(short arg0);
 SlusCallback func_800265E8(SlusCallback arg0);
 int func_80026B38(u_char *arg0);
+void func_8001DFB4(void);
 void func_8001DFC8(void);
 int func_8001EBC8(void);
 void func_80021844(void);

@@ -587,6 +587,7 @@ typedef struct DngPartySlot {
 /* Fixed non-linked high-RAM values used by S2D.BIN. The OR form keeps
  * 0x801D8000 an unadjusted lui+ori constant. */
 #define D_801D8000 (0x801D0000 | 0x8000)
+#define D_801D8004 ((int *)0x801D8004)
 #define D_801D8020 (*(int *)0x801D8020)
 #define D_801D8024 (*(int *)0x801D8024)
 #define D_801D8028 (*(int *)0x801D8028)
