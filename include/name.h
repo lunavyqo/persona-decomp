@@ -30,6 +30,21 @@ typedef struct NameEntry {
     /* 0x20 */ u_int unk_20;
 } NameEntry;
 
+typedef struct NameRecord {
+    /* 0x00 */ u_long unk_00;
+    /* 0x04 */ u_long unk_04;
+    /* 0x08 */ u_char unk_08;
+    /* 0x09 */ u_char unk_09;
+    /* 0x0A */ u_char unk_0A;
+    /* 0x0B */ u_char unk_0B;
+    /* 0x0C */ u_char unk_0C;
+    /* 0x0D */ u_char pad_0D;
+    /* 0x0E */ short unk_0E;
+    /* 0x10 */ short unk_10;
+    /* 0x12 */ u_char unk_12;
+    /* 0x13 */ u_char pad_13;
+} NameRecord;
+
 typedef struct ImageInfo {
     /* 0x00 */ u_long flags;
     /* 0x04 */ u_short x;
@@ -101,6 +116,7 @@ extern u_char D_800683F0[];
 extern u_char D_800683F4[];
 extern u_char D_800683F8[];
 extern u_short D_800683FC[];
+extern NameRecord D_80068400[50];
 extern u_short D_800687E8[][6][13];
 extern u_char D_80069F18[];
 extern u_short (*D_80069F44[])[10];

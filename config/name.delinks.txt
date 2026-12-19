@@ -34,6 +34,8 @@ src/name/name_80067DB8.c:
     .text start:0x80067DB8 end:0x80067E5C
 src/name/name_80067F64.c:
     .text start:0x80067F64 end:0x800680AC
+src/name/name_800680AC.c:
+    .text start:0x800680AC end:0x800681A8
 src/name/name_800681A8.c:
     .text start:0x800681A8 end:0x800682AC
 src/name/name_800682AC.c:
