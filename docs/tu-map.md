@@ -27,6 +27,13 @@ src/
 - Always place code inside its module folder (`src/<module>/`) and work **contiguously** inside a target TU.
 - While a TU still has unmatched gaps in the middle, temporary contiguous slices (e.g., `src/name/name_8006657C.c`) are acceptable only until neighboring functions are matched and merged into the owning TU (`src/name/name.c`).
 
+## Toolchain & Atlus vs. Sony SDK split
+
+Retail disassembly across all 11 binaries establishes a clean split between Atlus's game code and Sony's prebuilt PsyQ 3.5 SDK libraries:
+
+- **Atlus game code** (all 6 overlays + the pre-SDK sections of the 5 EXEs): compiled with **vanilla `GNU C 2.7.2`** and assembled with **`ASPSX 2.34`** (734 two-register `mfhi` → `srl`/`sra` constant divisions vs. 8 same-register across all Atlus code; `ori $r, $zero, imm` for small positive immediates; 1-instruction load-to-use scheduling gap, ruling out `2.7.2.SN.1`'s 3-instruction gap).
+- **Sony prebuilt PsyQ 3.5 SDK libraries** (linked into `SLUS_003.39`, `ATLUS.EXE`, `MOVIE.EXE`, `END.EXE`, and `OPEN.EXE`): compiled by Sony with **`GNU C 2.6.0`** (101/101 same-register `mfhi` → `srl`/`sra` constant divisions across the 5 EXEs). Keep these ranges delinked.
+
 ---
 
 ## `SLUS_003.39` (779 functions total: 91 Atlus game + 688 Sony PsyQ SDK)
@@ -53,14 +60,14 @@ src/
 
 ## Standalone PS-X Executables (`src/exe/`)
 
-Each standalone `.EXE` links Sony's `libpress` (`MDEC_in_sync`) and PsyQ SDK libraries right after its small Atlus front-end:
+In each standalone `.EXE`, Atlus's game code ends right before the 8-byte `__main` stub (`jr $ra; nop`), followed immediately by Sony's CRT0 entry stub (`entry_8008xxxx`: `lui $gp; addiu $gp; j main; nop`) and the linked PsyQ 3.5 SDK libraries (`libapi`, `libc`, `libpress`, etc.). Keep everything from `entry_8008xxxx` onward delinked:
 
-| Module | Folder | Total funcs | Approximate Atlus code range | Sony PsyQ start (`libpress` signature) |
-|---|---|---|---|---|
-| `ATLUS.EXE` | `src/exe/atlus/` | 405 | `0x80080E3C..~0x80081AA8` (~14 funcs, `\STR0\ATLUS.STR;1`) | `~0x80081AA8` (`MDEC_in_sync` at `0x80081D50`) |
-| `MOVIE.EXE` | `src/exe/movie/` | 403 | `0x80080...~0x80081984` (~16 funcs, `\STR0\MV00.STR;1`) | `~0x80081984` (`MDEC_in_sync` at `0x80081C2C`) |
-| `END.EXE` | `src/exe/end/` | 456 | `0x80080EF8..~0x80083370` (~28 funcs, `\EXE\END.BIN;1`, `\STR0\MV00.STR;1`) | `~0x80083370` (`MDEC_in_sync` at `0x800835F8`) |
-| `OPEN.EXE` | `src/exe/open/` | 503 | `0x80080...~0x80089D08` (~86 funcs, title/opening + `bu00:BASLUS-00339S0`) | `0x80089D08` (`MDEC_in_sync` at `0x80089FD0`) |
+| Module | Folder | Total funcs | Atlus code range | `__main` stub | Sony CRT0 / PsyQ SDK start |
+|---|---|---|---|---|---|
+| `ATLUS.EXE` | `src/exe/atlus/` | 405 | `0x80080E3C..0x80081888` (7 funcs, `\STR0\ATLUS.STR;1`) | `0x80081888` | `0x80081890` (`entry_80081890`; `MDEC_in_sync` at `0x80081D50`) |
+| `MOVIE.EXE` | `src/exe/movie/` | 403 | `0x80080E3C..0x80081764` (9 funcs, `\STR0\MV00.STR;1`) | `0x80081764` | `0x8008176C` (`entry_8008176C`; `MDEC_in_sync` at `0x80081C2C`) |
+| `END.EXE` | `src/exe/end/` | 456 | `0x80080EF8..0x80083130` (20 funcs, `\EXE\END.BIN;1`, `\STR0\MV00.STR;1`) | `0x80083130` | `0x80083138` (`entry_80083138`; `MDEC_in_sync` at `0x800835F8`) |
+| `OPEN.EXE` | `src/exe/open/` | 503 | `0x80080EF4..0x800898BC` (53 funcs, title/opening + `bu00:BASLUS-00339S0`) | `0x800898BC` | `0x800898C4` (`entry_800898C4`; `libapi` stubs, `libc` `bzero`/`bcopy` at `0x800899E4`, `MDEC_in_sync` at `0x80089FD0`) |
 
 ---
 

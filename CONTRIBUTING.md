@@ -32,9 +32,23 @@ That writes `functions.txt` and `data.txt` in each directory. A line is the addr
 
 ## PsyQ toolchain (`tools/bin/psd.json`)
 
-The C preprocessor is `CPPPSX.EXE`, the C compiler is `CC1PSX.EXE`, the assembler is `ASPSX.EXE`, and the linker is `PSYLINK.EXE`, from Programmer Tools Runtime Library 3.5 CD Release 1.7 (`CC1PSX.EXE` SHA-256 `d383902b6ed1a32668333f7a57c6bacb22466e41c88761ddbe8add24858fb418`). DOS `CPPPSX.EXE` and `CC1PSX.EXE` also need `GO32.EXE` in the same PsyQ directory, and a DOS emulator to run them. psd does not include any of these files.
+Atlus's game code across all 11 modules was compiled with **standard (vanilla) `GNU C 2.7.2`** (without SN Systems' `.SN.1` load-delay scheduler patch) and assembled/linked with **PsyQ 3.5 `ASPSX.EXE` (`2.34`) and `PSYLINK.EXE` (`2.37`)**. Sony's prebuilt PsyQ 3.5 SDK libraries linked into the 5 PS-X executables were compiled by Sony with `GNU C 2.6.0` and should remain delinked (see `docs/tu-map.md`).
 
-Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to your PsyQ directory and `dosbox` to your DOS emulator. Use optional `compilers` profiles when keeping PsyQ 3.5 and PsyQ 3.6 side by side. You can also set `"toolchain": "psyq40"` and `"psyq40"` to a PsyQ 4.0+ directory to run Windows `ASPSX.EXE` and `PSYLINK.EXE` directly (or with Wine on Linux and macOS) while still compiling C with `psyq35` or `psyq36` profiles.
+Place the following MS-DOS executables in your PsyQ directory (with a DOS emulator configured in `psd.json`; `psd` does not include any of these files):
+
+- `CC1PSX.EXE` — Sony's MS-DOS vanilla `GNU C 2.7.2 [AL 1.1, MM 40] <0> PlayStation` (`CC1.EXE`, SHA-256 `db0de4bb725dccc60af9ad50bf0bf1e0d4eae693a4ae2eeb3eb2948ffb088133`)
+- `CPPPSX.EXE` — matching MS-DOS C preprocessor (SHA-256 `47733afd4b677a51c80dc7986e8aad79e37fc2111c610e98d3514520048dcdce`)
+- `GO32.EXE` — DJGPP DOS extender (SHA-256 `1c893e4549576bb98a1017814ae4ce13e377508173c8810fdfabc076440e5966`)
+- `ASPSX.EXE` — PsyQ 3.5 `ASPSX 2.34` (SHA-256 `313b950580ab63eeed5c69f1adc96628c65b20ab5f6e5438cb414eae22c8c68b`)
+- `PSYLINK.EXE` — PsyQ 3.5 `PSYLINK 2.37` (SHA-256 `bb6011e22623a3636e238e40c0103c793c52ba1478d19204ea606f39e23fb657`)
+
+Other common PsyQ builds do **not** match Atlus's game code:
+
+- **PsyQ 3.5 (`DTL-S2300`) `CC1PSX.EXE` (`GNU C 2.6.0`):** matches Sony's prebuilt SDK libraries, but cannot reproduce Atlus's non-power-of-two constant divisions (`2.6.0` always shifts the same register `mfhi` wrote, whereas Atlus's retail code uses two distinct registers across 734 sites) or `-O0` functions.
+- **PsyQ 3.5 CD Release 1.7 / PsyQ 3.6 (`DTL-S2002`) `CC1PSX.EXE` (`GNU C 2.7.2.SN.1`):** SN Systems patched its instruction scheduler to enforce a 3-instruction load-to-use gap, breaking `-O2` code across all 11 modules (retail uses vanilla `2.7.2`'s 1-instruction gap).
+- **PsyQ 4.0+ `ASPSX.EXE` (`2.56+`):** expands small positive `li` constants to `addiu $r, $zero, imm` instead of retail's `ori $r, $zero, imm` (`ASPSX 2.34`).
+
+Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to your vanilla `GCC 2.7.2` + `ASPSX 2.34` directory and `dosbox` to your DOS emulator. Use optional `compilers` profiles if you keep a `GCC 2.6.0` PsyQ 3.5 directory alongside it for comparison:
 
 ```json
 {
@@ -42,8 +56,8 @@ Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to your Ps
   "psyq": "C:/psyq35",
   "dosbox": "C:/DOSBox-X/dosbox-x.exe",
   "compilers": {
-    "psyq35": { "toolchain": "psyq", "psyq": "C:/psyq35" },
-    "psyq36": { "toolchain": "psyq", "psyq": "C:/psyq36" }
+    "psyq272": { "toolchain": "psyq", "psyq": "C:/psyq35" },
+    "psyq260": { "toolchain": "psyq", "psyq": "C:/psyq35-gcc260" }
   }
 }
 ```
@@ -60,7 +74,7 @@ Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/
    `tools/bin/psd exe delink extracted/files/SLUS_003.39 -o build/delinks --delinks config/slus_003.39.delinks.txt --symbols config/slus_003.39.symbols.txt --relocs config/slus_003.39.relocs.txt --name slus`
    Verify a delink split with `tools/bin/psd exe check --delinks ...` (or `-c <config.json>`).
 2. **Compile** a single C file to a PsyQ `.obj` with `CPPPSX.EXE`, `CC1PSX.EXE`, and `ASPSX.EXE`:
-   `tools/bin/psd exe compile src/<unit>.c -o build/<unit>.obj -O2 -G8 --compiler psyq35`
+   `tools/bin/psd exe compile src/<unit>.c -o build/<unit>.obj -O2 -G8`
 3. **Diff** a compiled `.obj` against the delinked target `.obj` (instructions and relocations):
    `tools/bin/psd exe diff build/delinks/src/<unit>.obj build/<unit>.obj --symbol <func>`
 4. **Link and repack** into a PS-X EXE (preserving and validating the 2048-byte header) or raw overlay and check byte-for-byte against the retail binary:
@@ -74,7 +88,7 @@ Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/
 
 ## Compiler differences
 
-When one function compiles to different instructions under PsyQ 3.5 and PsyQ 3.6 `CC1PSX.EXE`, add it to `docs/compiler-diffs.json`. `name` is the function name. `changes` says what differs between the two programs.
+When a function compiles to different instructions across tested PSX compilers (vanilla `GCC 2.7.2`, `GCC 2.7.2.SN.1`, `GCC 2.6.0`, or different `ASPSX` versions), record it in `docs/compiler-diffs.json`. `name` is the function name, and `changes` describes the concrete instruction difference.
 
 ## Progress atlas (`lagoon-db.json`)
 

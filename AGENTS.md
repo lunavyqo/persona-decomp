@@ -29,7 +29,7 @@ Every contributor and every AI agent must not commit, or include in a pull reque
 - Formatting is **1TBS**, 4-space indentation, 100-column limit, right-aligned pointers (`int *p`), enforced by `.clang-format`.
 - Run `clang-format -i` on every touched `.c` and `.h` file. Never re-order `#include`s blindly (`SortIncludes: Never` because PsyQ headers depend on include order).
 
-## C89 dialect (`CC1PSX.EXE`)
+## C89 dialect (`CC1PSX.EXE`, vanilla `GCC 2.7.2` + `ASPSX 2.34`)
 
 - Strict **ANSI C89** only: declare all local variables at the top of blocks.
 - Use `/* ... */` comments only (never `//`).
@@ -66,8 +66,8 @@ Use the single type vocabulary defined in `include/types.h`:
 Before finishing a task or opening a pull request:
 
 1. Run `clang-format -i` on all touched `.c` and `.h` files (verified by `clang-format --dry-run --Werror`).
-2. Verify matched functions with `psd exe compile`, `psd exe diff` (0 instruction diffs, 0 relocation diffs), and `psd exe link --verify` (or `psd exe build`).
-3. If PsyQ 3.5 and PsyQ 3.6 emit different instructions for a function, record it in `docs/compiler-diffs.json`.
+2. Verify matched functions with `psd exe compile`, `psd exe diff` (0 instruction diffs, 0 relocation diffs), and `psd exe link --verify` (or `psd exe build`) using the pinned vanilla `GCC 2.7.2` + `ASPSX 2.34` toolchain in `CONTRIBUTING.md`.
+3. Keep Sony's prebuilt PsyQ 3.5 SDK ranges (compiled with `GCC 2.6.0`, mapped in `docs/tu-map.md`) delinked; if a function reveals a new compiler or assembler divergence, record it in `docs/compiler-diffs.json`.
 4. Stay strictly within the scope of the assigned function/TU and directly needed headers/symbols.
 
 
