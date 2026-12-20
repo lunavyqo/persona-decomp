@@ -2,15 +2,15 @@
   "functions": [
     {
       "name": "probe",
-      "changes": "Unsigned division by 10 at -O1 -G8 and -O2 -G8. GCC 2.6.0 (PsyQ 3.5 DTL-S2300) shifts the same register that mfhi wrote (matching Sony's prebuilt PsyQ 3.5 SDK libraries, 101/101 sites). GCC 2.7.2 (both vanilla 2.7.2 and 2.7.2.SN.1) writes mfhi to one register and shifts a different register (matching Atlus's game code, 734/742 sites across all modules)."
+      "changes": "Unsigned division by 10 (-O1/-O2 -G8). GCC 2.6.0 shifts the same register mfhi wrote (Sony SDK libs); GCC 2.7.2 shifts a different register (Atlus game code)."
     },
     {
       "name": "func_80068410 (BTLP.BIN)",
-      "changes": "Signed division by 100 ((x / 100) * 100). Retail BTLP.BIN emits mfhi $a1 followed by sra $v1, $a1, 5 (two distinct registers). Vanilla GCC 2.7.2 matches; GCC 2.6.0 always shifts the same register mfhi wrote."
+      "changes": "Signed division by 100. Retail emits mfhi $a1 then sra $v1, $a1, 5; standard GCC 2.7.2 matches, GCC 2.6.0 reuses the same register."
     },
     {
       "name": "func_80068BB0 (BTLP.BIN)",
-      "changes": "Bitset helper at -O2 -G8. Retail BTLP.BIN emits ori $v0, $zero, 0x1 (ASPSX 2.34; ASPSX 2.56+ emits addiu) and schedules lbu $v1 -> sllv $v0 -> or $v1 with a 1-instruction load-to-use gap (vanilla GCC 2.7.2). GCC 2.7.2.SN.1 (PsyQ 3.5 Release 1.7 / PsyQ 3.6 DTL-S2002) hoists lbu earlier to enforce a 3-instruction load-to-use gap, mismatching -O2 code across all 11 modules."
+      "changes": "Bitset helper (-O2 -G8). Retail emits ori $v0, $zero, 0x1 (ASPSX 2.34; 2.56+ emits addiu) and a 1-instruction gap between lbu and or (standard GCC 2.7.2; 2.7.2.SN.1 hoists lbu to a 3-instruction gap)."
     }
   ]
 }

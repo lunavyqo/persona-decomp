@@ -27,12 +27,10 @@ src/
 - Always place code inside its module folder (`src/<module>/`) and work **contiguously** inside a target TU.
 - While a TU still has unmatched gaps in the middle, temporary contiguous slices (e.g., `src/name/name_8006657C.c`) are acceptable only until neighboring functions are matched and merged into the owning TU (`src/name/name.c`).
 
-## Toolchain & Atlus vs. Sony SDK split
+## Toolchain & SDK split
 
-Retail disassembly across all 11 binaries establishes a clean split between Atlus's game code and Sony's prebuilt PsyQ 3.5 SDK libraries:
-
-- **Atlus game code** (all 6 overlays + the pre-SDK sections of the 5 EXEs): compiled with **vanilla `GNU C 2.7.2`** and assembled with **`ASPSX 2.34`** (734 two-register `mfhi` → `srl`/`sra` constant divisions vs. 8 same-register across all Atlus code; `ori $r, $zero, imm` for small positive immediates; 1-instruction load-to-use scheduling gap, ruling out `2.7.2.SN.1`'s 3-instruction gap).
-- **Sony prebuilt PsyQ 3.5 SDK libraries** (linked into `SLUS_003.39`, `ATLUS.EXE`, `MOVIE.EXE`, `END.EXE`, and `OPEN.EXE`): compiled by Sony with **`GNU C 2.6.0`** (101/101 same-register `mfhi` → `srl`/`sra` constant divisions across the 5 EXEs). Keep these ranges delinked.
+- **Atlus game code** (all 6 overlays + pre-SDK sections of the 5 EXEs): standard `GNU C 2.7.2` + PsyQ 3.5 `ASPSX 2.34`.
+- **Sony PsyQ 3.5 SDK libraries** (linked into the 5 EXEs): precompiled by Sony with `GNU C 2.6.0`. Keep these ranges delinked.
 
 ---
 

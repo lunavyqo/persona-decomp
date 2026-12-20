@@ -32,33 +32,15 @@ That writes `functions.txt` and `data.txt` in each directory. A line is the addr
 
 ## PsyQ toolchain (`tools/bin/psd.json`)
 
-Atlus's game code across all 11 modules was compiled with **standard (vanilla) `GNU C 2.7.2`** (without SN Systems' `.SN.1` load-delay scheduler patch) and assembled/linked with **PsyQ 3.5 `ASPSX.EXE` (`2.34`) and `PSYLINK.EXE` (`2.37`)**. Sony's prebuilt PsyQ 3.5 SDK libraries linked into the 5 PS-X executables were compiled by Sony with `GNU C 2.6.0` and should remain delinked (see `docs/tu-map.md`).
+The C preprocessor (`CPPPSX.EXE`) and C compiler (`CC1PSX.EXE`) are standard `GNU C 2.7.2` (not `2.7.2.SN.1`), and the assembler (`ASPSX.EXE` `2.34`) and linker (`PSYLINK.EXE` `2.37`) are from PsyQ 3.5. DOS `CPPPSX.EXE` and `CC1PSX.EXE` also need `GO32.EXE` in the same directory and a DOS emulator to run them. `psd` does not include any of these files.
 
-Place the following MS-DOS executables in your PsyQ directory (with a DOS emulator configured in `psd.json`; `psd` does not include any of these files):
-
-- `CC1PSX.EXE` — Sony's MS-DOS vanilla `GNU C 2.7.2 [AL 1.1, MM 40] <0> PlayStation` (`CC1.EXE`, SHA-256 `db0de4bb725dccc60af9ad50bf0bf1e0d4eae693a4ae2eeb3eb2948ffb088133`)
-- `CPPPSX.EXE` — matching MS-DOS C preprocessor (SHA-256 `47733afd4b677a51c80dc7986e8aad79e37fc2111c610e98d3514520048dcdce`)
-- `GO32.EXE` — DJGPP DOS extender (SHA-256 `1c893e4549576bb98a1017814ae4ce13e377508173c8810fdfabc076440e5966`)
-- `ASPSX.EXE` — PsyQ 3.5 `ASPSX 2.34` (SHA-256 `313b950580ab63eeed5c69f1adc96628c65b20ab5f6e5438cb414eae22c8c68b`)
-- `PSYLINK.EXE` — PsyQ 3.5 `PSYLINK 2.37` (SHA-256 `bb6011e22623a3636e238e40c0103c793c52ba1478d19204ea606f39e23fb657`)
-
-Other common PsyQ builds do **not** match Atlus's game code:
-
-- **PsyQ 3.5 (`DTL-S2300`) `CC1PSX.EXE` (`GNU C 2.6.0`):** matches Sony's prebuilt SDK libraries, but cannot reproduce Atlus's non-power-of-two constant divisions (`2.6.0` always shifts the same register `mfhi` wrote, whereas Atlus's retail code uses two distinct registers across 734 sites) or `-O0` functions.
-- **PsyQ 3.5 CD Release 1.7 / PsyQ 3.6 (`DTL-S2002`) `CC1PSX.EXE` (`GNU C 2.7.2.SN.1`):** SN Systems patched its instruction scheduler to enforce a 3-instruction load-to-use gap, breaking `-O2` code across all 11 modules (retail uses vanilla `2.7.2`'s 1-instruction gap).
-- **PsyQ 4.0+ `ASPSX.EXE` (`2.56+`):** expands small positive `li` constants to `addiu $r, $zero, imm` instead of retail's `ori $r, $zero, imm` (`ASPSX 2.34`).
-
-Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to your vanilla `GCC 2.7.2` + `ASPSX 2.34` directory and `dosbox` to your DOS emulator. Use optional `compilers` profiles if you keep a `GCC 2.6.0` PsyQ 3.5 directory alongside it for comparison:
+Put `psd.json` in `tools/bin`, next to the `psd` executable. Set `psyq` to your toolchain directory and `dosbox` to your DOS emulator:
 
 ```json
 {
   "toolchain": "psyq",
   "psyq": "C:/psyq35",
-  "dosbox": "C:/DOSBox-X/dosbox-x.exe",
-  "compilers": {
-    "psyq272": { "toolchain": "psyq", "psyq": "C:/psyq35" },
-    "psyq260": { "toolchain": "psyq", "psyq": "C:/psyq35-gcc260" }
-  }
+  "dosbox": "C:/DOSBox-X/dosbox-x.exe"
 }
 ```
 
@@ -88,7 +70,7 @@ Run `tools/bin/psd exe check -a asm extracted/files/SLUS_003.39 extracted/files/
 
 ## Compiler differences
 
-When a function compiles to different instructions across tested PSX compilers (vanilla `GCC 2.7.2`, `GCC 2.7.2.SN.1`, `GCC 2.6.0`, or different `ASPSX` versions), record it in `docs/compiler-diffs.json`. `name` is the function name, and `changes` describes the concrete instruction difference.
+When a function compiles to different instructions across tested PSX compilers, record it in `docs/compiler-diffs.json`. `name` is the function name, and `changes` says what differs.
 
 ## Progress atlas (`lagoon-db.json`)
 
