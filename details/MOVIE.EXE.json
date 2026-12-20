@@ -1,6 +1,6 @@
 {
   "func_80081630": {
-    "source": "void func_80081630(MovieUnk *arg0, int arg1, int arg2, int arg3, int arg4) {\n    arg0->unk_00 = D_800A9EA0;\n    arg0->unk_04 = D_800D1EA0;\n    arg0->unk_0C = D_800F9EA0;\n    arg0->unk_08 = 0;\n    arg0->unk_20 = 0;\n    arg0->unk_2C = 0;\n    arg0->unk_10[0].unk_00 = arg1;\n    arg0->unk_10[0].unk_02 = arg2;\n    arg0->unk_10[0].unk_04 = 0x1E0;\n    arg0->unk_10[0].unk_06 = 0xF0;\n    arg0->unk_10[1].unk_00 = arg3;\n    arg0->unk_10[1].unk_04 = 0x1E0;\n    arg0->unk_10[1].unk_06 = 0xF0;\n    arg0->unk_24 = arg1;\n    arg0->unk_26 = arg2;\n    arg0->unk_28 = 0x18;\n    arg0->unk_2A = 0xF0;\n    arg0->unk_10[1].unk_02 = arg4;\n}",
+    "source": "void func_80081630(MovieUnk *arg0, int arg1, int arg2, int arg3, int arg4) {\n    arg0->buffers[0] = D_800A9EA0;\n    arg0->buffers[1] = D_800D1EA0;\n    arg0->unk_0C = D_800F9EA0;\n    arg0->buffer_index = 0;\n    arg0->unk_20 = 0;\n    arg0->unk_2C = 0;\n    arg0->unk_10[0].unk_00 = arg1;\n    arg0->unk_10[0].unk_02 = arg2;\n    arg0->unk_10[0].unk_04 = 0x1E0;\n    arg0->unk_10[0].unk_06 = 0xF0;\n    arg0->unk_10[1].unk_00 = arg3;\n    arg0->unk_10[1].unk_04 = 0x1E0;\n    arg0->unk_10[1].unk_06 = 0xF0;\n    arg0->unk_24 = arg1;\n    arg0->unk_26 = arg2;\n    arg0->unk_28 = 0x18;\n    arg0->unk_2A = 0xF0;\n    arg0->unk_10[1].unk_02 = arg4;\n}",
     "srcPath": "src/exe/movie/movie_80081630.c",
     "srcLine": 39
   },
@@ -58,5 +58,10 @@
     "source": "void func_800818E8(u_long *arg0, int arg1) {\n    if (arg1 & 1) {\n        *arg0 &= 0xF7FFFFFF;\n    } else {\n        *arg0 |= 0x08000000;\n    }\n    if (arg1 & 2) {\n        *arg0 |= 0x02000000;\n    } else {\n        *arg0 &= 0xFDFFFFFF;\n    }\n    func_80081B08(arg0, *(u_short *)arg0);\n}",
     "srcPath": "src/exe/movie/movie_800818DC.c",
     "srcLine": 8
+  },
+  "func_800814B4": {
+    "source": "void func_800814B4(MovieUnk *movie) {\n    u_char *frame;\n    int timeout;\n\n    timeout = 0x800000;\n    while ((frame = func_8008153C()) == NULL) {\n        if (--timeout == 0) {\n            return;\n        }\n    }\n    movie->buffer_index = movie->buffer_index == 0;\n    func_8008272C(frame, movie->buffers[movie->buffer_index]);\n    func_80089EEC(frame);\n}",
+    "srcPath": "src/exe/movie/movie_800814B4.c",
+    "srcLine": 4
   }
 }

@@ -163,5 +163,75 @@
     "source": "double func_800176B0(double arg0, double arg1) {\n    DoubleBits left;\n    DoubleBits right;\n\n    left.value = arg0;\n    right.value = arg1;\n    if (((right.words.hi & 0x7FFFFFFF) == 0) && (right.words.lo == 0)) {\n        return arg0;\n    }\n    if (((left.words.hi & 0x7FFFFFFF) == 0) && (left.words.lo == 0)) {\n        return func_80017678(right.value);\n    }\n    right.words.hi ^= 0x80000000;\n    return func_8001632C(arg0, right.value);\n}",
     "srcPath": "src/slus/slus_80017678.c",
     "srcLine": 26
+  },
+  "func_80012600": {
+    "source": "void func_80012600(void) {\n    u_char mode;\n\n    func_8001911C(0, 0, 1);\n    func_800191B0(0, 0x7F, 0x7F);\n    mode = 5;\n    while (func_80026864(14, &mode, 0) == 0) {\n    }\n    func_800265E8(func_80012B44);\n    while (func_80026864(3, D_8005703C, 0) == 0) {\n    }\n}",
+    "srcPath": "src/slus/slus_800125D0.c",
+    "srcLine": 24
+  },
+  "func_800131D0": {
+    "source": "void func_800131D0(void) {\n    D_8005FD04[D_80057024] = D_8005FAC8[D_80057024];\n    D_8005FAC8[D_80057024] = 0;\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 4
+  },
+  "func_80013260": {
+    "source": "void func_80013260(void) {\n    D_8005FD04[D_80057024] = D_8005FAC8[D_80057024];\n    D_8005FAC8[D_80057024] = 1;\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 9
+  },
+  "func_800132F4": {
+    "source": "void func_800132F4(void) {\n    D_8005FD04[D_80057024] = D_8005FAC8[D_80057024];\n    D_8005FAC8[D_80057024] = 2;\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 14
+  },
+  "func_80013388": {
+    "source": "void func_80013388(void) {\n    D_8005FD04[D_80057024] = D_8005FAC8[D_80057024];\n    D_8005FAC8[D_80057024] = 3;\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 19
+  },
+  "func_8001341C": {
+    "source": "void func_8001341C(void) {\n    func_80041A08();\n    D_80057064 = func_80041948(0xF4000001, 0x4, 0x1000, func_800131D0);\n    D_80057068 = func_80041948(0xF4000001, 0x8000, 0x1000, func_80013260);\n    D_8005706C = func_80041948(0xF4000001, 0x100, 0x1000, func_800132F4);\n    D_80057070 = func_80041948(0xF4000001, 0x2000, 0x1000, func_80013388);\n    D_80057054 = func_80041948(0xF0000011, 0x4, 0x2000, NULL);\n    D_80057058 = func_80041948(0xF0000011, 0x8000, 0x2000, NULL);\n    D_8005705C = func_80041948(0xF0000011, 0x100, 0x2000, NULL);\n    D_80057060 = func_80041948(0xF0000011, 0x2000, 0x2000, NULL);\n    func_80041A18();\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 24
+  },
+  "func_80013584": {
+    "source": "void func_80013584(void) {\n    func_80041A08();\n    func_80041958(D_80057064);\n    func_80041958(D_80057068);\n    func_80041958(D_8005706C);\n    func_80041958(D_80057070);\n    func_80041958(D_80057054);\n    func_80041958(D_80057058);\n    func_80041958(D_8005705C);\n    func_80041958(D_80057060);\n    func_80041A18();\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 37
+  },
+  "func_8001363C": {
+    "source": "void func_8001363C(void) {\n    D_8005FAC8[1] = 2;\n    D_8005FAC8[0] = D_8005FAC8[1];\n    D_8005FD04[1] = 2;\n    D_8005FD04[0] = D_8005FD04[1];\n    D_80057024 = 0;\n    func_80041988(D_80057064);\n    func_80041988(D_80057068);\n    func_80041988(D_8005706C);\n    func_80041988(D_80057070);\n    func_80041988(D_80057054);\n    func_80041988(D_80057058);\n    func_80041988(D_8005705C);\n    func_80041988(D_80057060);\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 50
+  },
+  "func_80014D0C": {
+    "source": "int func_80014D0C(void) {\n    int saved_mode;\n\n    saved_mode = D_80057024;\n    D_80057024 = 2;\n    D_8005FAD0 = 0xFF;\n    while (D_8005FAD0 == 0xFF) {\n    }\n    D_80057024 = saved_mode;\n    return D_8005FAD0;\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 4
+  },
+  "func_80014D94": {
+    "source": "void func_80014D94(void) {\n    func_80041978(D_80057064);\n    func_80041978(D_80057068);\n    func_80041978(D_8005706C);\n    func_80041978(D_80057070);\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 16
+  },
+  "func_80014DFC": {
+    "source": "int func_80014DFC(void) {\n    while (1) {\n        if (func_80041978(D_80057054) == 1) {\n            return 0;\n        }\n        if (func_80041978(D_80057058) == 1) {\n            return 1;\n        }\n        if (func_80041978(D_8005705C) == 1) {\n            return 2;\n        }\n        if (func_80041978(D_80057060) == 1) {\n            return 3;\n        }\n    }\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 23
+  },
+  "func_80014EE0": {
+    "source": "void func_80014EE0(void) {\n    func_80041978(D_80057054);\n    func_80041978(D_80057058);\n    func_80041978(D_8005705C);\n    func_80041978(D_80057060);\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 40
+  },
+  "func_8001527C": {
+    "source": "int func_8001527C(int fd, int offset, int origin) {\n    int attempt;\n    int position;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        position = func_80041A38(fd, offset, origin);\n        if (position != -1) {\n            break;\n        }\n    }\n    return position == -1 ? -1 : 0;\n}",
+    "srcPath": "src/slus/slus_8001527C.c",
+    "srcLine": 4
+  },
+  "func_80015344": {
+    "source": "void func_80015344(int value, int offset) {\n    /* The save title uses full-width digits and a space for a leading zero. */\n    if (value / 10 != 0) {\n        D_8004EC88[offset] = 0x82;\n        D_8004EC88[offset + 1] = value / 10 + 0x4F;\n    } else {\n        D_8004EC88[offset] = 0x81;\n        D_8004EC88[offset + 1] = 0x40;\n    }\n    D_8004EC88[offset + 3] = value % 10 + 0x4F;\n}",
+    "srcPath": "src/slus/slus_8001527C.c",
+    "srcLine": 17
   }
 }
