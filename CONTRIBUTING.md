@@ -32,7 +32,7 @@ That writes `functions.txt` and `data.txt` in each directory. A line is the addr
 
 ## PsyQ toolchain (`tools/bin/psd.json`)
 
-The C preprocessor is `CPPPSX.EXE`, the C compiler is `CC1PSX.EXE`, the assembler is `ASPSX.EXE`, and the linker is `PSYLINK.EXE`, all from the PsyQ 3.5 SDK or from the PsyQ 3.6 SDK. DOS `CPPPSX.EXE` and `CC1PSX.EXE` also need `GO32.EXE` in the same PsyQ directory, and a DOS emulator to run them. psd does not include any of these files.
+The C preprocessor is `CPPPSX.EXE`, the C compiler is `CC1PSX.EXE`, the assembler is `ASPSX.EXE`, and the linker is `PSYLINK.EXE`, from Programmer Tools Runtime Library 3.5 CD Release 1.7 (`CC1PSX.EXE` SHA-256 `d383902b6ed1a32668333f7a57c6bacb22466e41c88761ddbe8add24858fb418`). DOS `CPPPSX.EXE` and `CC1PSX.EXE` also need `GO32.EXE` in the same PsyQ directory, and a DOS emulator to run them. psd does not include any of these files.
 
 Put `psd.json` in `tools/bin`, next to the psd executable. Set `psyq` to your PsyQ directory and `dosbox` to your DOS emulator. Use optional `compilers` profiles when keeping PsyQ 3.5 and PsyQ 3.6 side by side. You can also set `"toolchain": "psyq40"` and `"psyq40"` to a PsyQ 4.0+ directory to run Windows `ASPSX.EXE` and `PSYLINK.EXE` directly (or with Wine on Linux and macOS) while still compiling C with `psyq35` or `psyq36` profiles.
 
