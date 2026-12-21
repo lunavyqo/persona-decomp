@@ -179,6 +179,17 @@ extern int D_800BD3D8;
 extern AdvLoadQueueEntry D_800BD42C[];
 extern AdvSeqEntry D_800BD8B8[16];
 
+typedef struct AdvUnk14 {
+    /* 0x00 */ u_long unk_00;
+    /* 0x04 */ u_long unk_04[4];
+} AdvUnk14;
+
+extern int D_800BD734;
+extern AdvUnk14 D_800BDE2C[];
+extern u_long D_800BDE30;
+extern u_long D_800BDE40;
+extern u_long D_800BDE44;
+
 void func_800673B4(u_char arg0);
 void func_80067540(void *arg0, u_char arg1, u_short arg2, short arg3, u_short arg4);
 void func_80069844(int arg0, int arg1, short arg2, short arg3, u_short arg4, u_short arg5);
@@ -232,6 +243,12 @@ int func_80069414(AdvUnk10 *arg0);
 
 void func_80069B38(void);
 void func_80069B40(void);
+void func_80069B50(u_long *image);
+void func_80069CA0(u_long *image, u_short x, u_short y, u_short clut_x, u_short clut_y);
+void func_80069E10(void);
+void func_80067E60(void);
+void func_8006A074(void);
+void func_8008C990(short arg0, short arg1, short arg2, short arg3);
 void func_80069B48(void);
 int func_80083708(short arg0);
 void func_800837C4(void);

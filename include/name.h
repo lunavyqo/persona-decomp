@@ -44,21 +44,6 @@ typedef struct NameRecord {
     /* 0x12 */ u_char unk_12;
     /* 0x13 */ u_char pad_13;
 } NameRecord;
-
-typedef struct ImageInfo {
-    /* 0x00 */ u_long flags;
-    /* 0x04 */ u_short x;
-    /* 0x06 */ u_short y;
-    /* 0x08 */ u_short w;
-    /* 0x0A */ u_short h;
-    /* 0x0C */ u_long *pixels;
-    /* 0x10 */ u_short clut_x;
-    /* 0x12 */ u_short clut_y;
-    /* 0x14 */ u_short clut_w;
-    /* 0x16 */ u_short clut_h;
-    /* 0x18 */ u_long *clut;
-} ImageInfo;
-
 typedef struct NameDataHeader {
     /* 0x00 */ u_long offsets[21];
 } NameDataHeader;
