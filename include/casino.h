@@ -363,6 +363,7 @@ extern CasinoGroup D_80096D54;
 extern CasinoGroup D_80097824;
 extern CasinoGroup D_8009FD28[];
 extern u_char D_800A9988;
+extern u_char D_800A998C;
 extern u_char D_800A9C5C;
 extern u_char D_800A9CF4;
 extern u_char D_800A9D50[];
@@ -569,6 +570,7 @@ extern u_int D_800B2088;
 
 void func_8006CBD0(CasinoGroup *arg0, short arg1, short arg2, short arg3, short arg4, int arg5,
                    int arg6, int arg7, int arg8, int arg9, int arg10);
+void func_80077014(void);
 void func_80070204(u_int arg0);
 void func_80070464(u_int *arg0);
 void func_8008513C(void);
