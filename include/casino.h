@@ -235,6 +235,8 @@ void func_80078C4C(void);
 void func_80079834(void);
 void func_8007983C(void);
 void func_80079844(void);
+void func_80078844(void);
+void func_80078968(void);
 void func_800798C0(void);
 void func_800832CC(void);
 void func_80083334(u_char *arg0, u_char *arg1);
@@ -352,7 +354,10 @@ extern u_int D_800AA938;
 extern u_char D_800AAA1C;
 extern int D_800B0CD4;
 extern u_char D_800B20E7;
+extern u_char D_800B20EC;
 extern int D_800B21B0;
+extern u_char D_800B21AC;
+extern u_char D_800B5C48[];
 extern u_char D_800B5C7C[];
 
 extern u_char D_80097B00[];
@@ -492,8 +497,10 @@ void func_8006B870(void);
 
 extern CasinoCardTables D_8009FEB8;
 
-void func_80083B10(u_char arg0, u_char arg1, short arg2, short arg3);
-void func_80083BE4(u_char arg0, short arg1);
+void func_80083B10(int arg0, u_char arg1, short arg2, int arg3);
+int func_80083A98(u_char arg0);
+int func_80083E30(u_char arg0, u_char arg1);
+void func_80083BE4(u_char arg0, int arg1);
 void func_8006B130(short arg0, short arg1, short arg2, short arg3, u_short arg4, u_short arg5,
                    int arg6);
 void func_8006B2F4(void);

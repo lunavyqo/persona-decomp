@@ -234,6 +234,7 @@
         "src/casino/casino_80072F4C.c",
         "src/casino/casino_8008E5CC.c",
         "src/casino/casino_800914B0.c",
+        "src/casino/casino_800762B4.c",
         "src/casino/casino_80076A78.c",
         "src/casino/casino_80077F8C.c",
         "src/casino/casino_80078190.c",
