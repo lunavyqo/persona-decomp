@@ -4,32 +4,6 @@
 #include "types.h"
 #include "slus.h"
 
-typedef struct SVECTOR {
-    /* 0x00 */ short vx;
-    /* 0x02 */ short vy;
-    /* 0x04 */ short vz;
-    /* 0x06 */ short pad;
-} SVECTOR;
-
-typedef struct CVECTOR {
-    /* 0x00 */ u_char r;
-    /* 0x01 */ u_char g;
-    /* 0x02 */ u_char b;
-    /* 0x03 */ u_char cd;
-} CVECTOR;
-
-typedef struct VECTOR {
-    /* 0x00 */ long vx;
-    /* 0x04 */ long vy;
-    /* 0x08 */ long vz;
-    /* 0x0C */ long pad;
-} VECTOR;
-
-typedef struct MATRIX {
-    /* 0x00 */ short m[3][3];
-    /* 0x14 */ long t[3];
-} MATRIX;
-
 typedef struct POLY_FT4 {
     /* 0x00 */ u_long tag;
     /* 0x04 */ u_char r0;
@@ -98,14 +72,7 @@ typedef struct S2dHalfwords {
 
 extern u_short D_800A0070[2][15];
 extern int D_800A618C;
-extern u_char D_800A6B24[7][4];
-extern SVECTOR D_800A6B40[6];
 extern CVECTOR D_800B732C[2];
-extern u_char D_800B732D;
-extern u_char D_800B732E;
-extern u_char D_800B7330;
-extern u_char D_800B7331;
-extern u_char D_800B7332;
 extern int D_800BA278;
 extern short D_800ABB0E;
 extern u_char D_800B2CE0;
@@ -452,9 +419,7 @@ void func_800976E8(void);
 void func_80098358(int *arg0, int *arg1, int arg2);
 void func_8008B264(void);
 void func_80098A34(int *dst, int *src, int count);
-u_char *func_80098A5C(S2dTmd *arg0);
 void func_80098CD0(S2dTmd *arg0);
-u_char *func_80098EB8(S2dTmd *arg0);
 void func_80099228(void);
 void func_8009B560(void);
 void func_8009B860(void);

@@ -464,12 +464,12 @@ from:0x80086BE4 kind:jump to:0x80078A44 module:dng
 from:0x80086BF4 kind:hi to:0x800A1B68 module:dng
 from:0x80086BF8 kind:lo to:0x800A1B68 module:dng
 from:0x80086C38 kind:jump to:0x8008B7BC module:dng
-from:0x80086C50 kind:hi to:0x80041C6A module:slus
-from:0x80086C58 kind:lo to:0x80041C6A module:slus
+from:0x80086C50 kind:hi to:0x80041C60 add:0xA module:slus
+from:0x80086C58 kind:lo to:0x80041C60 add:0xA module:slus
 from:0x80086C5C kind:jump to:0x8007764C module:dng
 from:0x80086C78 kind:jump to:0x80078A04 module:dng
-from:0x80086C90 kind:hi to:0x80041C6B module:slus
-from:0x80086C98 kind:lo to:0x80041C6B module:slus
+from:0x80086C90 kind:hi to:0x80041C60 add:0xB module:slus
+from:0x80086C98 kind:lo to:0x80041C60 add:0xB module:slus
 from:0x80086CB0 kind:hi to:0x8009BC28 module:dng
 from:0x80086CB4 kind:lo to:0x8009BC28 module:dng
 from:0x80086CB8 kind:jump to:0x8007895C module:dng

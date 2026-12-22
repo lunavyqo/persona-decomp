@@ -104,8 +104,6 @@ extern SlusUnk38 D_80041C60[];
 extern SlusUnk20Value D_800448C4[];
 extern SlusUnk20 D_800448CA[];
 extern u_char D_800448CC[][0x20];
-extern u_char D_80041C6A[];
-extern u_char D_80041C6B[];
 extern u_char D_80044772[];
 extern u_short D_8005FB7C[];
 

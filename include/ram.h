@@ -626,7 +626,7 @@ typedef struct DngPartySlot {
 #define D_801F2AC0 (*(u_short *)0x801F2AC0)
 #define D_80118000 0x80118000
 #define D_80118000_TIMS ((u_char *)0x80118000)
-#define D_800C0000 0x800C0000
+#define D_800C0000 ((u_char *)0x800C0000)
 #define D_800D6000 0x800D6000
 #define D_800D9000 0x800D9000
 #define D_80118020 ((int *)0x80118020)
@@ -634,8 +634,8 @@ typedef struct DngPartySlot {
 #define D_801F29BC ((u_char *)0x801F29BC)
 #define D_801F29C0 ((u_char *)0x801F29C0)
 #define D_801F29C4 (*(u_char *)0x801F29C4)
-#define D_800E1E4C (*(int *)(0x800E0000 | 0x1E4C))
-#define D_80101E4C (*(int *)(0x80100000 | 0x1E4C))
+#define D_800E1E4C (*(int *)0x800E1E4C)
+#define D_80101E4C (*(int *)0x80101E4C)
 #define D_800E1E50 (*(short *)0x800E1E50)
 #define D_800E1E52 (*(short *)0x800E1E52)
 #define D_800E1E54 (*(short *)0x800E1E54)

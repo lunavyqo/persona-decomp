@@ -55,7 +55,7 @@ void func_8008B124(void) {
     func_8008AB20(D_800EE180 + 8, 0x1D, 0xB, 0x28);
     func_8008AE18(D_800EE180 + 0x31, 0x1B, 9, 0x28);
     func_80078AA0(D_8009BEB8, D_800EE180 + 0x1B8, 0x28);
-    func_800870A4((short *)(D_800EE180 + 0x5B));
+    func_800870A4(D_800EE180 + 0x5B);
     for (i = 0; i < 3; i++) {
         D_800F0980[i * 0x28 + 0xC8] = i + 0x418;
         func_8008ADE0(D_800EE180 + (i + 6) * 0x28 + 0xA, 1);

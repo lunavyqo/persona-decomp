@@ -125,8 +125,6 @@ func_8004184C kind:function(size=0x10) addr:0x8004184C
 func_8004185C kind:function(size=0x10) addr:0x8004185C
 D_80041C44 kind:data(byte[1]) addr:0x80041C44
 D_80041C60 kind:data addr:0x80041C60
-D_80041C6A kind:data(byte[1]) addr:0x80041C6A
-D_80041C6B kind:data(byte[1]) addr:0x80041C6B
 func_8001203C kind:function(size=0xCC) addr:0x8001203C
 func_80012108 kind:function(size=0xE8) addr:0x80012108
 func_80026A34 kind:function(size=0x104) addr:0x80026A34

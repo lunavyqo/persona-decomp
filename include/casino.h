@@ -18,24 +18,6 @@ void func_8006AD80(short arg0, short arg1, short arg2, short arg3, u_short arg4,
                    u_short arg6, u_short arg7, int arg8);
 void func_8006AFB4(void);
 void func_8007D0A4(void);
-typedef struct SVECTOR {
-    /* 0x00 */ short vx;
-    /* 0x02 */ short vy;
-    /* 0x04 */ short vz;
-    /* 0x06 */ short pad;
-} SVECTOR;
-
-typedef struct VECTOR {
-    /* 0x00 */ long vx;
-    /* 0x04 */ long vy;
-    /* 0x08 */ long vz;
-    /* 0x0C */ long pad;
-} VECTOR;
-
-typedef struct MATRIX {
-    /* 0x00 */ short m[3][3];
-    /* 0x14 */ long t[3];
-} MATRIX;
 
 typedef struct CasinoEntry {
     /* 0x00 */ u_char unk_00[0x20];

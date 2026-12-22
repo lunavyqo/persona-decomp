@@ -109,7 +109,7 @@ void func_80069E10(void) {
 
     index = func_80033798();
     D_800BD734 = index;
-    func_80034D34((void *)(D_800C0000 + index * 0xB000));
+    func_80034D34(D_800C0000 + index * 0xB000);
     func_80034920(0, 0, (u_long *)&D_800BDE2C[D_800BD734]);
     func_8006A074();
 }

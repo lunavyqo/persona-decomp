@@ -682,7 +682,6 @@
 {"id":"NAME.BIN:0x800665B0","author":"lunavyqo","matchProvenance":{"kind":"ai","harness":"Grok Build"}}
 {"id":"NAME.BIN:0x80066A24","author":"lunavyqo","matchProvenance":{"kind":"ai","harness":"Grok Build"}}
 {"id":"NAME.BIN:0x80066AD8","author":"lunavyqo","matchProvenance":{"kind":"ai","harness":"Grok Build"}}
-{"id":"NAME.BIN:0x800671EC","author":"lunavyqo","matchProvenance":{"kind":"ai","model":"deepseek-v4.1-flash","reasoning":"high","harness":"opencode"}}
 {"id":"NAME.BIN:0x80067340","author":"lunavyqo","matchProvenance":{"kind":"ai","harness":"Grok Build"}}
 {"id":"NAME.BIN:0x80067420","author":"lunavyqo","matchProvenance":{"kind":"ai","harness":"Grok Build"}}
 {"id":"NAME.BIN:0x80067B54","author":"lunavyqo","matchProvenance":{"kind":"ai","harness":"Grok Build"}}

@@ -4,25 +4,6 @@
 #include "types.h"
 #include "slus.h"
 
-typedef struct SVECTOR {
-    /* 0x00 */ short vx;
-    /* 0x02 */ short vy;
-    /* 0x04 */ short vz;
-    /* 0x06 */ short pad;
-} SVECTOR;
-
-typedef struct VECTOR {
-    /* 0x00 */ long vx;
-    /* 0x04 */ long vy;
-    /* 0x08 */ long vz;
-    /* 0x0C */ long pad;
-} VECTOR;
-
-typedef struct MATRIX {
-    /* 0x00 */ short m[3][3];
-    /* 0x14 */ long t[3];
-} MATRIX;
-
 typedef struct BtlpPrim28 {
     /* 0x00 */ u_int tag;
     /* 0x04 */ u_char pad_04[4];

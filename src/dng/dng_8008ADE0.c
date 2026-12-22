@@ -5,9 +5,11 @@ void func_8008ADE0(short *dst, u_char count) {
     u_char i;
 
     *dst = 25;
-    for (i = count - 1; i != 0; *dst = 26) {
+    i = count - 1;
+    while (i != 0) {
         dst++;
         --i;
+        *dst = 26;
     }
 }
 

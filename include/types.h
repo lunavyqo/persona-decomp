@@ -13,6 +13,32 @@ typedef struct RECT {
     /* 0x06 */ short h;
 } RECT;
 
+typedef struct SVECTOR {
+    /* 0x00 */ short vx;
+    /* 0x02 */ short vy;
+    /* 0x04 */ short vz;
+    /* 0x06 */ short pad;
+} SVECTOR;
+
+typedef struct CVECTOR {
+    /* 0x00 */ u_char r;
+    /* 0x01 */ u_char g;
+    /* 0x02 */ u_char b;
+    /* 0x03 */ u_char cd;
+} CVECTOR;
+
+typedef struct VECTOR {
+    /* 0x00 */ long vx;
+    /* 0x04 */ long vy;
+    /* 0x08 */ long vz;
+    /* 0x0C */ long pad;
+} VECTOR;
+
+typedef struct MATRIX {
+    /* 0x00 */ short m[3][3];
+    /* 0x14 */ long t[3];
+} MATRIX;
+
 typedef struct ImageInfo {
     /* 0x00 */ u_long flags;
     /* 0x04 */ u_short x;

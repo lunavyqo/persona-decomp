@@ -142,11 +142,6 @@ func_80099490 kind:function(size=0x80) addr:0x80099490
 func_8009AF14 kind:function(size=0x1C) addr:0x8009AF14
 D_800A9A74 kind:data(short[1]) addr:0x800A9A74
 D_800B732C kind:data addr:0x800B732C
-D_800B732D kind:data addr:0x800B732D
-D_800B732E kind:data addr:0x800B732E
-D_800B7330 kind:data addr:0x800B7330
-D_800B7331 kind:data addr:0x800B7331
-D_800B7332 kind:data addr:0x800B7332
 D_800B7334 kind:data(short[16]) addr:0x800B7334
 func_8008B160 kind:function(size=0x28) addr:0x8008B160
 func_8008B240 kind:function(size=0x24) addr:0x8008B240

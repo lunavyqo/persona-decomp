@@ -93,31 +93,11 @@ void func_8006B2F4(void) {
         index = indices[i];
         entries = D_800A9964.unk_00[D_800AA8A0];
         entry = &entries[i];
-        {
-            u_short uv;
-
-            uv = entry->unk_00;
-            D_800B1748[D_800AA8A0][index].unk_0C = uv;
-        }
-        {
-            u_short uv;
-
-            uv = entry->unk_02;
-            D_800B1748[D_800AA8A0][index].unk_0D = uv;
-        }
+        D_800B1748[D_800AA8A0][index].unk_0C = entry->unk_00;
+        D_800B1748[D_800AA8A0][index].unk_0D = entry->unk_02;
         D_800B1748[D_800AA8A0][index].unk_14 = entry->unk_00 + entry->unk_04;
-        {
-            u_short uv;
-
-            uv = entry->unk_02;
-            D_800B1748[D_800AA8A0][index].unk_15 = uv;
-        }
-        {
-            u_short uv;
-
-            uv = entry->unk_00;
-            D_800B1748[D_800AA8A0][index].unk_1C = uv;
-        }
+        D_800B1748[D_800AA8A0][index].unk_15 = entry->unk_02;
+        D_800B1748[D_800AA8A0][index].unk_1C = entry->unk_00;
         D_800B1748[D_800AA8A0][index].unk_1D = entry->unk_02 + entry->unk_06;
         D_800B1748[D_800AA8A0][index].unk_24 = entry->unk_00 + entry->unk_04;
         D_800B1748[D_800AA8A0][index].unk_25 = entry->unk_02 + entry->unk_06;

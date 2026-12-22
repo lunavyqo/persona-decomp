@@ -1,25 +1,15 @@
 .text start:0x80065A84 end:0x800683AC kind:code align:4
 .data start:0x800683AC end:0x8007AF0C kind:data align:4
-src/name/name_80065A88.c:
-    .text start:0x80065A88 end:0x80065DA4
 src/name/name_80065DA4.c:
-    .text start:0x80065DA4 end:0x8006657C
+    .text start:0x80065A88 end:0x8006657C
 src/name/name_8006657C.c:
     .text start:0x8006657C end:0x800665E8
 src/name/name_800665E8.c:
-    .text start:0x800665E8 end:0x8006692C
-src/name/name_8006692C.c:
-    .text start:0x8006692C end:0x80066A24
+    .text start:0x800665E8 end:0x80066A24
 src/name/name_80066A24.c:
     .text start:0x80066A24 end:0x80066B50
 src/name/name_80066B50.c:
-    .text start:0x80066B50 end:0x80066D9C
-src/name/name_80066D9C.c:
-    .text start:0x80066D9C end:0x80066F70
-src/name/name_80066F70.c:
-    .text start:0x80066F70 end:0x800671EC
-src/name/name_800671EC.c:
-    .text start:0x800671EC end:0x80067340
+    .text start:0x80066B50 end:0x80067340
 src/name/name_80067340.c:
     .text start:0x80067340 end:0x800674CC
 src/name/name_800674CC.c:
@@ -33,11 +23,7 @@ src/name/name_gfx.c:
 src/name/name_80067DB8.c:
     .text start:0x80067DB8 end:0x80067E5C
 src/name/name_80067E5C.c:
-    .text start:0x80067E5C end:0x80067F64
-src/name/name_80067F64.c:
-    .text start:0x80067F64 end:0x800680AC
-src/name/name_800680AC.c:
-    .text start:0x800680AC end:0x800681A8
+    .text start:0x80067E5C end:0x800681A8
 src/name/name_800681A8.c:
     .text start:0x800681A8 end:0x800682AC
 src/name/name_800682AC.c:
