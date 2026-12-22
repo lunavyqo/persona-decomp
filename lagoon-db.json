@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 12:13",
+  "generatedAt": "2026-12-22 13:15",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/lunavyqo/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1092,
+    "matchedFunctions": 1143,
     "totalBytes": 1950320,
-    "matchedBytes": 124588,
+    "matchedBytes": 142140,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -494,7 +494,15 @@
       "name": "func_800698A8",
       "addr": 2147915944,
       "size": 400,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80069844.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "ADV.BIN:0x80069A38",
@@ -502,7 +510,15 @@
       "name": "func_80069A38",
       "addr": 2147916344,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80069844.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "ADV.BIN:0x80069AB0",
@@ -510,7 +526,15 @@
       "name": "func_80069AB0",
       "addr": 2147916464,
       "size": 136,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80069844.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "ADV.BIN:0x80069B38",
@@ -560,7 +584,15 @@
       "name": "func_80069B50",
       "addr": 2147916624,
       "size": 336,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80069B38.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "ADV.BIN:0x80069CA0",
@@ -568,7 +600,15 @@
       "name": "func_80069CA0",
       "addr": 2147916960,
       "size": 368,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80069B38.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "ADV.BIN:0x80069E10",
@@ -576,7 +616,15 @@
       "name": "func_80069E10",
       "addr": 2147917328,
       "size": 612,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80069B38.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "ADV.BIN:0x8006A074",
@@ -1792,7 +1840,15 @@
       "name": "func_8007E9D0",
       "addr": 2148002256,
       "size": 516,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007E9A4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "ADV.BIN:0x8007EBD4",
@@ -1800,7 +1856,15 @@
       "name": "func_8007EBD4",
       "addr": 2148002772,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007E9A4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "ADV.BIN:0x8007ECA4",
@@ -10340,7 +10404,15 @@
       "name": "func_8006D718",
       "addr": 2147931928,
       "size": 232,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8006D800.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "DeepSeek V4.1 Flash 1214",
+        "reasoning": "max",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "BTLP.BIN:0x8006D800",
@@ -12726,7 +12798,15 @@
       "name": "func_80082E5C",
       "addr": 2148019804,
       "size": 308,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80083090.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "BTLP.BIN:0x80082F90",
@@ -12734,7 +12814,15 @@
       "name": "func_80082F90",
       "addr": 2148020112,
       "size": 256,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80083090.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "BTLP.BIN:0x80083090",
@@ -20298,15 +20386,7 @@
       "name": "func_8006ACE4",
       "addr": 2147921124,
       "size": 84,
-      "matched": true,
-      "srcPath": "src/casino/casino_8006ACE4.c",
-      "author": "lunavyqo",
-      "matchProvenance": {
-        "kind": "ai",
-        "model": "SWE-2.1",
-        "reasoning": "max",
-        "harness": "Devin CLI"
-      }
+      "matched": false
     },
     {
       "id": "CASINO.BIN:0x8006AD38",
@@ -20330,7 +20410,15 @@
       "name": "func_8006AD80",
       "addr": 2147921280,
       "size": 564,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006AD38.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x8006AFB4",
@@ -20338,7 +20426,15 @@
       "name": "func_8006AFB4",
       "addr": 2147921844,
       "size": 380,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006AD38.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x8006B130",
@@ -20346,7 +20442,15 @@
       "name": "func_8006B130",
       "addr": 2147922224,
       "size": 452,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006AD38.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x8006B2F4",
@@ -20354,7 +20458,15 @@
       "name": "func_8006B2F4",
       "addr": 2147922676,
       "size": 552,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006AD38.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x8006B51C",
@@ -20362,7 +20474,15 @@
       "name": "func_8006B51C",
       "addr": 2147923228,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006AD38.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x8006B590",
@@ -20370,7 +20490,15 @@
       "name": "func_8006B590",
       "addr": 2147923344,
       "size": 240,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006AD38.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x8006B680",
@@ -21576,7 +21704,15 @@
       "name": "func_800762B4",
       "addr": 2147967668,
       "size": 368,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_800762B4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "DeepSeek V4.1 Flash 1214",
+        "reasoning": "max",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "CASINO.BIN:0x80076424",
@@ -21584,7 +21720,15 @@
       "name": "func_80076424",
       "addr": 2147968036,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_800762B4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "DeepSeek V4.1 Flash 1214",
+        "reasoning": "max",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "CASINO.BIN:0x80076498",
@@ -21592,7 +21736,15 @@
       "name": "func_80076498",
       "addr": 2147968152,
       "size": 488,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_800762B4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "DeepSeek V4.1 Flash 1214",
+        "reasoning": "max",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "CASINO.BIN:0x80076680",
@@ -21632,7 +21784,15 @@
       "name": "func_80076ADC",
       "addr": 2147969756,
       "size": 364,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80076A78.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x80076C48",
@@ -21640,7 +21800,15 @@
       "name": "func_80076C48",
       "addr": 2147970120,
       "size": 588,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80076A78.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x80076E94",
@@ -21648,7 +21816,15 @@
       "name": "func_80076E94",
       "addr": 2147970708,
       "size": 384,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80076A78.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x80077014",
@@ -21656,7 +21832,15 @@
       "name": "func_80077014",
       "addr": 2147971092,
       "size": 372,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80076A78.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x80077188",
@@ -24012,7 +24196,15 @@
       "name": "func_80091CBC",
       "addr": 2148080828,
       "size": 344,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80091CBC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x80091E14",
@@ -24020,7 +24212,15 @@
       "name": "func_80091E14",
       "addr": 2148081172,
       "size": 552,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80091CBC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x8009203C",
@@ -24036,7 +24236,15 @@
       "name": "func_80092244",
       "addr": 2148082244,
       "size": 380,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80092488.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x800923C0",
@@ -24044,7 +24252,15 @@
       "name": "func_800923C0",
       "addr": 2148082624,
       "size": 200,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80092488.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "CASINO.BIN:0x80092488",
@@ -24828,7 +25044,15 @@
       "name": "func_80071068",
       "addr": 2147946600,
       "size": 256,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80071168.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "DNG.BIN:0x80071168",
@@ -27110,7 +27334,15 @@
       "name": "func_8008B124",
       "addr": 2148053284,
       "size": 472,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008B07C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "DNG.BIN:0x8008B2FC",
@@ -27134,7 +27366,15 @@
       "name": "func_8008B724",
       "addr": 2148054820,
       "size": 152,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008B724.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "DNG.BIN:0x8008B7BC",
@@ -27142,7 +27382,15 @@
       "name": "func_8008B7BC",
       "addr": 2148054972,
       "size": 144,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008B724.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "DNG.BIN:0x8008B84C",
@@ -27150,7 +27398,15 @@
       "name": "func_8008B84C",
       "addr": 2148055116,
       "size": 192,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008B724.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "DNG.BIN:0x8008B90C",
@@ -27286,7 +27542,15 @@
       "name": "func_8008D0D8",
       "addr": 2148061400,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008D0D8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "DNG.BIN:0x8008D1A8",
@@ -27294,7 +27558,15 @@
       "name": "func_8008D1A8",
       "addr": 2148061608,
       "size": 580,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008D0D8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "DNG.BIN:0x8008D3EC",
@@ -35936,7 +36208,15 @@
       "name": "func_8006692C",
       "addr": 2147903788,
       "size": 248,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_800665E8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "deepseek-v4.1-flash",
+        "reasoning": "high",
+        "harness": "opencode"
+      }
     },
     {
       "id": "NAME.BIN:0x80066A24",
@@ -35972,7 +36252,15 @@
       "name": "func_80066B50",
       "addr": 2147904336,
       "size": 588,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_80066B50.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "deepseek-v4.1-flash",
+        "reasoning": "high",
+        "harness": "opencode"
+      }
     },
     {
       "id": "NAME.BIN:0x80066D9C",
@@ -35980,7 +36268,15 @@
       "name": "func_80066D9C",
       "addr": 2147904924,
       "size": 468,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_80066B50.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "deepseek-v4.1-flash",
+        "reasoning": "high",
+        "harness": "opencode"
+      }
     },
     {
       "id": "NAME.BIN:0x80066F70",
@@ -35988,7 +36284,15 @@
       "name": "func_80066F70",
       "addr": 2147905392,
       "size": 636,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_80066B50.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "deepseek-v4.1-flash",
+        "reasoning": "high",
+        "harness": "opencode"
+      }
     },
     {
       "id": "NAME.BIN:0x800671EC",
@@ -35996,7 +36300,15 @@
       "name": "func_800671EC",
       "addr": 2147906028,
       "size": 340,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_80066B50.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "deepseek-v4.1-flash",
+        "reasoning": "high",
+        "harness": "opencode"
+      }
     },
     {
       "id": "NAME.BIN:0x80067340",
@@ -36136,7 +36448,15 @@
       "name": "func_80067E5C",
       "addr": 2147909212,
       "size": 264,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_80067E5C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "DeepSeek V4.1 Flash 1214",
+        "reasoning": "high",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "NAME.BIN:0x80067F64",
@@ -36144,7 +36464,15 @@
       "name": "func_80067F64",
       "addr": 2147909476,
       "size": 328,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_80067E5C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "DeepSeek V4.1 Flash 1214",
+        "reasoning": "high",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "NAME.BIN:0x800680AC",
@@ -36152,7 +36480,15 @@
       "name": "func_800680AC",
       "addr": 2147909804,
       "size": 252,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/name/name_80067E5C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "DeepSeek V4.1 Flash 1214",
+        "reasoning": "high",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "NAME.BIN:0x800681A8",
@@ -41880,7 +42216,15 @@
       "name": "func_80076DD4",
       "addr": 2147970516,
       "size": 468,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80076C78.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "S2D.BIN:0x80076FA8",
@@ -42480,7 +42824,15 @@
       "name": "func_8007D68C",
       "addr": 2147997324,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007D9A0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "S2D.BIN:0x8007D75C",
@@ -42488,7 +42840,15 @@
       "name": "func_8007D75C",
       "addr": 2147997532,
       "size": 580,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007D9A0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "S2D.BIN:0x8007D9A0",
@@ -42512,7 +42872,15 @@
       "name": "func_8007D9E0",
       "addr": 2147998176,
       "size": 184,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007D9A0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "S2D.BIN:0x8007DA98",
@@ -42520,7 +42888,15 @@
       "name": "func_8007DA98",
       "addr": 2147998360,
       "size": 168,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007D9A0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "S2D.BIN:0x8007DB40",
@@ -45060,7 +45436,15 @@
       "name": "func_80098CD0",
       "addr": 2148109520,
       "size": 488,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80098CD0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "DeepSeek V4.1 Flash 1214",
+        "reasoning": "max",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "S2D.BIN:0x80098EB8",
@@ -45140,7 +45524,15 @@
       "name": "func_80099344",
       "addr": 2148111172,
       "size": 188,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80099310.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "S2D.BIN:0x80099400",
@@ -45148,7 +45540,15 @@
       "name": "func_80099400",
       "addr": 2148111360,
       "size": 144,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80099310.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "S2D.BIN:0x80099490",
@@ -45156,7 +45556,15 @@
       "name": "func_80099490",
       "addr": 2148111504,
       "size": 128,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80099310.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "SWE-2.1",
+        "reasoning": "max",
+        "harness": "Devin CLI"
+      }
     },
     {
       "id": "S2D.BIN:0x80099510",
@@ -52697,7 +53105,7 @@
     {
       "id": "ADV.BIN:0x80065BFC",
       "module": "ADV.BIN",
-      "name": "data_80065BFC",
+      "name": "D_80065BFC",
       "addr": 2147900412,
       "size": 20,
       "floor": "data"
@@ -77849,7 +78257,7 @@
     {
       "id": "ADV.BIN:0x800BD3D8",
       "module": "ADV.BIN",
-      "name": "data_800BD3D8",
+      "name": "D_800BD3D8",
       "addr": 2148258776,
       "size": 4,
       "floor": "data"
@@ -77921,7 +78329,7 @@
     {
       "id": "ADV.BIN:0x800BD734",
       "module": "ADV.BIN",
-      "name": "data_800BD734",
+      "name": "D_800BD734",
       "addr": 2148259636,
       "size": 4,
       "floor": "data"
@@ -78049,7 +78457,7 @@
     {
       "id": "ADV.BIN:0x800BD9FC",
       "module": "ADV.BIN",
-      "name": "data_800BD9FC",
+      "name": "D_800BD9FC",
       "addr": 2148260348,
       "size": 4,
       "floor": "data"
@@ -78385,7 +78793,7 @@
     {
       "id": "ADV.BIN:0x800BDE2C",
       "module": "ADV.BIN",
-      "name": "data_800BDE2C",
+      "name": "D_800BDE2C",
       "addr": 2148261420,
       "size": 4,
       "floor": "data"
@@ -78393,7 +78801,7 @@
     {
       "id": "ADV.BIN:0x800BDE30",
       "module": "ADV.BIN",
-      "name": "data_800BDE30",
+      "name": "D_800BDE30",
       "addr": 2148261424,
       "size": 16,
       "floor": "data"
@@ -78401,7 +78809,7 @@
     {
       "id": "ADV.BIN:0x800BDE40",
       "module": "ADV.BIN",
-      "name": "data_800BDE40",
+      "name": "D_800BDE40",
       "addr": 2148261440,
       "size": 4,
       "floor": "data"
@@ -78409,7 +78817,7 @@
     {
       "id": "ADV.BIN:0x800BDE44",
       "module": "ADV.BIN",
-      "name": "data_800BDE44",
+      "name": "D_800BDE44",
       "addr": 2148261444,
       "size": 16,
       "floor": "data"
@@ -121097,7 +121505,7 @@
     {
       "id": "BTLP.BIN:0x800EB27C",
       "module": "BTLP.BIN",
-      "name": "data_800EB27C",
+      "name": "D_800EB27C",
       "addr": 2148446844,
       "size": 4,
       "floor": "data"
@@ -124625,7 +125033,7 @@
     {
       "id": "BTLP.BIN:0x800F7E24",
       "module": "BTLP.BIN",
-      "name": "data_800F7E24",
+      "name": "D_800F7E24",
       "addr": 2148498980,
       "size": 4,
       "floor": "data"
@@ -127121,7 +127529,7 @@
     {
       "id": "CASINO.BIN:0x80096D54",
       "module": "CASINO.BIN",
-      "name": "data_80096D54",
+      "name": "D_80096D54",
       "addr": 2148101460,
       "size": 8,
       "floor": "data"
@@ -127889,7 +128297,7 @@
     {
       "id": "CASINO.BIN:0x80097824",
       "module": "CASINO.BIN",
-      "name": "data_80097824",
+      "name": "D_80097824",
       "addr": 2148104228,
       "size": 8,
       "floor": "data"
@@ -128073,7 +128481,7 @@
     {
       "id": "CASINO.BIN:0x80097BCC",
       "module": "CASINO.BIN",
-      "name": "data_80097BCC",
+      "name": "D_80097BCC",
       "addr": 2148105164,
       "size": 8,
       "floor": "data"
@@ -132225,7 +132633,7 @@
     {
       "id": "CASINO.BIN:0x8009FD28",
       "module": "CASINO.BIN",
-      "name": "data_8009FD28",
+      "name": "D_8009FD28",
       "addr": 2148138280,
       "size": 8,
       "floor": "data"
@@ -138089,7 +138497,7 @@
     {
       "id": "CASINO.BIN:0x800A6CE0",
       "module": "CASINO.BIN",
-      "name": "data_800A6CE0",
+      "name": "D_800A6CE0",
       "addr": 2148166880,
       "size": 4,
       "floor": "data"
@@ -138121,7 +138529,7 @@
     {
       "id": "CASINO.BIN:0x800A6DC4",
       "module": "CASINO.BIN",
-      "name": "data_800A6DC4",
+      "name": "D_800A6DC4",
       "addr": 2148167108,
       "size": 4,
       "floor": "data"
@@ -138577,7 +138985,7 @@
     {
       "id": "CASINO.BIN:0x800A7390",
       "module": "CASINO.BIN",
-      "name": "data_800A7390",
+      "name": "D_800A7390",
       "addr": 2148168592,
       "size": 4,
       "floor": "data"
@@ -138609,7 +139017,7 @@
     {
       "id": "CASINO.BIN:0x800A7418",
       "module": "CASINO.BIN",
-      "name": "data_800A7418",
+      "name": "D_800A7418",
       "addr": 2148168728,
       "size": 4,
       "floor": "data"
@@ -138641,7 +139049,7 @@
     {
       "id": "CASINO.BIN:0x800A74A0",
       "module": "CASINO.BIN",
-      "name": "data_800A74A0",
+      "name": "D_800A74A0",
       "addr": 2148168864,
       "size": 4,
       "floor": "data"
@@ -139025,7 +139433,7 @@
     {
       "id": "CASINO.BIN:0x800A9964",
       "module": "CASINO.BIN",
-      "name": "data_800A9964",
+      "name": "D_800A9964",
       "addr": 2148178276,
       "size": 4,
       "floor": "data"
@@ -139113,7 +139521,7 @@
     {
       "id": "CASINO.BIN:0x800A998C",
       "module": "CASINO.BIN",
-      "name": "data_800A998C",
+      "name": "D_800A998C",
       "addr": 2148178316,
       "size": 440,
       "floor": "data"
@@ -139273,7 +139681,7 @@
     {
       "id": "CASINO.BIN:0x800A9C66",
       "module": "CASINO.BIN",
-      "name": "data_800A9C66",
+      "name": "D_800A9C66",
       "addr": 2148179046,
       "size": 2,
       "floor": "data"
@@ -139281,7 +139689,7 @@
     {
       "id": "CASINO.BIN:0x800A9C68",
       "module": "CASINO.BIN",
-      "name": "data_800A9C68",
+      "name": "D_800A9C68",
       "addr": 2148179048,
       "size": 2,
       "floor": "data"
@@ -139769,7 +140177,7 @@
     {
       "id": "CASINO.BIN:0x800A9E64",
       "module": "CASINO.BIN",
-      "name": "data_800A9E64",
+      "name": "D_800A9E64",
       "addr": 2148179556,
       "size": 4,
       "floor": "data"
@@ -140257,7 +140665,7 @@
     {
       "id": "CASINO.BIN:0x800AC482",
       "module": "CASINO.BIN",
-      "name": "data_800AC482",
+      "name": "D_800AC482",
       "addr": 2148189314,
       "size": 2,
       "floor": "data"
@@ -140265,7 +140673,7 @@
     {
       "id": "CASINO.BIN:0x800AC484",
       "module": "CASINO.BIN",
-      "name": "data_800AC484",
+      "name": "D_800AC484",
       "addr": 2148189316,
       "size": 2,
       "floor": "data"
@@ -140273,7 +140681,7 @@
     {
       "id": "CASINO.BIN:0x800AC486",
       "module": "CASINO.BIN",
-      "name": "data_800AC486",
+      "name": "D_800AC486",
       "addr": 2148189318,
       "size": 1,
       "floor": "data"
@@ -140281,7 +140689,7 @@
     {
       "id": "CASINO.BIN:0x800AC487",
       "module": "CASINO.BIN",
-      "name": "data_800AC487",
+      "name": "D_800AC487",
       "addr": 2148189319,
       "size": 1,
       "floor": "data"
@@ -140289,7 +140697,7 @@
     {
       "id": "CASINO.BIN:0x800AC488",
       "module": "CASINO.BIN",
-      "name": "data_800AC488",
+      "name": "D_800AC488",
       "addr": 2148189320,
       "size": 1,
       "floor": "data"
@@ -140305,7 +140713,7 @@
     {
       "id": "CASINO.BIN:0x800AC48A",
       "module": "CASINO.BIN",
-      "name": "data_800AC48A",
+      "name": "D_800AC48A",
       "addr": 2148189322,
       "size": 2,
       "floor": "data"
@@ -140337,7 +140745,7 @@
     {
       "id": "CASINO.BIN:0x800AC493",
       "module": "CASINO.BIN",
-      "name": "data_800AC493",
+      "name": "D_800AC493",
       "addr": 2148189331,
       "size": 1,
       "floor": "data"
@@ -142449,7 +142857,7 @@
     {
       "id": "CASINO.BIN:0x800B20EC",
       "module": "CASINO.BIN",
-      "name": "data_800B20EC",
+      "name": "D_800B20EC",
       "addr": 2148212972,
       "size": 60,
       "floor": "data"
@@ -142537,7 +142945,7 @@
     {
       "id": "CASINO.BIN:0x800B21AC",
       "module": "CASINO.BIN",
-      "name": "data_800B21AC",
+      "name": "D_800B21AC",
       "addr": 2148213164,
       "size": 4,
       "floor": "data"
@@ -142609,7 +143017,7 @@
     {
       "id": "CASINO.BIN:0x800B5488",
       "module": "CASINO.BIN",
-      "name": "data_800B5488",
+      "name": "D_800B5488",
       "addr": 2148226184,
       "size": 136,
       "floor": "data"
@@ -142673,7 +143081,7 @@
     {
       "id": "CASINO.BIN:0x800B5C48",
       "module": "CASINO.BIN",
-      "name": "data_800B5C48",
+      "name": "D_800B5C48",
       "addr": 2148228168,
       "size": 1,
       "floor": "data"
@@ -142913,7 +143321,7 @@
     {
       "id": "CASINO.BIN:0x800B5D58",
       "module": "CASINO.BIN",
-      "name": "data_800B5D58",
+      "name": "D_800B5D58",
       "addr": 2148228440,
       "size": 4,
       "floor": "data"
@@ -145833,7 +146241,7 @@
     {
       "id": "DNG.BIN:0x8009BEB8",
       "module": "DNG.BIN",
-      "name": "data_8009BEB8",
+      "name": "D_8009BEB8",
       "addr": 2148122296,
       "size": 360,
       "floor": "data"
@@ -146761,7 +147169,7 @@
     {
       "id": "DNG.BIN:0x8009C818",
       "module": "DNG.BIN",
-      "name": "data_8009C818",
+      "name": "D_8009C818",
       "addr": 2148124696,
       "size": 4,
       "floor": "data"
@@ -149625,7 +150033,7 @@
     {
       "id": "DNG.BIN:0x800A149C",
       "module": "DNG.BIN",
-      "name": "data_800A149C",
+      "name": "D_800A149C",
       "addr": 2148144284,
       "size": 40,
       "floor": "data"
@@ -156217,7 +156625,7 @@
     {
       "id": "NAME.BIN:0x80069F44",
       "module": "NAME.BIN",
-      "name": "data_80069F44",
+      "name": "D_80069F44",
       "addr": 2147917636,
       "size": 176,
       "floor": "data"
@@ -156561,7 +156969,7 @@
     {
       "id": "NAME.BIN:0x8007A234",
       "module": "NAME.BIN",
-      "name": "data_8007A234",
+      "name": "D_8007A234",
       "addr": 2147983924,
       "size": 20,
       "floor": "data"
@@ -161481,7 +161889,7 @@
     {
       "id": "S2D.BIN:0x8009E068",
       "module": "S2D.BIN",
-      "name": "data_8009E068",
+      "name": "D_8009E068",
       "addr": 2148130920,
       "size": 8,
       "floor": "data"
@@ -164105,7 +164513,7 @@
     {
       "id": "S2D.BIN:0x8009F3C8",
       "module": "S2D.BIN",
-      "name": "data_8009F3C8",
+      "name": "D_8009F3C8",
       "addr": 2148135880,
       "size": 4,
       "floor": "data"
@@ -166833,7 +167241,7 @@
     {
       "id": "S2D.BIN:0x800A6B24",
       "module": "S2D.BIN",
-      "name": "data_800A6B24",
+      "name": "D_800A6B24",
       "addr": 2148166436,
       "size": 28,
       "floor": "data"
@@ -166841,7 +167249,7 @@
     {
       "id": "S2D.BIN:0x800A6B40",
       "module": "S2D.BIN",
-      "name": "data_800A6B40",
+      "name": "D_800A6B40",
       "addr": 2148166464,
       "size": 48,
       "floor": "data"
@@ -184785,7 +185193,7 @@
     {
       "id": "S2D.BIN:0x800B732C",
       "module": "S2D.BIN",
-      "name": "data_800B732C",
+      "name": "D_800B732C",
       "addr": 2148234028,
       "size": 1,
       "floor": "data"
@@ -185833,7 +186241,7 @@
     {
       "id": "S2D.BIN:0x800BA278",
       "module": "S2D.BIN",
-      "name": "data_800BA278",
+      "name": "D_800BA278",
       "addr": 2148246136,
       "size": 4,
       "floor": "data"
@@ -185977,7 +186385,7 @@
     {
       "id": "S2D.BIN:0x800BA7E4",
       "module": "S2D.BIN",
-      "name": "data_800BA7E4",
+      "name": "D_800BA7E4",
       "addr": 2148247524,
       "size": 40,
       "floor": "data"
@@ -188937,7 +189345,7 @@
     {
       "id": "SLUS_003.39:0x80044772",
       "module": "SLUS_003.39",
-      "name": "data_80044772",
+      "name": "D_80044772",
       "addr": 2147764082,
       "size": 672,
       "floor": "data"
@@ -193353,7 +193761,7 @@
     {
       "id": "SLUS_003.39:0x8004B060",
       "module": "SLUS_003.39",
-      "name": "data_8004B060",
+      "name": "D_8004B060",
       "addr": 2147790944,
       "size": 1620,
       "floor": "data"

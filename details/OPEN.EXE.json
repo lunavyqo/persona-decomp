@@ -5,7 +5,7 @@
     "srcLine": 4
   },
   "func_800899E4": {
-    "source": "u_char *func_800899E4(u_char *dst, int n) {\n    u_char *start;\n\n    if (dst == NULL || n <= 0) {\n        return NULL;\n    }\n    start = dst;\n    do {\n        *dst++ = 0;\n    } while (--n > 0);\n    return start;\n}",
+    "source": "u_char *func_800899E4(u_char *dst, int n) {\n    u_char *result;\n\n    result = NULL;\n    if (dst != NULL && n > 0) {\n        result = dst;\n        do {\n            *dst++ = 0;\n        } while (--n > 0);\n    }\n    return result;\n}",
     "srcPath": "src/exe/open/open_800899E4.c",
     "srcLine": 4
   },
