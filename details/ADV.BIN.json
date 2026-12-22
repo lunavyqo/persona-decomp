@@ -497,7 +497,7 @@
   "func_800B19D4": {
     "source": "u_char func_800B19D4(u_char arg0, u_char arg1) {\n    AdvUnk60 *slot;\n    u_char i;\n\n    /* Fixed non-linked 0x801F1BCC shared RAM table (see include/ram.h). */\n    slot = &D_801F1BCC[arg0];\n    for (i = 0; i < 3; i++) {\n        if (slot->unk_58[i] == arg1) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
     "srcPath": "src/adv/adv_800B19D4.c",
-    "srcLine": 5
+    "srcLine": 16
   },
   "func_800B1A74": {
     "source": "u_char func_800B1A74(u_char arg0) {\n    AdvUnk60 *slot;\n    u_char i;\n\n    /* Fixed non-linked 0x801F1BCC shared RAM table (see include/ram.h). */\n    slot = &D_801F1BCC[arg0];\n    for (i = 0; i < 3; i++) {\n        if (slot->unk_58[i] == 0xFF) {\n            return i;\n        }\n    }\n    return 0xFF;\n}",
@@ -748,5 +748,15 @@
     "source": "void func_800B1F68(int arg0, int arg1) {\n    u_short *table;\n    short index;\n    int count;\n    int packed;\n    u_short id;\n\n    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h). */\n    id = arg0;\n    table = D_801F267C;\n    func_80090158();\n    index = func_8008FF24(id);\n    count = (table[index] >> 9) - arg1;\n    packed = (short)count << 9;\n    table[index] = (arg0 & 0x1FF) + packed;\n    func_80090158();\n}",
     "srcPath": "src/adv/adv_800B1A74.c",
     "srcLine": 178
+  },
+  "func_800B198C": {
+    "source": "short func_800B198C(u_char id) {\n    u_char i;\n\n    for (i = 0; i < 31; i++) {\n        if (D_801F1DAC[i].unk_18 == id) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "srcPath": "src/adv/adv_800B19D4.c",
+    "srcLine": 5
+  },
+  "func_800B1A30": {
+    "source": "short func_800B1A30(void) {\n    u_char i;\n\n    for (i = 0; i < 31; i++) {\n        if (D_801F1DAC[i].unk_18 == 0) {\n            return i;\n        }\n    }\n    return -1;\n}",
+    "srcPath": "src/adv/adv_800B19D4.c",
+    "srcLine": 30
   }
 }

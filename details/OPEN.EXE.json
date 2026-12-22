@@ -63,5 +63,175 @@
     "source": "void func_80089C8C(u_long *arg0, int arg1) {\n    if (arg1 & 1) {\n        *arg0 &= 0xF7FFFFFF;\n    } else {\n        *arg0 |= 0x08000000;\n    }\n    if (arg1 & 2) {\n        *arg0 |= 0x02000000;\n    } else {\n        *arg0 &= 0xFDFFFFFF;\n    }\n    func_80089EAC(arg0, *(u_short *)arg0);\n}",
     "srcPath": "src/exe/open/open_80089C80.c",
     "srcLine": 8
+  },
+  "func_80080EF4": {
+    "source": "void func_80080EF4(void) {\n    func_800898BC();\n    func_80093934();\n    func_80086E34();\n    func_80087054();\n    func_8008BAD0(0);\n    while (func_8008F620() == 0) {\n    }\n    func_8008B6D0(0);\n    func_80093660(0);\n    func_80089AA8(1);\n    func_80089AB8();\n    func_800898D4();\n    while (1) {\n        if (func_80081018(func_80088E0C()) == -1) {\n            break;\n        }\n    }\n    func_8008BAD0(0);\n    func_8008BB6C(0);\n    func_80086F9C();\n    func_800936E0();\n    func_8008B6D0(0);\n    func_80093A28();\n}",
+    "srcPath": "src/exe/open/open_80080EF4.c",
+    "srcLine": 4
+  },
+  "func_8008297C": {
+    "source": "void func_8008297C(int index) {\n    func_80097D2C(D_800B41A0[index], 0, 1);\n}",
+    "srcPath": "src/exe/open/open_8008297C.c",
+    "srcLine": 4
+  },
+  "func_800829E0": {
+    "source": "void func_800829E0(u_long *tim, int skip_palette) {\n    OpenRect rect;\n    OpenTimImage image;\n\n    func_8008F38C(tim + 1, &image);\n    rect.x = image.pixels.x;\n    rect.y = image.pixels.y;\n    rect.w = image.pixels.w;\n    rect.h = image.pixels.h;\n    func_8008BD94(&rect, image.pixel_data);\n    if (skip_palette == 0 && ((image.mode >> 3) & 1)) {\n        rect.x = image.palette.x;\n        rect.y = image.palette.y;\n        rect.w = image.palette.w;\n        rect.h = image.palette.h;\n        func_8008BD94(&rect, image.palette_data);\n    }\n}",
+    "srcPath": "src/exe/open/open_8008297C.c",
+    "srcLine": 8
+  },
+  "func_80082AD8": {
+    "source": "void func_80082AD8(u_short index, u_short width, u_short height, u_short tpage, u_short u,\n                   u_short v, u_short cx, u_short cy) {\n    D_801120A4[index].attribute = 0x1000000;\n    D_801120A4[index].w = width;\n    D_801120A4[index].h = height;\n    D_801120A4[index].mx = width / 2;\n    D_801120A4[index].my = height / 2;\n    D_801120A4[index].tpage = tpage;\n    D_801120A4[index].u = u;\n    D_801120A4[index].v = v;\n    D_801120A4[index].cx = cx;\n    D_801120A4[index].cy = cy;\n    D_801120A4[index].r = 0x80;\n    D_801120A4[index].g = 0x80;\n    D_801120A4[index].b = 0x80;\n    D_801120A4[index].angle = 0;\n    D_801120A4[index].scale_x = 0x1000;\n    D_801120A4[index].scale_y = 0x1000;\n}",
+    "srcPath": "src/exe/open/open_8008297C.c",
+    "srcLine": 27
+  },
+  "func_800858D8": {
+    "source": "void func_800858D8(int row, u_char *text) {\n    int i;\n\n    for (i = 0; i < 8; i++) {\n        if (*text == 0xFF) {\n            break;\n        }\n        func_80085B88(row * 34 + (i + 25), (*text % 31) * 8, (*text / 31) * 12);\n        text++;\n    }\n}",
+    "srcPath": "src/exe/open/open_800858D8.c",
+    "srcLine": 4
+  },
+  "func_80085A38": {
+    "source": "void func_80085A38(int row, int value, int column) {\n    if (value / 10 != 0 || column == 32) {\n        func_80085B88(row * 34 + (column + 24), (value / 10) * 8 + 48, 72);\n    }\n    func_80085B88(row * 34 + (column + 25), (value % 10) * 8 + 48, 72);\n}",
+    "srcPath": "src/exe/open/open_800858D8.c",
+    "srcLine": 16
+  },
+  "func_80085B88": {
+    "source": "void func_80085B88(index, u, v) u_short index, u, v;\n{\n    D_801120A4[index].u = u;\n    D_801120A4[index].v = v;\n}",
+    "srcPath": "src/exe/open/open_800858D8.c",
+    "srcLine": 24
+  },
+  "func_80086BE8": {
+    "source": "void func_80086BE8(void) {\n    D_801156CC[D_800B4194] = D_80112000[D_800B4194];\n    D_80112000[D_800B4194] = 0;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 4
+  },
+  "func_80086C78": {
+    "source": "void func_80086C78(void) {\n    D_801156CC[D_800B4194] = D_80112000[D_800B4194];\n    D_80112000[D_800B4194] = 1;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 9
+  },
+  "func_80086D0C": {
+    "source": "void func_80086D0C(void) {\n    D_801156CC[D_800B4194] = D_80112000[D_800B4194];\n    D_80112000[D_800B4194] = 2;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 14
+  },
+  "func_80086DA0": {
+    "source": "void func_80086DA0(void) {\n    D_801156CC[D_800B4194] = D_80112000[D_800B4194];\n    D_80112000[D_800B4194] = 3;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 19
+  },
+  "func_80086E34": {
+    "source": "void func_80086E34(void) {\n    func_80089944();\n    D_800B41EC = func_800898E4(0xF4000001, 0x4, 0x1000, func_80086BE8);\n    D_800B41F0 = func_800898E4(0xF4000001, 0x8000, 0x1000, func_80086C78);\n    D_800B41F4 = func_800898E4(0xF4000001, 0x100, 0x1000, func_80086D0C);\n    D_800B41F8 = func_800898E4(0xF4000001, 0x2000, 0x1000, func_80086DA0);\n    D_800B41DC = func_800898E4(0xF0000011, 0x4, 0x2000, NULL);\n    D_800B41E0 = func_800898E4(0xF0000011, 0x8000, 0x2000, NULL);\n    D_800B41E4 = func_800898E4(0xF0000011, 0x100, 0x2000, NULL);\n    D_800B41E8 = func_800898E4(0xF0000011, 0x2000, 0x2000, NULL);\n    func_80089954();\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 24
+  },
+  "func_80086F9C": {
+    "source": "void func_80086F9C(void) {\n    func_80089944();\n    func_800898F4(D_800B41EC);\n    func_800898F4(D_800B41F0);\n    func_800898F4(D_800B41F4);\n    func_800898F4(D_800B41F8);\n    func_800898F4(D_800B41DC);\n    func_800898F4(D_800B41E0);\n    func_800898F4(D_800B41E4);\n    func_800898F4(D_800B41E8);\n    func_80089954();\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 37
+  },
+  "func_80087054": {
+    "source": "void func_80087054(void) {\n    D_80112000[1] = 2;\n    D_80112000[0] = D_80112000[1];\n    D_801156CC[1] = 2;\n    D_801156CC[0] = D_801156CC[1];\n    D_800B4194 = 0;\n    func_80089914(D_800B41EC);\n    func_80089914(D_800B41F0);\n    func_80089914(D_800B41F4);\n    func_80089914(D_800B41F8);\n    func_80089914(D_800B41DC);\n    func_80089914(D_800B41E0);\n    func_80089914(D_800B41E4);\n    func_80089914(D_800B41E8);\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 50
+  },
+  "func_8008713C": {
+    "source": "int func_8008713C(int mask0, int mask1) {\n    int result;\n    int masks[2];\n\n    result = 0;\n    masks[0] = mask0;\n    masks[1] = mask1;\n    if (D_801156CC[D_800B4194] != 0xFF) {\n        if (D_801156CC[D_800B4194] != 2 && D_80112000[D_800B4194] == 2) {\n            result = (masks[D_800B4194] & 0x7F) ? 1 << D_800B4194 : 0;\n        } else if ((masks[D_800B4194] & 0x80) && D_80112000[D_800B4194] == 3) {\n            func_80089AC8(D_800B4194 * 16);\n            result = 4 << D_800B4194;\n        }\n        D_800B4194 ^= 1;\n        D_801156CC[D_800B4194] = 0xFF;\n        func_80088730();\n        while (func_80089A88(D_800B4194 * 16) == 0) {\n        }\n    }\n    return result;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 66
+  },
+  "func_800873A0": {
+    "source": "int func_800873A0(u_char slot) {\n    int status;\n    int attempt;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        func_80088730();\n        while (func_80089A88(slot * 16) == 0) {\n        }\n        status = func_800886A8();\n        /* The original tests the same status against both values. */\n        if (status == 1 && status == 2) {\n            continue;\n        } else if (status == 3) {\n            func_8008887C();\n            func_80089AC8(slot * 16);\n            func_80088798();\n        }\n        func_80088730();\n        func_80089A98(slot * 16);\n        status = func_800886A8();\n        if (status == 3) {\n            return 4;\n        }\n        if (status == 0) {\n            break;\n        }\n    }\n    D_801156CC[slot] = D_80112000[slot];\n    return D_80112000[slot] = status;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 89
+  },
+  "func_800875AC": {
+    "source": "int func_800875AC(u_char slot) {\n    int fd;\n    char path[32];\n\n    func_80089A44(path, str_80080000);\n    path[2] = slot + '0';\n    path[18] = '9';\n    fd = func_800888E4(path, 0x20200);\n    if (fd != -1) {\n        func_800899A4(fd);\n        func_800899D4(path);\n    }\n    return fd == -1 ? -1 : 0;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 120
+  },
+  "func_80087684": {
+    "source": "int func_80087684(u_char slot) {\n    char *devices[] = {D_800B4170, D_800B4178};\n    int success;\n    int attempt;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        if ((success = func_800899B4(devices[slot]) == 1)) {\n            break;\n        }\n    }\n    return success;\n}",
+    "srcPath": "src/exe/open/open_80086BE8.c",
+    "srcLine": 135
+  },
+  "func_800886A8": {
+    "source": "int func_800886A8(void) {\n    int saved_mode;\n\n    saved_mode = D_800B4194;\n    D_800B4194 = 2;\n    D_80112008 = 0xFF;\n    while (D_80112008 == 0xFF) {\n    }\n    D_800B4194 = saved_mode;\n    return D_80112008;\n}",
+    "srcPath": "src/exe/open/open_800886A8.c",
+    "srcLine": 4
+  },
+  "func_80088730": {
+    "source": "void func_80088730(void) {\n    func_80089904(D_800B41EC);\n    func_80089904(D_800B41F0);\n    func_80089904(D_800B41F4);\n    func_80089904(D_800B41F8);\n}",
+    "srcPath": "src/exe/open/open_800886A8.c",
+    "srcLine": 16
+  },
+  "func_80088798": {
+    "source": "int func_80088798(void) {\n    while (1) {\n        if (func_80089904(D_800B41DC) == 1) {\n            return 0;\n        }\n        if (func_80089904(D_800B41E0) == 1) {\n            return 1;\n        }\n        if (func_80089904(D_800B41E4) == 1) {\n            return 2;\n        }\n        if (func_80089904(D_800B41E8) == 1) {\n            return 3;\n        }\n    }\n}",
+    "srcPath": "src/exe/open/open_800886A8.c",
+    "srcLine": 23
+  },
+  "func_8008887C": {
+    "source": "void func_8008887C(void) {\n    func_80089904(D_800B41DC);\n    func_80089904(D_800B41E0);\n    func_80089904(D_800B41E4);\n    func_80089904(D_800B41E8);\n}",
+    "srcPath": "src/exe/open/open_800886A8.c",
+    "srcLine": 40
+  },
+  "func_800888E4": {
+    "source": "int func_800888E4(char *path, int flags) {\n    int attempt;\n    int fd;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        if ((fd = func_80089964(path, flags)) != -1) {\n            break;\n        }\n    }\n    if (fd == -1) {\n        return -1;\n    }\n    return fd;\n}",
+    "srcPath": "src/exe/open/open_800886A8.c",
+    "srcLine": 47
+  },
+  "func_800889A8": {
+    "source": "int func_800889A8(int fd, u_char *buffer, int size) {\n    int attempt;\n    int written;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        if ((written = func_80089994(fd, buffer, size)) == size) {\n            break;\n        }\n    }\n    if (written != size) {\n        func_800899A4(fd);\n        return -1;\n    }\n    return fd;\n}",
+    "srcPath": "src/exe/open/open_800886A8.c",
+    "srcLine": 62
+  },
+  "func_80088A88": {
+    "source": "int func_80088A88(int fd, u_char *buffer, u_int size) {\n    int i;\n    u_int count;\n    u_char *p;\n    u_char checksum;\n\n    checksum = 0;\n    for (i = 0; i < 5; i++) {\n        if ((count = func_80089984(fd, buffer, size)) == size) {\n            break;\n        }\n    }\n    if (count != size) {\n        func_800899A4(fd);\n        return -1;\n    }\n    /* The final byte stores the XOR of all preceding bytes. */\n    p = buffer;\n    for (i = 0; (u_int)i < size - 1; i++) {\n        checksum ^= *p++;\n    }\n    if (*p != checksum) {\n        func_800899A4(fd);\n        return -2;\n    }\n    return fd;\n}",
+    "srcPath": "src/exe/open/open_800886A8.c",
+    "srcLine": 78
+  },
+  "func_80088C18": {
+    "source": "int func_80088C18(int fd, int offset, int origin) {\n    int attempt;\n    int position;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        position = func_80089974(fd, offset, origin);\n        if (position != -1) {\n            break;\n        }\n    }\n    return position == -1 ? -1 : 0;\n}",
+    "srcPath": "src/exe/open/open_800886A8.c",
+    "srcLine": 106
+  },
+  "func_80088CE0": {
+    "source": "void func_80088CE0(int value, int offset) {\n    /* The save title uses full-width digits and a space for a leading zero. */\n    if (value / 10 != 0) {\n        D_800A0B20[offset] = 0x82;\n        D_800A0B20[offset + 1] = value / 10 + 0x4F;\n    } else {\n        D_800A0B20[offset] = 0x81;\n        D_800A0B20[offset + 1] = 0x40;\n    }\n    D_800A0B20[offset + 3] = value % 10 + 0x4F;\n}",
+    "srcPath": "src/exe/open/open_800886A8.c",
+    "srcLine": 119
+  },
+  "func_80088E0C": {
+    "source": "int func_80088E0C(void) {\n    OpenCdFile file;\n    u_char mode[16];\n    OpenRect screen;\n    int skipped;\n    /* The original stack frame reserves 0x4C..0xCF without accessing it. */\n    u_char pad_50[0x80];\n\n    func_80093934();\n    while (func_8008F620() == 0) {\n    }\n    func_80093660(0);\n    func_8008B6D0(0);\n    func_80097A9C();\n    func_80096B30();\n    func_80096B00();\n    func_80098274();\n    func_8009454C(0, 0, 1);\n    func_800945E0(0, 0x7FFF, 0x7FFF);\n    screen.x = 0;\n    screen.y = 0;\n    screen.w = 0x3FF;\n    screen.h = 0x1FF;\n    func_8008BD00(&screen, 0, 0, 0);\n    D_8011573C.buffer_index = 0;\n    D_8011573C.rect_index = 0;\n    D_8011573C.frame_ready = 0;\n\n    while (func_800915FC(&file, str_80080014) == NULL) {\n    }\n    D_800B41BC[0] = file.pos[0];\n    D_800B41BC[1] = file.pos[1];\n    D_800B41BC[2] = file.pos[2];\n    func_80089B20(0);\n    func_80089D8C(func_80089260);\n    func_8008F5F0(D_80115798, 20);\n    func_80092898(1, 1, -1, 0, 0);\n    func_800896B0(&D_8011573C, 0, 0, 0, 240);\n    func_8008E9B0(320, 240, 4, 0, 1);\n    func_8008F224(D_8011573C.rects[0].x, D_8011573C.rects[0].y, D_8011573C.rects[1].x,\n                  D_8011573C.rects[1].y);\n    func_8008BAD0(1);\n    while (1) {\n        D_800B4190 = 0;\n        D_800B4154 = 0;\n        func_8008983C(D_800B41BC);\n        func_8008940C(&D_8011573C);\n        while (1) {\n            func_80089C8C(D_8011573C.buffers[D_8011573C.buffer_index], 1);\n            func_80089D08(D_8011573C.pixels, D_8011573C.slice.w * D_8011573C.slice.h / 2);\n            func_8008940C(&D_8011573C);\n            D_800B4190++;\n            func_800895A8(&D_8011573C);\n            func_80093740(0);\n            func_8008B6D0(1);\n            func_8008F164();\n            if (D_800B4190 >= 2085) {\n                skipped = 0;\n                goto finish;\n            }\n            if (D_800B4154 == 1) {\n                skipped = 0;\n                goto finish;\n            }\n            if (func_800936B0(1) & 0x840) {\n                skipped = 1;\n                goto finish;\n            }\n        }\n    }\n\nfinish:\n    func_800945E0(0, 0, 0);\n    mode[0] = 0x80;\n    while (func_8008FB58(14, mode, 0) == 0) {\n    }\n    func_80089D8C(NULL);\n    func_8008FCE4(0);\n    func_8008F8DC(0);\n    while (func_8008FB58(9, NULL, 0) == 0) {\n    }\n    return skipped;\n}",
+    "srcPath": "src/exe/open/open_80088E0C.c",
+    "srcLine": 6
+  },
+  "func_80089260": {
+    "source": "void func_80089260(void) {\n    if (D_8011205C != 0) {\n        func_80092B00();\n        D_8011205C = 0;\n    }\n    func_8008BD94(&D_8011573C.slice, D_8011573C.pixels);\n    D_8011573C.slice.x += D_8011573C.slice.w;\n    if (D_8011573C.slice.x <\n        D_8011573C.rects[D_8011573C.rect_index].x + D_8011573C.rects[D_8011573C.rect_index].w) {\n        func_8008BB6C(0);\n        func_80089D08(D_8011573C.pixels, D_8011573C.slice.w * D_8011573C.slice.h / 2);\n    } else {\n        D_8011573C.frame_ready = 1;\n        D_8011573C.rect_index = D_8011573C.rect_index == 0;\n        D_8011573C.slice.x = D_8011573C.rects[D_8011573C.rect_index].x;\n        D_8011573C.slice.y = D_8011573C.rects[D_8011573C.rect_index].y;\n    }\n}",
+    "srcPath": "src/exe/open/open_80088E0C.c",
+    "srcLine": 90
+  },
+  "func_8008940C": {
+    "source": "void func_8008940C(OpenMovie *movie) {\n    int timeout;\n    u_char *frame;\n\n    timeout = 0x800000;\n    while ((frame = func_800894F4()) == NULL) {\n        if (--timeout == 0) {\n            return;\n        }\n    }\n    movie->buffer_index = movie->buffer_index == 0;\n    func_8008AAC0(frame, movie->buffers[movie->buffer_index]);\n    func_80092920(frame);\n    return;\n}",
+    "srcPath": "src/exe/open/open_80088E0C.c",
+    "srcLine": 109
+  },
+  "func_800894F4": {
+    "source": "u_char *func_800894F4(void) {\n    u_char *frame;\n    OpenFrameInfo *info;\n    int timeout;\n\n    timeout = 0x800000;\n    while (func_80092A1C(&frame, &info) != 0) {\n        if (--timeout == 0) {\n            return NULL;\n        }\n    }\n    if (info->frame_number >= 2085) {\n        D_800B4154 = 1;\n    }\n    return frame;\n}",
+    "srcPath": "src/exe/open/open_80088E0C.c",
+    "srcLine": 125
+  },
+  "func_800895A8": {
+    "source": "void func_800895A8(OpenMovie *movie) {\n    int timeout;\n\n    timeout = 0x800000;\n    while (movie->frame_ready == 0) {\n        if (--timeout == 0) {\n            movie->frame_ready = 1;\n            movie->rect_index = movie->rect_index == 0;\n            movie->slice.x = movie->rects[movie->rect_index].x;\n            movie->slice.y = movie->rects[movie->rect_index].y;\n        }\n    }\n    movie->frame_ready = 0;\n}",
+    "srcPath": "src/exe/open/open_80088E0C.c",
+    "srcLine": 142
+  },
+  "func_800896B0": {
+    "source": "void func_800896B0(OpenMovie *movie, int x0, int y0, int x1, int y1) {\n    movie->buffers[0] = D_800B41FC;\n    movie->buffers[1] = D_800DC1FC;\n    movie->buffer_index = 0;\n    movie->pixels = D_801041FC;\n    movie->rect_index = 0;\n    movie->frame_ready = 0;\n    (&movie->rects[0])->x = x0;\n    (&movie->rects[0])->y = y0;\n    (&movie->rects[0])->w = 480;\n    (&movie->rects[0])->h = 240;\n    (&movie->rects[1])->x = x1;\n    (&movie->rects[1])->y = y1;\n    (&movie->rects[1])->w = 480;\n    (&movie->rects[1])->h = 240;\n    (&movie->slice)->x = x0;\n    (&movie->slice)->y = y0;\n    (&movie->slice)->w = 24;\n    (&movie->slice)->h = 240;\n}",
+    "srcPath": "src/exe/open/open_80088E0C.c",
+    "srcLine": 157
+  },
+  "func_8008983C": {
+    "source": "void func_8008983C(u_char *pos) {\n    while (func_8008FB58(0x15, pos, 0) == 0) {\n    }\n    while (func_80092694(0x1C0) == 0) {\n    }\n}",
+    "srcPath": "src/exe/open/open_80088E0C.c",
+    "srcLine": 178
   }
 }

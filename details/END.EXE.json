@@ -1,13 +1,13 @@
 {
   "func_80082CBC": {
-    "source": "void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4) {\n    arg0->unk_00 = D_800ADF6C;\n    arg0->unk_04 = D_800D5F6C;\n    arg0->unk_0C = D_800FDF6C;\n    arg0->unk_08 = 0;\n    arg0->unk_20 = 0;\n    arg0->unk_2C = 0;\n    arg0->rects[0].x = arg1;\n    arg0->rects[0].y = arg2;\n    arg0->rects[0].w = 480;\n    arg0->rects[0].h = 240;\n    arg0->rects[1].x = arg3;\n    arg0->rects[1].w = 480;\n    arg0->rects[1].h = 240;\n    arg0->unk_24 = arg1;\n    arg0->unk_26 = arg2;\n    arg0->unk_28 = 24;\n    arg0->unk_2A = 240;\n    arg0->rects[1].y = arg4;\n}",
+    "source": "void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4) {\n    arg0->buffers[0] = D_800ADF6C;\n    arg0->buffers[1] = D_800D5F6C;\n    arg0->unk_0C = D_800FDF6C;\n    arg0->buffer_index = 0;\n    arg0->unk_20 = 0;\n    arg0->unk_2C = 0;\n    arg0->rects[0].x = arg1;\n    arg0->rects[0].y = arg2;\n    arg0->rects[0].w = 480;\n    arg0->rects[0].h = 240;\n    arg0->rects[1].x = arg3;\n    arg0->rects[1].w = 480;\n    arg0->rects[1].h = 240;\n    arg0->unk_24 = arg1;\n    arg0->unk_26 = arg2;\n    arg0->unk_28 = 24;\n    arg0->unk_2A = 240;\n    arg0->rects[1].y = arg4;\n}",
     "srcPath": "src/exe/end/end_80082CBC.c",
-    "srcLine": 40
+    "srcLine": 55
   },
   "func_80082D30": {
     "source": "void func_80082D30(u_char *arg0) {\n    while (func_80088DDC(0x15, arg0, 0) == 0) {\n    }\n    while (func_8008B918(0x1C0) == 0) {\n    }\n}",
     "srcPath": "src/exe/end/end_80082CBC.c",
-    "srcLine": 61
+    "srcLine": 76
   },
   "func_800830B0": {
     "source": "void func_800830B0(int arg0, u_char *arg1) {\n    int sectors;\n\n    sectors = (arg0 + 2047) / 2048;\n    while (func_8008B72C(sectors, arg1, 0x80) == 0) {\n    }\n}",
@@ -72,17 +72,17 @@
   "func_80082BC8": {
     "source": "u_char *func_80082BC8(void) {\n    u_char *buf;\n    Unk8008BCA0Slot *slot;\n    int i;\n\n    i = 0x800000;\n    while (func_8008BCA0(&buf, &slot) != 0) {\n        if (--i == 0) {\n            return NULL;\n        }\n    }\n    if (slot->unk_08 >= D_8009A2EC[D_800ADF58] - 3) {\n        D_800ADEE0 = 1;\n    }\n    return buf;\n}",
     "srcPath": "src/exe/end/end_80082CBC.c",
-    "srcLine": 7
+    "srcLine": 22
   },
   "func_80082C44": {
     "source": "void func_80082C44(Unk80082CBC *arg0) {\n    int i;\n\n    /* The frame callback (func_80082A14) sets unk_2C asynchronously. */\n    i = 0x800000;\n    while (*(volatile int *)&arg0->unk_2C == 0) {\n        if (--i == 0) {\n            arg0->unk_2C = 1;\n            arg0->unk_20 = (arg0->unk_20 == 0);\n            arg0->unk_24 = arg0->rects[arg0->unk_20].x;\n            arg0->unk_26 = arg0->rects[arg0->unk_20].y;\n        }\n    }\n    arg0->unk_2C = 0;\n}",
     "srcPath": "src/exe/end/end_80082CBC.c",
-    "srcLine": 24
+    "srcLine": 39
   },
   "func_80082D7C": {
     "source": "void func_80082D7C(short arg0, char *arg1, short arg2) {\n    short i;\n    short nibble;\n\n    for (i = 0; i < arg2; i++) {\n        nibble = arg0 % 16;\n        arg0 = arg0 / 16;\n        if (nibble < 10) {\n            *arg1 = nibble + 0x30;\n        } else {\n            *arg1 = nibble + 0x37;\n        }\n        arg1 = arg1 - 1;\n    }\n}",
     "srcPath": "src/exe/end/end_80082CBC.c",
-    "srcLine": 68
+    "srcLine": 83
   },
   "func_80083004": {
     "source": "void func_80083004(u_char *arg0, int arg1, u_char *arg2) {\n    while (D_800ADF18 != -1) {\n    }\n    do {\n        while (func_80088DDC(2, arg0, 0) == 0) {\n        }\n        while (func_8008B72C(arg1, arg2, 0x80) == 0) {\n        }\n    } while (func_8008B834(0, 0) == -1);\n}",
@@ -103,5 +103,10 @@
     "source": "void func_800832B4(u_long *arg0, int arg1) {\n    if (arg1 & 1) {\n        *arg0 &= 0xF7FFFFFF;\n    } else {\n        *arg0 |= 0x08000000;\n    }\n    if (arg1 & 2) {\n        *arg0 |= 0x02000000;\n    } else {\n        *arg0 &= 0xFDFFFFFF;\n    }\n    func_800834D4(arg0, *(u_short *)arg0);\n}",
     "srcPath": "src/exe/end/end_800832A8.c",
     "srcLine": 8
+  },
+  "func_80082B40": {
+    "source": "void func_80082B40(Unk80082CBC *movie) {\n    u_char *frame;\n    int timeout;\n\n    timeout = 0x800000;\n    while ((frame = func_80082BC8()) == NULL) {\n        if (--timeout == 0) {\n            return;\n        }\n    }\n    movie->buffer_index = movie->buffer_index == 0;\n    func_800840F8(frame, movie->buffers[movie->buffer_index]);\n    func_8008BBA4(frame);\n}",
+    "srcPath": "src/exe/end/end_80082CBC.c",
+    "srcLine": 7
   }
 }

@@ -2,7 +2,7 @@
   "func_800119AC": {
     "source": "void func_800119AC(void) {\n}",
     "srcPath": "src/slus/slus_800119AC.c",
-    "srcLine": 4
+    "srcLine": 31
   },
   "func_800122A4": {
     "source": "void func_800122A4(int size, void *buf) {\n    int sectors;\n\n    sectors = (size + 0x7FF) / 0x800;\n    while (func_80029080(sectors, buf, 0x80) == 0) {\n    }\n}",
@@ -226,12 +226,62 @@
   },
   "func_8001527C": {
     "source": "int func_8001527C(int fd, int offset, int origin) {\n    int attempt;\n    int position;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        position = func_80041A38(fd, offset, origin);\n        if (position != -1) {\n            break;\n        }\n    }\n    return position == -1 ? -1 : 0;\n}",
-    "srcPath": "src/slus/slus_8001527C.c",
-    "srcLine": 4
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 106
   },
   "func_80015344": {
     "source": "void func_80015344(int value, int offset) {\n    /* The save title uses full-width digits and a space for a leading zero. */\n    if (value / 10 != 0) {\n        D_8004EC88[offset] = 0x82;\n        D_8004EC88[offset + 1] = value / 10 + 0x4F;\n    } else {\n        D_8004EC88[offset] = 0x81;\n        D_8004EC88[offset + 1] = 0x40;\n    }\n    D_8004EC88[offset + 3] = value % 10 + 0x4F;\n}",
-    "srcPath": "src/slus/slus_8001527C.c",
-    "srcLine": 17
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 119
+  },
+  "func_800118C0": {
+    "source": "void func_800118C0(char *path, u_char mode, u_char restart) {\n    SlusExec exec;\n\n    while (func_80012D4C(path, &exec, mode) != 0) {\n    }\n    func_8002D0BC(0);\n    func_8002CC20(0);\n    func_80025630();\n    func_80025928();\n    exec.stack_addr = RAM_EXEC_STACK_ADDR;\n    exec.stack_size = 0;\n    func_80041A08();\n    func_800418F8(&exec, 1, NULL);\n    if (restart != 0) {\n        func_80012EF4();\n        func_80012FB4();\n    }\n    func_80025834();\n    while (func_8002633C() == 0) {\n    }\n    func_800255B0(0);\n    func_8001CE48();\n    func_8001BFD8();\n    func_8001BF88();\n}",
+    "srcPath": "src/slus/slus_800119AC.c",
+    "srcLine": 5
+  },
+  "func_800128B4": {
+    "source": "void func_800128B4(u_char event, void *result) {\n    /* The original callback reserves 16 bytes without accessing them. */\n    u_char pad_00[0x10];\n\n    if (event == 2) {\n        (void)D_80057028;\n    } else if (event == 5) {\n        D_80057028 = -3;\n    }\n}",
+    "srcPath": "src/slus/slus_80012748.c",
+    "srcLine": 46
+  },
+  "func_80013724": {
+    "source": "int func_80013724(int mask0, int mask1) {\n    int result;\n    int masks[2];\n\n    result = 0;\n    masks[0] = mask0;\n    masks[1] = mask1;\n    if (D_8005FD04[D_80057024] != 0xFF) {\n        if (D_8005FD04[D_80057024] != 2 && D_8005FAC8[D_80057024] == 2) {\n            result = (masks[D_80057024] & 0x7F) ? 1 << D_80057024 : 0;\n        } else if ((masks[D_80057024] & 0x80) && D_8005FAC8[D_80057024] == 3) {\n            func_80041754(D_80057024 * 16);\n            result = 4 << D_80057024;\n        }\n        D_80057024 ^= 1;\n        D_8005FD04[D_80057024] = 0xFF;\n        func_80014D94();\n        while (func_80041714(D_80057024 * 16) == 0) {\n        }\n    }\n    return result;\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 66
+  },
+  "func_80013988": {
+    "source": "int func_80013988(u_char slot) {\n    int status;\n    int attempt;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        func_80014D94();\n        while (func_80041714(slot * 16) == 0) {\n        }\n        status = func_80014D0C();\n        /* The original tests the same status against both values. */\n        if (status == 1 && status == 2) {\n            continue;\n        } else if (status == 3) {\n            func_80014EE0();\n            func_80041754(slot * 16);\n            func_80014DFC();\n        }\n        func_80014D94();\n        func_80041724(slot * 16);\n        status = func_80014D0C();\n        if (status == 3) {\n            return 4;\n        }\n        if (status == 0) {\n            break;\n        }\n    }\n    D_8005FD04[slot] = D_8005FAC8[slot];\n    return D_8005FAC8[slot] = status;\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 89
+  },
+  "func_80013B94": {
+    "source": "int func_80013B94(u_char slot) {\n    int fd;\n    char path[32];\n\n    func_800417EC(path, str_80010160);\n    path[2] = slot + '0';\n    path[18] = '9';\n    fd = func_80014F48(path, 0x20200);\n    if (fd != -1) {\n        func_80041A68(fd);\n        func_80041A98(path);\n    }\n    return fd == -1 ? -1 : 0;\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 120
+  },
+  "func_80013C6C": {
+    "source": "int func_80013C6C(u_char slot) {\n    char *devices[] = {D_80056FF0, D_80056FF8};\n    int success;\n    int attempt;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        if ((success = func_80041A78(devices[slot]) == 1)) {\n            break;\n        }\n    }\n    return success;\n}",
+    "srcPath": "src/slus/slus_800131D0.c",
+    "srcLine": 135
+  },
+  "func_80014F48": {
+    "source": "int func_80014F48(char *path, int flags) {\n    int attempt;\n    int fd;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        if ((fd = func_80041A28(path, flags)) != -1) {\n            break;\n        }\n    }\n    if (fd == -1) {\n        return -1;\n    }\n    return fd;\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 47
+  },
+  "func_8001500C": {
+    "source": "int func_8001500C(int fd, u_char *buffer, int size) {\n    int attempt;\n    int written;\n\n    for (attempt = 0; attempt < 5; attempt++) {\n        if ((written = func_80041A58(fd, buffer, size)) == size) {\n            break;\n        }\n    }\n    if (written != size) {\n        func_80041A68(fd);\n        return -1;\n    }\n    return fd;\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 62
+  },
+  "func_800150EC": {
+    "source": "int func_800150EC(int fd, u_char *buffer, u_int size) {\n    int i;\n    u_int count;\n    u_char *p;\n    u_char checksum;\n\n    checksum = 0;\n    for (i = 0; i < 5; i++) {\n        if ((count = func_80041A48(fd, buffer, size)) == size) {\n            break;\n        }\n    }\n    if (count != size) {\n        func_80041A68(fd);\n        return -1;\n    }\n    /* The final byte stores the XOR of all preceding bytes. */\n    p = buffer;\n    for (i = 0; (u_int)i < size - 1; i++) {\n        checksum ^= *p++;\n    }\n    if (*p != checksum) {\n        func_80041A68(fd);\n        return -2;\n    }\n    return fd;\n}",
+    "srcPath": "src/slus/slus_80014D0C.c",
+    "srcLine": 78
+  },
+  "func_80015760": {
+    "source": "void func_80015760(short value, char *end, short digits) {\n    short i;\n    short nibble;\n\n    for (i = 0; i < digits; i++) {\n        nibble = value % 16;\n        value /= 16;\n        if (nibble < 10) {\n            *end = nibble + '0';\n        } else {\n            *end = nibble + 'A' - 10;\n        }\n        end--;\n    }\n}",
+    "srcPath": "src/slus/slus_80015760.c",
+    "srcLine": 4
   }
 }
