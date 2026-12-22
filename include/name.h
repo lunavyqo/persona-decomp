@@ -71,7 +71,7 @@ typedef struct NameGfx {
     /* 0x13 */ u_char unk_13;
     /* 0x14 */ NameGfxData *unk_14;
     /* 0x18 */ short unk_18;
-    /* 0x1A */ short unk_1A;
+    /* 0x1A */ u_short unk_1A;
     /* 0x1C */ u_short unk_1C;
     /* 0x1E */ u_short unk_1E;
     /* 0x20 */ u_int unk_20;
