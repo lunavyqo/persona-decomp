@@ -1,7 +1,7 @@
 #include "types.h"
 #include "name.h"
 
-int func_800671EC(int arg0, int arg1) {
+int func_800671EC(int arg0) {
     short diff;
     int w;
 

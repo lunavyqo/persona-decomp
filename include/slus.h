@@ -224,5 +224,13 @@ void func_80034D54(int *arg0);
 int func_80029080(int sectors, void *buf, int mode);
 
 void func_80011C38(char *path, void *dest);
+int func_8001C2DC(void);
+int func_8001CCDC(int arg0);
+int func_8001CEF8(int arg0, short arg1, short arg2);
+int func_8001F418(int arg0);
+int func_80020200(void);
+int func_80020280(short arg0, short arg1);
+void func_8002D0BC(int arg0);
+void func_8002D2E4(RECT *rect, void *data);
 
 #endif /* INCLUDE_SLUS_H */

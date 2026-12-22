@@ -7,6 +7,7 @@ void func_800674CC(void) {
     RECT rect;
     u_long *p;
     int i;
+    int sfx;
     short id;
     int res;
 
@@ -37,7 +38,8 @@ void func_800674CC(void) {
 
     p = D_80140000_HEADER->offsets + 15;
     for (i = 0; i < 6; i++) {
-        id = func_80019AC4(D_80140000_BASE + p[i], (short)D_801F535C[0]);
+        sfx = (short)D_801F535C[0];
+        id = func_80019AC4(D_80140000_BASE + p[i], sfx);
         res = id;
         D_801F537C[i] = id;
         func_8001D75C(res, 127, 127);

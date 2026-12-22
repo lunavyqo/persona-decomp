@@ -11,10 +11,6 @@
     {
       "name": "func_80068BB0 (BTLP.BIN)",
       "changes": "Bitset helper (-O2 -G8). Retail emits ori $v0, $zero, 0x1 (ASPSX 2.34; 2.56+ emits addiu) and a 1-instruction gap between lbu and or (standard GCC 2.7.2; 2.7.2.SN.1 hoists lbu to a 3-instruction gap)."
-    },
-    {
-      "name": "func_80066B50",
-      "changes": "The modulo-by-7 index sequences and register allocation match CC1PSX.EXE from PsyQ 4.0 at -O2 -G0, not CC1PSX.EXE from PsyQ 3.5, 3.6, or 4.1. The PsyQ 4.0 output also matches retail when assembled with PsyQ 3.5 ASPSX.EXE 2.34, which encodes non-negative li values as ori; PsyQ 4.0 ASPSX.EXE 2.56 encodes them as addiu."
     }
   ]
 }

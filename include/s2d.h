@@ -2,7 +2,7 @@
 #define INCLUDE_S2D_H
 
 #include "types.h"
-#include "name.h"
+#include "slus.h"
 
 typedef struct SVECTOR {
     /* 0x00 */ short vx;

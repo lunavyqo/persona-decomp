@@ -572,10 +572,8 @@
         "src/name/name_800665E8.c",
         "src/name/name_8006692C.c",
         "src/name/name_80066A24.c",
-        {
-          "file": "src/name/name_80066B50.c",
-          "compiler": "psyq40"
-        },
+        "src/name/name_80066B50.c",
+        "src/name/name_80066D9C.c",
         "src/name/name_80066F70.c",
         "src/name/name_800671EC.c",
         "src/name/name_80067340.c",
@@ -584,11 +582,10 @@
         "src/name/name_80067B54.c",
         "src/name/name_gfx.c",
         "src/name/name_80067DB8.c",
+        "src/name/name_80067F64.c",
         "src/name/name_800680AC.c",
         "src/name/name_800681A8.c",
-        "src/name/name_800682AC.c",
-        "src/name/name_80066D9C.c",
-        "src/name/name_80067F64.c"
+        "src/name/name_800682AC.c"
       ]
     },
     {

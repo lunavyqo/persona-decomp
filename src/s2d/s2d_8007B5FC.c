@@ -16,10 +16,12 @@ void func_8007B58C(u_short *arg0, u_char arg1) {
 }
 
 void func_8007B5FC(u_short *arg0, u_char arg1) {
+    u_char i;
+
     *arg0 = 0x19;
-    while (--arg1 != 0) {
+    for (i = arg1 - 1; i != 0; --i) {
         arg0++;
-        if (arg1 == 1) {
+        if (i == 1) {
             *arg0 = 0x1B;
         } else {
             *arg0 = 0x1A;
@@ -28,10 +30,12 @@ void func_8007B5FC(u_short *arg0, u_char arg1) {
 }
 
 void func_8007B650(u_short *arg0, u_char arg1) {
+    u_char i;
+
     *arg0 = 0x20;
-    while (--arg1 != 0) {
+    for (i = arg1 - 1; i != 0; --i) {
         arg0++;
-        if (arg1 == 1) {
+        if (i == 1) {
             *arg0 = 0x22;
         } else {
             *arg0 = 0x21;

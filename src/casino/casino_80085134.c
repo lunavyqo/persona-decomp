@@ -9,10 +9,12 @@ void func_8008513C(void) {
     u_char *value;
 
     if (D_800AAC78 == 0) {
-        if (D_800A9E68 < 5) {
-            D_800B0FD2 = D_800A9E68;
+        u_int sub = D_800A9E68;
+
+        if (sub < 5) {
+            D_800B0FD2 = sub;
         } else {
-            D_800B0FD2 = D_800A9E68 * 2 - 4;
+            D_800B0FD2 = sub * 2 - 4;
         }
         func_800887A0(D_800B0FB7, D_800B0FB7 - 0x3F, D_800B0FB7 - 0x15);
         func_80088B88(D_800B0FB7, D_800A9E68);

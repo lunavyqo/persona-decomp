@@ -2,16 +2,16 @@
 #include "open.h"
 
 u_char *func_800899E4(u_char *dst, int n) {
-    u_char *start;
+    u_char *result;
 
-    if (dst == NULL || n <= 0) {
-        return NULL;
+    result = NULL;
+    if (dst != NULL && n > 0) {
+        result = dst;
+        do {
+            *dst++ = 0;
+        } while (--n > 0);
     }
-    start = dst;
-    do {
-        *dst++ = 0;
-    } while (--n > 0);
-    return start;
+    return result;
 }
 
 u_char *func_80089A10(u_char *dst, u_char *src, int n) {

@@ -30,8 +30,8 @@ void func_80066D9C(short arg0, short arg1) {
             }
             func_800681A8(entry, D_8007A24C, stride);
             for (i = 0; i < 10; i++) {
-                func_800681A8((D_80069F44[(u_char)arg0] + (u_char)arg1)[i],
-                              &D_8007A24C[(i + 1) * 8], stride);
+                func_800681A8(D_80069F44[(u_char)arg0][(u_char)arg1][i], &D_8007A24C[(i + 1) * 8],
+                              stride);
             }
             func_80067C74(512, y, 44, height, D_8007A24C);
         }

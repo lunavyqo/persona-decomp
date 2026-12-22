@@ -2,12 +2,12 @@
 #include "dng.h"
 
 void func_8008ADE0(short *dst, u_char count) {
+    u_char i;
+
     *dst = 25;
-    if (--count != 0) {
-        do {
-            dst++;
-            *dst = 26;
-        } while (--count != 0);
+    for (i = count - 1; i != 0; *dst = 26) {
+        dst++;
+        --i;
     }
 }
 

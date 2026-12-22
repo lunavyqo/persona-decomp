@@ -2,7 +2,7 @@
 #include "name.h"
 
 void func_80067F64(u_short arg0, u_short arg1, u_short arg2, u_short arg3, u_short arg4,
-                   u_short arg5, u_short arg6, u_short arg7, u_long arg8) {
+                   u_short arg5, short arg6, short arg7, u_long arg8) {
     D_8007A108[arg0] = arg8;
     D_8007A7DC[arg0].unk_00 = (arg8 & 0x20) ? 0 : 0x01000000;
     D_8007A7DC[arg0].unk_18 = arg1 >> 1;

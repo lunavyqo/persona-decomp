@@ -186,7 +186,7 @@ void func_80034C50(u_long *src, ImageInfo *info);
 int func_80067E5C(u_char *arg0, u_char *arg1, NameGfxData *arg2, NameGfx *arg3, short arg4,
                   short arg5);
 void func_80067F64(u_short arg0, u_short arg1, u_short arg2, u_short arg3, u_short arg4,
-                   u_short arg5, u_short arg6, u_short arg7, u_long arg8);
+                   u_short arg5, short arg6, short arg7, u_long arg8);
 int func_800680AC(u_char arg0);
 void func_80034D34(void *arg0);
 void func_800681A8(int arg0, void *arg1, int arg2);
@@ -201,7 +201,7 @@ void func_80066AD8(void);
 int func_80066B50(u_char arg0);
 void func_80066D9C(short arg0, short arg1);
 int func_80066F70(int chr, signed char kind);
-int func_800671EC(int arg0, int arg1);
+int func_800671EC(int arg0);
 void func_80067340(u_char arg0);
 void func_80067420(void);
 int func_800678F0(void);

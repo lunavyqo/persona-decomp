@@ -104,9 +104,10 @@ int func_80065DA4(void) {
                 for (i = 7; i >= 0; i--) {
                     D_800683B4[D_800683AF][i] = 0;
                 }
-                for (i = 0; i < D_800683F8[(u_char)(row = D_800683AF)]; i++) {
+                for (i = 0; i < D_800683F8[(u_char)D_800683AF]; i++) {
+                    row = D_800683AF;
                     p = D_8007A24C + i * 8;
-                    func_800681A8(D_800683B4[(u_char)row][i], p, D_800683F8[(u_char)row] * 2);
+                    func_800681A8(D_800683B4[row][i], p, D_800683F8[row] * 2);
                 }
                 func_80067C74(D_800683F0[D_800683AF] | 0x200, D_800683F4[D_800683AF],
                               D_800683F8[D_800683AF] * 4, 16, D_8007A24C);

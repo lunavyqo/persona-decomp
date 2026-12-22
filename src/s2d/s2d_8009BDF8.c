@@ -10,7 +10,7 @@ u_char *func_8009BDF8(u_char *arg0, u_short *arg1) {
         value = byte_val;
     } else {
         arg0++;
-        value = *arg0 | ((byte_val & 0x7F) << 8);
+        value = ((byte_val & 0x7F) << 8) | *arg0;
     }
     *arg1 = value;
     return arg0;
