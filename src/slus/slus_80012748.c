@@ -42,3 +42,14 @@ void func_80012818(u_char arg0, void *arg1) {
         D_80057028 = -3;
     }
 }
+
+void func_800128B4(u_char event, void *result) {
+    /* The original callback reserves 16 bytes without accessing them. */
+    u_char pad_00[0x10];
+
+    if (event == 2) {
+        (void)D_80057028;
+    } else if (event == 5) {
+        D_80057028 = -3;
+    }
+}

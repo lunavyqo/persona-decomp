@@ -3,21 +3,21 @@
 .data start:0x80041C98 end:0x80057800 kind:data align:4
 .bss start:0x8005ED38 end:0x8005FE28 kind:bss align:4
 src/slus/slus_800119AC.c:
-    .text start:0x800119AC end:0x800119B4
+    .text start:0x800118C0 end:0x800119B4
 src/slus/slus_800122A4.c:
     .text start:0x80011EFC end:0x800124B4
 src/slus/slus_800125D0.c:
     .text start:0x80012528 end:0x80012684
 src/slus/slus_80012748.c:
-    .text start:0x80012748 end:0x800128B4
+    .text start:0x80012748 end:0x800128F4
 src/slus/slus_80012EA0.c:
     .text start:0x80012EA0 end:0x80012EF4
 src/slus/slus_800131D0.c:
-    .text start:0x800131D0 end:0x80013724
+    .text start:0x800131D0 end:0x80013D50
 src/slus/slus_80014D0C.c:
-    .text start:0x80014D0C end:0x80014F48
-src/slus/slus_8001527C.c:
-    .text start:0x8001527C end:0x80015470
+    .text start:0x80014D0C end:0x80015470
+src/slus/slus_80015760.c:
+    .text start:0x80015760 end:0x800157D4
 src/slus/slus_80015AFC.c:
     .text start:0x80015AFC end:0x80015B24
 src/slus/slus_80016304.c:

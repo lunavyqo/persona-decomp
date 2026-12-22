@@ -49,7 +49,7 @@ void func_8008CB0C(UnkBtlp *arg0) {
         return;
     }
     if (flags & 0x00400000) {
-        if (arg0->unk_C0 == (0x00100000 | 0x10) && arg0->unk_C4 == 0x10) {
+        if (arg0->unk_C0.packed == (0x00100000 | 0x10) && arg0->unk_C4 == 0x10) {
             arg0->unk_00 = flags & ~0x00400000;
             return;
         }
@@ -62,7 +62,7 @@ void func_8008CB0C(UnkBtlp *arg0) {
         }
         arg0->unk_CC = next;
     } else {
-        if (arg0->unk_C0 == (0x00FF0000 | 0xFF) && arg0->unk_C4 == 0xFF) {
+        if (arg0->unk_C0.packed == (0x00FF0000 | 0xFF) && arg0->unk_C4 == 0xFF) {
             arg0->unk_00 = flags | 0x00400000;
             return;
         }
@@ -86,7 +86,7 @@ void func_8008CBCC(UnkBtlp *arg0) {
         return;
     }
     if (flags & 0x00400000) {
-        if (arg0->unk_C0 == (0x00100000 | 0x10) && arg0->unk_C4 == 0x10) {
+        if (arg0->unk_C0.packed == (0x00100000 | 0x10) && arg0->unk_C4 == 0x10) {
             arg0->unk_00 = flags & ~0x00400000;
             return;
         }
@@ -99,7 +99,7 @@ void func_8008CBCC(UnkBtlp *arg0) {
         }
         arg0->unk_CC = next;
     } else {
-        if (arg0->unk_C0 == (0x00FF0000 | 0xFF) && arg0->unk_C4 == 0) {
+        if (arg0->unk_C0.packed == (0x00FF0000 | 0xFF) && arg0->unk_C4 == 0) {
             arg0->unk_00 = flags | 0x00400000;
             return;
         }

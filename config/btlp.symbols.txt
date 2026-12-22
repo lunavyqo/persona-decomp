@@ -633,3 +633,5 @@ D_800EBB3C kind:data(short[1]) addr:0x800EBB3C
 D_800EBB3E kind:data(short[1]) addr:0x800EBB3E
 D_800EBB40 kind:data(short[1]) addr:0x800EBB40
 D_800EBB42 kind:data(short[1]) addr:0x800EBB42
+func_800C5E6C kind:function(size=0x34) addr:0x800C5E6C
+func_800C5EE8 kind:function(size=0x4C) addr:0x800C5EE8

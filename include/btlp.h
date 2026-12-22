@@ -246,7 +246,11 @@ typedef struct BtlpNode {
     /* 0x50 */ u_char pad_50[0x14];
     /* 0x64 */ BtlUnk8 *unk_64;
     /* 0x68 */ int unk_68;
-    /* 0x6C */ u_char pad_6C[0x46];
+    /* 0x6C */ u_char pad_6C[0x0C];
+    /* 0x78 */ int unk_78;
+    /* 0x7C */ int unk_7C;
+    /* 0x80 */ int unk_80;
+    /* 0x84 */ u_char pad_84[0x2E];
     /* 0xB2 */ u_short unk_B2;
     /* 0xB4 */ short unk_B4;
     /* 0xB6 */ short unk_B6;
@@ -254,7 +258,10 @@ typedef struct BtlpNode {
     /* 0xBA */ u_short unk_BA;
     /* 0xBC */ u_char pad_BC[2];
     /* 0xBE */ short unk_BE;
-    /* 0xC0 */ u_int unk_C0;
+    /* 0xC0 */ union {
+        u_int packed;
+        short halves[2];
+    } unk_C0;
     /* 0xC4 */ short unk_C4;
     /* 0xC6 */ short unk_C6;
     /* 0xC8 */ short unk_C8;
@@ -524,11 +531,13 @@ extern char D_80065A88[];
 extern u_char D_800EB04C[][32];
 extern void *D_800F6E18;
 
-void func_800C5D64(BtlpNode *arg0, int arg1);
-void func_800C5DD0(void *arg0, short arg1);
-void func_800C5E08(void *arg0, int arg1);
-void func_800C5EA0(BtlUnkB8 *arg0, short arg1, short arg2, short arg3);
-void func_800C5F34(BtlUnkB8 *arg0, u_char arg1);
+void func_800C5D64(BtlpNode *node, int mask);
+void func_800C5DD0(BtlpNode *node, short value);
+void func_800C5E08(BtlpNode *node, int value);
+void func_800C5E6C(BtlpNode *node, int arg1, int arg2, int arg3);
+void func_800C5EA0(BtlpNode *node, short arg1, short arg2, short arg3);
+void func_800C5EE8(BtlpNode *node, short arg1, short arg2, short arg3);
+void func_800C5F34(BtlpNode *node, u_char value);
 
 void func_800B8514(void);
 void func_800B851C(void);
@@ -1057,7 +1066,7 @@ extern short D_800CEE1C;
 
 void func_80082F90(int arg0);
 void func_800C5D20(void *arg0, int arg1);
-void func_800C5E38(void *arg0, int arg1);
+void func_800C5E38(BtlpNode *node, u_char value);
 
 void func_800775C0(int arg0);
 void func_80087020(void *arg0);

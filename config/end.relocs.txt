@@ -491,6 +491,10 @@ from:0x80082660 kind:lo to:0x80105EB0 module:end
 from:0x80082670 kind:jump to:0x8008782C module:end
 from:0x80082678 kind:gprel to:0x800ADF14 module:end
 from:0x8008268C kind:jump to:0x80088528 module:end
+from:0x80082B5C kind:jump to:0x80082BC8 module:end
+from:0x80082B78 kind:jump to:0x80082B40 add:0x1C module:end
+from:0x80082B9C kind:jump to:0x800840F8 module:end
+from:0x80082BA4 kind:jump to:0x8008BBA4 module:end
 from:0x80082BDC kind:jump to:0x8008BCA0 module:end
 from:0x80082BF4 kind:jump to:0x80082BC8 add:0x68 module:end
 from:0x80082BFC kind:gprel to:0x800ADF58 module:end

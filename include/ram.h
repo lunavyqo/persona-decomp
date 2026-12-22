@@ -734,4 +734,7 @@ typedef struct DngPartySlot {
 #define D_0016A368 ((u_long *)0x0016A368)
 #define D_0016A428 ((u_long *)0x0016A428)
 
+/* Child executable stack top passed to Exec() in SLUS_003.39. */
+#define RAM_EXEC_STACK_ADDR 0x801FBFF0
+
 #endif /* INCLUDE_RAM_H */

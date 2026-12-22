@@ -2,6 +2,17 @@
 #include "ram.h"
 #include "adv.h"
 
+short func_800B198C(u_char id) {
+    u_char i;
+
+    for (i = 0; i < 31; i++) {
+        if (D_801F1DAC[i].unk_18 == id) {
+            return i;
+        }
+    }
+    return -1;
+}
+
 u_char func_800B19D4(u_char arg0, u_char arg1) {
     AdvUnk60 *slot;
     u_char i;
@@ -14,4 +25,15 @@ u_char func_800B19D4(u_char arg0, u_char arg1) {
         }
     }
     return 0xFF;
+}
+
+short func_800B1A30(void) {
+    u_char i;
+
+    for (i = 0; i < 31; i++) {
+        if (D_801F1DAC[i].unk_18 == 0) {
+            return i;
+        }
+    }
+    return -1;
 }

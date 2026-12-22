@@ -1,6 +1,62 @@
 #include "types.h"
 #include "btlp.h"
 
+void func_800C5DD0(BtlpNode *node, short value) {
+    node->unk_BE = value;
+    if (node->unk_4C != NULL) {
+        func_800C5DD0(node->unk_4C, value);
+    }
+}
+
+void func_800C5E08(BtlpNode *node, int value) {
+    node->unk_40 = value;
+    if (node->unk_4C != NULL) {
+        func_800C5E08(node->unk_4C, value);
+    }
+}
+
+void func_800C5E38(BtlpNode *node, u_char value) {
+    node->unk_D4 = value;
+    if (node->unk_4C != NULL) {
+        func_800C5E38(node->unk_4C, value);
+    }
+}
+
+void func_800C5E6C(BtlpNode *node, int arg1, int arg2, int arg3) {
+    node->unk_78 = arg1;
+    node->unk_7C = arg2;
+    node->unk_80 = arg3;
+    if (node->unk_4C != NULL) {
+        func_800C5E6C(node->unk_4C, arg1, arg2, arg3);
+    }
+}
+
+void func_800C5EA0(BtlpNode *node, short arg1, short arg2, short arg3) {
+    node->unk_C6 = arg1;
+    node->unk_C8 = arg2;
+    node->unk_CA = arg3;
+    if (node->unk_4C != NULL) {
+        /* The original passes the third value twice to the next node. */
+        func_800C5EA0(node->unk_4C, arg1, arg3, arg3);
+    }
+}
+
+void func_800C5EE8(BtlpNode *node, short arg1, short arg2, short arg3) {
+    node->unk_C0.halves[0] = arg1;
+    node->unk_C0.halves[1] = arg2;
+    node->unk_C4 = arg3;
+    if (node->unk_4C != NULL) {
+        func_800C5EE8(node->unk_4C, arg1, arg2, arg3);
+    }
+}
+
+void func_800C5F34(BtlpNode *node, u_char value) {
+    node->unk_CC = value;
+    if (node->unk_4C != NULL) {
+        func_800C5F34(node->unk_4C, value);
+    }
+}
+
 void func_800C5F68(BtlpNode *arg0, u_char arg1) {
     arg0->unk_D2 = arg1;
     if (arg0->unk_4C != NULL) {

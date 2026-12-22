@@ -29,9 +29,8 @@ typedef struct EndRect {
 } EndRect;
 
 typedef struct Unk80082CBC {
-    /* 0x00 */ u_char *unk_00;
-    /* 0x04 */ u_char *unk_04;
-    /* 0x08 */ int unk_08;
+    /* 0x00 */ u_char *buffers[2];
+    /* 0x08 */ int buffer_index;
     /* 0x0C */ u_char *unk_0C;
     /* 0x10 */ EndRect rects[2];
     /* 0x20 */ int unk_20;
@@ -157,6 +156,9 @@ int func_8008BCA0(u_char **arg0, Unk8008BCA0Slot **arg1);
 void func_8008CBB8(void);
 void func_800833D8(int arg0);
 
+void func_800840F8(u_char *frame, u_char *buffer);
+void func_8008BBA4(u_char *frame);
+void func_80082B40(Unk80082CBC *movie);
 u_char *func_80082BC8(void);
 void func_80082C44(Unk80082CBC *arg0);
 void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4);

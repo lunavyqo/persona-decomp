@@ -20,3 +20,183 @@ from:0x800819E0 kind:jump to:0x80081C2C module:atlus
 from:0x80081A28 kind:jump to:0x80081A0C add:0x30 module:atlus
 from:0x80081A50 kind:jump to:0x80081A0C add:0x5C module:atlus
 from:0x80081A70 kind:jump to:0x80081C2C module:atlus
+from:0x800815A4 kind:jump to:0x80081574 add:0xE8 module:atlus
+from:0x80081654 kind:jump to:0x80081574 add:0x18 module:atlus
+from:0x8008169C kind:hi to:0x800A9EE0 module:atlus
+from:0x800816A0 kind:lo to:0x800A9EE0 module:atlus
+from:0x800816AC kind:hi to:0x800D1EE0 module:atlus
+from:0x800816B0 kind:lo to:0x800D1EE0 module:atlus
+from:0x800816C8 kind:hi to:0x800F9EE0 module:atlus
+from:0x800816CC kind:lo to:0x800F9EE0 module:atlus
+from:0x80081828 kind:jump to:0x80087248 module:atlus
+from:0x80081838 kind:jump to:0x80081808 add:0x40 module:atlus
+from:0x80081840 kind:jump to:0x80081808 add:0x14 module:atlus
+from:0x80081850 kind:jump to:0x80089D84 module:atlus
+from:0x80081860 kind:jump to:0x80081808 add:0x68 module:atlus
+from:0x80081868 kind:jump to:0x80081808 add:0x44 module:atlus
+from:0x8008123C kind:hi to:0x800FF950 module:atlus
+from:0x80081240 kind:lo to:0x800FF950 module:atlus
+from:0x80081250 kind:jump to:0x8008A1F0 module:atlus
+from:0x80081258 kind:hi to:0x800FF950 module:atlus
+from:0x8008125C kind:lo to:0x800FF950 module:atlus
+from:0x80081260 kind:hi to:0x800FFAE8 add:0x24 module:atlus
+from:0x80081264 kind:lo to:0x800FFAE8 add:0x24 module:atlus
+from:0x80081268 kind:hi to:0x800FFAE8 add:0xC module:atlus
+from:0x8008126C kind:lo to:0x800FFAE8 add:0xC module:atlus
+from:0x80081270 kind:jump to:0x80083278 module:atlus
+from:0x80081278 kind:hi to:0x800FFAE8 add:0x24 module:atlus
+from:0x8008127C kind:lo to:0x800FFAE8 add:0x24 module:atlus
+from:0x80081280 kind:hi to:0x800FFAE8 add:0x28 module:atlus
+from:0x80081284 kind:lo to:0x800FFAE8 add:0x28 module:atlus
+from:0x80081290 kind:hi to:0x800FFAE8 add:0x24 module:atlus
+from:0x80081294 kind:lo to:0x800FFAE8 add:0x24 module:atlus
+from:0x80081298 kind:hi to:0x800FFAE8 add:0x24 module:atlus
+from:0x8008129C kind:lo to:0x800FFAE8 add:0x24 module:atlus
+from:0x800812A0 kind:hi to:0x800FFAE8 add:0x20 module:atlus
+from:0x800812A4 kind:lo to:0x800FFAE8 add:0x20 module:atlus
+from:0x800812B4 kind:hi to:0x800FFAE8 add:0x10 module:atlus
+from:0x800812BC kind:lo to:0x800FFAE8 add:0x10 module:atlus
+from:0x800812C0 kind:hi to:0x800FFAE8 add:0x20 module:atlus
+from:0x800812C4 kind:lo to:0x800FFAE8 add:0x20 module:atlus
+from:0x800812D4 kind:hi to:0x800FFAE8 add:0x14 module:atlus
+from:0x800812DC kind:lo to:0x800FFAE8 add:0x14 module:atlus
+from:0x800812F8 kind:jump to:0x80083050 module:atlus
+from:0x80081300 kind:hi to:0x800FFAE8 add:0x28 module:atlus
+from:0x80081304 kind:lo to:0x800FFAE8 add:0x28 module:atlus
+from:0x80081308 kind:hi to:0x800FFAE8 add:0x2A module:atlus
+from:0x8008130C kind:lo to:0x800FFAE8 add:0x2A module:atlus
+from:0x8008132C kind:hi to:0x800FFAE8 add:0xC module:atlus
+from:0x80081330 kind:lo to:0x800FFAE8 add:0xC module:atlus
+from:0x80081338 kind:jump to:0x80081A88 module:atlus
+from:0x80081340 kind:jump to:0x8008122C add:0x194 module:atlus
+from:0x8008134C kind:hi to:0x800FFAE8 add:0x2C module:atlus
+from:0x80081350 kind:lo to:0x800FFAE8 add:0x2C module:atlus
+from:0x80081354 kind:hi to:0x800FFAE8 add:0x20 module:atlus
+from:0x80081358 kind:lo to:0x800FFAE8 add:0x20 module:atlus
+from:0x80081368 kind:hi to:0x800FFAE8 add:0x20 module:atlus
+from:0x8008136C kind:lo to:0x800FFAE8 add:0x20 module:atlus
+from:0x80081370 kind:hi to:0x800FFAE8 add:0x20 module:atlus
+from:0x80081374 kind:lo to:0x800FFAE8 add:0x20 module:atlus
+from:0x80081384 kind:hi to:0x800FFAE8 add:0x10 module:atlus
+from:0x8008138C kind:lo to:0x800FFAE8 add:0x10 module:atlus
+from:0x80081390 kind:hi to:0x800FFAE8 add:0x24 module:atlus
+from:0x80081394 kind:lo to:0x800FFAE8 add:0x24 module:atlus
+from:0x80081398 kind:hi to:0x800FFAE8 add:0x20 module:atlus
+from:0x8008139C kind:lo to:0x800FFAE8 add:0x20 module:atlus
+from:0x800813AC kind:hi to:0x800FFAE8 add:0x12 module:atlus
+from:0x800813B4 kind:lo to:0x800FFAE8 add:0x12 module:atlus
+from:0x800813B8 kind:hi to:0x800FFAE8 add:0x26 module:atlus
+from:0x800813BC kind:lo to:0x800FFAE8 add:0x26 module:atlus
+from:0x800813F4 kind:jump to:0x800814C0 module:atlus
+from:0x80081410 kind:jump to:0x800813D8 add:0x6C module:atlus
+from:0x80081434 kind:jump to:0x800813D8 add:0xD0 module:atlus
+from:0x8008143C kind:jump to:0x800813D8 add:0x1C module:atlus
+from:0x8008148C kind:jump to:0x80082850 module:atlus
+from:0x80081498 kind:jump to:0x8008A010 module:atlus
+from:0x800814A0 kind:jump to:0x800813D8 add:0xD0 module:atlus
+from:0x800814E4 kind:jump to:0x8008A10C module:atlus
+from:0x800814F4 kind:jump to:0x800814C0 add:0x6C module:atlus
+from:0x8008151C kind:jump to:0x800814C0 add:0x9C module:atlus
+from:0x80081524 kind:jump to:0x800814C0 add:0x18 module:atlus
+from:0x8008154C kind:gprel to:0x800A9EC8 module:atlus
+from:0x80081554 kind:jump to:0x800814C0 add:0x9C module:atlus
+from:0x80080E4C kind:jump to:0x80081888 module:atlus
+from:0x80080E54 kind:jump to:0x8008B024 module:atlus
+from:0x80080E60 kind:jump to:0x80082FB4 module:atlus
+from:0x80080E68 kind:jump to:0x80086D10 module:atlus
+from:0x80080E78 kind:jump to:0x80080E3C add:0x4C module:atlus
+from:0x80080E80 kind:jump to:0x80080E3C add:0x2C module:atlus
+from:0x80080E8C kind:jump to:0x80082BB4 module:atlus
+from:0x80080E98 kind:jump to:0x8008AD50 module:atlus
+from:0x80080EA0 kind:jump to:0x8008BEB4 module:atlus
+from:0x80080EA8 kind:jump to:0x8008BE94 module:atlus
+from:0x80080EB0 kind:jump to:0x8008BD7C module:atlus
+from:0x80080EB8 kind:jump to:0x8008F03C module:atlus
+from:0x80080ECC kind:jump to:0x8008BBEC module:atlus
+from:0x80080EE0 kind:jump to:0x8008BC80 module:atlus
+from:0x80080F14 kind:jump to:0x800831E4 module:atlus
+from:0x80080F1C kind:hi to:0x800FFAE8 add:0x8 module:atlus
+from:0x80080F20 kind:lo to:0x800FFAE8 add:0x8 module:atlus
+from:0x80080F24 kind:hi to:0x800FFAE8 add:0x20 module:atlus
+from:0x80080F28 kind:lo to:0x800FFAE8 add:0x20 module:atlus
+from:0x80080F2C kind:hi to:0x800FFAE8 add:0x2C module:atlus
+from:0x80080F30 kind:lo to:0x800FFAE8 add:0x2C module:atlus
+from:0x80080F34 kind:gprel to:0x800A9EC8 module:atlus
+from:0x80080F3C kind:hi to:0x80080000 module:atlus
+from:0x80080F40 kind:lo to:0x80080000 module:atlus
+from:0x80080F44 kind:jump to:0x80088CEC module:atlus
+from:0x80080F54 kind:jump to:0x80080E3C add:0x128 module:atlus
+from:0x80080F5C kind:jump to:0x80080E3C add:0xFC module:atlus
+from:0x80080F68 kind:hi to:0x800A9EDC module:atlus
+from:0x80080F6C kind:lo to:0x800A9EDC module:atlus
+from:0x80080F74 kind:hi to:0x800A9EDC add:0x1 module:atlus
+from:0x80080F78 kind:lo to:0x800A9EDC add:0x1 module:atlus
+from:0x80080F80 kind:hi to:0x800A9EDC add:0x2 module:atlus
+from:0x80080F84 kind:lo to:0x800A9EDC add:0x2 module:atlus
+from:0x80080F8C kind:jump to:0x800818A0 module:atlus
+from:0x80080F94 kind:hi to:0x8008122C module:atlus
+from:0x80080F98 kind:lo to:0x8008122C module:atlus
+from:0x80080F9C kind:jump to:0x80081B0C module:atlus
+from:0x80080FA4 kind:hi to:0x800FFB1C module:atlus
+from:0x80080FA8 kind:lo to:0x800FFB1C module:atlus
+from:0x80080FB0 kind:jump to:0x80086CE0 module:atlus
+from:0x80080FCC kind:jump to:0x80089F88 module:atlus
+from:0x80080FDC kind:hi to:0x800FFAE8 module:atlus
+from:0x80080FE0 kind:lo to:0x800FFAE8 module:atlus
+from:0x80080FF0 kind:jump to:0x8008167C module:atlus
+from:0x80081010 kind:jump to:0x80085944 module:atlus
+from:0x80081018 kind:hi to:0x800FFAE8 add:0x10 module:atlus
+from:0x8008101C kind:lo to:0x800FFAE8 add:0x10 module:atlus
+from:0x80081020 kind:hi to:0x800FFAE8 add:0x12 module:atlus
+from:0x80081024 kind:lo to:0x800FFAE8 add:0x12 module:atlus
+from:0x80081028 kind:hi to:0x800FFAE8 add:0x18 module:atlus
+from:0x8008102C kind:lo to:0x800FFAE8 add:0x18 module:atlus
+from:0x80081030 kind:hi to:0x800FFAE8 add:0x1A module:atlus
+from:0x80081034 kind:lo to:0x800FFAE8 add:0x1A module:atlus
+from:0x80081040 kind:jump to:0x80086A64 module:atlus
+from:0x80081048 kind:hi to:0x800A9EDC module:atlus
+from:0x8008104C kind:lo to:0x800A9EDC module:atlus
+from:0x80081050 kind:jump to:0x80081808 module:atlus
+from:0x80081058 kind:hi to:0x800FFAE8 module:atlus
+from:0x8008105C kind:lo to:0x800FFAE8 module:atlus
+from:0x80081060 kind:jump to:0x800813D8 module:atlus
+from:0x80081068 kind:jump to:0x80080E3C add:0x23C module:atlus
+from:0x80081070 kind:jump to:0x80080E3C add:0x338 module:atlus
+from:0x80081078 kind:hi to:0x800FFAE8 add:0x8 module:atlus
+from:0x8008107C kind:lo to:0x800FFAE8 add:0x8 module:atlus
+from:0x8008108C kind:hi to:0x800FFAE8 module:atlus
+from:0x80081090 kind:lo to:0x800FFAE8 module:atlus
+from:0x800810A0 kind:jump to:0x80081A0C module:atlus
+from:0x800810A8 kind:hi to:0x800FFAE8 add:0x28 module:atlus
+from:0x800810AC kind:lo to:0x800FFAE8 add:0x28 module:atlus
+from:0x800810B0 kind:hi to:0x800FFAE8 add:0x2A module:atlus
+from:0x800810B4 kind:lo to:0x800FFAE8 add:0x2A module:atlus
+from:0x800810D4 kind:hi to:0x800FFAE8 add:0xC module:atlus
+from:0x800810D8 kind:lo to:0x800FFAE8 add:0xC module:atlus
+from:0x800810E0 kind:jump to:0x80081A88 module:atlus
+from:0x800810E8 kind:hi to:0x800FFAE8 module:atlus
+from:0x800810EC kind:lo to:0x800FFAE8 module:atlus
+from:0x800810F0 kind:jump to:0x800813D8 module:atlus
+from:0x800810F8 kind:hi to:0x800FFAE8 module:atlus
+from:0x800810FC kind:lo to:0x800FFAE8 module:atlus
+from:0x80081100 kind:jump to:0x80081574 module:atlus
+from:0x8008110C kind:jump to:0x8008AE30 module:atlus
+from:0x80081118 kind:jump to:0x80082BB4 module:atlus
+from:0x80081120 kind:jump to:0x800869A4 module:atlus
+from:0x8008112C kind:jump to:0x80082FB4 module:atlus
+from:0x80081134 kind:gprel to:0x800A9EC8 module:atlus
+from:0x80081144 kind:jump to:0x80080E3C add:0x338 module:atlus
+from:0x80081150 kind:jump to:0x8008ADA0 module:atlus
+from:0x80081164 kind:jump to:0x80080E3C add:0x338 module:atlus
+from:0x8008116C kind:jump to:0x80080E3C add:0x22C module:atlus
+from:0x80081178 kind:jump to:0x80082FB4 module:atlus
+from:0x8008118C kind:jump to:0x8008BC80 module:atlus
+from:0x800811AC kind:jump to:0x80087248 module:atlus
+from:0x800811B8 kind:jump to:0x80081B0C module:atlus
+from:0x800811C4 kind:jump to:0x800873D4 module:atlus
+from:0x800811D0 kind:jump to:0x80086FCC module:atlus
+from:0x800811E4 kind:jump to:0x80087248 module:atlus
+from:0x800811F0 kind:jump to:0x80083050 module:atlus
+from:0x800811FC kind:jump to:0x80082BB4 module:atlus
+from:0x80081204 kind:jump to:0x8008ADD0 module:atlus
+from:0x8008120C kind:jump to:0x8008B118 module:atlus
