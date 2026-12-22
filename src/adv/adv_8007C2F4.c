@@ -2,9 +2,13 @@
 #include "adv.h"
 
 void func_8007C2F4(u_short *arg0, u_char arg1) {
+    u_char i;
+
     *arg0 = 0x19;
-    while (--arg1 != 0) {
+    i = arg1 - 1;
+    while (i != 0) {
         arg0++;
+        --i;
         *arg0 = 0x1A;
     }
 }

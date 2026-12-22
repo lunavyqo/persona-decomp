@@ -587,6 +587,7 @@ typedef struct DngPartySlot {
 /* Fixed non-linked high-RAM values used by S2D.BIN. The OR form keeps
  * 0x801D8000 an unadjusted lui+ori constant. */
 #define D_801D8000 (0x801D0000 | 0x8000)
+#define D_801D8004 ((int *)0x801D8004)
 #define D_801D8020 (*(int *)0x801D8020)
 #define D_801D8024 (*(int *)0x801D8024)
 #define D_801D8028 (*(int *)0x801D8028)
@@ -624,12 +625,17 @@ typedef struct DngPartySlot {
 #define D_801F2ABC (*(u_short *)0x801F2ABC)
 #define D_801F2AC0 (*(u_short *)0x801F2AC0)
 #define D_80118000 0x80118000
+#define D_80118000_TIMS ((u_char *)0x80118000)
+#define D_800C0000 ((u_char *)0x800C0000)
+#define D_800D6000 0x800D6000
+#define D_800D9000 0x800D9000
 #define D_80118020 ((int *)0x80118020)
 #define D_80130000 ((u_char *)0x80130000)
 #define D_801F29BC ((u_char *)0x801F29BC)
 #define D_801F29C0 ((u_char *)0x801F29C0)
 #define D_801F29C4 (*(u_char *)0x801F29C4)
 #define D_800E1E4C (*(int *)0x800E1E4C)
+#define D_80101E4C (*(int *)0x80101E4C)
 #define D_800E1E50 (*(short *)0x800E1E50)
 #define D_800E1E52 (*(short *)0x800E1E52)
 #define D_800E1E54 (*(short *)0x800E1E54)
@@ -645,6 +651,10 @@ typedef struct DngPartySlot {
  * 0x801E001F + (id & 0xFFFF) * 32 with lui+ori (compile-time constant, not a
  * linker reloc). */
 #define D_801E001F ((u_char *)0x801E001F)
+
+/* Fixed non-linked NAME.BIN work buffer and copy source. */
+#define D_801F29A0 ((u_char *)0x801F29A0)
+#define D_801F1C0B ((u_char *)0x801F1C0B)
 
 /* Fixed non-linked END work RAM and staging buffers. */
 #define D_80180000 ((u_char *)0x80180000)

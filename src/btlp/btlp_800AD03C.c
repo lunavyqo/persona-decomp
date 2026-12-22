@@ -63,7 +63,7 @@ void func_800ACFCC(void) {
             do {
                 scan = *entry;
                 entry++;
-            } while ((scan & 0x1FF) != (u_short)id);
+            } while ((scan & 0x1FF) != (u_short)(id & 0x1FF));
             entry--;
             if (count != 0) {
                 *entry = *backup;

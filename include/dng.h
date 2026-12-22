@@ -12,6 +12,7 @@ extern u_char D_8009C7D4[];
 extern u_char D_8009BAEC[];
 extern u_char D_8009BB24[];
 extern u_char D_8009BC28[];
+extern u_short D_8009BEB8[];
 extern u_short D_8009CF6C;
 extern u_short D_8009CF6E;
 extern u_short D_8009CF70;
@@ -29,6 +30,8 @@ extern u_int D_8009B4B8;
 extern u_int D_8009C040;
 extern u_int D_8009C1F0;
 extern u_int D_8009C668;
+extern u_char *D_8009C818[];
+extern u_char D_800A149C[];
 
 void func_80074730(void);
 typedef struct DngUnk10 {
@@ -134,6 +137,16 @@ typedef struct DngMemory {
 
 extern DngMemory *D_800A1EE4;
 
+typedef struct DngObject {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ MATRIX coord;
+} DngObject;
+
+extern MATRIX D_8005FD94;
+
+void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
+void func_80071068(SVECTOR *arg0, DngObject *arg1);
+
 void func_8001D304(short arg0, u_char arg1, short arg2);
 void func_8001D964(short arg0);
 
@@ -160,6 +173,7 @@ typedef struct DngSlot {
 
 void func_8007705C(u_char arg0, int arg1, int arg2, short arg3);
 void func_80078A44(u_short *dst, u_short value, u_short width, u_short height, u_short stride);
+void func_80078AA0(u_short *arg0, u_short *arg1, u_short arg2);
 void func_80092A2C(void);
 void func_80092AF8(void *arg0, int arg1);
 void func_80092A9C(void *arg0);
@@ -207,7 +221,7 @@ void func_80090A6C(void);
 void func_80091708(u_char arg0, u_char arg1, u_char arg2);
 void func_800917BC(void);
 void func_800917C4(u_char arg0);
-void func_800870A4(short *arg0);
+void func_800870A4(u_short *arg0);
 void func_800870CC(short *arg0);
 void func_800930C4(short arg0);
 void func_80093128(short arg0, int arg1);
@@ -217,6 +231,8 @@ void func_800943A0(void);
 void func_8008CB8C(void);
 void func_8008CC94(void);
 int func_8008CEA8(void);
+void func_8008D0D8(short arg0, short arg1, short arg2);
+u_char *func_8008D3EC(u_char *arg0, u_char *arg1);
 void func_8009436C(void);
 void func_80094568(DngPair8 *arg0, u_char arg1);
 void func_80094598(DngPair8 *arg0, u_char *arg1, u_short arg2);
@@ -241,7 +257,10 @@ void func_80086A28(u_char arg0);
 int func_80091F60(u_char arg0);
 void func_8007B748(short arg0);
 void func_8008B07C(u_short *arg0, u_char arg1);
+void func_8008B124(void);
+void func_8008B724(short arg0, u_short *arg1, short arg2);
 void func_8008B7BC(short arg0, u_short *arg1, short arg2);
+void func_8008B84C(short arg0, u_short *arg1, short arg2, short arg3);
 void func_8008B0D0(u_short *arg0, u_char arg1);
 void func_8008D1A8(int arg0, int arg1, int arg2);
 u_char *func_8008D42C(u_char *arg0, int arg1, int arg2);

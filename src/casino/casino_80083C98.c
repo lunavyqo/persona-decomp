@@ -4,7 +4,7 @@
 
 void func_80083C98(u_char *arg0, int arg1, int arg2, int arg3) {
     int i;
-    int val;
+    short val;
 
     for (i = 0; i < arg1; i++) {
         arg0[i] = 0xFF;

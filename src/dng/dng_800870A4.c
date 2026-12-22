@@ -1,7 +1,7 @@
 #include "types.h"
 #include "dng.h"
 
-void func_800870A4(short *arg0) {
+void func_800870A4(u_short *arg0) {
     int i;
     int val;
 

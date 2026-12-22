@@ -1,16 +1,18 @@
 #include "types.h"
 #include "casino.h"
 
-void func_80083B10(u_char arg0, u_char arg1, short arg2, short arg3) {
+void func_80083B10(int arg0, u_char arg1, short arg2, int arg3) {
     CasinoCardSet set;
+    u_char groupIndex;
     CasinoGroup *group;
     CasinoGroup *groups;
     CasinoEntry *entry;
     short index;
     int i;
 
+    groupIndex = arg0;
     groups = D_8009FEB8.unk_10;
-    group = &groups[arg0];
+    group = &groups[groupIndex];
     entry = group->unk_08;
     group->unk_04 = arg3;
     set.unk_00 = D_8009FEB8.unk_00;
@@ -26,19 +28,20 @@ void func_80083B10(u_char arg0, u_char arg1, short arg2, short arg3) {
     func_8006BE80(&set);
 }
 
-void func_80083BE4(u_char arg0, short arg1) {
-    CasinoCardData *data;
+void func_80083BE4(u_char arg0, int arg1) {
     short *list;
     int index;
     int i;
     u_short value;
+    short offset;
 
+    offset = arg1;
     list = D_8009FEB8.unk_0C[arg0];
     for (i = 0; i < 20; i++) {
         index = *list++;
-        data = &D_8009FEB8.unk_04[index];
-        value = data->unk_0A;
-        func_8006B130(data->unk_00, data->unk_02, data->unk_04, data->unk_06, data->unk_08, value,
-                      i + arg1);
+        value = D_8009FEB8.unk_04[index].unk_0A;
+        func_8006B130(D_8009FEB8.unk_04[index].unk_00, D_8009FEB8.unk_04[index].unk_02,
+                      D_8009FEB8.unk_04[index].unk_04, D_8009FEB8.unk_04[index].unk_06,
+                      D_8009FEB8.unk_04[index].unk_08, value, i + offset);
     }
 }

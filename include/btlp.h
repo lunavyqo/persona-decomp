@@ -4,25 +4,6 @@
 #include "types.h"
 #include "slus.h"
 
-typedef struct SVECTOR {
-    /* 0x00 */ short vx;
-    /* 0x02 */ short vy;
-    /* 0x04 */ short vz;
-    /* 0x06 */ short pad;
-} SVECTOR;
-
-typedef struct VECTOR {
-    /* 0x00 */ long vx;
-    /* 0x04 */ long vy;
-    /* 0x08 */ long vz;
-    /* 0x0C */ long pad;
-} VECTOR;
-
-typedef struct MATRIX {
-    /* 0x00 */ short m[3][3];
-    /* 0x14 */ long t[3];
-} MATRIX;
-
 typedef struct BtlpPrim28 {
     /* 0x00 */ u_int tag;
     /* 0x04 */ u_char pad_04[4];
@@ -140,7 +121,11 @@ struct BtlpNode *func_800C19BC(int arg0, int arg1);
 typedef struct BtlpSlot {
     /* 0x00 */ u_char unk_00[0x3E];
     /* 0x3E */ u_char unk_3E;
-    /* 0x3F */ u_char unk_3F[0xAD];
+    /* 0x3F */ u_char unk_3F[0x0A];
+    /* 0x49 */ signed char unk_49;
+    /* 0x4A */ u_char pad_4A[0x16];
+    /* 0x60 */ struct BtlpNode *unk_60;
+    /* 0x64 */ u_char pad_64[0x88];
 } BtlpSlot;
 
 extern BtlpSlot D_8005F1D4[];
@@ -421,6 +406,7 @@ extern short D_800EB274;
 extern BtlpRec26 D_800EB298[];
 extern BtlpRec48 D_800EB358[];
 extern short D_800EB278;
+extern short D_800EB27C;
 extern int D_800CD5C8;
 extern BtlpByteEC D_8005ED76[];
 extern BtlpByteEC D_8005ED77[];
@@ -579,6 +565,7 @@ void func_800807EC(void);
 void func_80078FA0(int arg0, int arg1);
 void func_800690CC(int arg0);
 void func_8006912C(int arg0, int arg1);
+void func_8006D718(void);
 void func_8006D800(int arg0, int arg1);
 int func_80075490(u_char *arg0);
 void func_80078EE8(int arg0);
@@ -647,7 +634,7 @@ extern void *D_800F6DF8;
 void func_8008C888(u_int *arg0);
 void func_800ABBEC(void);
 int func_80082798(BtlUnkB8 *arg0, BtlUnk8 *arg1);
-void func_80082E5C(BtlUnk10 *arg0, int arg1, int arg2);
+int func_80082E5C(BtlUnk10 *arg0, int arg1, int arg2);
 void func_80093990(void);
 void func_80094718(void);
 void func_80081CFC(void);
@@ -1068,6 +1055,8 @@ void func_80087020(void *arg0);
 extern int D_800CD120[];
 extern BtlpUnkEC *D_800CEDC8;
 extern void *D_800F6F1C[];
+extern u_char D_800F6CAC[];
+extern short D_800F7E24[];
 extern short D_800F7F10[];
 
 int func_800688C4(int arg0);

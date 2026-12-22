@@ -43,9 +43,9 @@ void func_800770EC(void) {
         if (id != 0) {
             D_8010F580[i * 40] = 0x418 + i;
             func_8007BD48(id, D_8010F580 + i * 40 + 1, 0);
-            digits = func_800676FC(D_80041C6A[id * 0x38], D_800BAEAC, 2);
+            digits = func_800676FC(D_80041C60[id].unk_0A, D_800BAEAC, 2);
             func_80068AC8(D_800BAEAC, D_8010F580 + i * 40 + 15, 0xC0, digits);
-            func_80068A20(D_8009E7D8 + (D_80041C6B[id * 0x38] - 1) * 6, D_8010F580 + i * 40 + 17, 0,
+            func_80068A20(D_8009E7D8 + (D_80041C60[id].unk_0B - 1) * 6, D_8010F580 + i * 40 + 17, 0,
                           6);
             func_80068A20(D_8009E69C, D_8010F580 + i * 40 + 12, 0x383, 2);
         } else {

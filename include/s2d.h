@@ -2,26 +2,7 @@
 #define INCLUDE_S2D_H
 
 #include "types.h"
-#include "name.h"
-
-typedef struct SVECTOR {
-    /* 0x00 */ short vx;
-    /* 0x02 */ short vy;
-    /* 0x04 */ short vz;
-    /* 0x06 */ short pad;
-} SVECTOR;
-
-typedef struct VECTOR {
-    /* 0x00 */ long vx;
-    /* 0x04 */ long vy;
-    /* 0x08 */ long vz;
-    /* 0x0C */ long pad;
-} VECTOR;
-
-typedef struct MATRIX {
-    /* 0x00 */ short m[3][3];
-    /* 0x14 */ long t[3];
-} MATRIX;
+#include "slus.h"
 
 typedef struct POLY_FT4 {
     /* 0x00 */ u_long tag;
@@ -55,6 +36,34 @@ typedef struct TIM_IMAGE {
     /* 0x10 */ u_long *paddr;
 } TIM_IMAGE;
 
+typedef union S2dTmdPointer {
+    void *ptr;
+    u_long offset;
+} S2dTmdPointer;
+
+typedef struct S2dTmdPrimitive {
+    /* 0x00 */ u_char unk_00[4];
+    /* 0x04 */ CVECTOR colors[4];
+    /* 0x14 */ u_short indices[4];
+} S2dTmdPrimitive;
+
+typedef struct S2dTmdObject {
+    /* 0x00 */ S2dTmdPointer vert_top;
+    /* 0x04 */ int nvert;
+    /* 0x08 */ S2dTmdPointer normal_top;
+    /* 0x0C */ int nnormal;
+    /* 0x10 */ S2dTmdPointer prim_top;
+    /* 0x14 */ int nprim;
+    /* 0x18 */ int *scale;
+} S2dTmdObject;
+
+typedef struct S2dTmd {
+    /* 0x00 */ int id;
+    /* 0x04 */ int flags;
+    /* 0x08 */ int nobj;
+    /* 0x0C */ S2dTmdObject obj[2];
+} S2dTmd;
+
 typedef struct S2dHalfwords {
     /* 0x00 */ u_short unk_00;
     /* 0x02 */ u_short unk_02;
@@ -63,6 +72,8 @@ typedef struct S2dHalfwords {
 
 extern u_short D_800A0070[2][15];
 extern int D_800A618C;
+extern CVECTOR D_800B732C[2];
+extern int D_800BA278;
 extern short D_800ABB0E;
 extern u_char D_800B2CE0;
 extern u_short D_800BAECA;
@@ -196,6 +207,7 @@ extern short D_800BACB0;
 extern short D_800BACB4;
 
 void func_8006715C(u_char arg0, int arg1, int arg2, int arg3);
+void func_80067324(u_char arg0, u_char arg1);
 void func_80067378(u_char arg0, u_char arg1);
 extern short D_800A652C[][2];
 extern short D_800A652E[][2];
@@ -252,6 +264,7 @@ typedef struct S2dLoadQueueEntry {
 
 extern S2dSeqEntry D_800BACE4[];
 extern int D_800BA7E0;
+extern u_char D_800BA7E4[];
 extern S2dLoadQueueEntry D_800BA834[];
 
 void func_80066EA4(u_char index);
@@ -269,6 +282,7 @@ typedef struct S2dCell {
 
 extern u_char D_800A090C[];
 
+extern u_int D_8009E068;
 extern u_char D_8009E69C[];
 extern u_char D_8009E6B4[];
 extern u_char D_8009E7D8[];
@@ -283,6 +297,7 @@ extern u_short D_800BAC48[];
 extern short D_800BAC62;
 extern u_short D_800BAC82[];
 extern short D_800BAC86;
+extern u_char *D_8009F3C8[];
 extern int D_800BAE28;
 extern u_char D_800BAEAC[];
 
@@ -295,10 +310,15 @@ void func_8007764C(short *arg0);
 void func_8007D248(void);
 void func_8007D270(void);
 int func_8007D45C(void);
+void func_8007D68C(short arg0, short arg1, short arg2);
+void func_8007B0A0(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
 void func_8007B360(u_short *arg0, u_char arg1);
 void func_8007B398(u_short *arg0, short arg1, short arg2, short arg3);
 void func_8007B58C(u_short *arg0, u_char arg1);
 u_char *func_8007D9A0(u_char *dst, u_char *src);
+u_char *func_8007D9E0(u_char *arg0, int arg1, int arg2);
+int func_8007DA98(u_char arg0, int arg1, int arg2);
+u_char func_8007DB40(short arg0);
 int func_80080F28(u_char arg0, u_char arg1);
 void func_800677EC(void *arg0, short arg1);
 void func_80067A3C(void);
@@ -307,6 +327,7 @@ u_char func_800774E4(short arg0);
 u_char func_80077568(short arg0);
 void func_80076C78(void);
 void func_80076D50(void);
+void func_80076DD4(void);
 void func_80076FA8(u_char arg0);
 void func_8006B80C(short index);
 void func_8007D75C(int arg0, int arg1, int arg2);
@@ -388,6 +409,9 @@ void func_800846FC(void);
 void func_8008B188(void);
 void func_80099310(int arg0, short arg1);
 void func_80099328(int arg0);
+void func_80099344(void);
+void func_80099400(void);
+void func_80099490(void);
 void func_8009AF14(int arg0);
 void func_8008B160(void);
 void func_8008B240(void);
@@ -395,6 +419,7 @@ void func_800976E8(void);
 void func_80098358(int *arg0, int *arg1, int arg2);
 void func_8008B264(void);
 void func_80098A34(int *dst, int *src, int count);
+void func_80098CD0(S2dTmd *arg0);
 void func_80099228(void);
 void func_8009B560(void);
 void func_8009B860(void);

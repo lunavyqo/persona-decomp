@@ -77,6 +77,13 @@ typedef struct SlusUnk20Value {
     /* 0x04 */ u_char pad_04[0x1C];
 } SlusUnk20Value;
 
+typedef struct SlusUnk38 {
+    /* 0x00 */ u_char unk_00[10];
+    /* 0x0A */ u_char unk_0A;
+    /* 0x0B */ u_char unk_0B;
+    /* 0x0C */ u_char unk_0C[0x2C];
+} SlusUnk38;
+
 typedef struct SlusUnk2C {
     /* 0x00 */ int unk_00;
     /* 0x04 */ u_short unk_04;
@@ -90,14 +97,19 @@ typedef struct SlusUnk2C {
     /* 0x27 */ u_char pad_27[5];
 } SlusUnk2C;
 
+extern u_char *D_8004B060[];
+extern u_char *D_8004B428[];
 extern SlusUnk2C D_8004B6B4[];
+extern SlusUnk38 D_80041C60[];
 extern SlusUnk20Value D_800448C4[];
 extern SlusUnk20 D_800448CA[];
 extern u_char D_800448CC[][0x20];
-extern u_char D_80041C6A[];
-extern u_char D_80041C6B[];
+extern u_char D_80044772[];
 extern u_short D_8005FB7C[];
 
+int func_8001779C(int arg0);
+int func_80018B64(int arg0);
+void func_8001901C(short arg0, short arg1);
 short func_80019AC4(int arg0, short arg1);
 void func_8001BE58(short arg0);
 void func_8001D75C(short arg0, short arg1, short arg2);
@@ -187,6 +199,8 @@ int func_80029188(int arg0, void *arg1);
 int func_80026590(int arg0, u_char *arg1);
 SlusCallback func_800265D0(SlusCallback arg0);
 SlusCallback func_80029254(SlusCallback arg0);
+int func_8002926C(int arg0);
+int func_80029338(int arg0);
 void func_80018BA0(int arg0);
 void func_80018C38(short arg0, short arg1);
 void func_8001BF88(void);
@@ -201,9 +215,15 @@ void func_80012684(u_char arg0, void *arg1);
 void func_80012B44(u_char arg0, void *arg1);
 void func_8001911C(u_char arg0, u_char arg1, u_char arg2);
 void func_800191B0(u_char arg0, u_char arg1, u_char arg2);
+short func_8001966C(int arg0, short arg1, short arg2);
+void func_8001BE7C(short arg0);
+void func_8001DFD8(short arg0);
+short func_8001E430(int arg0, short arg1);
+short func_8001EBD8(int arg0, short arg1);
 short func_8001EF18(short arg0);
 SlusCallback func_800265E8(SlusCallback arg0);
 int func_80026B38(u_char *arg0);
+void func_8001DFB4(void);
 void func_8001DFC8(void);
 int func_8001EBC8(void);
 void func_80021844(void);
@@ -219,6 +239,13 @@ void *func_8002D834(void *arg0);
 void func_8002A468(int arg0);
 int func_8003300C(void);
 void func_80033F34(int arg0, int arg1, int arg2, int arg3);
+int func_8002D020(int arg0);
+int func_80033198(u_short arg0, u_short arg1, u_short arg2, u_short arg3, u_short arg4);
+void func_80033368(u_short arg0, u_short arg1, u_short arg2, u_short arg3, u_short arg4);
+int func_80033798(void);
+void func_80034920(int arg0, int arg1, u_long *arg2);
+void func_80034C50(u_long *src, ImageInfo *info);
+void func_80034D34(void *arg0);
 void func_800347FC(int arg0);
 void func_80033F24(int arg0);
 void func_800340C4(int arg0);
@@ -228,8 +255,10 @@ void func_80034888(int arg0);
 void func_80015470(void);
 void func_80015CE0(void);
 void func_80016044(void);
+void func_8004181C(void *arg0, int arg1);
 int func_8004184C(void);
 void func_8004185C(int arg0);
+void func_8004180C(void *arg0, void *arg1, int arg2);
 int func_80041948(u_int event, int spec, int mode, void (*callback)(void));
 int func_80041958(int event);
 int func_80041978(int event);
@@ -245,5 +274,13 @@ void func_80034D54(int *arg0);
 int func_80029080(int sectors, void *buf, int mode);
 
 void func_80011C38(char *path, void *dest);
+int func_8001C2DC(void);
+int func_8001CCDC(int arg0);
+int func_8001CEF8(int arg0, short arg1, short arg2);
+int func_8001F418(int arg0);
+int func_80020200(void);
+int func_80020280(short arg0, short arg1);
+void func_8002D0BC(int arg0);
+void func_8002D2E4(RECT *rect, void *data);
 
 #endif /* INCLUDE_SLUS_H */
