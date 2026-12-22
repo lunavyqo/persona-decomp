@@ -92,22 +92,14 @@ void func_80069E10(void) {
     func_80033F34(0, 0, 0, 0xF0);
 
     D_800BD3D8 = 0;
-    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[1]), 0x380, 0x1C8, 0x100,
-                  0x1F8);
-    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[0]), 0x380, 0x100, 0x3C0,
-                  0x1A0);
-    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[2]), 0x300, 0x100, 0x3C0,
-                  0x1B0);
-    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[3]), 0x200, 0x100, 0,
-                  0x1F8);
-    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[4]), 0x280, 0x100, 0,
-                  0x1F0);
-    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[5]), 0x300, 0x140, 0x3D0,
-                  0x180);
-    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[6]), 0x300, 0x1A0, 0x3E0,
-                  0x180);
-    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[7]), 0x300, 0x130, 0x3F0,
-                  0x1B0);
+    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[1]), 0x380, 0x1C8, 0x100, 0x1F8);
+    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[0]), 0x380, 0x100, 0x3C0, 0x1A0);
+    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[2]), 0x300, 0x100, 0x3C0, 0x1B0);
+    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[3]), 0x200, 0x100, 0, 0x1F8);
+    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[4]), 0x280, 0x100, 0, 0x1F0);
+    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[5]), 0x300, 0x140, 0x3D0, 0x180);
+    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[6]), 0x300, 0x1A0, 0x3E0, 0x180);
+    func_80069CA0((u_long *)(D_80118000_TIMS + tim_offsets[7]), 0x300, 0x130, 0x3F0, 0x1B0);
     func_80067E60();
 
     D_800BDE40 = 11;

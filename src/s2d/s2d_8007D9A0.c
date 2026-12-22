@@ -59,9 +59,9 @@ void func_8007D75C(int arg0, int arg1, int arg2) {
         out[0] = 0xFF;
         out[1] = 1;
         text = D_800BA7E4;
-render:
+    render:
         func_800677EC(text, 0);
-rendered:
+    rendered:
         D_8009FAFC = 0xF0;
         D_800BAE28 |= 0x10;
         D_8009FAF8 = x;
