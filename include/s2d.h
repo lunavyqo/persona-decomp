@@ -11,6 +11,13 @@ typedef struct SVECTOR {
     /* 0x06 */ short pad;
 } SVECTOR;
 
+typedef struct CVECTOR {
+    /* 0x00 */ u_char r;
+    /* 0x01 */ u_char g;
+    /* 0x02 */ u_char b;
+    /* 0x03 */ u_char cd;
+} CVECTOR;
+
 typedef struct VECTOR {
     /* 0x00 */ long vx;
     /* 0x04 */ long vy;
@@ -55,6 +62,34 @@ typedef struct TIM_IMAGE {
     /* 0x10 */ u_long *paddr;
 } TIM_IMAGE;
 
+typedef union S2dTmdPointer {
+    void *ptr;
+    u_long offset;
+} S2dTmdPointer;
+
+typedef struct S2dTmdPrimitive {
+    /* 0x00 */ u_char unk_00[4];
+    /* 0x04 */ CVECTOR colors[4];
+    /* 0x14 */ u_short indices[4];
+} S2dTmdPrimitive;
+
+typedef struct S2dTmdObject {
+    /* 0x00 */ S2dTmdPointer vert_top;
+    /* 0x04 */ int nvert;
+    /* 0x08 */ S2dTmdPointer normal_top;
+    /* 0x0C */ int nnormal;
+    /* 0x10 */ S2dTmdPointer prim_top;
+    /* 0x14 */ int nprim;
+    /* 0x18 */ int *scale;
+} S2dTmdObject;
+
+typedef struct S2dTmd {
+    /* 0x00 */ int id;
+    /* 0x04 */ int flags;
+    /* 0x08 */ int nobj;
+    /* 0x0C */ S2dTmdObject obj[2];
+} S2dTmd;
+
 typedef struct S2dHalfwords {
     /* 0x00 */ u_short unk_00;
     /* 0x02 */ u_short unk_02;
@@ -63,6 +98,15 @@ typedef struct S2dHalfwords {
 
 extern u_short D_800A0070[2][15];
 extern int D_800A618C;
+extern u_char D_800A6B24[7][4];
+extern SVECTOR D_800A6B40[6];
+extern CVECTOR D_800B732C[2];
+extern u_char D_800B732D;
+extern u_char D_800B732E;
+extern u_char D_800B7330;
+extern u_char D_800B7331;
+extern u_char D_800B7332;
+extern int D_800BA278;
 extern short D_800ABB0E;
 extern u_char D_800B2CE0;
 extern u_short D_800BAECA;
@@ -408,6 +452,9 @@ void func_800976E8(void);
 void func_80098358(int *arg0, int *arg1, int arg2);
 void func_8008B264(void);
 void func_80098A34(int *dst, int *src, int count);
+u_char *func_80098A5C(S2dTmd *arg0);
+void func_80098CD0(S2dTmd *arg0);
+u_char *func_80098EB8(S2dTmd *arg0);
 void func_80099228(void);
 void func_8009B560(void);
 void func_8009B860(void);

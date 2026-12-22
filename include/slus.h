@@ -155,6 +155,8 @@ int func_80029188(int arg0, void *arg1);
 int func_80026590(int arg0, u_char *arg1);
 SlusCallback func_800265D0(SlusCallback arg0);
 SlusCallback func_80029254(SlusCallback arg0);
+int func_8002926C(int arg0);
+int func_80029338(int arg0);
 void func_80018BA0(int arg0);
 void func_80018C38(short arg0, short arg1);
 void func_8001BF88(void);

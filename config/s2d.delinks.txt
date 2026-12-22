@@ -166,7 +166,7 @@ src/s2d/s2d_800976E8.c:
 src/s2d/s2d_80098358.c:
     .text start:0x80098358 end:0x80098380
 src/s2d/s2d_80098A34.c:
-    .text start:0x80098A34 end:0x80098A5C
+    .text start:0x80098A34 end:0x8009913C
 src/s2d/s2d_80099228.c:
     .text start:0x80099228 end:0x80099250
 src/s2d/s2d_80099310.c:
