@@ -32,9 +32,9 @@ That writes `functions.txt` and `data.txt` in each directory. A line is the addr
 
 ## PsyQ toolchain (`tools/bin/psd.json`)
 
-The C preprocessor (`CPPPSX.EXE`) and C compiler (`CC1PSX.EXE`) are standard `GNU C 2.7.2` (not `2.7.2.SN.1`), and the assembler (`ASPSX.EXE` `2.34`) and linker (`PSYLINK.EXE` `2.37`) are from PsyQ 3.5. DOS `CPPPSX.EXE` and `CC1PSX.EXE` also need `GO32.EXE` in the same directory and a DOS emulator to run them. `psd` does not include any of these files.
+Start with **PsyQ 3.5** (*Programmer Tool - Runtime Library Version 3.5*, `DTL-S2300`) for `ASPSX.EXE` (`2.34`) and `PSYLINK.EXE` (`2.37`). No PsyQ release online appears to ship with standard `GNU C 2.7.2` (PsyQ 3.5 ships `2.6.0`, and 3.5 CD Release 1.7 / 3.6 ship `2.7.2.SN.1`), so you must place DOS standard `GNU C 2.7.2` into that directory yourself: replace `CC1PSX.EXE` and `CPPPSX.EXE` (renaming `CC1.EXE` and `CPP.EXE` if needed, as `psd` invokes those exact names) and keep a matching `GO32.EXE` alongside them. A DOS emulator is required to run them. `psd` does not include any of these files.
 
-Put `psd.json` in `tools/bin`, next to the `psd` executable. Set `psyq` to your toolchain directory and `dosbox` to your DOS emulator:
+Put `psd.json` in `tools/bin`, next to the `psd` executable. Set `psyq` to that directory and `dosbox` to your DOS emulator:
 
 ```json
 {
