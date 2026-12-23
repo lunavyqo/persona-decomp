@@ -10,6 +10,14 @@
 
 Byte-matching decompilation of *Revelations: Persona* / *Megami Ibunroku Persona* (PS1).
 
+<a href="https://lunavyqo.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://lunavyqo.com/api/progress-map.svg?repo=lunavyqo/persona-decomp&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://lunavyqo.com/api/progress-map.svg?repo=lunavyqo/persona-decomp&theme=light">
+    <img alt="persona-decomp progress map" src="https://lunavyqo.com/api/progress-map.svg?repo=lunavyqo/persona-decomp&theme=light">
+  </picture>
+</a>
+
 > [!IMPORTANT]
 > **INDEPENDENT / NO-GPL CLEAN-ROOM PROJECT**
 >
