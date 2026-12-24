@@ -222,6 +222,7 @@ extern DngSeqEntry D_800A1994[16];
 
 void func_8006706C(void);
 void func_80076108(u_short arg0);
+void func_800763B4(int arg0);
 void func_80076428(int arg0);
 void func_80076584(u_char *arg0, u_char arg1);
 int func_800766A8(u_char arg0);
@@ -323,6 +324,7 @@ short func_80093EFC(u_short arg0);
 void func_80093F5C(void);
 
 void func_8008AB20(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
+void func_8008ACCC(u_short *arg0, u_char arg1);
 void func_8008ADE0(short *dst, u_char count);
 void func_8008AE18(u_short *arg0, short arg1, short arg2, short arg3);
 void func_8008AF2C(u_short *arg0, u_char arg1);
@@ -347,6 +349,7 @@ void func_80094048(u_short *src, u_short *dst, u_short count);
 extern u_int *D_800A1B88;
 extern u_char D_800A1BE8;
 
+void func_800750CC(int arg0, int arg1);
 void func_80076210(void);
 void func_80076504(void *arg0, u_char arg1, int arg2, int arg3, int arg4);
 

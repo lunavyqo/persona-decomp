@@ -1,6 +1,16 @@
 #include "types.h"
 #include "dng.h"
 
+void func_800763B4(int arg0) {
+    RECT rect;
+
+    rect.x = 0x140;
+    rect.y = (arg0 % 3) * 0x10 + 0x18;
+    rect.w = 0x3C;
+    rect.h = 0x10;
+    func_8002D250(&rect, 0, 0, 0);
+}
+
 void func_80076428(int arg0) {
     D_800A1EE4->unk_6E9FC.unk_02 = 0x1E0;
     D_800A1EE4->unk_6E9FC.unk_06 = 1;
