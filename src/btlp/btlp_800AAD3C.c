@@ -12,3 +12,19 @@ void func_800AAD64(void) {
 void func_800AAD9C(void) {
     func_800A985C(D_800F6E1C);
 }
+
+void func_800AADC4(BtlpUnkEC *arg0) {
+    int i;
+    u_short id;
+    u_short *ids;
+
+    ids = arg0->unk_20;
+    for (i = 0; i < 7; i++) {
+        id = ids[i];
+        if (id != 0) {
+            D_800F7FD8[i] = *(BtlpUnk10Bytes *)D_800448CC[id];
+        } else {
+            D_800F7FD8[i].unk_00[0] = 0xFF;
+        }
+    }
+}

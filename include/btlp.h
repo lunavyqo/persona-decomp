@@ -62,7 +62,9 @@ typedef struct BtlpUnk04 {
 struct BtlpNode;
 
 typedef struct BtlpUnkEC {
-    /* 0x00 */ u_char pad_00[0x3E];
+    /* 0x00 */ u_char pad_00[0x20];
+    /* 0x20 */ u_short unk_20[7];
+    /* 0x2E */ u_char pad_2E[0x10];
     /* 0x3E */ u_char unk_3E;
     /* 0x3F */ u_char pad_3F[0x0A];
     /* 0x49 */ signed char unk_49;
@@ -278,6 +280,7 @@ typedef struct BtlpUnk10 {
 } BtlpUnk10;
 
 extern BtlpUnk10 D_800D2784[];
+extern int D_800D3774[4];
 extern int D_800D3814[4];
 extern BtlUnk8 **D_800F83B0;
 
@@ -537,6 +540,7 @@ void func_800B851C(void);
 void func_800B8544(void);
 void func_800BBB0C(void);
 void func_800BC2D4(void);
+void func_800BC9F8(void);
 void func_800BCA8C(void);
 void func_800BCAB8(void);
 void func_800BCAE4(void);
@@ -922,6 +926,7 @@ extern void *D_800F6E2C;
 
 void func_8007F240(void);
 void func_800AAD3C(void);
+void func_800AADC4(BtlpUnkEC *arg0);
 void func_800AAD9C(void);
 void func_800AAE90(void);
 void func_800AB160(void);
@@ -1037,6 +1042,7 @@ extern BtlpUnkDD748 D_800DD748[24];
 extern u_char D_800F7A20[12][3];
 extern u_short D_800F7D44[12];
 extern BtlpUnk10Bytes D_800F7E88[12];
+extern BtlpUnk10Bytes D_800F7FD8[7];
 
 void func_800ACBF4(u_short *arg0);
 u_short *func_800ACDEC(u_short *arg0);
@@ -1064,6 +1070,7 @@ typedef struct BtlpArchive {
 
 extern BtlpArchive *D_800EB460;
 
+int func_80075950(u_char arg0);
 int func_800759E4(int arg0, int arg1);
 
 extern void *D_800D2398[];

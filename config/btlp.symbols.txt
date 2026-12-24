@@ -29,6 +29,7 @@ func_800BA2F0 kind:function(size=0x28) addr:0x800BA2F0
 func_800C1DE0 kind:function(size=0x1D0) addr:0x800C1DE0
 func_800BBB0C kind:function(size=0x2C) addr:0x800BBB0C
 func_800BC2D4 kind:function(size=0x2C) addr:0x800BC2D4
+func_800BC9F8 kind:function(size=0x94) addr:0x800BC9F8
 func_800BCA8C kind:function(size=0x2C) addr:0x800BCA8C
 func_800BCAB8 kind:function(size=0x2C) addr:0x800BCAB8
 func_800BCAE4 kind:function(size=0x2C) addr:0x800BCAE4
@@ -329,6 +330,7 @@ D_800CEA10 kind:data(byte[1]) addr:0x800CEA10
 D_800CEBB4 kind:data(word[1]) addr:0x800CEBB4
 D_800CEBB8 kind:data(word[1]) addr:0x800CEBB8
 func_800AAD64 kind:function(size=0x38) addr:0x800AAD64
+func_800AADC4 kind:function(size=0x94) addr:0x800AADC4
 func_800AAE58 kind:function(size=0x38) addr:0x800AAE58
 func_800ABB14 kind:function(size=0x38) addr:0x800ABB14
 func_800ABD30 kind:function(size=0x38) addr:0x800ABD30
@@ -348,6 +350,7 @@ D_800D272C kind:data(word[1]) addr:0x800D272C
 D_800D2730 kind:data(word[1]) addr:0x800D2730
 D_800D2754 kind:data(word[12]) addr:0x800D2754
 D_800D2784 kind:data addr:0x800D2784
+D_800D3774 kind:data addr:0x800D3774
 D_800D3814 kind:data addr:0x800D3814
 D_800DBEAC kind:data(short[402]) addr:0x800DBEAC
 D_800DC1D0 kind:data(short[253]) addr:0x800DC1D0
@@ -488,6 +491,7 @@ D_800F7D44 kind:data addr:0x800F7D44
 D_800F7D5C kind:data(word[1]) addr:0x800F7D5C
 D_800F83B0 kind:data(word[1]) addr:0x800F83B0
 D_800F8480 kind:data(word[1]) addr:0x800F8480
+func_80075950 kind:function(size=0x94) addr:0x80075950
 func_800759E4 kind:function(size=0x4C) addr:0x800759E4
 D_800EB454 kind:data(word[3]) addr:0x800EB454
 D_800EB460 kind:data(word[1]) addr:0x800EB460
@@ -633,6 +637,7 @@ D_800F6F1C kind:data(word[6]) addr:0x800F6F1C
 D_800F6CAC kind:data addr:0x800F6CAC
 D_800F7E24 kind:data addr:0x800F7E24
 D_800F7F10 kind:data(short[6]) addr:0x800F7F10
+D_800F7FD8 kind:data addr:0x800F7FD8
 func_8006A7D8 kind:function(size=0x64) addr:0x8006A7D8
 func_8006AAA4 kind:function(size=0x64) addr:0x8006AAA4
 func_8006DEF4 kind:function(size=0x64) addr:0x8006DEF4
