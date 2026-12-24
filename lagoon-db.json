@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 13:15",
+  "generatedAt": "2026-12-24 21:54",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/lunavyqo/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1143,
+    "matchedFunctions": 1147,
     "totalBytes": 1950320,
-    "matchedBytes": 142140,
+    "matchedBytes": 142316,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -11472,7 +11472,15 @@
       "name": "func_80079124",
       "addr": 2147979556,
       "size": 60,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800790AC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified",
+        "harness": "Codex"
+      }
     },
     {
       "id": "BTLP.BIN:0x80079160",
@@ -11480,7 +11488,15 @@
       "name": "func_80079160",
       "addr": 2147979616,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800790AC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified",
+        "harness": "Codex"
+      }
     },
     {
       "id": "BTLP.BIN:0x80079190",
@@ -14748,7 +14764,15 @@
       "name": "func_800A1250",
       "addr": 2148143696,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800A1270.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified",
+        "harness": "Codex"
+      }
     },
     {
       "id": "BTLP.BIN:0x800A1270",
@@ -17930,7 +17954,15 @@
       "name": "func_800BE1F0",
       "addr": 2148262384,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800BE140.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6",
+        "reasoning": "unspecified",
+        "harness": "Codex"
+      }
     },
     {
       "id": "BTLP.BIN:0x800BE214",

@@ -305,22 +305,22 @@
     "srcLine": 36
   },
   "func_80078FF8": {
-    "source": "int func_80078FF8(void *arg0) {\n    return 1;\n}",
+    "source": "int func_80078FF8(BtlpEntry *arg0) {\n    return 1;\n}",
     "srcPath": "src/btlp/btlp_80078EB4.c",
     "srcLine": 54
   },
   "func_800790AC": {
-    "source": "int func_800790AC(UnkBtlp790AC *arg0) {\n    arg0->unk_38 = 0x1000;\n    arg0->unk_3C += 0x300;\n    if (arg0->unk_3C >= 0x1000) {\n        arg0->unk_38 = 0x1000;\n        arg0->unk_3C = 0x1000;\n        arg0->unk_40 = 0x1000;\n        arg0->unk_0A = 0xF0;\n    }\n    return 1;\n}",
+    "source": "int func_800790AC(BtlpEntry *arg0) {\n    arg0->unk_38 = 0x1000;\n    arg0->unk_3C += 0x300;\n    if (arg0->unk_3C >= 0x1000) {\n        arg0->unk_38 = 0x1000;\n        arg0->unk_3C = 0x1000;\n        arg0->unk_40 = 0x1000;\n        arg0->unk_0A = 0xF0;\n    }\n    return 1;\n}",
     "srcPath": "src/btlp/btlp_800790AC.c",
     "srcLine": 4
   },
   "func_800790E8": {
-    "source": "int func_800790E8(UnkBtlp790AC *arg0) {\n    arg0->unk_38 = 0x1000;\n    arg0->unk_3C -= 0xC8;\n    if (arg0->unk_3C < 0) {\n        arg0->unk_38 = 0;\n        arg0->unk_3C = 0;\n        arg0->unk_40 = 0;\n        arg0->unk_0A = 0;\n        return 0;\n    }\n    return 1;\n}",
+    "source": "int func_800790E8(BtlpEntry *arg0) {\n    arg0->unk_38 = 0x1000;\n    arg0->unk_3C -= 0xC8;\n    if (arg0->unk_3C < 0) {\n        arg0->unk_38 = 0;\n        arg0->unk_3C = 0;\n        arg0->unk_40 = 0;\n        arg0->unk_0A = 0;\n        return 0;\n    }\n    return 1;\n}",
     "srcPath": "src/btlp/btlp_800790AC.c",
     "srcLine": 16
   },
   "func_80079240": {
-    "source": "int func_80079240(BtlTimer *arg0) {\n    arg0->unk_38 -= 0xC8;\n    arg0->unk_3C -= 0xC8;\n    if (arg0->unk_38 < 0) {\n        arg0->unk_38 = 0;\n        arg0->unk_3C = 0;\n        arg0->unk_40 = 0x1000;\n        arg0->unk_0A = 0;\n    }\n    return 1;\n}",
+    "source": "int func_80079240(BtlpEntry *arg0) {\n    arg0->unk_38 -= 0xC8;\n    arg0->unk_3C -= 0xC8;\n    if (arg0->unk_38 < 0) {\n        arg0->unk_38 = 0;\n        arg0->unk_3C = 0;\n        arg0->unk_40 = 0x1000;\n        arg0->unk_0A = 0;\n    }\n    return 1;\n}",
     "srcPath": "src/btlp/btlp_80079240.c",
     "srcLine": 4
   },
@@ -757,7 +757,7 @@
   "func_800A1270": {
     "source": "int func_800A1270(void) {\n    D_8005ED98[0].actor->unk_D1 = 5;\n    return 0;\n}",
     "srcPath": "src/btlp/btlp_800A1270.c",
-    "srcLine": 5
+    "srcLine": 9
   },
   "func_800A5014": {
     "source": "int func_800A5014(void) {\n    D_8005ED98[D_800D1F04].actor->unk_D1 = 4;\n    return 1;\n}",
@@ -1908,5 +1908,25 @@
     "source": "void func_80082F90(int arg0) {\n    int i;\n\n    if (D_800F7F10[arg0] < 0) {\n        return;\n    }\n    if (D_800F7E24[arg0] < 0) {\n        return;\n    }\n    for (i = 0; i < D_800F6CAC[arg0]; i++) {\n        func_8001D98C(D_800F7F10[arg0], i);\n    }\n    func_8001BE7C(D_800F7F10[arg0]);\n    func_8001DFD8(D_800F7E24[arg0]);\n    D_800F7F10[arg0] = -1;\n    D_800F7E24[arg0] = -1;\n    D_800F6CAC[arg0] = 0;\n}",
     "srcPath": "src/btlp/btlp_80083090.c",
     "srcLine": 28
+  },
+  "func_80079124": {
+    "source": "int func_80079124(BtlpEntry *arg0) {\n    arg0->unk_38 = 0x1000;\n    arg0->unk_3C = 0x1000;\n    arg0->unk_40 = 0x1000;\n    arg0->unk_0A &= 0xF0;\n    func_8007BAD0(1);\n    return 1;\n}",
+    "srcPath": "src/btlp/btlp_800790AC.c",
+    "srcLine": 29
+  },
+  "func_80079160": {
+    "source": "int func_80079160(BtlpEntry *arg0) {\n    arg0->unk_38 = 0;\n    arg0->unk_3C = 0;\n    arg0->unk_40 = 0;\n    arg0->unk_0A = 0;\n    func_8007BAD0(0);\n    return 0;\n}",
+    "srcPath": "src/btlp/btlp_800790AC.c",
+    "srcLine": 38
+  },
+  "func_800A1250": {
+    "source": "int func_800A1250(void) {\n    func_800868B0(0);\n    return 0;\n}",
+    "srcPath": "src/btlp/btlp_800A1270.c",
+    "srcLine": 4
+  },
+  "func_800BE1F0": {
+    "source": "BtlpNode *func_800BE1F0(void) {\n    BtlpNode *node;\n\n    node = func_800BEBA4();\n    node->unk_BE = 120;\n    return node;\n}",
+    "srcPath": "src/btlp/btlp_800BE140.c",
+    "srcLine": 20
   }
 }
