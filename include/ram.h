@@ -353,6 +353,9 @@ struct AdvUnk44;
  * not a %hi/%lo symbol reloc. */
 #define D_800EB34C ((u_char *)0x800EB34C)
 
+/* Fixed non-linked u_short buffer. ADV func_800774D4 passes 0x800DE590 with lui+ori. */
+#define D_800DE590 ((u_short *)(0x800E0000 | 0xE590))
+
 /* Fixed non-linked u_short buffers outside DNG.BIN. func_8007A400 materializes
  * them with lui+ori, so the OR form keeps CC1PSX from sign-adjusting the low half. */
 #define D_800EE180 ((u_short *)(0x800E0000 | 0xE180))
@@ -481,6 +484,18 @@ typedef struct S2dUnk44 {
 
 /* Fixed non-linked 0x801F15F2 byte. ADV func_800810D4 stores 1 here with lui+sb. */
 #define D_801F15F2 (*(u_char *)0x801F15F2)
+
+/* 0x2C-byte records at 0x801F15EC. func_800847D8 writes the halfword at +0x00,
+ * reads the byte at +0x09, and reads the halfword eight bytes before each record
+ * (0x801F15E4). lui+ori, not a linker reloc. 25 records end at 0x801F1A38. */
+typedef struct Unk801F15EC {
+    /* 0x00 */ u_short unk_00;
+    /* 0x02 */ u_char pad_02[7];
+    /* 0x09 */ u_char unk_09;
+    /* 0x0A */ u_char pad_0A[0x22];
+} Unk801F15EC;
+
+#define D_801F15EC ((Unk801F15EC *)0x801F15EC)
 
 /* 0x2C-byte records. func_80084670 reads bytes +0/+1 and writes +2/+3.
  * lui+addu, not a linker reloc. */

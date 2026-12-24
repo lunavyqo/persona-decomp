@@ -40,12 +40,14 @@ src/adv/adv_8006C278.c:
     .text start:0x8006C278 end:0x8006C2CC
 src/adv/adv_8006E184.c:
     .text start:0x8006E184 end:0x8006E1E4
+src/adv/adv_800774D4.c:
+    .text start:0x800774D4 end:0x80077558
 src/adv/adv_80077F3C.c:
     .text start:0x80077C0C end:0x80078080
 src/adv/adv_800782BC.c:
     .text start:0x800782BC end:0x80078370
 src/adv/adv_800784FC.c:
-    .text start:0x800784FC end:0x80078608
+    .text start:0x80078478 end:0x80078608
 src/adv/adv_8007C1E0.c:
     .text start:0x8007C1E0 end:0x8007C250
 src/adv/adv_8007C2F4.c:
@@ -78,6 +80,8 @@ src/adv/adv_800845F4.c:
     .text start:0x800845F4 end:0x80084620
 src/adv/adv_80084670.c:
     .text start:0x80084670 end:0x800846E4
+src/adv/adv_800847D8.c:
+    .text start:0x800847D8 end:0x8008485C
 src/adv/adv_80084BE8.c:
     .text start:0x80084BE8 end:0x80084BF0
 src/adv/adv_80086F68.c:
