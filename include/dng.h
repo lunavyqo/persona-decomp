@@ -166,6 +166,7 @@ void func_80077454(u_short arg0, u_short arg1, short arg2);
 void func_800774C0(void);
 void func_8007757C(void);
 void func_80077224(u_char arg0, u_char arg1);
+void func_80077278(u_char arg0, u_char arg1);
 typedef struct DngSlot {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;

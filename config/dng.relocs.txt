@@ -540,6 +540,7 @@ from:0x80077420 kind:jump to:0x8001D75C module:slus
 from:0x80077430 kind:jump to:0x8001D304 module:slus
 from:0x80077490 kind:jump to:0x80019AC4 module:slus
 from:0x80077248 kind:jump to:0x80077224 add:0x40 module:dng
+from:0x800772A0 kind:jump to:0x80077278 add:0x48 module:dng
 from:0x8007B784 kind:jump to:0x8008D1A8 module:dng
 from:0x8008D10C kind:hi to:0x8004B060 module:slus
 from:0x8008D114 kind:lo to:0x8004B060 module:slus

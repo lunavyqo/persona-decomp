@@ -46,6 +46,7 @@ func_8007715C kind:function(size=0x50) addr:0x8007715C
 func_800771AC kind:function(size=0x50) addr:0x800771AC
 func_80077354 kind:function(size=0x50) addr:0x80077354
 func_80077224 kind:function(size=0x54) addr:0x80077224
+func_80077278 kind:function(size=0x5C) addr:0x80077278
 func_8007705C kind:function(size=0x58) addr:0x8007705C
 func_80078A44 kind:function(size=0x5C) addr:0x80078A44
 func_80078AA0 kind:function(size=0x88) addr:0x80078AA0
