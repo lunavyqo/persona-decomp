@@ -13,6 +13,7 @@ func_8006E998 kind:function(size=0x34) addr:0x8006E998
 func_80071068 kind:function(size=0x100) addr:0x80071068
 func_80071168 kind:function(size=0x30) addr:0x80071168
 func_80071198 kind:function(size=0xA4) addr:0x80071198
+func_8007123C kind:function(size=0x64) addr:0x8007123C
 func_800767D8 kind:function(size=0x30) addr:0x800767D8
 func_80076D6C kind:function(size=0x38) addr:0x80076D6C
 func_80076F30 kind:function(size=0x12C) addr:0x80076F30
