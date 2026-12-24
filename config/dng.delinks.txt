@@ -3,6 +3,8 @@
 .data start:0x8009A88C end:0x800A1F30 kind:data align:4
 src/dng/dng_8006A24C.c:
     .text start:0x8006A24C end:0x8006A294
+src/dng/dng_8006B0EC.c:
+    .text start:0x8006B0EC end:0x8006B154
 src/dng/dng_8006E998.c:
     .text start:0x8006E998 end:0x8006E9CC
 src/dng/dng_800700D4.c:
@@ -148,6 +150,8 @@ src/dng/dng_80094568.c:
     .text start:0x80094510 end:0x800945FC
 src/dng/dng_80094680.c:
     .text start:0x80094680 end:0x800946E4
+src/dng/dng_80095118.c:
+    .text start:0x80095118 end:0x8009517C
 src/dng/dng_8009A734.c:
     .rodata start:0x8006638C end:0x80066414
     .text start:0x8009A734 end:0x8009A880
