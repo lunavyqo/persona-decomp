@@ -233,6 +233,7 @@ extern short D_800A652C[][2];
 extern short D_800A652E[][2];
 
 void func_80068B08(u_short *dst, u_short value, u_short width, u_short height, u_short stride);
+void func_80068B64(u_short *src, u_short *dst, u_short stride);
 typedef struct S2dMapEntry {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01[35];
@@ -411,6 +412,7 @@ void func_800810CC(void);
 void func_80081138(void);
 void func_800814A4(short arg0);
 void func_800814EC(void);
+void func_8008154C(short arg0, short arg1);
 int func_8008165C(short arg0, short arg1);
 void func_80081D68(u_char arg0, u_char arg1, u_char arg2);
 void func_80081E1C(void);
