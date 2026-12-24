@@ -117,7 +117,9 @@ typedef struct AdvUnk3E0 {
     /* 0x1D0 */ int unk_1D0;
     /* 0x1D4 */ u_char pad_1D4[0x1C];
     /* 0x1F0 */ int unk_1F0;
-    /* 0x1F4 */ u_char pad_1F4[0x1DC];
+    /* 0x1F4 */ u_char pad_1F4[0xDC];
+    /* 0x2D0 */ int unk_2D0;
+    /* 0x2D4 */ u_char pad_2D4[0xFC];
     /* 0x3D0 */ AdvUnk10 unk_3D0[3];
 } AdvUnk3E0;
 
@@ -358,6 +360,7 @@ void func_800AC6E4(short arg0);
 void func_80090134(void);
 u_char func_800A5D0C(void);
 int func_800A5D58(short arg0);
+void func_800A5D7C(void);
 void func_80090420(void);
 void func_8009061C(AdvPair8 *entry, u_char count);
 u_int func_800A7124(void);
@@ -370,6 +373,7 @@ void func_800900FC(u_short *src, u_short *dst, u_short count);
 int func_800960F4(u_char arg0, u_char arg1);
 void func_80097998(short arg0, short arg1);
 void func_80097A00(u_char *arg0, u_char *arg1, short arg2);
+short func_8009A1B8(short arg0);
 int func_800A3CA8(short arg0);
 void func_800A9820(void);
 u_char func_800AC2B0(u_int arg0);
