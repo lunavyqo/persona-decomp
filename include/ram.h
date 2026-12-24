@@ -31,7 +31,8 @@ typedef struct AdvUnk60 {
     /* 0x4A */ u_char pad_4A[2];
     /* 0x4C */ u_char unk_4C[5];
     /* 0x51 */ u_char unk_51[5];
-    /* 0x56 */ u_char pad_56[2];
+    /* 0x56 */ u_char unk_56;
+    /* 0x57 */ u_char unk_57;
     /* 0x58 */ u_char unk_58[3];
     /* 0x5B */ u_char pad_5B[3];
     /* 0x5E */ u_char unk_5E;
@@ -659,6 +660,10 @@ typedef struct DngPartySlot {
 
 /* DNG.BIN reuses the same fixed buffer as a byte list. */
 #define D_800EAE4C_U8 ((u_char *)0x800EAE4C)
+
+/* Fixed short outside ADV.BIN. func_800710D4 stores 0xCD with lui 0x800F / sh -0x738
+ * and no relocation. */
+#define D_800EF8C8 (*(short *)0x800EF8C8)
 
 /* Fixed non-linked work RAM used by ADV.BIN; all are compile-time constants. */
 #define D_801F2A88 (*(u_short *)0x801F2A88)
