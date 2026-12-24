@@ -266,6 +266,7 @@ void func_80091958(u_char arg0);
 void func_80086E5C(void);
 u_char func_80086F64(short arg0);
 u_char func_80086FE8(short arg0);
+void func_8008702C(short arg0);
 void func_800940A4(void);
 void func_80090AD8(void);
 void func_80090E44(short arg0);

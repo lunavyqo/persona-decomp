@@ -548,6 +548,10 @@ from:0x80086F30 kind:jump to:0x8008CC94 module:dng
 from:0x80086F4C kind:jump to:0x8008CC94 module:dng
 from:0x80086FA4 kind:jump to:0x80086F64 add:0x7C module:dng
 from:0x80086FAC kind:jump to:0x80086F64 add:0x7C module:dng
+from:0x80087050 kind:jump to:0x8007798C module:dng
+from:0x80087058 kind:jump to:0x8008CC94 module:dng
+from:0x8008707C kind:jump to:0x8007798C module:dng
+from:0x80087084 kind:jump to:0x8008CC94 module:dng
 from:0x80073358 kind:hi to:0x800A1EE4 module:dng
 from:0x8007335C kind:lo to:0x800A1EE4 module:dng
 from:0x80073378 kind:jump to:0x800733AC module:dng
