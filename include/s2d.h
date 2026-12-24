@@ -419,6 +419,7 @@ void func_8009B888(short arg0, void *arg1, int arg2, short arg3, short arg4, sho
                    short arg7, short arg8, short arg9, short arg10);
 int func_8009C150(void *arg0);
 void func_80094CF8(void);
+void func_80094D10(void);
 u_int func_8009C13C(S2dHalfwords *arg0);
 void func_8009C824(int arg0, int arg1);
 void func_8009C88C(void);

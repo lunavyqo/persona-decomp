@@ -122,6 +122,7 @@ func_8008B148 kind:function(size=0x18) addr:0x8008B148
 func_8008B290 kind:function(size=0x18) addr:0x8008B290
 func_80094C0C kind:function(size=0xEC) addr:0x80094C0C
 func_80094CF8 kind:function(size=0x18) addr:0x80094CF8
+func_80094D10 kind:function(size=0x78) addr:0x80094D10
 func_8009C13C kind:function(size=0x14) addr:0x8009C13C
 func_8009C150 kind:function(size=0x6D4) addr:0x8009C150
 func_8009C824 kind:function(size=0x68) addr:0x8009C824
