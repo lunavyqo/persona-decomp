@@ -81,7 +81,7 @@ src/casino/casino_800832CC.c:
 src/casino/casino_80083690.c:
     .text start:0x80083690 end:0x800836B8
 src/casino/casino_8008394C.c:
-    .text start:0x8008394C end:0x80083980
+    .text start:0x8008394C end:0x800839E4
 src/casino/casino_80083A44.c:
     .text start:0x80083A44 end:0x80083A98
 src/casino/casino_80083B10.c:

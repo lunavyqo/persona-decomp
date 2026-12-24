@@ -233,6 +233,7 @@ void func_80083334(u_char *arg0, u_char *arg1);
 void func_80085134(void);
 int func_80083690(int arg0);
 int func_8008394C(u_char *arg0);
+u_char func_80083980(u_char *arg0);
 void func_8008A81C(void);
 void func_8008ED44(void);
 void func_80095158(void);
