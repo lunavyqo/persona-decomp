@@ -611,6 +611,7 @@
         "src/exe/end/end_80080EF8.c",
         "src/exe/end/end_800822DC.c",
         "src/exe/end/end_80082CBC.c",
+        "src/exe/end/end_80082EA4.c",
         "src/exe/end/end_800830B0.c",
         "src/exe/end/end_80083130.c",
         "src/exe/end/end_80083148.c",

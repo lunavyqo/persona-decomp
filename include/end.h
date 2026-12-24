@@ -28,6 +28,12 @@ typedef struct EndRect {
     /* 0x06 */ short h;
 } EndRect;
 
+typedef struct EndCdFile {
+    /* 0x00 */ u_char pos[4];
+    /* 0x04 */ int size;
+    /* 0x08 */ char name[16];
+} EndCdFile;
+
 typedef struct Unk80082CBC {
     /* 0x00 */ u_char *buffers[2];
     /* 0x08 */ int buffer_index;
@@ -151,6 +157,7 @@ extern u_char D_80105DF0[];
 int func_80088DDC(int arg0, u_char *arg1, u_char *arg2);
 int func_8008B72C(int arg0, u_char *arg1, int arg2);
 int func_8008B834(int arg0, int arg1);
+int func_8008B900(int arg0);
 int func_8008B918(int arg0);
 int func_8008BCA0(u_char **arg0, Unk8008BCA0Slot **arg1);
 void func_8008CBB8(void);
@@ -164,8 +171,10 @@ void func_80082C44(Unk80082CBC *arg0);
 void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4);
 void func_80082D30(u_char *arg0);
 void func_80082D7C(short arg0, char *arg1, short arg2);
+void func_80082EA4(u_char *arg0, u_char *arg1);
 void func_80083004(u_char *arg0, int arg1, u_char *arg2);
 void func_800830B0(int arg0, u_char *arg1);
+void func_80083108(void);
 void func_80083148(int arg0);
 void func_80083130(void);
 EndMdecTables *func_80083180(EndMdecTables *arg0);

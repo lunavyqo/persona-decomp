@@ -11,8 +11,10 @@ src/exe/end/end_800822DC.c:
     .text start:0x800822DC end:0x800826B4
 src/exe/end/end_80082CBC.c:
     .text start:0x80082B40 end:0x80082DF0
+src/exe/end/end_80082EA4.c:
+    .text start:0x80082EA4 end:0x80082F44
 src/exe/end/end_800830B0.c:
-    .text start:0x80083004 end:0x80083108
+    .text start:0x80083004 end:0x80083130
 src/exe/end/end_80083130.c:
     .text start:0x80083130 end:0x80083138
 src/exe/end/end_80083148.c:
