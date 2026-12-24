@@ -294,6 +294,7 @@ extern short D_800A9C7E;
 extern u_char D_800A9CF0;
 extern u_char D_800A9E64;
 extern u_char D_800A9E68;
+extern u_char D_800A9DBC;
 extern u_char D_800AA278;
 extern short D_800B124A;
 extern u_short D_800B1D0C;
@@ -322,6 +323,10 @@ extern u_char D_800A9D7C;
 extern u_char D_800A9D7D;
 extern u_char D_800A9D7E;
 extern u_char D_800A9D7F;
+extern u_char D_800A9D80;
+extern u_char D_800A9D81;
+extern u_char D_800A9D82;
+extern u_char D_800A9D83;
 
 short func_8001E430(int arg0, short arg1);
 short func_8001EBD8(int arg0, short arg1);
@@ -547,6 +552,10 @@ void func_800712B8(void);
 void func_8007135C(void);
 void func_80071F00(void);
 void func_80072018(void);
+void func_80072358(void);
+void func_80073514(int arg0, int arg1);
+void func_800735D0(int arg0, int arg1);
+void func_80073950(int arg0, int arg1);
 void func_80072C28(void);
 extern u_char D_80096AA8[];
 extern u_char *D_800A2C0C;
@@ -581,5 +590,12 @@ void func_80086438(signed char arg0, u_char arg1);
 void func_800887A0(u_char *arg0, u_char *arg1, u_char *arg2);
 void func_80088B88(u_char *arg0, u_char arg1);
 void func_800891F4(u_char *arg0);
+typedef struct CasinoDoubles {
+    /* 0x00 */ double unk_00;
+    /* 0x08 */ double unk_08;
+    /* 0x10 */ double unk_10;
+} CasinoDoubles;
+
+void func_80094230(CasinoDoubles arg0, SVECTOR *arg1);
 
 #endif /* INCLUDE_CASINO_H */
