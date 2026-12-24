@@ -105,7 +105,7 @@ src/casino/casino_80080A7C.c:
     .text start:0x80080A7C end:0x80080B7C
 src/casino/casino_80080C7C.c:
     .rodata start:0x80066598 end:0x800665BC
-    .text start:0x80080C7C end:0x80080CEC
+    .text start:0x80080B7C end:0x80080CEC
 src/casino/casino_80082BDC.c:
     .text start:0x80082BDC end:0x80082C44
 src/casino/casino_80082D50.c:
