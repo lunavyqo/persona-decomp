@@ -37,6 +37,10 @@ typedef struct MovieMdecTables {
     /* 0x80 */ MovieBlock128 scale;
 } MovieMdecTables;
 
+/* Work RAM above the MOVIE load image. */
+extern int D_80100310;
+extern MovieUnk D_801004A8;
+
 extern u_char D_800A9E80;
 extern int D_800A9E7C;
 extern u_char D_800A9EA0[];
@@ -54,6 +58,9 @@ void func_8008272C(u_char *frame, u_char *buffer);
 void func_80089EEC(u_char *frame);
 void func_80082A90(int arg0);
 void func_80082E90(int arg0);
+void func_80082F2C(int mode);
+void func_80083154(short *pos, u_char *pixels);
+void func_8008A0CC(void);
 int func_80086BEC(void);
 int func_80086EA8(int arg0);
 int func_80087124(int arg0, u_char *arg1, int arg2);
@@ -69,6 +76,7 @@ void func_8008BB5C(int arg0, int arg1, int arg2);
 
 void func_80080E3C(void);
 int func_80080F04(void);
+void func_80081388(void);
 void func_800814B4(MovieUnk *movie);
 u_char *func_8008153C(void);
 void func_800815B8(MovieUnk *arg0);
