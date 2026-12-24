@@ -18,3 +18,14 @@ void func_8008CDA0(void) {
     prev &= cur;
     D_800DC004 = prev ^ cur;
 }
+
+void func_8008CE00(short arg0, short arg1) {
+    D_800DC010 = 2;
+    while (func_8008CF10(arg0, arg1) == 0) {
+        func_800676FC(arg0, arg1);
+        func_8007E790();
+    }
+    func_800676FC(arg0, arg1);
+    func_8007E790();
+    D_800DC010 = 0;
+}

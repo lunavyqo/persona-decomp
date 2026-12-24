@@ -554,6 +554,7 @@ struct AdvUnk60;
 #define D_800DC000 (*(u_long *)0x800DC000)
 #define D_800DC004 (*(u_long *)0x800DC004)
 #define D_800DC008 (*(u_long *)0x800DC008)
+#define D_800DC010 (*(u_char *)0x800DC010)
 
 /* Fixed non-linked work RAM. S2D func_80084518 addresses 0x801F267C with lui+ori
  * (compile-time constant, not a linker reloc). Callers index it as u_short[0x17F]. */
