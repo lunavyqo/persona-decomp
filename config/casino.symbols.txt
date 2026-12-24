@@ -63,6 +63,7 @@ D_800B0FD5 kind:data addr:0x800B0FD5
 D_800B0FD8 kind:data addr:0x800B0FD8
 func_8008A81C kind:function(size=0x8) addr:0x8008A81C
 func_800686A0 kind:function(size=0x8) addr:0x800686A0
+func_800686A8 kind:function(size=0x14) addr:0x800686A8
 func_800686BC kind:function(size=0x8) addr:0x800686BC
 func_80069B04 kind:function(size=0x8) addr:0x80069B04
 func_80069FD8 kind:function(size=0x3F8) addr:0x80069FD8

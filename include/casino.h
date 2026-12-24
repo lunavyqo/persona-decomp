@@ -183,7 +183,15 @@ void func_800685D4(u_char *arg0);
 void func_80068670(int *arg0);
 void func_80068698(void);
 void func_8007F074(u_char *arg0);
+typedef struct CasinoUnk10 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ int unk_0C;
+} CasinoUnk10;
+
 void func_800686A0(void);
+void func_800686A8(CasinoUnk10 arg0);
 void func_800686BC(void);
 void func_800686C4(void);
 void func_800686FC(CasinoDisplay *arg0);

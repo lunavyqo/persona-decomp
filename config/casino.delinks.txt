@@ -8,7 +8,7 @@ src/casino/casino_800684D4.c:
 src/casino/casino_800685B4.c:
     .text start:0x800685B4 end:0x80068670
 src/casino/casino_80068670.c:
-    .text start:0x80068670 end:0x800686A8
+    .text start:0x80068670 end:0x800686BC
 src/casino/casino_800686BC.c:
     .text start:0x800686BC end:0x80068AB4
 src/casino/casino_80068AB4.c:
@@ -87,7 +87,7 @@ src/casino/casino_80083A44.c:
 src/casino/casino_80083B10.c:
     .text start:0x80083B10 end:0x80083C98
 src/casino/casino_80083C98.c:
-    .text start:0x80083C98 end:0x80083D90
+    .text start:0x80083C98 end:0x80083DD8
 src/casino/casino_80085134.c:
     .rodata start:0x800668BC end:0x800668CC
     .text start:0x80085134 end:0x800856E8
