@@ -65,6 +65,8 @@ void func_8001DF4C(short arg0, short arg1, short arg2);
 
 void func_8006737C(void);
 void func_800676C4(void);
+int func_800676FC(u_char arg0, u_char arg1);
+int func_80067734(u_char arg0, u_char arg1);
 extern u_char D_800BB96C[];
 
 typedef struct AdvUnk10 {
