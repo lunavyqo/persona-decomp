@@ -824,6 +824,14 @@ from:0x80082804 kind:lo to:0x800F7E1C module:btlp
 from:0x800939EC kind:jump to:0x8001EF18 module:slus
 from:0x80093A00 kind:jump to:0x80081CFC module:btlp
 from:0x80093A08 kind:jump to:0x800939E4 add:0x8 module:btlp
+from:0x80093A34 kind:hi to:0x800DBEAC module:btlp
+from:0x80093A3C kind:lo to:0x800DBEAC module:btlp
+from:0x80093A40 kind:hi to:0x800F6ECC module:btlp
+from:0x80093A44 kind:lo to:0x800F6ECC module:btlp
+from:0x80093A48 kind:hi to:0x800DBEAC add:0x2 module:btlp
+from:0x80093A50 kind:lo to:0x800DBEAC add:0x2 module:btlp
+from:0x80093A58 kind:jump to:0x80093664 module:btlp
+from:0x80093A60 kind:jump to:0x80093AEC module:btlp
 from:0x800718B0 kind:jump to:0x80071890 add:0x38 module:btlp
 from:0x80078F60 kind:hi to:0x800CE9AC module:btlp
 from:0x80078F64 kind:lo to:0x800CE9AC module:btlp
@@ -1054,6 +1062,13 @@ from:0x80078CA4 kind:hi to:0x800CE974 module:btlp
 from:0x80078CA8 kind:lo to:0x800CE974 module:btlp
 from:0x80078CC4 kind:jump to:0x80078EB4 module:btlp
 from:0x80078CCC kind:jump to:0x80078F48 module:btlp
+from:0x80093954 kind:hi to:0x800DC1D0 module:btlp
+from:0x8009395C kind:lo to:0x800DC1D0 module:btlp
+from:0x80093960 kind:hi to:0x800F6F18 module:btlp
+from:0x80093964 kind:lo to:0x800F6F18 module:btlp
+from:0x80093968 kind:hi to:0x800DC1D0 add:0x2 module:btlp
+from:0x80093970 kind:lo to:0x800DC1D0 add:0x2 module:btlp
+from:0x80093978 kind:jump to:0x800936E0 module:btlp
 from:0x800939CC kind:jump to:0x80082E5C module:btlp
 from:0x80094754 kind:jump to:0x80082E5C module:btlp
 from:0x80078FA0 kind:hi to:0x800CEE20 module:btlp
@@ -1217,6 +1232,14 @@ from:0x8006D84C kind:lo to:0x800CD5AE module:btlp
 from:0x8006D850 kind:hi to:0x800CD5B0 module:btlp
 from:0x8006D854 kind:lo to:0x800CD5B0 module:btlp
 from:0x80096924 kind:jump to:0x800968E8 add:0x54 module:btlp
+from:0x80075434 kind:hi to:0x800EB284 module:btlp
+from:0x80075438 kind:lo to:0x800EB284 module:btlp
+from:0x80075448 kind:hi to:0x800EB358 add:0x1A module:btlp
+from:0x80075450 kind:lo to:0x800EB358 add:0x1A module:btlp
+from:0x80075460 kind:hi to:0x800EB284 module:btlp
+from:0x80075464 kind:lo to:0x800EB284 module:btlp
+from:0x80075470 kind:hi to:0x800EB284 module:btlp
+from:0x80075474 kind:lo to:0x800EB284 module:btlp
 from:0x80075490 kind:hi to:0x800C8D00 module:btlp
 from:0x80075494 kind:lo to:0x800C8D00 module:btlp
 from:0x80078EEC kind:hi to:0x800CE9AC module:btlp

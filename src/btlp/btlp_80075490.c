@@ -1,6 +1,17 @@
 #include "types.h"
 #include "btlp.h"
 
+void func_80075434(void) {
+    int i;
+
+    D_800EB284 = 0;
+    for (i = 0; i < 3; i++) {
+        if (D_800EB358[i].unk_1A != 0) {
+            D_800EB284 |= 1 << i;
+        }
+    }
+}
+
 int func_80075490(u_char *arg0) {
     u_char *entry;
     int i;

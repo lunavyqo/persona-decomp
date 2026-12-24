@@ -380,7 +380,8 @@ typedef struct {
 
 typedef struct {
     /* 0x00 */ u_int unk_00;
-    /* 0x04 */ u_char pad_04[0x18];
+    /* 0x04 */ u_char pad_04[0x16];
+    /* 0x1A */ u_short unk_1A;
     /* 0x1C */ u_short unk_1C;
     /* 0x1E */ u_char pad_1E[0x12];
     /* 0x30 */ u_char unk_30;
@@ -405,6 +406,8 @@ typedef struct {
 extern short D_800EB274;
 extern BtlpRec26 D_800EB298[];
 extern BtlpRec48 D_800EB358[];
+extern u_short D_800DBEAC[];
+extern u_short D_800DC1D0[];
 extern short D_800EB278;
 extern short D_800EB27C;
 extern int D_800CD5C8;
@@ -568,6 +571,7 @@ void func_800690CC(int arg0);
 void func_8006912C(int arg0, int arg1);
 void func_8006D718(void);
 void func_8006D800(int arg0, int arg1);
+void func_80075434(void);
 int func_80075490(u_char *arg0);
 void func_80078EE8(int arg0);
 int func_80078FF8(void *arg0);
@@ -636,7 +640,10 @@ void func_8008C888(u_int *arg0);
 void func_800ABBEC(void);
 int func_80082798(BtlUnkB8 *arg0, BtlUnk8 *arg1);
 int func_80082E5C(BtlUnk10 *arg0, int arg1, int arg2);
+void func_8009393C(int arg0);
 void func_80093990(void);
+void func_80093A20(int arg0);
+void func_80093AEC(void);
 void func_80094718(void);
 void func_80081CFC(void);
 void func_80096944(void);
@@ -992,7 +999,9 @@ extern u_short D_800CEA68;
 extern u_char D_800CEA6A;
 
 extern void *D_800F6EA8;
+extern int D_800F6ECC;
 extern void *D_800F8480;
+extern int D_800F6F18;
 extern void *D_800F6F0C;
 extern void *D_800F7D5C;
 extern int D_800D256C[4];
