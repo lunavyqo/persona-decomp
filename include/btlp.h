@@ -27,6 +27,25 @@ typedef struct BtlpPartList {
     /* 0x04 */ BtlpPart70 parts[1];
 } BtlpPartList;
 
+typedef struct BtlpUvQuad {
+    /* 0x00 */ u_char pad_00[8];
+    /* 0x08 */ short x0;
+    /* 0x0A */ short y0;
+    /* 0x0C */ u_char u0;
+    /* 0x0D */ u_char v0;
+    /* 0x0E */ u_char pad_0E[2];
+    /* 0x10 */ short x1;
+    /* 0x12 */ short y1;
+    /* 0x14 */ u_char u1;
+    /* 0x15 */ u_char v1;
+    /* 0x16 */ u_char pad_16[6];
+    /* 0x1C */ u_char u2;
+    /* 0x1D */ u_char v2;
+    /* 0x1E */ u_char pad_1E[6];
+    /* 0x24 */ u_char u3;
+    /* 0x25 */ u_char v3;
+} BtlpUvQuad;
+
 typedef struct BtlpUnk8 {
     /* 0x00 */ void *unk_00;
     /* 0x04 */ u_char unk_04;
@@ -282,6 +301,7 @@ typedef struct BtlpUnk10 {
 extern BtlpUnk10 D_800D2784[];
 extern int D_800D3774[4];
 extern int D_800D3814[4];
+extern BtlUnkB8 *D_800F83A8[2];
 extern BtlUnk8 **D_800F83B0;
 
 BtlUnkB8 *func_80082440(UnkBtlp82728 *arg0, u_char arg1, BtlUnkB8 *arg2, u_char arg3, int arg4,
@@ -306,6 +326,7 @@ extern u_short D_800CEE14;
 extern u_short D_800CEE16;
 extern u_char D_800CEE20;
 extern int D_800D1EE4;
+extern short D_800D1EF2;
 extern u_char D_800D23AC;
 extern int D_800D257C[];
 extern BtlpUnk8 D_800E2190[];
@@ -485,6 +506,7 @@ void func_8006744C(int arg0, int arg1, int arg2);
 int func_80067480(int arg0);
 void func_80067588(void);
 int func_80067590(void *arg0);
+u_char *func_80067A14(int arg0, u_char *arg1, int arg2);
 void func_80067AB8(u_char *arg0, u_char *arg1);
 void func_80067AE8(u_char *arg0, u_char *arg1);
 void func_8007DD98(void);
@@ -497,6 +519,7 @@ void func_80067864(int arg0);
 void func_8006786C(int arg0, int arg1);
 void func_80067874(int arg0);
 void func_80067968(void);
+void func_80067970(BtlpUvQuad *arg0, int arg1, int arg2, int arg3, int arg4);
 void func_80069228(void);
 void func_80069248(void);
 void func_80069268(void);
@@ -785,6 +808,8 @@ void func_800ABC30(void);
 void func_800ABC9C(void);
 void func_800ABD08(void);
 void func_800ABD68(void);
+void func_800ABD90(void);
+void func_800AF3A0(int arg0);
 void func_800AC7E0(void);
 void func_800ACB5C(void);
 void func_800ACBCC(void);
