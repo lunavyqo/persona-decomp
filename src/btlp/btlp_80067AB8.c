@@ -66,3 +66,15 @@ void func_80067C48(VECTOR *arg0, SVECTOR *arg1, VECTOR *arg2, void *arg3, u_int 
     func_8002AC38(arg3, arg4, arg5, arg6, 0, 0, 0, 0);
     func_80029F74();
 }
+
+void func_80067D18(u_char *arg0, int arg1, int arg2, int arg3, u_short arg4) {
+    int index;
+
+    index = D_800C79A4;
+    D_800EAB6C[index].unk_00 = arg1;
+    D_800EAB6C[index].unk_02 = arg2;
+    D_800EAB6C[index].unk_04 = arg3;
+    D_800EAB6C[index].unk_08 = arg0;
+    D_800EAB6C[index].unk_06 = arg4;
+    D_800C79A4 = (index + 1) % 72;
+}
