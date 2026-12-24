@@ -171,6 +171,7 @@ func_8009D00C kind:function(size=0x28) addr:0x8009D00C
 D_800B2A50 kind:data(short[1]) addr:0x800B2A50
 D_800B2ADC kind:data(short[1]) addr:0x800B2ADC
 D_800B7352 kind:data(short[1]) addr:0x800B7352
+func_80084B8C kind:function(size=0x58) addr:0x80084B8C
 func_80084BE4 kind:function(size=0x30) addr:0x80084BE4
 func_80099DE8 kind:function(size=0x30) addr:0x80099DE8
 func_80099E18 kind:function(size=0x80) addr:0x80099E18

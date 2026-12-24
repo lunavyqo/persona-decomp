@@ -801,6 +801,7 @@ from:0x8008D228 kind:hi to:0x800BACB0 module:s2d
 from:0x8008D22C kind:lo to:0x800BACB0 module:s2d
 from:0x8008D230 kind:hi to:0x800BACB4 module:s2d
 from:0x8008D234 kind:lo to:0x800BACB4 module:s2d
+from:0x80067348 kind:jump to:0x80067324 add:0x40 module:s2d
 from:0x800673A0 kind:jump to:0x80067378 add:0x48 module:s2d
 from:0x8008268C kind:jump to:0x800826CC module:s2d
 from:0x80083128 kind:jump to:0x80083174 module:s2d
