@@ -52,7 +52,7 @@ src/dng/dng_80077354.c:
 src/dng/dng_80077804.c:
     .text start:0x80077804 end:0x80077848
 src/dng/dng_800789BC.c:
-    .text start:0x800789BC end:0x80078A04
+    .text start:0x800789BC end:0x80078A44
 src/dng/dng_80078A44.c:
     .text start:0x80078A44 end:0x80078AA0
 src/dng/dng_80078B28.c:

@@ -111,7 +111,7 @@ void func_8007798C(void);
 void func_80072AC8(int arg0);
 void func_80072B10(int arg0);
 void func_8007895C(u_char *arg0, u_short *arg1, short arg2, u_short arg3);
-void func_80078A04(u_char *arg0, u_short *arg1, short arg2, int arg3);
+void func_80078A04(u_char *arg0, u_short *arg1, int arg2, int arg3);
 void func_800789BC(u_char *arg0, u_short *arg1, int arg2, int arg3, u_short arg4);
 void func_800700D4(void);
 void func_80073774(void);
