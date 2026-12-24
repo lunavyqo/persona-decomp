@@ -18,6 +18,9 @@ void func_8006AD38(short arg0, short arg1, int arg2);
 void func_8006AD80(short arg0, short arg1, short arg2, short arg3, u_short arg4, u_short arg5,
                    u_short arg6, u_short arg7, int arg8);
 void func_8006AFB4(void);
+void func_8007C898(void);
+void func_8007C918(void);
+void func_8007CB6C(void);
 void func_8007D0A4(void);
 
 typedef struct CasinoEntry {
@@ -372,6 +375,10 @@ extern u_char D_80097C44[];
 extern u_char D_80097CDC[];
 extern CasinoGroup D_80096D54;
 extern CasinoGroup D_80097824;
+extern CasinoGroup D_8009D180;
+extern CasinoGroup D_8009D1F8;
+extern CasinoGroup D_8009D37C;
+extern CasinoGroup D_8009D43C;
 extern CasinoGroup D_8009FD28[];
 extern u_char D_800A9988;
 extern u_char D_800A998C;
@@ -650,6 +657,8 @@ void func_800807E4(u_char arg0, u_char arg1, int arg2);
 void func_80080854(u_char arg0, int arg1);
 void func_80080934(u_char arg0, int arg1);
 void func_800809EC(u_char arg0, int arg1);
+void func_80080A7C(void);
+void func_80080AFC(void);
 void func_80080C7C(u_char *arg0);
 void func_800887A0(u_char *arg0, signed char *arg1, signed char *arg2);
 void func_80088B88(u_char *arg0, u_char arg1);
