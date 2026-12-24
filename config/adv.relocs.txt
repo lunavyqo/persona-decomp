@@ -427,6 +427,32 @@ from:0x8007C548 kind:jump to:0x8007C520 add:0x54 module:adv
 from:0x8007C560 kind:jump to:0x8007C520 add:0x54 module:adv
 from:0x8007C5C0 kind:jump to:0x8007C590 add:0x3C module:adv
 from:0x8007C614 kind:jump to:0x8007C5E4 add:0x3C module:adv
+from:0x8008C024 kind:hi to:0x800BD040 module:adv
+from:0x8008C028 kind:lo to:0x800BD040 module:adv
+from:0x8008C02C kind:hi to:0x800BD044 module:adv
+from:0x8008C030 kind:lo to:0x800BD044 module:adv
+from:0x8008C034 kind:hi to:0x800BD048 module:adv
+from:0x8008C038 kind:lo to:0x800BD048 module:adv
+from:0x8008C03C kind:hi to:0x800BD090 module:adv
+from:0x8008C040 kind:lo to:0x800BD090 module:adv
+from:0x8008C044 kind:hi to:0x800BD0E2 module:adv
+from:0x8008C048 kind:lo to:0x800BD0E2 module:adv
+from:0x8008C04C kind:hi to:0x800BD098 module:adv
+from:0x8008C050 kind:lo to:0x800BD098 module:adv
+from:0x8008C054 kind:hi to:0x800BD0E0 module:adv
+from:0x8008C058 kind:lo to:0x800BD0E0 module:adv
+from:0x8008C05C kind:hi to:0x800B9948 module:adv
+from:0x8008C060 kind:lo to:0x800B9948 module:adv
+from:0x8008C064 kind:hi to:0x800BD094 module:adv
+from:0x8008C068 kind:lo to:0x800BD094 module:adv
+from:0x8008C06C kind:hi to:0x800BD0E4 module:adv
+from:0x8008C070 kind:lo to:0x800BD0E4 module:adv
+from:0x8008C07C kind:hi to:0x800BD0EA module:adv
+from:0x8008C080 kind:lo to:0x800BD0EA module:adv
+from:0x8008C084 kind:hi to:0x800BD0E8 module:adv
+from:0x8008C088 kind:lo to:0x800BD0E8 module:adv
+from:0x8008C08C kind:hi to:0x800BD0EC module:adv
+from:0x8008C090 kind:lo to:0x800BD0EC module:adv
 from:0x8008C518 kind:jump to:0x800340C4 module:slus
 from:0x8008C544 kind:jump to:0x80034D54 module:slus
 from:0x8008C54C kind:jump to:0x80033F24 module:slus
@@ -744,6 +770,8 @@ from:0x8008F170 kind:jump to:0x8008F1B0 module:adv
 from:0x8008F17C kind:jump to:0x8008F1B0 module:adv
 from:0x8008F188 kind:jump to:0x8008F1B0 module:adv
 from:0x8008F194 kind:jump to:0x8008F1B0 module:adv
+from:0x80090F40 kind:jump to:0x80069310 module:adv
+from:0x80090F58 kind:jump to:0x80069228 module:adv
 from:0x800911E4 kind:hi to:0x800448CC module:slus
 from:0x800911E8 kind:lo to:0x800448CC module:slus
 from:0x800911F4 kind:jump to:0x800911CC add:0x4C module:adv
