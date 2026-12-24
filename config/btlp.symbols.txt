@@ -51,6 +51,7 @@ func_800973C8 kind:function(size=0x8) addr:0x800973C8
 func_800973D0 kind:function(size=0x8) addr:0x800973D0
 func_80097ABC kind:function(size=0x8) addr:0x80097ABC
 func_80098F98 kind:function(size=0x18) addr:0x80098F98
+func_800A1250 kind:function(size=0x20) addr:0x800A1250
 func_800A1270 kind:function(size=0x18) addr:0x800A1270
 func_800C6418 kind:function(size=0x2D4) addr:0x800C6418
 func_800C66EC kind:function(size=0x400) addr:0x800C66EC
@@ -224,6 +225,7 @@ func_800BE664 kind:function(size=0x28) addr:0x800BE664
 func_800BE68C kind:function(size=0x28) addr:0x800BE68C
 func_800BE6B4 kind:function(size=0x28) addr:0x800BE6B4
 func_800BE7B8 kind:function(size=0x28) addr:0x800BE7B8
+func_800BEBA4 kind:function(size=0x74) addr:0x800BEBA4
 func_800BF2E8 kind:function(size=0x28) addr:0x800BF2E8
 func_800BF5C4 kind:function(size=0x28) addr:0x800BF5C4
 func_800BF5EC kind:function(size=0x28) addr:0x800BF5EC
@@ -253,6 +255,7 @@ func_800BE140 kind:function(size=0x2C) addr:0x800BE140
 func_800BE16C kind:function(size=0x2C) addr:0x800BE16C
 func_800BE198 kind:function(size=0x2C) addr:0x800BE198
 func_800BE1C4 kind:function(size=0x2C) addr:0x800BE1C4
+func_800BE1F0 kind:function(size=0x24) addr:0x800BE1F0
 func_800BE468 kind:function(size=0x2C) addr:0x800BE468
 func_800BE494 kind:function(size=0x2C) addr:0x800BE494
 func_800BE4C0 kind:function(size=0x2C) addr:0x800BE4C0
@@ -538,9 +541,11 @@ D_800EB04C kind:data(byte[512]) addr:0x800EB04C
 D_800F6E18 kind:data(word[1]) addr:0x800F6E18
 D_800F83DC kind:data(byte[8]) addr:0x800F83DC
 func_800C5D64 kind:function(size=0x34) addr:0x800C5D64
+func_800C5D98 kind:function(size=0x38) addr:0x800C5D98
 func_800C5DD0 kind:function(size=0x38) addr:0x800C5DD0
 func_800C5E08 kind:function(size=0x30) addr:0x800C5E08
 func_800775C0 kind:function(size=0x5C) addr:0x800775C0
+func_800868B0 kind:function(size=0x484) addr:0x800868B0
 func_80087020 kind:function(size=0x5C) addr:0x80087020
 func_80082F90 kind:function(size=0x100) addr:0x80082F90
 func_800C5D20 kind:function(size=0x44) addr:0x800C5D20
