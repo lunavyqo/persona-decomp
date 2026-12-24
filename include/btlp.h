@@ -373,7 +373,10 @@ extern void *D_800EB9B4;
 extern BtlpNode *D_800F7D0C[];
 
 typedef struct {
-    /* 0x00 */ short unk_00[3];
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01[2];
+    /* 0x03 */ u_char pad_03;
+    /* 0x04 */ short unk_04;
     /* 0x06 */ short unk_06[4];
     /* 0x0E */ short unk_0E[4][3];
 } BtlpRec26;
@@ -573,6 +576,7 @@ void func_8006D718(void);
 void func_8006D800(int arg0, int arg1);
 void func_80075434(void);
 int func_80075490(u_char *arg0);
+void func_800754F0(void);
 void func_80078EE8(int arg0);
 int func_80078FF8(void *arg0);
 int func_8007F220(void);
@@ -800,6 +804,7 @@ void func_800ADD08(int arg0, int arg1, int arg2);
 void func_800C1534(void);
 void func_800C155C(void);
 void func_800C15DC(void);
+void func_800C1604(int *arg0, int arg1);
 void func_800BE028(void);
 void func_800BE054(void);
 void func_800BE080(void);
