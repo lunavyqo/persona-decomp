@@ -13,6 +13,8 @@ void func_80082DB8(int arg0);
 void func_80082FA0(int arg0);
 
 void func_80067588(void);
+void func_80067E8C(void);
+int func_80067F1C(short arg0);
 void func_80067FC4(void);
 void func_8006AD38(short arg0, short arg1, int arg2);
 void func_8006AD80(short arg0, short arg1, short arg2, short arg3, u_short arg4, u_short arg5,
@@ -321,6 +323,8 @@ extern u_char D_800AA264;
 extern u_char D_800B1288;
 
 u_char func_800900A8(void);
+extern CasinoGlyphLine D_80096380;
+
 void func_8006A604(CasinoGlyphLine *arg0);
 void func_8007EAE8(void);
 void func_8008BFC4(int arg0, int arg1);
@@ -334,6 +338,7 @@ void func_8008DE80(u_short *arg0, u_short arg1);
 void func_8008EC80(void);
 void func_8008ED04(void);
 
+extern u_char D_800A9D74;
 extern u_char D_800A9D78;
 extern u_char D_800A9D79;
 extern u_char D_800A9D7A;
@@ -370,6 +375,7 @@ extern u_int D_800AA938;
 extern signed char D_800AAA0C[4][3];
 extern u_char D_800AAA1C;
 extern int D_800B0CD4;
+extern u_char D_800B20DC;
 extern u_char D_800B20E7;
 extern u_char D_800B20EC;
 extern int D_800B21B0;
@@ -409,6 +415,7 @@ extern CasinoGroup *D_800A7390;
 extern CasinoGroup *D_800A7418;
 extern CasinoGroup *D_800A74A0;
 extern u_char D_800A9B98;
+extern u_short *D_800A9B9C;
 extern u_char D_800AA254[];
 extern u_char D_800B0D20[];
 extern int D_800B1284;
@@ -631,6 +638,7 @@ void func_800712B8(void);
 void func_8007135C(void);
 void func_80071F00(void);
 void func_80072018(void);
+void func_800722C8(void);
 void func_80072358(void);
 void func_80072A38(u_char arg0);
 void func_80073514(int arg0, int arg1);
