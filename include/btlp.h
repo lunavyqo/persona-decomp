@@ -564,6 +564,7 @@ typedef struct UnkBtlp796B4 {
 
 extern int D_800CEB84;
 extern int D_800CEB98;
+extern int D_800CEB9C;
 extern BtlpNode *D_800F7E1C;
 
 short func_8001EF18(short arg0);
@@ -896,6 +897,12 @@ extern int D_800EB5E4;
 extern short D_800EB9AC;
 extern short D_800EBB4A;
 extern int D_800EBB5C;
+extern int D_800EBB64;
+extern int D_800EBB68;
+extern short D_800EBB6C;
+extern short D_800EBB6E;
+extern short D_800EBCDC;
+extern short D_800EBCDE;
 
 int func_80068E60(int arg0);
 void func_800761E8(void);
