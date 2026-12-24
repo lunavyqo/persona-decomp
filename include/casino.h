@@ -406,14 +406,31 @@ extern u_char *D_800B5418[5];
 extern u_char D_800B5488;
 extern u_int D_800B175C;
 extern u_char D_800B1D04[];
+extern u_char D_800B2154;
 extern u_char D_800B2208;
 
+typedef struct CasinoMove10 {
+    /* 0x00 */ short unk_00;
+    /* 0x02 */ short unk_02;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ short unk_06;
+    /* 0x08 */ u_char *unk_08;
+    /* 0x0C */ short unk_0C;
+    /* 0x0E */ short unk_0E;
+} CasinoMove10;
+
+extern CasinoMove10 D_800A9934;
+
+void func_8006C75C(CasinoMove10 arg0);
 void func_8006C1C0(u_char *arg0, int arg1, int arg2, int arg3, int arg4, int arg5);
+void func_8006C6E8(u_char *arg0, int arg1, int arg2, int arg3, u_short arg4, u_short arg5);
 void func_80076A78(void);
 void func_80076ADC(void);
 void func_80076C48(void);
 void func_80076E94(void);
+void func_80077C10(void);
 void func_80077F8C(void);
+void func_800798C8(void);
 void func_80078190(void);
 void func_80079774(int arg0);
 void func_8007D710(void);
