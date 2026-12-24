@@ -220,6 +220,7 @@
         "src/casino/casino_8008DD4C.c",
         "src/casino/casino_8008EB24.c",
         "src/casino/casino_8008ED04.c",
+        "src/casino/casino_80067588.c",
         "src/casino/casino_80067FC4.c",
         "src/casino/casino_8006AD38.c",
         "src/casino/casino_8007D0A4.c",
@@ -245,6 +246,8 @@
         "src/casino/casino_80077F8C.c",
         "src/casino/casino_80078190.c",
         "src/casino/casino_8007D710.c",
+        "src/casino/casino_8006D9D8.c",
+        "src/casino/casino_8006DC58.c",
         "src/casino/casino_8006DFA4.c",
         "src/casino/casino_8006E6D8.c",
         "src/casino/casino_8006B680.c"

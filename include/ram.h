@@ -637,6 +637,9 @@ typedef struct DngPartySlot {
 #define D_800D9000 0x800D9000
 #define D_80118020 ((int *)0x80118020)
 #define D_80130000 ((u_char *)0x80130000)
+/* Fixed non-linked words. CASINO.BIN func_80067588 stores them with lui+sw. */
+#define D_801F29B0 (*(u_int *)0x801F29B0)
+#define D_801F29B4 (*(u_int *)0x801F29B4)
 #define D_801F29BC ((u_char *)0x801F29BC)
 #define D_801F29C0 ((u_char *)0x801F29C0)
 #define D_801F29C4 (*(u_char *)0x801F29C4)
