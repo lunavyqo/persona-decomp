@@ -356,6 +356,7 @@ struct AdvUnk44;
 /* Fixed non-linked u_short buffers outside DNG.BIN. func_8007A400 materializes
  * them with lui+ori, so the OR form keeps CC1PSX from sign-adjusting the low half. */
 #define D_800EE180 ((u_short *)(0x800E0000 | 0xE180))
+#define D_800EE590 ((u_short *)(0x800E0000 | 0xE590))
 #define D_800EF580 ((u_short *)(0x800E0000 | 0xF580))
 #define D_800F0980 ((u_short *)(0x800F0000 | 0x0980))
 
