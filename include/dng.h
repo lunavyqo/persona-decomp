@@ -125,6 +125,7 @@ void func_8007895C(u_char *arg0, u_short *arg1, int arg2, u_short arg3);
 void func_80078A04(u_char *arg0, u_short *arg1, int arg2, int arg3);
 void func_800789BC(u_char *arg0, u_short *arg1, int arg2, int arg3, u_short arg4);
 void func_800700D4(void);
+void func_800707E4(void);
 void func_80073774(void);
 void func_800737C0(void);
 void func_800739E4(void);
@@ -161,8 +162,10 @@ void func_80071068(SVECTOR *arg0, DngObject *arg1);
 void func_8001D304(short arg0, u_char arg1, short arg2);
 void func_8001D964(short arg0);
 
+void func_800732F0(void);
 void func_80073358(void);
 void func_800733AC(void);
+void func_80073560(void);
 void func_8007715C(u_char arg0, int arg1);
 void func_800771AC(u_char arg0, int arg1);
 void func_80077354(u_short arg0);
@@ -186,6 +189,7 @@ typedef struct DngSlot {
 void func_8007705C(u_char arg0, int arg1, int arg2, short arg3);
 void func_80078A44(u_short *dst, u_short value, u_short width, u_short height, u_short stride);
 void func_80078AA0(u_short *arg0, u_short *arg1, u_short arg2);
+void func_800929C4(void);
 void func_80092A2C(void);
 void func_80092AF8(void *arg0, int arg1);
 void func_80092A9C(void *arg0);
