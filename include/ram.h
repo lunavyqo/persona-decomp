@@ -353,6 +353,10 @@ struct AdvUnk44;
 #define D_800EF580 ((u_short *)(0x800E0000 | 0xF580))
 #define D_800F0980 ((u_short *)(0x800F0000 | 0x0980))
 
+/* 80 halfwords outside DNG.BIN. func_80094510 materializes 0x800F1D80 with
+ * lui+ori, not a linker reloc. */
+#define D_800F1D80 ((u_short *)(0x800F0000 | 0x1D80))
+
 /* Fixed non-linked high-RAM byte. S2D.BIN loads 0x801F5350 with lui+lbu. */
 
 /* Fixed non-linked file-load buffer. S2D.BIN passes 0x80122000 with lui+ori. */

@@ -74,3 +74,18 @@ void func_8008D1A8(int arg0, int arg1, int arg2) {
         *work = 0x8000;
     }
 }
+
+u_char *func_8008D3EC(u_char *arg0, u_char *arg1) {
+    u_char byte;
+
+    for (;;) {
+        byte = *arg1;
+        if (byte != 0xFF || arg1[1] != 1) {
+            *arg0++ = byte;
+            arg1++;
+        } else {
+            break;
+        }
+    }
+    return arg0;
+}
