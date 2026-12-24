@@ -193,7 +193,7 @@ src/adv/adv_80090420.c:
 src/adv/adv_80090454.c:
     .text start:0x80090454 end:0x8009046C
 src/adv/adv_8009061C.c:
-    .text start:0x8009061C end:0x8009064C
+    .text start:0x800905C4 end:0x8009064C
 src/adv/adv_8009064C.c:
     .text start:0x8009064C end:0x80090734
 src/adv/adv_80090734.c:

@@ -566,6 +566,7 @@ u_char func_800A5D0C(void);
 int func_800A5D58(short arg0);
 void func_800A5D7C(void);
 void func_80090420(void);
+void func_800905C4(void);
 void func_8009061C(AdvPair8 *entry, u_char count);
 u_int func_800A7124(void);
 void func_800AC5EC(u_int amount);
