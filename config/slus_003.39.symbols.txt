@@ -228,6 +228,7 @@ func_80041988 kind:function(size=0x10) addr:0x80041988
 func_8001527C kind:function(size=0xC8) addr:0x8001527C
 func_80015344 kind:function(size=0x12C) addr:0x80015344
 func_80041A38 kind:function(size=0x10) addr:0x80041A38
+D_8004EC5C kind:data addr:0x8004EC5C
 D_8004EC88 kind:data addr:0x8004EC88
 
 func_8004181C kind:function(size=0x10) addr:0x8004181C

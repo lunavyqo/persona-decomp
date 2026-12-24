@@ -197,6 +197,9 @@ typedef struct UnkRec44 {
 #define D_801F2AC9 (*(u_char *)0x801F2AC9)
 #define D_801F2ACA (*(u_char *)0x801F2ACA)
 #define D_801F2AEB (*(u_char *)0x801F2AEB)
+/* Fixed non-linked byte bitset. DNG func_800987B0 indexes 0x801F2B38 with lui+lbu,
+ * not a linker reloc. */
+#define D_801F2B38 ((u_char *)0x801F2B38)
 /* Fixed non-linked high-RAM bytes addressed by DNG.BIN with lui+lbu/sb. */
 
 /* Fixed non-linked bitset. BTLP 0x80068BB0 materializes 0x801F2A68 with lui+ori

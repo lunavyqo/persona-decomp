@@ -420,6 +420,7 @@
         "src/dng/dng_8009436C.c",
         "src/dng/dng_80094568.c",
         "src/dng/dng_80094680.c",
+        "src/dng/dng_80094E48.c",
         "src/dng/dng_80095118.c",
         "src/dng/dng_800770B4.c",
         "src/dng/dng_80078ED8.c",
@@ -467,6 +468,7 @@
         "src/dng/dng_80090FFC.c",
         "src/dng/dng_80091FA8.c",
         "src/dng/dng_80093E9C.c",
+        "src/dng/dng_800987B0.c",
         "src/dng/dng_8009A734.c",
         "src/dng/dng_800902D4.c"
       ]

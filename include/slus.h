@@ -6,6 +6,7 @@
 extern short D_8005FC80;
 extern int D_8004C810[];
 extern int D_8004C998[];
+extern u_char D_8004EC5C[];
 extern u_char D_8004EC88[];
 extern int D_8004F6E0;
 extern char str_80010258[];

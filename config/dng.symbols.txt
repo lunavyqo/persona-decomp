@@ -122,7 +122,9 @@ func_80094510 kind:function(size=0x58) addr:0x80094510
 func_80094568 kind:function(size=0x30) addr:0x80094568
 func_80094598 kind:function(size=0x64) addr:0x80094598
 func_80094680 kind:function(size=0x64) addr:0x80094680
+func_80094E48 kind:function(size=0x78) addr:0x80094E48
 func_80095118 kind:function(size=0x64) addr:0x80095118
+func_800987B0 kind:function(size=0x78) addr:0x800987B0
 D_8009AF0C kind:data(word[12]) addr:0x8009AF0C
 D_8009AF3C kind:data(word[3]) addr:0x8009AF3C
 D_8009AF58 kind:data(word[8]) addr:0x8009AF58
