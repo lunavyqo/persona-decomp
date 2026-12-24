@@ -624,6 +624,7 @@ void func_8007135C(void);
 void func_80071F00(void);
 void func_80072018(void);
 void func_80072358(void);
+void func_80072A38(u_char arg0);
 void func_80073514(int arg0, int arg1);
 void func_800735D0(int arg0, int arg1);
 void func_80073950(int arg0, int arg1);
