@@ -1380,3 +1380,9 @@ from:0x800C5E88 kind:jump to:0x800C5E6C module:btlp
 from:0x800C5F50 kind:jump to:0x800C5F34 module:btlp
 from:0x800C5ED0 kind:jump to:0x800C5EA0 module:btlp
 from:0x800C5F1C kind:jump to:0x800C5EE8 module:btlp
+from:0x800A1258 kind:jump to:0x800868B0 module:btlp
+from:0x800BE1F8 kind:jump to:0x800BEBA4 module:btlp
+from:0x800A1270 kind:hi to:0x8005ED98 module:slus
+from:0x800A1274 kind:lo to:0x8005ED98 module:slus
+from:0x80079148 kind:jump to:0x8007BAD0 module:btlp
+from:0x80079178 kind:jump to:0x8007BAD0 module:btlp

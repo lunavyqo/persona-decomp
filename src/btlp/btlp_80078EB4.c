@@ -51,6 +51,6 @@ void func_80078FA0(int arg0, int arg1) {
     D_800CE998[arg0]->unk_0A = arg1;
 }
 
-int func_80078FF8(void *arg0) {
+int func_80078FF8(BtlpEntry *arg0) {
     return 1;
 }

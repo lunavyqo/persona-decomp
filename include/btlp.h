@@ -351,6 +351,10 @@ typedef struct BtlpEntry {
     /* 0x06 */ u_char pad_06[2];
     /* 0x08 */ u_short flags;
     /* 0x0A */ u_char unk_0A;
+    /* 0x0B */ u_char pad_0B[0x2D];
+    /* 0x38 */ int unk_38;
+    /* 0x3C */ int unk_3C;
+    /* 0x40 */ int unk_40;
 } BtlpEntry;
 
 extern u_char D_80065FA0[];
@@ -537,14 +541,6 @@ void func_8006CEE0(void *arg0);
 void func_8006D860(void);
 void func_8006DBD0(void);
 void func_80078C6C(u_short *arg0);
-typedef struct UnkBtlp790AC {
-    /* 0x00 */ u_char pad_00[0x0A];
-    /* 0x0A */ u_char unk_0A;
-    /* 0x0B */ u_char pad_0B[0x2D];
-    /* 0x38 */ int unk_38;
-    /* 0x3C */ int unk_3C;
-    /* 0x40 */ int unk_40;
-} UnkBtlp790AC;
 
 typedef struct UnkBtlp796B4 {
     /* 0x00 */ u_char pad_00[4];
@@ -569,15 +565,17 @@ void func_8006D718(void);
 void func_8006D800(int arg0, int arg1);
 int func_80075490(u_char *arg0);
 void func_80078EE8(int arg0);
-int func_80078FF8(void *arg0);
+int func_80078FF8(BtlpEntry *arg0);
 int func_8007F220(void);
 int func_8007F230(void);
 int func_8007FAD8(void);
 void func_800807BC(void);
 void func_8007D6C4(void);
 void func_8007E4A4(void);
-int func_800790AC(UnkBtlp790AC *arg0);
-int func_800790E8(UnkBtlp790AC *arg0);
+int func_800790AC(BtlpEntry *arg0);
+int func_800790E8(BtlpEntry *arg0);
+int func_80079124(BtlpEntry *arg0);
+int func_80079160(BtlpEntry *arg0);
 void func_800796B4(UnkBtlp796B4 *arg0);
 void func_8007CDB0(int arg0);
 void func_8007D688(void);
@@ -679,6 +677,8 @@ void func_80077FA0(int arg0, void *arg1);
 void func_80078244(void);
 void func_800807D8(void);
 int func_80098F98(u_char *arg0);
+int func_800868B0(int arg0);
+int func_800A1250(void);
 int func_800A1270(void);
 void func_800C6418(void);
 void func_800C66EC(void);
@@ -795,6 +795,7 @@ void func_800BE140(void);
 void func_800BE16C(void);
 void func_800BE198(void);
 void func_800BE1C4(void);
+BtlpNode *func_800BE1F0(void);
 void func_800BE468(void);
 void func_800BE494(void);
 void func_800BE4C0(void);
@@ -802,6 +803,7 @@ void func_800BE564(void);
 void func_800BE590(void);
 void func_800BE5BC(void);
 void func_800BE610(void);
+BtlpNode *func_800BEBA4(void);
 void func_800BF614(void);
 void func_800BF640(void);
 void func_800BF66C(void);
@@ -957,15 +959,6 @@ void func_800C07E4(void);
 
 void func_800C0428(void);
 
-typedef struct BtlTimer {
-    /* 0x00 */ u_char pad_00[0x0A];
-    /* 0x0A */ u_char unk_0A;
-    /* 0x0B */ u_char pad_0B[0x2D];
-    /* 0x38 */ int unk_38;
-    /* 0x3C */ int unk_3C;
-    /* 0x40 */ int unk_40;
-} BtlTimer;
-
 typedef BtlpNode BtlActor;
 
 /* One 0xEC-stride roster record. */
@@ -975,7 +968,7 @@ extern BtlRoster D_8005ED38[];
 
 void func_80071890(u_char arg0);
 void func_80078F60(void);
-int func_80079240(BtlTimer *arg0);
+int func_80079240(BtlpEntry *arg0);
 int func_800A5014(void);
 void func_800AF1B4(BtlActor *arg0);
 int func_800C780C(int arg0);

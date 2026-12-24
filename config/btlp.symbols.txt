@@ -635,3 +635,9 @@ D_800EBB40 kind:data(short[1]) addr:0x800EBB40
 D_800EBB42 kind:data(short[1]) addr:0x800EBB42
 func_800C5E6C kind:function(size=0x34) addr:0x800C5E6C
 func_800C5EE8 kind:function(size=0x4C) addr:0x800C5EE8
+func_800868B0 kind:function(size=0x484) addr:0x800868B0
+func_800A1250 kind:function(size=0x20) addr:0x800A1250
+func_800BE1F0 kind:function(size=0x24) addr:0x800BE1F0
+func_800BEBA4 kind:function(size=0x74) addr:0x800BEBA4
+func_80079124 kind:function(size=0x3C) addr:0x80079124
+func_80079160 kind:function(size=0x30) addr:0x80079160
