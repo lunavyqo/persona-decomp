@@ -133,6 +133,7 @@ func_800AC620 kind:function(size=0x1C) addr:0x800AC620
 func_800AC63C kind:function(size=0x1C) addr:0x800AC63C
 func_800AC6E4 kind:function(size=0x10C) addr:0x800AC6E4
 func_80090134 kind:function(size=0x24) addr:0x80090134
+func_800A5D0C kind:function(size=0x4C) addr:0x800A5D0C
 func_800A5D58 kind:function(size=0x24) addr:0x800A5D58
 D_800BD2E8 kind:data(word[1]) addr:0x800BD2E8
 D_800BD2EC kind:data(byte[8]) addr:0x800BD2EC

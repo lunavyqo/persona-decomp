@@ -309,6 +309,7 @@ void func_800AC620(int arg0);
 void func_800AC63C(int arg0);
 void func_800AC6E4(short arg0);
 void func_80090134(void);
+u_char func_800A5D0C(void);
 int func_800A5D58(short arg0);
 void func_80090420(void);
 void func_8009061C(AdvPair8 *entry, u_char count);
