@@ -359,6 +359,7 @@ typedef struct BtlpEntry {
     /* 0x06 */ u_char pad_06[2];
     /* 0x08 */ u_short flags;
     /* 0x0A */ u_char unk_0A;
+    /* 0x0B */ u_char unk_0B;
 } BtlpEntry;
 
 extern u_char D_80065FA0[];
@@ -672,6 +673,7 @@ void func_800AD0C0(int arg0);
 void func_800BAE74(void);
 int func_800C1A78(int arg0, int arg1, int arg2, int arg3);
 int func_800C7778(void);
+void func_80096848(int arg0);
 int func_800968E8(int arg0);
 void func_80097284(int arg0, u_char *arg1);
 void func_8009728C(int arg0, u_char *arg1);
@@ -809,6 +811,7 @@ void func_800C0F50(void);
 void func_800C150C(void);
 void func_80078218(int arg0, int arg1, int arg2);
 short func_8007ADAC(void);
+void func_8007ADD8(void);
 void func_8007CDEC(void);
 void func_8007F19C(void);
 int func_800953A4(BtlpUnk49 *arg0);
@@ -945,6 +948,7 @@ void func_800BBAE4(void);
 void func_800BC300(void);
 void func_800BD3E0(void);
 void func_800BDF34(void);
+void func_800BDF88(void);
 void func_800BE4EC(void);
 
 void func_800BE514(void);
@@ -1041,7 +1045,9 @@ extern u_char D_800CEE3C;
 extern u_char D_800CEE3D;
 
 extern BtlpUnkDD748 D_800DD748[24];
+extern u_short D_800F79E0;
 extern u_char D_800F7A20[12][3];
+extern u_short D_800F7AC8;
 extern u_short D_800F7D44[12];
 extern BtlpUnk10Bytes D_800F7E88[12];
 extern BtlpUnk10Bytes D_800F7FD8[7];
