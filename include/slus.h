@@ -281,6 +281,7 @@ int func_8001F418(int arg0);
 int func_80020200(void);
 int func_80020280(short arg0, short arg1);
 void func_8002D0BC(int arg0);
+void func_8002D250(RECT *rect, u_char arg1, u_char arg2, u_char arg3);
 void func_8002D2E4(RECT *rect, void *data);
 
 #endif /* INCLUDE_SLUS_H */
