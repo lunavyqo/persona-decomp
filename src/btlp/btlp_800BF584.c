@@ -56,3 +56,12 @@ void func_800BF774(void) {
 void func_800BF7A0(void) {
     func_800C1A78(0x80, 0x80, 0x80, 0);
 }
+
+void func_800BF7CC(void) {
+    BtlpNode *node;
+
+    node = func_800C19BC(D_800F6E68, 0);
+    node->unk_BC = 0x40;
+    node->unk_0C -= 0x400000;
+    node->unk_00 &= 0xBFFFFFFF;
+}

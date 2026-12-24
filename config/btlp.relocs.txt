@@ -201,6 +201,11 @@ from:0x800ABAFC kind:jump to:0x800A985C module:btlp
 from:0x800ABB4C kind:hi to:0x800F6DF4 module:btlp
 from:0x800ABB50 kind:lo to:0x800F6DF4 module:btlp
 from:0x800ABB5C kind:jump to:0x800A985C module:btlp
+from:0x800ABB84 kind:hi to:0x800E2090 module:btlp
+from:0x800ABB88 kind:lo to:0x800E2090 module:btlp
+from:0x800ABB98 kind:jump to:0x800A96D4 module:btlp
+from:0x800ABBA8 kind:hi to:0x800F710C module:btlp
+from:0x800ABBAC kind:lo to:0x800F710C module:btlp
 from:0x800ABBC4 kind:hi to:0x800F710C module:btlp
 from:0x800ABBC8 kind:lo to:0x800F710C module:btlp
 from:0x800ABBD4 kind:jump to:0x800A985C module:btlp
@@ -432,6 +437,9 @@ from:0x800BF730 kind:jump to:0x800C1A78 module:btlp
 from:0x800BF75C kind:jump to:0x800C1A78 module:btlp
 from:0x800BF788 kind:jump to:0x800C1A78 module:btlp
 from:0x800BF7B4 kind:jump to:0x800C1A78 module:btlp
+from:0x800BF7D0 kind:hi to:0x800F6E68 module:btlp
+from:0x800BF7D4 kind:lo to:0x800F6E68 module:btlp
+from:0x800BF7DC kind:jump to:0x800C19BC module:btlp
 from:0x8006741C kind:hi to:0x8017801E module:btlp
 from:0x80067420 kind:lo to:0x8017801E module:btlp
 from:0x80067424 kind:hi to:0x80178020 module:btlp

@@ -21,3 +21,15 @@ void func_800ABB14(void) {
 void func_800ABB4C(void) {
     func_800A985C(D_800F6DF4);
 }
+
+void func_800ABB74(void) {
+    int pos[3];
+    BtlpNode *node;
+
+    pos[0] = 0xA00000;
+    pos[1] = 0x780000;
+    pos[2] = 0;
+    node = func_800A96D4(D_800E2090, pos);
+    D_800F710C = node;
+    node->unk_00 |= 0x40000000;
+}
