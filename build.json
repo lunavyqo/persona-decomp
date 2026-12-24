@@ -459,6 +459,7 @@
         "src/dng/dng_8007A670.c",
         "src/dng/dng_8007D168.c",
         "src/dng/dng_80090E8C.c",
+        "src/dng/dng_80090FFC.c",
         "src/dng/dng_80091FA8.c",
         "src/dng/dng_80093E9C.c",
         "src/dng/dng_8009A734.c",
