@@ -192,8 +192,16 @@ typedef struct S2dShort4 {
     short values[4];
 } S2dShort4;
 
+typedef struct S2dUShort3 {
+    u_short values[3];
+} S2dUShort3;
+
 extern S2dShort4 D_80066664;
+extern S2dUShort3 D_800665DC;
+extern S2dUShort3 D_800665E4;
 extern short D_800B2B1C;
+extern short D_800B2B24;
+extern short D_800B2B28;
 
 void func_8006725C(u_char arg0, int arg1);
 void func_800672AC(u_char arg0, int arg1);
@@ -312,6 +320,7 @@ void func_8007D270(void);
 int func_8007D45C(void);
 void func_8007D68C(short arg0, short arg1, short arg2);
 void func_8007B0A0(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
+void func_8007B24C(u_short *arg0, u_char arg1);
 void func_8007B360(u_short *arg0, u_char arg1);
 void func_8007B398(u_short *arg0, short arg1, short arg2, short arg3);
 void func_8007B58C(u_short *arg0, u_char arg1);
@@ -528,6 +537,8 @@ void func_80099A60(void);
 void func_80099B48(void);
 u_char func_80082514(u_char arg0, u_char arg1);
 void func_80083040(void);
+void func_800830A8(void);
+void func_8008D1B0(int arg0);
 int func_8008D220(void);
 int func_80082674(void);
 u_char func_800826CC(u_char arg0);
