@@ -18,7 +18,7 @@ void func_800770B4(void) {
     *counter = 0;
 }
 
-int func_800770EC(u_char arg0, u_char arg1) {
+int func_800770EC(int arg0, int arg1) {
     int clamped;
     u_char *counter;
     int sum;
@@ -26,6 +26,8 @@ int func_800770EC(u_char arg0, u_char arg1) {
     /* Flag is declared and cleared first so CC1PSX -O2 allocates it ahead of the pointer. */
     clamped = 0;
     counter = D_800DC00C;
+    arg0 = (u_char)arg0;
+    arg1 = (u_char)arg1;
     sum = *counter + arg0;
     if (arg1 < sum) {
         sum = arg1;
