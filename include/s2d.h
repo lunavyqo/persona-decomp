@@ -580,6 +580,7 @@ void func_80083740(short arg0);
 void func_80084C14(S2dCell *arg0, u_char *arg1, u_short arg2);
 void func_80084CFC(S2dCell *arg0, u_char *arg1, u_short arg2);
 void func_80085794(short arg0, u_short *arg1, u_short arg2, short arg3);
+void func_800854C4(short arg0);
 void func_800886A0(short arg0, short arg1);
 void func_80088708(u_char *arg0, u_char *arg1, short arg2);
 extern int D_800B2C8C;

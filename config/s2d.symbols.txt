@@ -363,6 +363,7 @@ func_80083740 kind:function(size=0x64) addr:0x80083740
 func_800837A4 kind:function(size=0x13C) addr:0x800837A4
 func_80084C14 kind:function(size=0x64) addr:0x80084C14
 func_80084CFC kind:function(size=0x64) addr:0x80084CFC
+func_800854C4 kind:function(size=0x78) addr:0x800854C4
 func_80085794 kind:function(size=0x64) addr:0x80085794
 func_800886A0 kind:function(size=0x68) addr:0x800886A0
 func_80088708 kind:function(size=0x59C) addr:0x80088708

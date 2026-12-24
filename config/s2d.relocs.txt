@@ -1109,6 +1109,8 @@ from:0x80083764 kind:jump to:0x800837A4 module:s2d
 from:0x80083770 kind:jump to:0x800837A4 module:s2d
 from:0x8008377C kind:jump to:0x800837A4 module:s2d
 from:0x80083788 kind:jump to:0x800837A4 module:s2d
+from:0x80085508 kind:jump to:0x80068B08 module:s2d
+from:0x80085520 kind:jump to:0x80068A20 module:s2d
 from:0x800857AC kind:hi to:0x800448CC module:slus
 from:0x800857B0 kind:lo to:0x800448CC module:slus
 from:0x800857BC kind:jump to:0x80085794 add:0x4C module:s2d
