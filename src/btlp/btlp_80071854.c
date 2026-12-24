@@ -32,3 +32,20 @@ void func_80071890(u_char arg0) {
         i++;
     } while (i < 12);
 }
+
+void func_800718D0(int arg0, int arg1) {
+    BtlpSlot *slot;
+    BtlpRec48 *rec;
+    int index;
+    int i;
+
+    index = D_800EB278;
+    slot = D_8005F1D4;
+    rec = &D_800EB358[index];
+    for (i = 0; i < 9; i++, slot++) {
+        if ((rec->unk_1C >> i) & 1) {
+            slot->unk_49 = arg0;
+            slot->unk_4A = arg1;
+        }
+    }
+}
