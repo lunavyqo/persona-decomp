@@ -475,6 +475,18 @@ typedef struct S2dUnk44 {
 /* Fixed non-linked 0x801F15F2 byte. ADV func_800810D4 stores 1 here with lui+sb. */
 #define D_801F15F2 (*(u_char *)0x801F15F2)
 
+/* 0x2C-byte records. func_80084670 reads bytes +0/+1 and writes +2/+3.
+ * lui+addu, not a linker reloc. */
+typedef struct Unk801F15F4 {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_char unk_02;
+    /* 0x03 */ u_char unk_03;
+    /* 0x04 */ u_char pad_04[0x28];
+} Unk801F15F4;
+
+#define D_801F15F4 ((Unk801F15F4 *)0x801F15F4)
+
 /* Fixed non-linked 0x801F15FA byte. ADV stores 1 here with lui+sb. */
 #define D_801F15FA (*(u_char *)0x801F15FA)
 
