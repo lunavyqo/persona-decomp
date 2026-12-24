@@ -309,6 +309,11 @@ extern u_short D_800B1D0C;
 extern u_short D_800B1D0E;
 extern u_short D_800B1DFC;
 extern u_short D_800B1DFE;
+extern short D_800AA708;
+extern short D_800AA70A;
+extern short D_800AAD88;
+extern short D_800B1F88;
+extern short D_800B1F8A;
 
 extern u_char D_800AA264;
 extern u_char D_800B1288;
