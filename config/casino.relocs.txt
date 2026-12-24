@@ -103,6 +103,15 @@ from:0x80065E40 kind:word to:0x80074130 add:0xC0 module:casino
 from:0x80065E44 kind:word to:0x80074130 add:0xDC module:casino
 from:0x80065E48 kind:word to:0x80074130 add:0xF8 module:casino
 from:0x80065E4C kind:word to:0x80074130 add:0x114 module:casino
+from:0x80066598 kind:word to:0x80080C7C add:0x30 module:casino
+from:0x8006659C kind:word to:0x80080C7C add:0x38 module:casino
+from:0x800665A0 kind:word to:0x80080C7C add:0x40 module:casino
+from:0x800665A4 kind:word to:0x80080C7C add:0x40 module:casino
+from:0x800665A8 kind:word to:0x80080C7C add:0x40 module:casino
+from:0x800665AC kind:word to:0x80080C7C add:0x58 module:casino
+from:0x800665B0 kind:word to:0x80080C7C add:0x48 module:casino
+from:0x800665B4 kind:word to:0x80080C7C add:0x50 module:casino
+from:0x800665B8 kind:word to:0x80080C7C add:0x60 module:casino
 from:0x80067590 kind:jump to:0x8006E794 module:casino
 from:0x80067598 kind:hi to:0x800B124A module:casino
 from:0x8006759C kind:lo to:0x800B124A module:casino
@@ -197,6 +206,22 @@ from:0x8007EB08 kind:hi to:0x800AAC78 module:casino
 from:0x8007EB0C kind:lo to:0x800AAC78 module:casino
 from:0x8007EB14 kind:hi to:0x800AA264 module:casino
 from:0x8007EB18 kind:lo to:0x800AA264 module:casino
+from:0x80080814 kind:jump to:0x80080854 module:casino
+from:0x8008081C kind:jump to:0x800807E4 add:0x60 module:casino
+from:0x80080828 kind:jump to:0x80080934 module:casino
+from:0x80080830 kind:jump to:0x800807E4 add:0x60 module:casino
+from:0x8008083C kind:jump to:0x800809EC module:casino
+from:0x80080C94 kind:hi to:0x80066598 module:casino
+from:0x80080C9C kind:lo to:0x80066598 module:casino
+from:0x80080CAC kind:jump to:0x80080C7C add:0x68 module:casino
+from:0x80080CB4 kind:jump to:0x80080C7C add:0x64 module:casino
+from:0x80080CBC kind:jump to:0x80080C7C add:0x64 module:casino
+from:0x80080CC4 kind:jump to:0x80080C7C add:0x64 module:casino
+from:0x80080CCC kind:jump to:0x80080C7C add:0x64 module:casino
+from:0x80080CD4 kind:jump to:0x80080C7C add:0x64 module:casino
+from:0x800887AC kind:hi to:0x800B5418 module:casino
+from:0x800887B0 kind:lo to:0x800B5418 module:casino
+from:0x800887C4 kind:jump to:0x800887A0 add:0x34 module:casino
 from:0x8008BFCC kind:hi to:0x800AAA0C module:casino
 from:0x8008BFD0 kind:lo to:0x800AAA0C module:casino
 from:0x8008C014 kind:jump to:0x8006B51C module:casino
