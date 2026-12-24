@@ -231,6 +231,10 @@ typedef struct UnkRec44 {
 #define D_800FC00C (*(u_char *)0x800FC00C)
 #define D_800FC010 (*(u_char *)0x800FC010)
 
+/* Fixed non-linked byte four bytes after D_800FC00C. S2D func_800815D4 stores it
+ * with lui 0x8010 / sb -0x3FF0 (0x800FC010). Outside every linked section. */
+#define D_800FC010 (*(u_char *)0x800FC010)
+
 /* Fixed non-linked 0x800FD650 table. Records are 0x24 bytes; func_800671B4 clears
  * the three bytes at offset 0x10. 0x800FD660 in other code is that field, not the base. */
 #define D_800FD650 ((struct S2dSlot24 *)0x800FD650)

@@ -1,5 +1,18 @@
 #include "types.h"
+#include "ram.h"
 #include "s2d.h"
+
+void func_800815D4(short arg0, short arg1) {
+    /* Fixed non-linked byte at 0x800FC010; see include/ram.h. */
+    D_800FC010 = 1;
+    while (func_800816D0(arg0, arg1) == 0) {
+        func_80067224(arg0, arg1);
+        func_8007D248();
+    }
+    func_80067224(arg0, arg1);
+    func_8007D248();
+    D_800FC010 = 0;
+}
 
 int func_8008165C(short arg0, short arg1) {
     int value;
