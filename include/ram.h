@@ -542,6 +542,7 @@ struct AdvUnk60;
 
 /* Fixed non-linked S2D work buffers, addressed with lui+ori rather than linker relocs. */
 #define D_8010E180 ((u_short *)0x8010E180)
+#define D_8010E590 ((u_short *)0x8010E590)
 #define D_8010F580 ((u_short *)0x8010F580)
 #define D_80110980 ((u_short *)0x80110980)
 /* 80 halfwords. func_80084B8C fills 0x80111D80 with lui+ori (not a linker reloc). */
