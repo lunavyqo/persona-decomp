@@ -141,6 +141,9 @@ typedef struct UnkRec44 {
 /* Fixed non-linked high-RAM byte. func_8008B160 loads it with lui 0x801F / lbu 0x2668. */
 #define D_801F2668 (*(u_char *)0x801F2668)
 
+/* Fixed non-linked high-RAM byte. func_8008B094 builds 0x801F2669 with lui/ori. */
+#define D_801F2669 (*(u_char *)0x801F2669)
+
 /* Fixed non-linked high-RAM word. func_8008B240 builds 0x801F266C with lui/ori. */
 #define D_801F266C ((int *)0x801F266C)
 
@@ -546,6 +549,10 @@ struct AdvUnk60;
 #define D_8010F58C ((u_short *)0x8010F58C)
 #define D_8010F67C ((u_short *)0x8010F67C)
 #define D_801F2AF0 ((u_char *)0x801F2AF0)
+
+/* Fixed non-linked bit table. func_80088E58 addresses 0x801F2B38 with lui 0x801F
+ * plus lbu/sb offset 0x2B38 (compile-time constant, not a linker reloc). */
+#define D_801F2B38 ((u_char *)0x801F2B38)
 
 /* Fixed non-linked 0x801F2584 byte table. ADV.BIN loads it with lui+ori, not a reloc. */
 
