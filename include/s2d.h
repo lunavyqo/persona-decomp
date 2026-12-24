@@ -418,6 +418,7 @@ void func_8008B240(void);
 void func_800976E8(void);
 void func_80098358(int *arg0, int *arg1, int arg2);
 void func_8008B264(void);
+int func_80098A08(int arg0, int arg1);
 void func_80098A34(int *dst, int *src, int count);
 void func_80098CD0(S2dTmd *arg0);
 void func_80099228(void);

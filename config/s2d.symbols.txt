@@ -158,6 +158,7 @@ D_800BB230 kind:data addr:0x800BB230
 func_8008B264 kind:function(size=0x2C) addr:0x8008B264
 func_80098968 kind:function(size=0x34) addr:0x80098968
 func_8009899C kind:function(size=0x34) addr:0x8009899C
+func_80098A08 kind:function(size=0x2C) addr:0x80098A08
 func_80098A34 kind:function(size=0x28) addr:0x80098A34
 func_80098A5C kind:function(size=0x274) addr:0x80098A5C
 func_80098CD0 kind:function(size=0x1E8) addr:0x80098CD0
