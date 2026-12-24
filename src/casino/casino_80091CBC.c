@@ -1,6 +1,17 @@
 #include "types.h"
 #include "casino.h"
 
+void func_80091C48(void) {
+    if ((D_800AC488 == 0) && (D_800AC482 == 1)) {
+        D_800AC484++;
+        if ((short)D_800AC484 >= 600) {
+            D_800AC484 = 0;
+            D_800AC482 = 0;
+            D_800AC486 = 0;
+        }
+    }
+}
+
 void func_80091CBC(void) {
     if (D_800AC486 != D_800AC487) {
         if (D_800AC486 == 0) {
