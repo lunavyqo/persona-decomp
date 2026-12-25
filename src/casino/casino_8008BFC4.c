@@ -54,3 +54,15 @@ void func_8008C148(u_char arg0, CasinoUnk9 arg1) {
     }
     func_8006A604(D_800A4D14[arg0].unk_04);
 }
+
+void func_8008C228(u_char arg0, CasinoUnk12 arg1) {
+    int i;
+
+    for (i = 0; i < 3; i++) {
+        D_800A4D14[arg0].unk_04->unk_14[i * 5 + 3] = (signed char)arg1.unk_00[i] + 0x2F;
+        D_800A4D14[arg0].unk_04->unk_14[i * 5 + 4] = (signed char)arg1.unk_03[i] + 0x34;
+        D_800A4D14[arg0].unk_04->unk_14[i + 15] = (signed char)arg1.unk_06[i] + 0x39;
+        D_800A4D14[arg0].unk_04->unk_14[i + 20] = (signed char)arg1.unk_09[i] + 0x3E;
+    }
+    func_8006A604(D_800A4D14[arg0].unk_04);
+}

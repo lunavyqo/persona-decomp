@@ -237,6 +237,8 @@ void func_80068FD0(void);
 void func_80069250(void);
 void func_80069348(void);
 void func_80069464(void);
+void func_80069540(void);
+void func_80069698(void);
 void func_800697D0(void);
 void func_80069850(void);
 void func_80069984(void);
@@ -342,6 +344,11 @@ void func_8008D048(void);
 void func_8008E5CC(u_short arg0, u_short arg1);
 void func_8008E624(u_short arg0);
 void func_8008E6B0(void);
+void func_8008E9FC(void);
+void func_800908A4(void);
+void func_80090DD0(void);
+void func_80094764(void);
+extern u_char D_800A41B4[];
 void func_8008EB24(void);
 void func_800914B0(void);
 void func_80091508(void);
@@ -414,6 +421,13 @@ typedef struct CasinoUnk9 {
     u_char unk_00[9];
 } CasinoUnk9;
 
+typedef struct CasinoUnk12 {
+    u_char unk_00[3];
+    u_char unk_03[3];
+    u_char unk_06[3];
+    u_char unk_09[3];
+} CasinoUnk12;
+
 void func_80092740(u_char arg0, u_char arg1);
 extern CasinoGlyphPair D_800A6BB8[];
 void func_8007EA38(u_char *arg0);
@@ -427,6 +441,7 @@ void func_8008C02C(u_char arg0, short arg1, short arg2);
 void func_8008C0B4(u_char arg0, u_char arg1);
 extern CasinoGlyphPair D_800A4D14[];
 void func_8008C148(u_char arg0, CasinoUnk9 arg1);
+void func_8008C228(u_char arg0, CasinoUnk12 arg1);
 void func_8008C9C8(void);
 void func_8008CA74(void);
 void func_8008DB38(void);
@@ -891,5 +906,6 @@ typedef struct CasinoDoubles {
 
 void func_80094230(CasinoDoubles arg0, SVECTOR *arg1);
 void func_80094320(CasinoDoubles arg0, VECTOR *arg1);
+void func_800943D8(CasinoCardSet *arg0, CasinoTransform arg1);
 
 #endif /* INCLUDE_CASINO_H */
