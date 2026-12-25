@@ -31,7 +31,7 @@ int func_80090904(u_char arg0) {
 
     found = 0;
     for (i = 0; i <= D_800A1154; i++) {
-        if (func_80090988(i, arg0) != 0) {
+        if ((u_char)func_80090988(i, arg0) != 0) {
             found = 1;
         }
     }

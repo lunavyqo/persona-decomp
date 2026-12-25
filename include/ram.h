@@ -59,8 +59,8 @@ typedef struct RamUnk44 {
     /* 0x22 */ u_short unk_22;
     /* 0x24 */ short unk_24;
     /* 0x26 */ short unk_26;
-    /* 0x28 */ u_short unk_28;
-    /* 0x2A */ u_short unk_2A;
+    /* 0x28 */ short unk_28;
+    /* 0x2A */ short unk_2A;
     /* 0x2C */ u_short unk_2C;
     /* 0x2E */ u_char unk_2E;
     /* 0x2F */ u_char unk_2F;
@@ -210,7 +210,6 @@ typedef struct UnkRec44 {
 
 /* Fixed non-linked high-RAM bytes. ADV func_80091320 builds 0x801F2AC4 with lui+ori
  * and reads the byte at offset 2 (the same address as D_801F2AC6). */
-#define D_801F2AC4 ((u_char *)(0x801F0000 | 0x2AC4))
 
 /* Fixed non-linked high-RAM bytes. S2D.BIN accesses them with lui+lbu/sb
  * (compile-time constants, not linker relocs). */
@@ -491,7 +490,7 @@ typedef struct AdvUnk2C {
     /* 0x1E */ u_char pad_1E[0xE];
 } AdvUnk2C;
 
-#define D_801F15D8 ((AdvUnk2C *)0x801F15D8)
+#define D_801F15D8 ((AdvUnk2C *)(0x801F0000 | 0x15D8))
 
 /* Fixed non-linked u_short table. S2D.BIN addresses 0x8010AE4C as
  * lui 0x8011 plus signed offset -0x51B4. */
@@ -1030,5 +1029,31 @@ typedef struct AdvDcd00 {
 /* Fixed non-linked 32-byte records. S2D func_800857F8 materializes 0x80220000
  * with lui and no relocation, then reads the byte string at offset 8. */
 #define D_80220000 ((u_char(*)[0x20])0x80220000)
+
+/* Fixed buffers past ADV.BIN. func_8008A35C materializes these with lui+ori or
+ * lui+offset and no linker reloc. */
+#define D_801F5360 (*(short *)0x801F5360)
+#define D_801F1BA0 ((u_short *)0x801F1BA0)
+#define D_800DC54C ((RamUnk44 *)0x800DC54C)
+#define D_800DC590 ((RamUnk44 *)0x800DC590)
+#define D_800DC5D4 ((RamUnk44 *)0x800DC5D4)
+#define D_800F4000 ((u_char *)0x800F4000)
+#define D_800F4008 ((u_long *)0x800F4008)
+#define D_80120000 ((int *)0x80120000)
+#define D_801000A0 (*(void **)0x801000A0)
+#define D_801000A8 (*(void **)0x801000A8)
+#define D_801000B0 (*(void **)0x801000B0)
+#define D_801000B4 (*(void **)0x801000B4)
+#define D_801000B8 (*(void **)0x801000B8)
+#define D_801000BC (*(void **)0x801000BC)
+#define D_801000C0 (*(void **)0x801000C0)
+#define D_801000C4 (*(void **)0x801000C4)
+#define D_801000C8 (*(void **)0x801000C8)
+#define D_801000CC (*(void **)0x801000CC)
+#define D_801000D0 (*(void **)0x801000D0)
+#define D_801000D4 (*(void **)0x801000D4)
+#define D_801000D8 (*(void **)0x801000D8)
+#define D_801000E8 (*(void **)0x801000E8)
+#define D_801000EC (*(void **)0x801000EC)
 
 #endif /* INCLUDE_RAM_H */

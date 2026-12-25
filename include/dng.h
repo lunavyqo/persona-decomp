@@ -481,7 +481,6 @@ void func_80097988(short arg0, short arg1, short arg2, short arg3);
 int func_800987B0(short arg0, short arg1, short arg2, short arg3);
 void func_80098828(short arg0, short arg1, short arg2, short arg3);
 void func_8006B9A0(void);
-void func_8006BA9C(void);
 void func_8007D074(void);
 void func_8007D168(void);
 void func_8007D1C8(void);
@@ -559,7 +558,6 @@ void func_800750CC(int arg0, int arg1);
 void func_80076210(void);
 void func_80076504(void *arg0, u_char arg1, int arg2, int arg3, int arg4);
 void func_80075060(int arg0);
-void func_800750CC(int arg0, int arg1);
 void func_80098070(short arg0, short arg1);
 void func_800980D8(u_char *arg0, u_char *arg1, short arg2);
 

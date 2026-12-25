@@ -44,12 +44,6 @@ typedef struct Unk80082CBC {
     /* 0x2C */ int unk_2C;
 } Unk80082CBC;
 
-typedef struct EndCdFile {
-    /* 0x00 */ u_char pos[4];
-    /* 0x04 */ u_long size;
-    /* 0x08 */ char name[16];
-} EndCdFile;
-
 typedef struct Unk8008BCA0Slot {
     /* 0x00 */ u_short unk_00;
     /* 0x02 */ u_char pad_02[6];
@@ -171,7 +165,6 @@ void func_800833D8(int arg0);
 void func_800840F8(u_char *frame, u_char *buffer);
 void func_8008BBA4(u_char *frame);
 void func_8008BD84(void);
-void func_8008B900(void (*callback)(void));
 void func_80083108(void);
 void func_80082A14(void);
 void func_80082B40(Unk80082CBC *movie);
@@ -184,7 +177,6 @@ void func_80082EA4(u_char *arg0, u_char *arg1);
 void func_80082DF0(u_char *path, u_char *dest);
 void func_80083004(u_char *arg0, int arg1, u_char *arg2);
 void func_800830B0(int arg0, u_char *arg1);
-void func_80083108(void);
 void func_80083148(int arg0);
 void func_80083130(void);
 EndMdecTables *func_80083180(EndMdecTables *arg0);

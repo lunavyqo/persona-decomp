@@ -281,3 +281,4 @@ D_8005FD94 kind:data addr:0x8005FD94
 D_8005FE20 kind:bss(size=8) addr:0x8005FE20
 func_8002DDC4 kind:function(size=0x84) addr:0x8002DDC4
 D_8004F688 kind:data addr:0x8004F688
+func_80032874 kind:function(size=0xD8) addr:0x80032874

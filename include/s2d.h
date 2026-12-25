@@ -178,16 +178,15 @@ extern short D_800B7352;
 typedef struct S2dUnk7A64 {
     /* 0x00 */ short unk_00;
     /* 0x02 */ short unk_02;
-    /* 0x04 */ u_char unk_04[0x10];
-    /* 0x14 */ int unk_14;
-    /* 0x18 */ int unk_18;
-    /* 0x1C */ u_char unk_1C[8];
-    /* 0x24 */ int unk_24;
     /* 0x04 */ short unk_04;
     /* 0x06 */ short unk_06;
     /* 0x08 */ short unk_08;
     /* 0x0A */ short unk_0A;
-    /* 0x0C */ u_char unk_0C[28];
+    /* 0x0C */ u_char unk_0C[8];
+    /* 0x14 */ int unk_14;
+    /* 0x18 */ int unk_18;
+    /* 0x1C */ u_char unk_1C[8];
+    /* 0x24 */ int unk_24;
 } S2dUnk7A64;
 
 typedef struct S2dUnk7A88 {
@@ -223,7 +222,6 @@ typedef struct S2dUnkFA74 {
     /* 0x01 */ u_char unk_01;
     /* 0x02 */ u_char unk_02;
     /* 0x03 */ u_char pad_03[0x21];
-    /* 0x03 */ u_char unk_03[0x21];
 } S2dUnkFA74;
 
 extern S2dUnkFA74 D_8009FA74[];
@@ -398,7 +396,6 @@ typedef struct S2dXferEntry {
 } S2dXferEntry;
 
 typedef struct S2dUnk0C {
-typedef struct S2dFillEntry {
     /* 0x00 */ RECT rect;
     /* 0x08 */ u_char unk_08;
     /* 0x09 */ u_char unk_09;
@@ -408,7 +405,6 @@ typedef struct S2dFillEntry {
 
 extern S2dXferEntry D_800B74D4[64];
 extern S2dUnk0C D_800B77D4[32];
-} S2dFillEntry;
 
 extern S2dSeqEntry D_800BACE4[];
 extern int D_800BA7E0;
@@ -495,7 +491,6 @@ int func_8007DA98(u_char arg0, int arg1, int arg2);
 u_char func_8007DB40(short arg0);
 int func_8007FA6C(int arg0, short arg1);
 void func_8007FB40(short arg0, u_short *arg1);
-int func_8007FA6C(int arg0, short arg1);
 int func_80080184(short arg0, short arg1);
 int func_80080EA4(int arg0);
 u_char func_80080D64(int arg0, short arg1);
@@ -529,7 +524,6 @@ void func_80076DD4(void);
 void func_80076FA8(u_char arg0);
 void func_8006B80C(short index);
 void func_8007D75C(int arg0, int arg1, int arg2);
-void func_8007B58C(u_short *arg0, u_char arg1);
 void func_8007B5FC(u_short *arg0, u_char arg1);
 void func_8007B650(u_short *arg0, u_char arg1);
 extern short D_8009E66C;
@@ -686,7 +680,6 @@ int func_8009D00C(u_short *arg0);
 void func_8009D034(void);
 void func_80084B8C(void);
 void func_80084BE4(u_char *arg0, u_char arg1);
-void func_80084D60(u_char *arg0, u_char *arg1, int arg2, int arg3);
 extern u_char D_8009E4B8[];
 extern u_char D_8009E510[];
 extern u_char D_8009E8A4[];
@@ -694,9 +687,9 @@ struct RamUnk1DAC;
 void func_8007071C(struct RamUnk1DAC *arg0);
 int func_80099DE8(u_char *arg0);
 void func_80099E18(void *arg0, short arg1, short arg2, short arg3, short arg4);
-void func_80099E98(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5, int arg6);
-void func_8009AF30(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5, int arg6);
+void func_80099E98(short arg0, short arg1, short arg2, int arg3, u_char arg4, u_char arg5,
                    u_char arg6);
+void func_8009AF30(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5, int arg6);
 void func_80099F70(void);
 void func_8009AFB4(int arg0, int arg1);
 void func_8009AFE4(void);
@@ -801,31 +794,16 @@ typedef struct S2dAreaPrim {
 typedef struct S2dUnk1C4 {
     /* 0x00 */ u_short unk_00;
     /* 0x02 */ u_short unk_02;
-    /* 0x04 */ u_char pad_04[2];
+    /* 0x04 */ short unk_04;
     /* 0x06 */ u_short unk_06;
-    /* 0x08 */ u_char pad_08[0x0A];
+    /* 0x08 */ u_char pad_08[4];
+    /* 0x0C */ int unk_0C;
+    /* 0x10 */ u_char pad_10[2];
     /* 0x12 */ short unk_12;
     /* 0x14 */ u_char pad_14[4];
     /* 0x18 */ short unk_18;
     /* 0x1A */ short unk_1A;
-    /* 0x1C */ u_char pad_1C[0x190];
-    /* 0x1AC */ short unk_1AC;
-    /* 0x1AE */ short unk_1AE;
-    /* 0x1B0 */ u_char pad_1B0[6];
-    /* 0x1B6 */ u_short unk_1B6;
-    /* 0x1B8 */ u_char pad_1B8[2];
-    /* 0x1BA */ u_short unk_1BA;
-    /* 0x1BC */ u_char pad_1BC[4];
-    /* 0x14 */ u_char pad_14[0x1A6];
-    /* 0x1BC */ u_char pad_1BC[2];
-    /* 0x1BE */ u_short unk_1BE;
-    /* 0x00 */ short unk_00;
-    /* 0x04 */ short unk_04;
-    /* 0x06 */ short unk_06;
-    /* 0x08 */ u_char pad_08[4];
-    /* 0x0C */ int unk_0C;
-    /* 0x10 */ u_char pad_10[2];
-    /* 0x14 */ u_char pad_14[0x170];
+    /* 0x1C */ u_char pad_1C[0x168];
     /* 0x184 */ int unk_184;
     /* 0x188 */ int unk_188;
     /* 0x18C */ int unk_18C;
@@ -838,27 +816,31 @@ typedef struct S2dUnk1C4 {
     /* 0x1A0 */ int unk_1A0;
     /* 0x1A4 */ int unk_1A4;
     /* 0x1A8 */ u_char pad_1A8[4];
+    /* 0x1AC */ short unk_1AC;
+    /* 0x1AE */ short unk_1AE;
     /* 0x1B0 */ short unk_1B0;
     /* 0x1B2 */ short unk_1B2;
     /* 0x1B4 */ short unk_1B4;
-    /* 0x1B6 */ short unk_1B6;
+    /* 0x1B6 */ u_short unk_1B6;
     /* 0x1B8 */ short unk_1B8;
-    /* 0x1BA */ short unk_1BA;
+    /* 0x1BA */ u_short unk_1BA;
     /* 0x1BC */ short unk_1BC;
-    /* 0x1BE */ short unk_1BE;
+    /* 0x1BE */ u_short unk_1BE;
     /* 0x1C0 */ short unk_1C0;
     /* 0x1C2 */ short unk_1C2;
     /* 0x1C4 */ u_char pad_1C4[0x30];
     /* 0x1F4 */ S2dAreaPrim unk_1F4[4];
 } S2dUnk1C4;
 
-void func_8009BCDC(S2dUnk1C4 *arg0, int arg1, int arg2, int arg3);
+extern S2dUnk1C4 D_800BAEC8;
+
+void func_8009B888(short arg0, S2dUnk1C4 *arg1, int arg2, short arg3, short arg4, short arg5,
                    short arg6, short arg7, u_short arg8, short arg9, short arg10);
+void func_8009BCDC(S2dUnk1C4 *arg0, int arg1, int arg2, int arg3);
 void func_8009BD98(S2dUnk1C4 *arg0);
 u_short func_8009C058(S2dUnk1C4 *arg0);
 u_char *func_8009BDF8(u_char *arg0, u_short *arg1);
 void func_80084720(void);
-void func_800858E8(u_char arg0);
 void func_8008AEFC(int arg0);
 void func_8008B5F8(int arg0);
 void func_8008CB2C(void);
@@ -868,7 +850,6 @@ void func_8009029C(short arg0, short arg1, int arg2);
 void func_80090738(void);
 void func_80094D88(void);
 void func_8009A884(int arg0, void *arg1, int arg2, int arg3, int arg4, int arg5, int arg6);
-void func_8009AF30(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5, int arg6);
 u_char *func_80099CCC(int arg0, u_char *arg1, int arg2);
 void func_80099D70(u_char *arg0, u_char *arg1);
 void func_80099DA0(u_char *arg0, u_char *arg1);

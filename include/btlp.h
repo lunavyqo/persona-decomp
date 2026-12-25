@@ -606,7 +606,6 @@ void func_8002C650(void *arg0, int arg1);
 void func_8002C678(void *arg0, int arg1);
 void func_8002C704(POLY_FT4 *arg0);
 void func_8002C718(void *arg0);
-void func_8002DEB4(DR_MODE *arg0, int arg1, int arg2, int arg3, RECT *arg4);
 
 typedef struct BtlpUnkC {
     /* 0x00 */ short unk_00;

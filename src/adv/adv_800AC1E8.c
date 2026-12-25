@@ -42,3 +42,33 @@ int func_800AC24C(int arg0) {
     }
     return result;
 }
+
+u_char func_800AC2B0(u_int arg0) {
+    u_int value;
+
+    /* Fixed non-linked 0x801F2674 counter (see include/ram.h). */
+    value = D_801F2674 / arg0;
+    if (value >= 100) {
+        value = 99;
+    }
+    return value;
+}
+
+u_char func_800AC2EC(u_int arg0) {
+    u_int quot;
+
+    /* Fixed non-linked 0x801F2678 word (see include/ram.h). */
+    quot = D_801F2678 / arg0;
+    if (quot >= 100) {
+        quot = 99;
+    }
+    return quot;
+}
+
+void func_800AC328(u_char arg0) {
+    func_800693F4(&D_800BD018, 1, 0, func_800AC3A8(arg0), 0x50);
+}
+
+void func_800AC368(u_char arg0) {
+    func_800693F4(&D_800BD018, 1, 0, func_800AC498(arg0), 0x50);
+}

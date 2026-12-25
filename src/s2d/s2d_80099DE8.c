@@ -24,7 +24,7 @@ void func_80099E18(void *arg0, short arg1, short arg2, short arg3, short arg4) {
     D_800A97B8 = (index + 1) % 64;
 }
 
-void func_80099E98(short arg0, short arg1, short arg2, short arg3, u_char arg4, u_char arg5,
+void func_80099E98(short arg0, short arg1, short arg2, int arg3, u_char arg4, u_char arg5,
                    u_char arg6) {
     int index;
 
