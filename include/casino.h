@@ -449,6 +449,16 @@ typedef struct CasinoUnk12 {
 
 void func_80092740(u_char arg0, u_char arg1);
 extern CasinoGlyphPair D_800A6BB8[];
+void func_8007B090(void);
+void func_8007B178(void);
+void func_8007B2C8(void);
+void func_8007B7AC(void);
+void func_8007B91C(void);
+void func_8007BA3C(void);
+void func_8007BCEC(void);
+void func_8007BE14(void);
+void func_8007BF44(void);
+void func_8007C08C(void);
 void func_8007EA38(u_char *arg0);
 void func_8007EAE8(void);
 void func_8007EB24(void);
@@ -658,6 +668,7 @@ void func_80076A78(void);
 void func_80076ADC(void);
 void func_80076C48(void);
 void func_80076E94(void);
+void func_80077884(void);
 void func_80077C10(void);
 void func_80077C84(void);
 void func_80077F8C(void);
@@ -674,6 +685,7 @@ void func_8007E0C8(int arg0, int arg1);
 void func_8008124C(int arg0);
 void func_80081708(u_char arg0, short arg1);
 void func_800817EC(u_char *arg0, u_char arg1, u_char arg2);
+void func_80081620(u_char arg0, short arg1);
 
 typedef struct CasinoPool {
     /* 0x00 */ u_short *unk_00[2];
