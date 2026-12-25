@@ -424,3 +424,7 @@ D_800A1EE4 kind:data(word[1]) addr:0x800A1EE4
 D_800A1EE8 kind:data addr:0x800A1EE8
 D_800A1EEC kind:data addr:0x800A1EEC
 func_800945FC kind:function(size=0x84) addr:0x800945FC
+func_8007921C kind:function(size=0x90) addr:0x8007921C
+func_80095C38 kind:function(size=0x6A8) addr:0x80095C38
+func_8007EEA8 kind:function(size=0x3E0) addr:0x8007EEA8
+func_8007FF94 kind:function(size=0x90) addr:0x8007FF94
