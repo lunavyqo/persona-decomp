@@ -58,3 +58,38 @@ void func_8006762C(void) {
         }
     }
 }
+
+short func_800676FC(u_int value, u_char *dst, int width) {
+    u_short n;
+    u_short i;
+    u_short last;
+
+    last = 0;
+    i = 0;
+    n = width;
+    while (i < n) {
+        *dst++ = 0;
+        i++;
+    }
+    dst--;
+    if (i != 0) {
+        do {
+            if (value >= D_8009DB40[i]) {
+                *dst = value / D_8009DB40[i];
+                value %= D_8009DB40[i];
+            }
+            i--;
+            dst--;
+        } while (i != 0);
+    }
+    i = 0;
+    if ((u_short)width != 0) {
+        do {
+            if (*++dst != 0) {
+                last = i;
+            }
+            i++;
+        } while (i < (u_short)width);
+    }
+    return last + 1;
+}
