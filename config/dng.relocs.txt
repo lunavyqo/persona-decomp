@@ -1034,6 +1034,14 @@ from:0x8008D290 kind:jump to:0x8008D1A8 add:0x190 module:dng
 from:0x8008D31C kind:jump to:0x8008D1A8 add:0x190 module:dng
 from:0x8008D330 kind:jump to:0x8008D1A8 add:0x1AC module:dng
 from:0x8008D398 kind:jump to:0x8008D1A8 add:0x220 module:dng
+from:0x8008A6CC kind:hi to:0x8009C6A8 module:dng
+from:0x8008A6D0 kind:lo to:0x8009C6A8 module:dng
+from:0x8008A6E4 kind:hi to:0x800A1128 module:dng
+from:0x8008A6E8 kind:lo to:0x800A1128 module:dng
+from:0x8008A764 kind:hi to:0x800A1128 module:dng
+from:0x8008A768 kind:lo to:0x800A1128 module:dng
+from:0x8008A788 kind:jump to:0x8008A9DC module:dng
+from:0x8008A7A4 kind:jump to:0x80077224 module:dng
 from:0x8008A9E8 kind:hi to:0x800A1128 module:dng
 from:0x8008A9EC kind:lo to:0x800A1128 module:dng
 from:0x8008AB8C kind:jump to:0x8008AC28 module:dng

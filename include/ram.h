@@ -264,6 +264,9 @@ typedef struct DngDd44 {
     /* 0x1D */ u_char unk_1D[0x27];
 } DngDd44;
 #define D_800DD000 ((DngDd44 *)0x800DD000)
+/* Same 0x44-byte records, 16 entries before D_800DD000. func_8008A6A8 writes
+ * bytes 0x1B/0x1C with lui 0x800E / sb -0x3425, not a linker reloc. */
+#define D_800DCBC0 ((DngDd44 *)0x800DCBC0)
 #define D_800DD662 ((u_char *)0x800DD662)
 
 /* Fixed non-linked ADV.BIN work RAM. func_800960F4 indexes 0x801F256C via lui+addu. */
