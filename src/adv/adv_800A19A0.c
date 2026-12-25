@@ -13,3 +13,23 @@ short func_800A19A0(void) {
     }
     return -1;
 }
+
+void func_800A19E0(void) {
+    u_char *table;
+    u_char i;
+    u_char j;
+
+    /* Fixed non-linked 0x801F2574 byte table (see include/ram.h). */
+    table = D_801F2574;
+    for (i = 0; i < 16; i++) {
+        if (table[i] == 0xFF) {
+            for (j = i + 1; j < 16; j++) {
+                if (table[j] != 0xFF) {
+                    table[i] = table[j];
+                    table[j] = 0xFF;
+                    break;
+                }
+            }
+        }
+    }
+}

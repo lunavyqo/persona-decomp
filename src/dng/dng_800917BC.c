@@ -2,6 +2,38 @@
 #include "ram.h"
 #include "dng.h"
 
+void func_80091620(DngUnk10 *arg0) {
+    u_char *base;
+
+    base = D_801F2AC4;
+    switch (D_800A1AF8) {
+    case 0:
+        return;
+    case 1:
+        arg0 = &D_800A1B08;
+        break;
+    case 2:
+        arg0 = &D_800A1B18;
+        break;
+    case 3:
+        arg0 = &D_800A1B28;
+        break;
+    case 4:
+        arg0 = &D_800A1B38;
+        break;
+    case 5:
+        arg0 = &D_800A1B48;
+        break;
+    }
+    if (func_80078B48(arg0) != 0) {
+        base[0x22] = D_800A1B08.unk_00;
+        base[0x23] = D_800A1B18.unk_00;
+        base[0x24] = D_800A1B28.unk_00;
+        base[0x25] = D_800A1B38.unk_00;
+        base[0x26] = D_800A1B48.unk_00;
+    }
+}
+
 void func_80091708(u_char arg0, u_char arg1, u_char arg2) {
     RamUnk44 *record;
     u_char i;

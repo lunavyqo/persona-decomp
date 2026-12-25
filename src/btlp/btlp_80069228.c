@@ -1,4 +1,5 @@
 #include "types.h"
+#include "ram.h"
 #include "btlp.h"
 
 void func_80069228(void) {
@@ -38,4 +39,15 @@ void func_80069268(void) {
         unk = obj->unk_04->unk_0C;
     }
     func_80082798(obj, unk);
+}
+
+void func_80069380(void) {
+    u_char *entry;
+    int i;
+
+    entry = D_801F297C;
+    func_8004185C(func_80025650(-1));
+    for (i = 0; i < 12; i++) {
+        *entry++ = (func_8004184C() % 100) + 2;
+    }
 }

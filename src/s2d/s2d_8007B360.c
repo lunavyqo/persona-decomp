@@ -1,6 +1,24 @@
 #include "types.h"
 #include "s2d.h"
 
+void func_8007B2BC(u_short *arg0, u_char arg1) {
+    u_char i;
+
+    for (i = 0; i < arg1; i++) {
+        if (i == 0) {
+            *arg0 = 9;
+        } else if (i == 1) {
+            arg0[1] = 0xA;
+        } else if (i == arg1 - 1) {
+            arg0[i] = 0xD;
+        } else if (i == arg1 - 2) {
+            arg0[i] = 0xC;
+        } else {
+            arg0[i] = 0xB;
+        }
+    }
+}
+
 static void func_8007B4AC(u_short *arg0, u_char arg1);
 static void func_8007B51C(u_short *arg0, u_char arg1);
 

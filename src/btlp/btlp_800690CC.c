@@ -3,6 +3,20 @@
 #include "slus.h"
 #include "btlp.h"
 
+void func_80069014(void) {
+    short *field;
+    int i;
+
+    field = D_800EB358[D_800EB278].unk_3E;
+    for (i = 0; i < 4; i++, field++) {
+        if (*field >= 0x60) {
+            *field = 0x5F;
+        }
+    }
+    func_80076B48(D_800EB358[D_800EB278].unk_3E[0], D_800EB358[D_800EB278].unk_3E[1],
+                  D_800EB358[D_800EB278].unk_3E[2], D_800EB358[D_800EB278].unk_3E[3]);
+}
+
 void func_800690CC(int arg0) {
     func_80012C8C(&D_800EB470, D_800CD134[arg0].name);
     func_80026600(0x15, &D_800EB470, 0);

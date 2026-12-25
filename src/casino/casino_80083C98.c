@@ -16,3 +16,16 @@ void func_80083C98(u_char *arg0, int arg1, int arg2, int arg3) {
         arg0[i] = val;
     }
 }
+
+int func_80083D90(u_char *arg0, u_char arg1, int arg2, int arg3) {
+    int count;
+    int i;
+
+    count = 0;
+    for (i = 0; i < arg2; i++) {
+        if (arg0[i] == arg1) {
+            count++;
+        }
+    }
+    return count < arg3;
+}

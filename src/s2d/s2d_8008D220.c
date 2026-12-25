@@ -2,6 +2,16 @@
 #include "ram.h"
 #include "s2d.h"
 
+void func_8008D1B0(int arg0) {
+    S2dUShort3 a;
+    S2dUShort3 b;
+
+    a = D_800665DC;
+    b = D_800665E4;
+    D_800B2B24 = a.values[arg0];
+    D_800B2B28 = b.values[arg0];
+}
+
 int func_8008D220(void) {
     short x;
     short y;

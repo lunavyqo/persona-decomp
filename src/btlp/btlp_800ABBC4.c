@@ -51,3 +51,20 @@ void func_800ABD30(void) {
 void func_800ABD68(void) {
     func_800A985C(D_800F6E24);
 }
+
+void func_800ABD90(void) {
+    int i;
+    int color;
+
+    func_800AF3A0(0);
+    for (i = 0; i < 2; i++) {
+        color = 0x60;
+        if (i == D_800D1EF2) {
+            color = 0xFF;
+        }
+        D_800F83A8[i]->unk_4C->unk_C6 = color;
+        D_800F83A8[i]->unk_4C->unk_C8 = color;
+        D_800F83A8[i]->unk_4C->unk_CA = color;
+        D_800F83A8[i]->unk_4C->unk_CC = 0xFF;
+    }
+}

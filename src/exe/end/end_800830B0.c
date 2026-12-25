@@ -21,3 +21,8 @@ void func_800830B0(int arg0, u_char *arg1) {
     while (func_8008B72C(sectors, arg1, 0x80) == 0) {
     }
 }
+
+void func_80083108(void) {
+    func_8008B900(0);
+    D_800ADF18 = -1;
+}

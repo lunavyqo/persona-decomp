@@ -2,6 +2,23 @@
 #include "ram.h"
 #include "adv.h"
 
+int func_80067734(u_char arg0, u_char arg1) {
+    int clamped;
+    u_char *counter;
+    int next;
+
+    /* Cleared before the pointer so -O2 keeps the flag in the earlier register. */
+    clamped = 0;
+    counter = D_800DC00C;
+    next = *counter - arg0;
+    if (next < arg1) {
+        next = arg1;
+        clamped = 1;
+    }
+    *counter = next;
+    return clamped;
+}
+
 void func_8006776C(u_char arg0, u_char arg1) {
     /* D_800DC10C is fixed RAM outside ADV.BIN (see include/ram.h). */
     D_800DC10C[arg0].unk_33 = arg1;

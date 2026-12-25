@@ -3,6 +3,15 @@
 #include "slus.h"
 #include "dng.h"
 
+void func_80070000(int arg0, int arg1) {
+    u_char *dest;
+    u_char id;
+
+    dest = D_80130000 + 8 + *D_800A1B84 + (arg1 % 11) * 22 + (arg0 % 11) * 2;
+    id = D_800A1140[arg1][arg0];
+    *(u_short *)dest = D_800A1138[id].unk_00[8];
+}
+
 void func_800700D4(void) {
     int i;
     short neg;

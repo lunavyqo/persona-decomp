@@ -40,3 +40,26 @@ void func_8006D800(int arg0, int arg1) {
     D_800CD5AE = arg0 & 0xFF;
     D_800CD5B0 = value;
 }
+
+void func_8006D860(void) {
+    short picked;
+
+    if ((D_800CD5AC & 1) == 0) {
+        return;
+    }
+    if (D_800CD5B2 == 0) {
+        picked = func_8006DD08(D_800CD5B0);
+        D_800EB27C = picked;
+        if (picked != -1) {
+            /* D_800CD5AE is stored as a halfword; this call reads its low byte. */
+            func_8006D57C(*(u_char *)&D_800CD5AE);
+            D_800CD5B2 = 1;
+            D_800CD5B0 &= ~(1 << D_800EB27C);
+        } else {
+            D_800CD5AC = 0;
+            D_800EB27C = func_8006DD08(D_800EB374[D_800EB278].unk_00);
+        }
+    } else if ((D_8005F1D4[D_800EB27C].unk_60->unk_00 & 0x18000000) != 0x10000000) {
+        D_800CD5B2 = 0;
+    }
+}

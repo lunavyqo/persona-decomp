@@ -22,3 +22,22 @@ void func_800676C4(void) {
     }
     *counter = 0;
 }
+
+int func_800676FC(int arg0, int arg1) {
+    int clamped;
+    u_char *counter;
+    int sum;
+
+    /* Cleared before the pointer so -O2 keeps the flag in the earlier register. */
+    clamped = 0;
+    counter = D_800DC00C;
+    arg0 &= 0xFF;
+    arg1 &= 0xFF;
+    sum = *counter + arg0;
+    if (arg1 < sum) {
+        sum = arg1;
+        clamped = 1;
+    }
+    *counter = sum;
+    return clamped;
+}

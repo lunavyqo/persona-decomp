@@ -133,3 +133,41 @@ int func_80073D68(u_char *arg0, u_char *arg1) {
     }
     return 1;
 }
+
+void func_80073ED0(u_char *arg0, u_char *arg1) {
+    int count;
+    int match;
+    u_char *card;
+    u_char *end;
+
+    count = 0;
+    if (arg1[0] == 4) {
+        match = arg1[1];
+        card = arg1 + 2;
+        end = arg1 + 5;
+        do {
+            if (match == *card) {
+                count++;
+            }
+            card++;
+        } while ((int)card < (int)end); /* signed address compare */
+    } else {
+        match = arg1[0];
+        card = arg1 + 1;
+        end = arg1 + 5;
+        do {
+            if (match == *card) {
+                count++;
+            }
+            card++;
+        } while ((int)card < (int)end); /* signed address compare */
+    }
+    if (count == 4) {
+        arg0[1] = 1;
+    }
+    if (count == 3) {
+        if (arg0[0] == 1) {
+            arg0[1] = 1;
+        }
+    }
+}

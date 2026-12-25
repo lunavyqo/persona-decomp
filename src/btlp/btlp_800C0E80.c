@@ -1,6 +1,33 @@
 #include "types.h"
 #include "btlp.h"
 
+void func_800C0DB4(BtlpNode *arg0) {
+    switch (arg0->unk_D4) {
+    case 0:
+        if ((arg0->unk_00 & 0x10000000) == 0) {
+            arg0->unk_00 |= 0x40000000;
+            D_800CEE12 = 0xFF;
+            D_800CEE14 = 0xFF;
+            D_800CEE16 = 0;
+            D_800CEE10 = 4;
+            arg0->unk_D4++;
+            arg0->unk_BE = 60;
+        }
+        break;
+    case 1:
+        if (arg0->unk_BE == 0) {
+            if (D_800D1F04 < 5) {
+                D_800CEE33 = 3;
+            } else {
+                D_800CEE34 = 3;
+            }
+            arg0->unk_D1 = 0;
+            arg0->unk_D4 = 0;
+        }
+        break;
+    }
+}
+
 void func_800C0E80(void) {
     func_800C19BC(D_800D1F04, 0);
 }

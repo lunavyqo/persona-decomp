@@ -1,13 +1,109 @@
+from:0x80066020 kind:word to:0x8007B6AC add:0x4C module:btlp
+from:0x80066024 kind:word to:0x8007B6AC add:0xA8 module:btlp
+from:0x80066028 kind:word to:0x8007B6AC add:0xB0 module:btlp
+from:0x8006602C kind:word to:0x8007B6AC add:0xB8 module:btlp
+from:0x80066030 kind:word to:0x8007B6AC add:0xC0 module:btlp
+from:0x80066034 kind:word to:0x8007B6AC add:0xD4 module:btlp
+from:0x80066038 kind:word to:0x8007B6AC add:0xE8 module:btlp
 from:0x8006A83C kind:hi to:0x800F79D4 module:btlp
 from:0x8006A840 kind:lo to:0x800F79D4 module:btlp
 from:0x80078258 kind:hi to:0x800CE978 module:btlp
 from:0x8007825C kind:lo to:0x800CE978 module:btlp
+from:0x80078274 kind:hi to:0x800CE978 module:btlp
+from:0x80078278 kind:lo to:0x800CE978 module:btlp
+from:0x8007827C kind:hi to:0x800CE97C module:btlp
+from:0x80078280 kind:lo to:0x800CE97C module:btlp
+from:0x80078284 kind:jump to:0x8007BAC0 module:btlp
+from:0x8007828C kind:hi to:0x800CE87C module:btlp
+from:0x80078290 kind:lo to:0x800CE87C module:btlp
+from:0x80078294 kind:hi to:0x800EB944 module:btlp
+from:0x80078298 kind:lo to:0x800EB944 module:btlp
+from:0x8007829C kind:jump to:0x80078CF0 module:btlp
+from:0x800782A8 kind:hi to:0x800CE96C module:btlp
+from:0x800782AC kind:lo to:0x800CE96C module:btlp
+from:0x800782B0 kind:jump to:0x80078EE8 module:btlp
+from:0x800782BC kind:jump to:0x80078FA0 module:btlp
+from:0x800782C4 kind:hi to:0x800CE978 module:btlp
+from:0x800782C8 kind:lo to:0x800CE978 module:btlp
+from:0x800782CC kind:hi to:0x800F85C8 module:btlp
+from:0x800782D0 kind:lo to:0x800F85C8 module:btlp
+from:0x800782DC kind:jump to:0x800785B4 module:btlp
+from:0x800782E4 kind:jump to:0x80081CFC module:btlp
+from:0x800782EC kind:hi to:0x800CE978 module:btlp
+from:0x800782F0 kind:lo to:0x800CE978 module:btlp
+from:0x8007B97C kind:hi to:0x800F7A8C module:btlp
+from:0x8007B980 kind:lo to:0x800F7A8C module:btlp
+from:0x8007B984 kind:hi to:0x800F79C8 module:btlp
+from:0x8007B988 kind:lo to:0x800F79C8 module:btlp
+from:0x8007B98C kind:hi to:0x800F79C4 module:btlp
+from:0x8007B990 kind:lo to:0x800F79C4 module:btlp
+from:0x8007B99C kind:hi to:0x800F7A90 module:btlp
+from:0x8007B9A0 kind:lo to:0x800F7A90 module:btlp
+from:0x8007B9A4 kind:hi to:0x800F85C0 module:btlp
+from:0x8007B9A8 kind:lo to:0x800F85C0 module:btlp
+from:0x8007B9BC kind:hi to:0x800CEA00 module:btlp
+from:0x8007B9C0 kind:lo to:0x800CEA00 module:btlp
+from:0x8007B9C4 kind:hi to:0x800CEA04 module:btlp
+from:0x8007B9C8 kind:lo to:0x800CEA04 module:btlp
+from:0x8007B9CC kind:jump to:0x8007B97C add:0x80 module:btlp
+from:0x8007B9D4 kind:hi to:0x800CEA00 module:btlp
+from:0x8007B9D8 kind:lo to:0x800CEA00 module:btlp
+from:0x8007B9F4 kind:hi to:0x800CEA00 module:btlp
+from:0x8007B9F8 kind:lo to:0x800CEA00 module:btlp
+from:0x8007B9FC kind:hi to:0x800CEA00 module:btlp
+from:0x8007BA00 kind:lo to:0x800CEA00 module:btlp
+from:0x8007BA18 kind:hi to:0x800CEA04 module:btlp
+from:0x8007BA1C kind:lo to:0x800CEA04 module:btlp
+from:0x8007BA2C kind:hi to:0x800F85C0 module:btlp
+from:0x8007BA30 kind:lo to:0x800F85C0 module:btlp
+from:0x8007BA38 kind:hi to:0x800CEA04 module:btlp
+from:0x8007BA3C kind:lo to:0x800CEA04 module:btlp
+from:0x8007BA40 kind:hi to:0x800EBDAC module:btlp
+from:0x8007BA44 kind:lo to:0x800EBDAC module:btlp
+from:0x8007BA48 kind:jump to:0x8007B97C add:0x11C module:btlp
+from:0x8007BA50 kind:hi to:0x800CEA04 module:btlp
+from:0x8007BA54 kind:lo to:0x800CEA04 module:btlp
+from:0x8007BA58 kind:hi to:0x800F7A8C module:btlp
+from:0x8007BA5C kind:lo to:0x800F7A8C module:btlp
+from:0x8007BA60 kind:hi to:0x800F79C8 module:btlp
+from:0x8007BA64 kind:lo to:0x800F79C8 module:btlp
+from:0x8007BA68 kind:hi to:0x800F79C4 module:btlp
+from:0x8007BA6C kind:lo to:0x800F79C4 module:btlp
+from:0x8007BA78 kind:hi to:0x800F7A90 module:btlp
+from:0x8007BA7C kind:lo to:0x800F7A90 module:btlp
+from:0x8007BA80 kind:hi to:0x800F85C8 module:btlp
+from:0x8007BA84 kind:lo to:0x800F85C8 module:btlp
+from:0x8007BA90 kind:hi to:0x800EBDAC module:btlp
+from:0x8007BA94 kind:lo to:0x800EBDAC module:btlp
 from:0x8007BAA0 kind:hi to:0x800EBDAC module:btlp
 from:0x8007BAA4 kind:lo to:0x800EBDAC module:btlp
 from:0x8007BAB0 kind:hi to:0x800EBDAC module:btlp
 from:0x8007BAB4 kind:lo to:0x800EBDAC module:btlp
 from:0x8007BAC0 kind:hi to:0x800CEA10 module:btlp
 from:0x8007BAC4 kind:lo to:0x800CEA10 module:btlp
+from:0x8007C164 kind:hi to:0x800CEA68 module:btlp
+from:0x8007C168 kind:lo to:0x800CEA68 module:btlp
+from:0x8007C188 kind:jump to:0x8007C05C module:btlp
+from:0x8007C1A8 kind:hi to:0x800CEA6A module:btlp
+from:0x8007C1AC kind:lo to:0x800CEA6A module:btlp
+from:0x8007C1B4 kind:hi to:0x800CEE20 module:btlp
+from:0x8007C1B8 kind:lo to:0x800CEE20 module:btlp
+from:0x8007C1D0 kind:hi to:0x800CEA6A module:btlp
+from:0x8007C1D4 kind:lo to:0x800CEA6A module:btlp
+from:0x8007C200 kind:hi to:0x800CEA78 module:btlp
+from:0x8007C204 kind:lo to:0x800CEA78 module:btlp
+from:0x8007C208 kind:hi to:0x800CEA7C module:btlp
+from:0x8007C20C kind:lo to:0x800CEA7C module:btlp
+from:0x8007C210 kind:hi to:0x800CEA7E module:btlp
+from:0x8007C214 kind:lo to:0x800CEA7E module:btlp
+from:0x8007C23C kind:hi to:0x800CEA68 module:btlp
+from:0x8007C240 kind:lo to:0x800CEA68 module:btlp
+from:0x8007C258 kind:hi to:0x800CEA6A module:btlp
+from:0x8007C25C kind:lo to:0x800CEA6A module:btlp
+from:0x8007C260 kind:hi to:0x800CEE20 module:btlp
+from:0x8007C264 kind:lo to:0x800CEE20 module:btlp
+from:0x8007C274 kind:hi to:0x800CEA6A module:btlp
+from:0x8007C278 kind:lo to:0x800CEA6A module:btlp
 from:0x8007C284 kind:hi to:0x800CEA6A module:btlp
 from:0x8007C288 kind:lo to:0x800CEA6A module:btlp
 from:0x8007CDA0 kind:hi to:0x800CEB80 module:btlp
@@ -72,6 +168,9 @@ from:0x80069300 kind:hi to:0x8005ED38 module:slus
 from:0x80069304 kind:lo to:0x8005ED38 module:slus
 from:0x80069344 kind:jump to:0x80069268 add:0xF8 module:btlp
 from:0x80069360 kind:jump to:0x80082798 module:btlp
+from:0x8006939C kind:jump to:0x80025650 module:slus
+from:0x800693A4 kind:jump to:0x8004185C module:slus
+from:0x800693B8 kind:jump to:0x8004184C module:slus
 from:0x800807C0 kind:hi to:0x800CEDBA module:btlp
 from:0x800807C4 kind:lo to:0x800CEDBA module:btlp
 from:0x800807C8 kind:hi to:0x800CEDBC module:btlp
@@ -91,6 +190,18 @@ from:0x80080CAC kind:hi to:0x800CE9F4 module:btlp
 from:0x80080CB0 kind:lo to:0x800CE9F4 module:btlp
 from:0x800B968C kind:jump to:0x800C1C0C module:btlp
 from:0x800B96AC kind:jump to:0x800C1C0C module:btlp
+from:0x800B96F4 kind:jump to:0x800B96C4 add:0x140 module:btlp
+from:0x800B9714 kind:jump to:0x800B96C4 add:0x140 module:btlp
+from:0x800B9744 kind:jump to:0x800B96C4 add:0x148 module:btlp
+from:0x800B9764 kind:jump to:0x800B96C4 add:0xEC module:btlp
+from:0x800B9774 kind:hi to:0x800D1F04 module:btlp
+from:0x800B9778 kind:lo to:0x800D1F04 module:btlp
+from:0x800B97B8 kind:jump to:0x800B96C4 add:0x148 module:btlp
+from:0x800B97E0 kind:jump to:0x800C178C module:btlp
+from:0x800B97EC kind:jump to:0x800B96C4 add:0x148 module:btlp
+from:0x800B97F4 kind:jump to:0x80082670 module:btlp
+from:0x800B97FC kind:jump to:0x800B96C4 add:0x148 module:btlp
+from:0x800B9804 kind:jump to:0x800C1894 module:btlp
 from:0x800B9820 kind:hi to:0x800F83B0 module:btlp
 from:0x800B9824 kind:lo to:0x800F83B0 module:btlp
 from:0x800B9828 kind:hi to:0x800D1F04 module:btlp
@@ -116,6 +227,19 @@ from:0x800BA380 kind:jump to:0x800B9DF8 module:btlp
 from:0x800BA3A0 kind:jump to:0x800C1C0C module:btlp
 from:0x800BA728 kind:jump to:0x800B9820 module:btlp
 from:0x800BA748 kind:jump to:0x800C1C0C module:btlp
+from:0x800BAAB0 kind:hi to:0x800D1F04 module:btlp
+from:0x800BAAB4 kind:lo to:0x800D1F04 module:btlp
+from:0x800BAAD0 kind:hi to:0x8005ED98 add:0x62 module:slus
+from:0x800BAAD8 kind:lo to:0x8005ED98 add:0x62 module:slus
+from:0x800BAAE0 kind:hi to:0x800CEE12 module:btlp
+from:0x800BAAE4 kind:lo to:0x800CEE12 module:btlp
+from:0x800BAAE8 kind:hi to:0x800CEE14 module:btlp
+from:0x800BAAEC kind:lo to:0x800CEE14 module:btlp
+from:0x800BAAF0 kind:hi to:0x800CEE16 module:btlp
+from:0x800BAAF4 kind:lo to:0x800CEE16 module:btlp
+from:0x800BAAFC kind:hi to:0x800CEE10 module:btlp
+from:0x800BAB00 kind:lo to:0x800CEE10 module:btlp
+from:0x800BAB04 kind:jump to:0x800C19BC module:btlp
 from:0x800BAB24 kind:jump to:0x800BAAAC module:btlp
 from:0x800BAFEC kind:jump to:0x800B9FB0 module:btlp
 from:0x800BD3A8 kind:jump to:0x800BD408 module:btlp
@@ -128,6 +252,11 @@ from:0x800BD844 kind:jump to:0x800BB684 module:btlp
 from:0x800BDBC4 kind:jump to:0x800BB49C module:btlp
 from:0x800BDBE4 kind:jump to:0x800BB4C4 module:btlp
 from:0x800BDC04 kind:jump to:0x800BB684 module:btlp
+from:0x800BF504 kind:hi to:0x800D2730 module:btlp
+from:0x800BF508 kind:lo to:0x800D2730 module:btlp
+from:0x800BF514 kind:hi to:0x800F83B0 module:btlp
+from:0x800BF518 kind:lo to:0x800F83B0 module:btlp
+from:0x800BF558 kind:jump to:0x80082440 module:btlp
 from:0x800BF58C kind:jump to:0x800BF500 module:btlp
 from:0x800BF5AC kind:jump to:0x800BF500 module:btlp
 from:0x800C06AC kind:jump to:0x800C0428 module:btlp
@@ -142,6 +271,14 @@ from:0x800C07AC kind:jump to:0x800C0428 module:btlp
 from:0x800C07CC kind:jump to:0x800C0560 module:btlp
 from:0x800C085C kind:jump to:0x800C0428 module:btlp
 from:0x800C087C kind:jump to:0x800C0560 module:btlp
+from:0x800C0894 kind:hi to:0x800D1F04 module:btlp
+from:0x800C0898 kind:lo to:0x800D1F04 module:btlp
+from:0x800C08AC kind:jump to:0x800C0894 add:0x24 module:btlp
+from:0x800C08C4 kind:hi to:0x800D2730 module:btlp
+from:0x800C08C8 kind:lo to:0x800D2730 module:btlp
+from:0x800C08D4 kind:hi to:0x800F83B0 module:btlp
+from:0x800C08D8 kind:lo to:0x800F83B0 module:btlp
+from:0x800C0904 kind:jump to:0x80082440 module:btlp
 from:0x800C0EB0 kind:jump to:0x800C1C0C module:btlp
 from:0x800C0ED0 kind:jump to:0x800C1C0C module:btlp
 from:0x800C0F18 kind:jump to:0x800C1C0C module:btlp
@@ -154,10 +291,36 @@ from:0x800C0FC0 kind:jump to:0x800C1C0C module:btlp
 from:0x800C1240 kind:jump to:0x800C0FD8 module:btlp
 from:0x800C14F4 kind:jump to:0x800C1C0C module:btlp
 from:0x800C189C kind:jump to:0x800C26C0 module:btlp
+from:0x800C18C8 kind:hi to:0x800D1F04 module:btlp
+from:0x800C18CC kind:lo to:0x800D1F04 module:btlp
+from:0x800C18E8 kind:hi to:0x8005ED38 add:0x80 module:slus
+from:0x800C18F0 kind:lo to:0x8005ED38 add:0x80 module:slus
+from:0x800C1904 kind:hi to:0x8005ED76 module:slus
+from:0x800C190C kind:lo to:0x8005ED76 module:slus
+from:0x800C191C kind:hi to:0x8005ED81 module:slus
+from:0x800C1924 kind:lo to:0x8005ED81 module:slus
+from:0x800C1934 kind:hi to:0x8005ED9C module:slus
+from:0x800C193C kind:lo to:0x8005ED9C module:slus
+from:0x800C1950 kind:hi to:0x8005ED98 module:slus
+from:0x800C1958 kind:lo to:0x8005ED98 module:slus
+from:0x800C1964 kind:hi to:0x8005ED98 module:slus
+from:0x800C196C kind:lo to:0x8005ED98 module:slus
+from:0x800C1978 kind:hi to:0x8005ED98 module:slus
+from:0x800C1980 kind:lo to:0x8005ED98 module:slus
+from:0x800C198C kind:hi to:0x8005ED98 module:slus
+from:0x800C1994 kind:lo to:0x8005ED98 module:slus
 from:0x80068E6C kind:jump to:0x80068E60 add:0x20 module:btlp
 from:0x800761EC kind:hi to:0x800EB5E4 module:btlp
 from:0x800761F0 kind:lo to:0x800EB5E4 module:btlp
 from:0x800761F8 kind:jump to:0x80078FA0 module:btlp
+from:0x80076218 kind:hi to:0x800EB374 module:btlp
+from:0x80076220 kind:lo to:0x800EB374 module:btlp
+from:0x80076248 kind:hi to:0x800EB454 module:btlp
+from:0x8007624C kind:lo to:0x800EB454 module:btlp
+from:0x80076274 kind:hi to:0x800EB374 add:0x4 module:btlp
+from:0x8007627C kind:lo to:0x800EB374 add:0x4 module:btlp
+from:0x80076288 kind:hi to:0x800EB374 add:0x4 module:btlp
+from:0x80076290 kind:lo to:0x800EB374 add:0x4 module:btlp
 from:0x8007CE20 kind:hi to:0x800CEB98 module:btlp
 from:0x8007CE24 kind:lo to:0x800CEB98 module:btlp
 from:0x8007CE28 kind:jump to:0x8007BAD0 module:btlp
@@ -171,6 +334,62 @@ from:0x8007E2CC kind:hi to:0x800EBB5C module:btlp
 from:0x8007E2D0 kind:lo to:0x800EBB5C module:btlp
 from:0x8007E2D4 kind:hi to:0x800EBCE4 module:btlp
 from:0x8007E2D8 kind:lo to:0x800EBCE4 module:btlp
+from:0x8007E2E8 kind:hi to:0x800EBB48 module:btlp
+from:0x8007E2EC kind:lo to:0x800EBB48 module:btlp
+from:0x8007E2F4 kind:jump to:0x8004181C module:slus
+from:0x8007E2FC kind:hi to:0x800CE9F4 module:btlp
+from:0x8007E300 kind:lo to:0x800CE9F4 module:btlp
+from:0x8007E308 kind:hi to:0x800EBB4A module:btlp
+from:0x8007E30C kind:lo to:0x800EBB4A module:btlp
+from:0x8007E310 kind:hi to:0x800EBB64 module:btlp
+from:0x8007E314 kind:lo to:0x800EBB64 module:btlp
+from:0x8007E318 kind:hi to:0x800EBB68 module:btlp
+from:0x8007E31C kind:lo to:0x800EBB68 module:btlp
+from:0x8007E320 kind:hi to:0x800EBB6C module:btlp
+from:0x8007E324 kind:lo to:0x800EBB6C module:btlp
+from:0x8007E328 kind:hi to:0x800EBB6E module:btlp
+from:0x8007E32C kind:lo to:0x800EBB6E module:btlp
+from:0x8007E330 kind:hi to:0x800EBCDE module:btlp
+from:0x8007E334 kind:lo to:0x800EBCDE module:btlp
+from:0x8007E338 kind:hi to:0x800CEB9C module:btlp
+from:0x8007E33C kind:lo to:0x800CEB9C module:btlp
+from:0x8007E350 kind:hi to:0x800EBCDC module:btlp
+from:0x8007E354 kind:lo to:0x800EBCDC module:btlp
+from:0x8007E368 kind:hi to:0x800CEB9C module:btlp
+from:0x8007E36C kind:lo to:0x800CEB9C module:btlp
+from:0x8007E394 kind:hi to:0x800EBCE8 module:btlp
+from:0x8007E398 kind:lo to:0x800EBCE8 module:btlp
+from:0x8007E3AC kind:hi to:0x80065FA0 module:btlp
+from:0x8007E3B0 kind:lo to:0x80065FA0 module:btlp
+from:0x8007E3BC kind:hi to:0x800CE9F4 module:btlp
+from:0x8007E3C0 kind:lo to:0x800CE9F4 module:btlp
+from:0x8007E3DC kind:jump to:0x80067D18 module:btlp
+from:0x8007E3E4 kind:jump to:0x8007E2E4 module:btlp
+from:0x8007E3EC kind:hi to:0x800EBB4A module:btlp
+from:0x8007E3F0 kind:lo to:0x800EBB4A module:btlp
+from:0x8007E400 kind:hi to:0x800EBCE8 module:btlp
+from:0x8007E404 kind:lo to:0x800EBCE8 module:btlp
+from:0x8007E40C kind:hi to:0x800EBB50 module:btlp
+from:0x8007E410 kind:lo to:0x800EBB50 module:btlp
+from:0x8007E414 kind:hi to:0x800CEB9C module:btlp
+from:0x8007E418 kind:lo to:0x800CEB9C module:btlp
+from:0x8007E41C kind:hi to:0x800EBCE4 module:btlp
+from:0x8007E420 kind:lo to:0x800EBCE4 module:btlp
+from:0x8007E428 kind:hi to:0x800EBCE8 module:btlp
+from:0x8007E42C kind:lo to:0x800EBCE8 module:btlp
+from:0x8007E430 kind:jump to:0x8007DACC module:btlp
+from:0x8007E438 kind:hi to:0x800EBB68 module:btlp
+from:0x8007E43C kind:lo to:0x800EBB68 module:btlp
+from:0x8007E440 kind:hi to:0x800EBB6C module:btlp
+from:0x8007E444 kind:lo to:0x800EBB6C module:btlp
+from:0x8007E448 kind:hi to:0x800EBB6E module:btlp
+from:0x8007E44C kind:lo to:0x800EBB6E module:btlp
+from:0x8007E450 kind:hi to:0x800EBCD8 module:btlp
+from:0x8007E454 kind:lo to:0x800EBCD8 module:btlp
+from:0x8007E458 kind:hi to:0x800EBCDA module:btlp
+from:0x8007E45C kind:lo to:0x800EBCDA module:btlp
+from:0x8007E460 kind:hi to:0x800EBCE0 module:btlp
+from:0x8007E464 kind:lo to:0x800EBCE0 module:btlp
 from:0x8007FAB8 kind:hi to:0x800CEC3E module:btlp
 from:0x8007FABC kind:lo to:0x800CEC3E module:btlp
 from:0x8007FAC0 kind:hi to:0x800CEC6C module:btlp
@@ -186,12 +405,40 @@ from:0x800AAD4C kind:jump to:0x800A985C module:btlp
 from:0x800AAD9C kind:hi to:0x800F6E1C module:btlp
 from:0x800AADA0 kind:lo to:0x800F6E1C module:btlp
 from:0x800AADAC kind:jump to:0x800A985C module:btlp
+from:0x800AADC8 kind:hi to:0x800448CC module:slus
+from:0x800AADCC kind:lo to:0x800448CC module:slus
+from:0x800AADD8 kind:hi to:0x800F7FD8 module:btlp
+from:0x800AADDC kind:lo to:0x800F7FD8 module:btlp
+from:0x800AAE24 kind:jump to:0x800AADC4 add:0x74 module:btlp
+from:0x800AAE2C kind:hi to:0x800F7FD8 module:btlp
+from:0x800AAE34 kind:lo to:0x800F7FD8 module:btlp
 from:0x800AAE90 kind:hi to:0x800F6E28 module:btlp
 from:0x800AAE94 kind:lo to:0x800F6E28 module:btlp
 from:0x800AAEA0 kind:jump to:0x800A985C module:btlp
 from:0x800AB160 kind:hi to:0x800F6E2C module:btlp
 from:0x800AB164 kind:lo to:0x800F6E2C module:btlp
 from:0x800AB170 kind:jump to:0x800A985C module:btlp
+from:0x800AB7A8 kind:hi to:0x800DCC00 module:btlp
+from:0x800AB7AC kind:lo to:0x800DCC00 module:btlp
+from:0x800AB7B4 kind:hi to:0x800E217C module:btlp
+from:0x800AB7B8 kind:lo to:0x800E217C module:btlp
+from:0x800AB7D0 kind:hi to:0x800D250C module:btlp
+from:0x800AB7D4 kind:lo to:0x800D250C module:btlp
+from:0x800AB7E8 kind:hi to:0x8005ED76 module:slus
+from:0x800AB7F0 kind:lo to:0x8005ED76 module:slus
+from:0x800AB800 kind:hi to:0x8005ED38 module:slus
+from:0x800AB804 kind:lo to:0x8005ED38 module:slus
+from:0x800AB818 kind:jump to:0x800AF1F0 module:btlp
+from:0x800AB820 kind:jump to:0x800AB798 add:0xA0 module:btlp
+from:0x800AB850 kind:jump to:0x800A96D4 module:btlp
+from:0x800AB860 kind:hi to:0x800D2398 module:btlp
+from:0x800AB864 kind:lo to:0x800D2398 module:btlp
+from:0x800AB884 kind:jump to:0x800C5DD0 module:btlp
+from:0x800AB890 kind:jump to:0x800C5D64 module:btlp
+from:0x800AB89C kind:jump to:0x800827EC module:btlp
+from:0x800AB8A4 kind:jump to:0x80082670 module:btlp
+from:0x800AB8B4 kind:hi to:0x800F7E1C module:btlp
+from:0x800AB8B8 kind:lo to:0x800F7E1C module:btlp
 from:0x800ABA84 kind:hi to:0x800F6DEC module:btlp
 from:0x800ABA88 kind:lo to:0x800F6DEC module:btlp
 from:0x800ABA94 kind:jump to:0x800A985C module:btlp
@@ -201,6 +448,11 @@ from:0x800ABAFC kind:jump to:0x800A985C module:btlp
 from:0x800ABB4C kind:hi to:0x800F6DF4 module:btlp
 from:0x800ABB50 kind:lo to:0x800F6DF4 module:btlp
 from:0x800ABB5C kind:jump to:0x800A985C module:btlp
+from:0x800ABB84 kind:hi to:0x800E2090 module:btlp
+from:0x800ABB88 kind:lo to:0x800E2090 module:btlp
+from:0x800ABB98 kind:jump to:0x800A96D4 module:btlp
+from:0x800ABBA8 kind:hi to:0x800F710C module:btlp
+from:0x800ABBAC kind:lo to:0x800F710C module:btlp
 from:0x800ABBC4 kind:hi to:0x800F710C module:btlp
 from:0x800ABBC8 kind:lo to:0x800F710C module:btlp
 from:0x800ABBD4 kind:jump to:0x800A985C module:btlp
@@ -216,6 +468,11 @@ from:0x800ABD18 kind:jump to:0x800A985C module:btlp
 from:0x800ABD68 kind:hi to:0x800F6E24 module:btlp
 from:0x800ABD6C kind:lo to:0x800F6E24 module:btlp
 from:0x800ABD78 kind:jump to:0x800A985C module:btlp
+from:0x800ABD98 kind:jump to:0x800AF3A0 module:btlp
+from:0x800ABDA8 kind:hi to:0x800F83A8 module:btlp
+from:0x800ABDAC kind:lo to:0x800F83A8 module:btlp
+from:0x800ABDB0 kind:hi to:0x800D1EF2 module:btlp
+from:0x800ABDB4 kind:lo to:0x800D1EF2 module:btlp
 from:0x800AC7E0 kind:hi to:0x800F6E88 module:btlp
 from:0x800AC7E4 kind:lo to:0x800F6E88 module:btlp
 from:0x800AC7F0 kind:jump to:0x800A985C module:btlp
@@ -273,6 +530,18 @@ from:0x800AD3EC kind:jump to:0x800A985C module:btlp
 from:0x800AD43C kind:hi to:0x800F6E14 module:btlp
 from:0x800AD440 kind:lo to:0x800F6E14 module:btlp
 from:0x800AD44C kind:jump to:0x800A985C module:btlp
+from:0x800B846C kind:hi to:0x800F6E64 module:btlp
+from:0x800B8470 kind:lo to:0x800F6E64 module:btlp
+from:0x800B847C kind:hi to:0x800D2784 add:0x4 module:btlp
+from:0x800B8484 kind:lo to:0x800D2784 add:0x4 module:btlp
+from:0x800B84AC kind:jump to:0x800B8450 add:0xB4 module:btlp
+from:0x800B84B4 kind:hi to:0x800CEDCC module:btlp
+from:0x800B84B8 kind:lo to:0x800CEDCC module:btlp
+from:0x800B84C4 kind:hi to:0x800CEDCE module:btlp
+from:0x800B84C8 kind:lo to:0x800CEDCE module:btlp
+from:0x800B84D4 kind:hi to:0x800CEDD0 module:btlp
+from:0x800B84D8 kind:lo to:0x800CEDD0 module:btlp
+from:0x800B84FC kind:jump to:0x80082798 module:btlp
 from:0x800B8520 kind:hi to:0x800F6E68 module:btlp
 from:0x800B8524 kind:lo to:0x800F6E68 module:btlp
 from:0x800B852C kind:jump to:0x800C1DE0 module:btlp
@@ -291,15 +560,54 @@ from:0x800BA3F0 kind:jump to:0x800C19BC module:btlp
 from:0x800BB49C kind:hi to:0x800F6E68 module:btlp
 from:0x800BB4A0 kind:lo to:0x800F6E68 module:btlp
 from:0x800BB4AC kind:jump to:0x800BB5EC module:btlp
+from:0x800BB4F0 kind:hi to:0x800D1F04 module:btlp
+from:0x800BB4F4 kind:lo to:0x800D1F04 module:btlp
+from:0x800BB510 kind:hi to:0x8005ED38 add:0x80 module:slus
+from:0x800BB518 kind:lo to:0x8005ED38 add:0x80 module:slus
+from:0x800BB52C kind:hi to:0x8005ED76 module:slus
+from:0x800BB534 kind:lo to:0x8005ED76 module:slus
+from:0x800BB544 kind:hi to:0x8005ED81 module:slus
+from:0x800BB54C kind:lo to:0x8005ED81 module:slus
+from:0x800BB55C kind:hi to:0x8005ED9C module:slus
+from:0x800BB564 kind:lo to:0x8005ED9C module:slus
+from:0x800BB578 kind:jump to:0x800BB5EC module:btlp
+from:0x800BB598 kind:jump to:0x800827EC module:btlp
 from:0x800BBAE8 kind:hi to:0x800F6E68 module:btlp
 from:0x800BBAEC kind:lo to:0x800F6E68 module:btlp
 from:0x800BBAF4 kind:jump to:0x800C19BC module:btlp
 from:0x800BC304 kind:hi to:0x800F6E68 module:btlp
 from:0x800BC308 kind:lo to:0x800F6E68 module:btlp
 from:0x800BC310 kind:jump to:0x800C19BC module:btlp
+from:0x800BC354 kind:hi to:0x800D1F04 module:btlp
+from:0x800BC358 kind:lo to:0x800D1F04 module:btlp
+from:0x800BC374 kind:hi to:0x8005ED38 add:0x80 module:slus
+from:0x800BC37C kind:lo to:0x8005ED38 add:0x80 module:slus
+from:0x800BC390 kind:hi to:0x8005ED76 module:slus
+from:0x800BC398 kind:lo to:0x8005ED76 module:slus
+from:0x800BC3A8 kind:hi to:0x8005ED81 module:slus
+from:0x800BC3B0 kind:lo to:0x8005ED81 module:slus
+from:0x800BC3C0 kind:hi to:0x8005ED9C module:slus
+from:0x800BC3C8 kind:lo to:0x8005ED9C module:slus
+from:0x800BC3E0 kind:jump to:0x800BC454 module:btlp
+from:0x800BC400 kind:jump to:0x800827EC module:btlp
 from:0x800BD3E4 kind:hi to:0x800F6E68 module:btlp
 from:0x800BD3E8 kind:lo to:0x800F6E68 module:btlp
 from:0x800BD3F0 kind:jump to:0x800C19BC module:btlp
+from:0x800BD408 kind:hi to:0x800F6E68 module:btlp
+from:0x800BD40C kind:lo to:0x800F6E68 module:btlp
+from:0x800BD438 kind:hi to:0x8005ED98 module:slus
+from:0x800BD440 kind:lo to:0x8005ED98 module:slus
+from:0x800BD454 kind:hi to:0x8005ED98 module:slus
+from:0x800BD45C kind:lo to:0x8005ED98 module:slus
+from:0x800BD460 kind:hi to:0x800F83B0 module:btlp
+from:0x800BD464 kind:lo to:0x800F83B0 module:btlp
+from:0x800BD47C kind:hi to:0x800F72F6 module:btlp
+from:0x800BD480 kind:lo to:0x800F72F6 module:btlp
+from:0x800BD484 kind:hi to:0x800D2730 module:btlp
+from:0x800BD488 kind:lo to:0x800D2730 module:btlp
+from:0x800BD4A0 kind:hi to:0x800D272C module:btlp
+from:0x800BD4A4 kind:lo to:0x800D272C module:btlp
+from:0x800BD4B8 kind:jump to:0x80082440 module:btlp
 from:0x800BDF38 kind:hi to:0x800F6E68 module:btlp
 from:0x800BDF3C kind:lo to:0x800F6E68 module:btlp
 from:0x800BDF44 kind:jump to:0x800C19BC module:btlp
@@ -333,6 +641,18 @@ from:0x800BE7C8 kind:jump to:0x800C19BC module:btlp
 from:0x800BF2EC kind:hi to:0x800F6E68 module:btlp
 from:0x800BF2F0 kind:lo to:0x800F6E68 module:btlp
 from:0x800BF2F8 kind:jump to:0x800C19BC module:btlp
+from:0x800BF310 kind:hi to:0x800F6E68 module:btlp
+from:0x800BF314 kind:lo to:0x800F6E68 module:btlp
+from:0x800BF334 kind:hi to:0x8005ED98 module:slus
+from:0x800BF33C kind:lo to:0x8005ED98 module:slus
+from:0x800BF350 kind:hi to:0x8005ED98 module:slus
+from:0x800BF358 kind:lo to:0x8005ED98 module:slus
+from:0x800BF368 kind:jump to:0x8004184C module:slus
+from:0x800BF3B4 kind:hi to:0x800F83B0 module:btlp
+from:0x800BF3B8 kind:lo to:0x800F83B0 module:btlp
+from:0x800BF3BC kind:hi to:0x800D272C add:0x4 module:btlp
+from:0x800BF3C0 kind:lo to:0x800D272C add:0x4 module:btlp
+from:0x800BF3EC kind:jump to:0x80082440 module:btlp
 from:0x800BF5C8 kind:hi to:0x800F6E68 module:btlp
 from:0x800BF5CC kind:lo to:0x800F6E68 module:btlp
 from:0x800BF5D4 kind:jump to:0x800C19BC module:btlp
@@ -342,6 +662,30 @@ from:0x800BF5FC kind:jump to:0x800C19BC module:btlp
 from:0x800C0D2C kind:hi to:0x800F6E68 module:btlp
 from:0x800C0D30 kind:lo to:0x800F6E68 module:btlp
 from:0x800C0D38 kind:jump to:0x800C19BC module:btlp
+from:0x800C0D54 kind:hi to:0x800D272C add:0x4 module:btlp
+from:0x800C0D58 kind:lo to:0x800D272C add:0x4 module:btlp
+from:0x800C0D64 kind:hi to:0x800F83B0 module:btlp
+from:0x800C0D68 kind:lo to:0x800F83B0 module:btlp
+from:0x800C0D78 kind:hi to:0x800D3814 module:btlp
+from:0x800C0D7C kind:lo to:0x800D3814 module:btlp
+from:0x800C0D9C kind:jump to:0x80082440 module:btlp
+from:0x800C0DCC kind:jump to:0x800C0DB4 add:0xC4 module:btlp
+from:0x800C0DF4 kind:hi to:0x800CEE12 module:btlp
+from:0x800C0DF8 kind:lo to:0x800CEE12 module:btlp
+from:0x800C0DFC kind:hi to:0x800CEE14 module:btlp
+from:0x800C0E00 kind:lo to:0x800CEE14 module:btlp
+from:0x800C0E08 kind:hi to:0x800CEE16 module:btlp
+from:0x800C0E0C kind:lo to:0x800CEE16 module:btlp
+from:0x800C0E10 kind:hi to:0x800CEE10 module:btlp
+from:0x800C0E14 kind:lo to:0x800CEE10 module:btlp
+from:0x800C0E28 kind:jump to:0x800C0DB4 add:0xC4 module:btlp
+from:0x800C0E40 kind:hi to:0x800D1F04 module:btlp
+from:0x800C0E44 kind:lo to:0x800D1F04 module:btlp
+from:0x800C0E58 kind:hi to:0x800CEE33 module:btlp
+from:0x800C0E5C kind:lo to:0x800CEE33 module:btlp
+from:0x800C0E60 kind:jump to:0x800C0DB4 add:0xC0 module:btlp
+from:0x800C0E68 kind:hi to:0x800CEE34 module:btlp
+from:0x800C0E6C kind:lo to:0x800CEE34 module:btlp
 from:0x800C0E84 kind:hi to:0x800D1F04 module:btlp
 from:0x800C0E88 kind:lo to:0x800D1F04 module:btlp
 from:0x800C0E90 kind:jump to:0x800C19BC module:btlp
@@ -366,6 +710,18 @@ from:0x8007ADAC kind:hi to:0x800CE9AC module:btlp
 from:0x8007ADB0 kind:lo to:0x800CE9AC module:btlp
 from:0x8007ADBC kind:hi to:0x800CE998 module:btlp
 from:0x8007ADC4 kind:lo to:0x800CE998 module:btlp
+from:0x8007ADD8 kind:hi to:0x800CE9AC module:btlp
+from:0x8007ADDC kind:lo to:0x800CE9AC module:btlp
+from:0x8007ADF0 kind:hi to:0x800CE998 module:btlp
+from:0x8007ADF8 kind:lo to:0x800CE998 module:btlp
+from:0x8007AE00 kind:jump to:0x8007BAA0 module:btlp
+from:0x8007AE08 kind:hi to:0x800F7AC8 module:btlp
+from:0x8007AE0C kind:lo to:0x800F7AC8 module:btlp
+from:0x8007AE20 kind:jump to:0x80083090 module:btlp
+from:0x8007AE34 kind:jump to:0x8007BAA0 module:btlp
+from:0x8007AE3C kind:hi to:0x800F79E0 module:btlp
+from:0x8007AE40 kind:lo to:0x800F79E0 module:btlp
+from:0x8007AE54 kind:jump to:0x80083090 module:btlp
 from:0x8007CDF8 kind:hi to:0x800CEB98 module:btlp
 from:0x8007CDFC kind:lo to:0x800CEB98 module:btlp
 from:0x8007CE00 kind:jump to:0x8007BAD0 module:btlp
@@ -399,21 +755,59 @@ from:0x800C156C kind:jump to:0x800C19BC module:btlp
 from:0x800C15E0 kind:hi to:0x800F6E68 module:btlp
 from:0x800C15E4 kind:lo to:0x800F6E68 module:btlp
 from:0x800C15EC kind:jump to:0x800C19BC module:btlp
+from:0x800C1618 kind:hi to:0x8005ED98 module:slus
+from:0x800C1620 kind:lo to:0x8005ED98 module:slus
+from:0x800C1634 kind:hi to:0x8005ED98 module:slus
+from:0x800C163C kind:lo to:0x8005ED98 module:slus
+from:0x800C1650 kind:hi to:0x8005ED98 module:slus
+from:0x800C1658 kind:lo to:0x8005ED98 module:slus
 from:0x800BBB20 kind:jump to:0x800C1A78 module:btlp
 from:0x800BC2E8 kind:jump to:0x800C1A78 module:btlp
+from:0x800BC9FC kind:hi to:0x800D2730 module:btlp
+from:0x800BCA00 kind:lo to:0x800D2730 module:btlp
+from:0x800BCA0C kind:hi to:0x800F83B0 module:btlp
+from:0x800BCA10 kind:lo to:0x800F83B0 module:btlp
+from:0x800BCA20 kind:hi to:0x800D3774 module:btlp
+from:0x800BCA24 kind:lo to:0x800D3774 module:btlp
+from:0x800BCA44 kind:jump to:0x80082440 module:btlp
 from:0x800BCAA0 kind:jump to:0x800C1A78 module:btlp
 from:0x800BCACC kind:jump to:0x800C1A78 module:btlp
 from:0x800BCAF8 kind:jump to:0x800C1A78 module:btlp
 from:0x800BCB24 kind:jump to:0x800C1A78 module:btlp
 from:0x800BCB50 kind:jump to:0x800C1A78 module:btlp
+from:0x800BCB70 kind:hi to:0x800D2730 module:btlp
+from:0x800BCB74 kind:lo to:0x800D2730 module:btlp
+from:0x800BCB8C kind:hi to:0x800F6E68 module:btlp
+from:0x800BCB90 kind:lo to:0x800F6E68 module:btlp
+from:0x800BCBC4 kind:hi to:0x8005ED98 module:slus
+from:0x800BCBCC kind:lo to:0x8005ED98 module:slus
+from:0x800BCBE0 kind:hi to:0x8005ED98 module:slus
+from:0x800BCBE8 kind:lo to:0x8005ED98 module:slus
+from:0x800BCBEC kind:hi to:0x800F83B0 module:btlp
+from:0x800BCBF0 kind:lo to:0x800F83B0 module:btlp
+from:0x800BCC1C kind:jump to:0x80082440 module:btlp
+from:0x800BCC38 kind:hi to:0x800F83B0 module:btlp
+from:0x800BCC3C kind:lo to:0x800F83B0 module:btlp
+from:0x800BCC60 kind:jump to:0x80082440 module:btlp
 from:0x800BDF70 kind:jump to:0x800C1A78 module:btlp
+from:0x800BDF88 kind:hi to:0x800D1F04 module:btlp
+from:0x800BDF8C kind:lo to:0x800D1F04 module:btlp
+from:0x800BDFA0 kind:jump to:0x800BDF88 add:0x24 module:btlp
+from:0x800BDFB8 kind:hi to:0x800D2730 module:btlp
+from:0x800BDFBC kind:lo to:0x800D2730 module:btlp
+from:0x800BDFC8 kind:hi to:0x800F83B0 module:btlp
+from:0x800BDFCC kind:lo to:0x800F83B0 module:btlp
+from:0x800BDFF8 kind:jump to:0x80082440 module:btlp
 from:0x800BE03C kind:jump to:0x800C1A78 module:btlp
 from:0x800BE068 kind:jump to:0x800C1A78 module:btlp
 from:0x800BE094 kind:jump to:0x800C1A78 module:btlp
+from:0x800BE0D0 kind:jump to:0x800BB684 module:btlp
+from:0x800BE114 kind:jump to:0x800C5E6C module:btlp
 from:0x800BE154 kind:jump to:0x800C1A78 module:btlp
 from:0x800BE180 kind:jump to:0x800C1A78 module:btlp
 from:0x800BE1AC kind:jump to:0x800C1A78 module:btlp
 from:0x800BE1D8 kind:jump to:0x800C1A78 module:btlp
+from:0x800BE1F8 kind:jump to:0x800BEBA4 module:btlp
 from:0x800BE47C kind:jump to:0x800C1A78 module:btlp
 from:0x800BE4A8 kind:jump to:0x800C1A78 module:btlp
 from:0x800BE4D4 kind:jump to:0x800C1A78 module:btlp
@@ -431,6 +825,9 @@ from:0x800BF730 kind:jump to:0x800C1A78 module:btlp
 from:0x800BF75C kind:jump to:0x800C1A78 module:btlp
 from:0x800BF788 kind:jump to:0x800C1A78 module:btlp
 from:0x800BF7B4 kind:jump to:0x800C1A78 module:btlp
+from:0x800BF7D0 kind:hi to:0x800F6E68 module:btlp
+from:0x800BF7D4 kind:lo to:0x800F6E68 module:btlp
+from:0x800BF7DC kind:jump to:0x800C19BC module:btlp
 from:0x8006741C kind:hi to:0x8017801E module:btlp
 from:0x80067420 kind:lo to:0x8017801E module:btlp
 from:0x80067424 kind:hi to:0x80178020 module:btlp
@@ -660,6 +1057,17 @@ from:0x800695B0 kind:lo to:0x800EB5A8 module:btlp
 from:0x800695B8 kind:jump to:0x80078FA0 module:btlp
 from:0x800695C0 kind:jump to:0x80081CFC module:btlp
 from:0x800695C8 kind:jump to:0x80081CFC module:btlp
+from:0x800708D0 kind:jump to:0x800774CC module:btlp
+from:0x800708DC kind:jump to:0x8007DD88 module:btlp
+from:0x800708EC kind:jump to:0x80081CFC module:btlp
+from:0x800708F4 kind:jump to:0x800708C8 add:0x14 module:btlp
+from:0x800708FC kind:jump to:0x8007D71C module:btlp
+from:0x80070904 kind:jump to:0x800807EC module:btlp
+from:0x8007090C kind:hi to:0x800EB274 module:btlp
+from:0x80070910 kind:lo to:0x800EB274 module:btlp
+from:0x80070914 kind:jump to:0x800868B0 module:btlp
+from:0x80070920 kind:jump to:0x8007D71C module:btlp
+from:0x80070928 kind:jump to:0x800807D8 module:btlp
 from:0x80070944 kind:hi to:0x8005F1D4 module:slus
 from:0x80070948 kind:lo to:0x8005F1D4 module:slus
 from:0x8007BAD8 kind:hi to:0x800CEA10 module:btlp
@@ -669,6 +1077,31 @@ from:0x8007BAE8 kind:hi to:0x800CEA10 module:btlp
 from:0x8007BAEC kind:lo to:0x800CEA10 module:btlp
 from:0x8007BAF8 kind:hi to:0x800CEA10 module:btlp
 from:0x8007BAFC kind:lo to:0x800CEA10 module:btlp
+from:0x8007BB10 kind:hi to:0x800EEABC module:btlp
+from:0x8007BB14 kind:lo to:0x800EEABC module:btlp
+from:0x8007BB1C kind:jump to:0x8002C704 module:slus
+from:0x8007BB28 kind:jump to:0x8002C650 module:slus
+from:0x8007BB34 kind:jump to:0x8002C678 module:slus
+from:0x8007BB4C kind:hi to:0x800EEABC add:4 module:btlp
+from:0x8007BB50 kind:lo to:0x800EEABC add:4 module:btlp
+from:0x8007BB54 kind:hi to:0x800EEABC add:5 module:btlp
+from:0x8007BB58 kind:lo to:0x800EEABC add:5 module:btlp
+from:0x8007BB5C kind:hi to:0x800EEABC add:6 module:btlp
+from:0x8007BB60 kind:lo to:0x800EEABC add:6 module:btlp
+from:0x8007BB64 kind:jump to:0x8002C374 module:slus
+from:0x8007BB70 kind:hi to:0x800F7212 module:btlp
+from:0x8007BB74 kind:lo to:0x800F7212 module:btlp
+from:0x8007BB7C kind:hi to:0x800EEABC add:0x16 module:btlp
+from:0x8007BB80 kind:lo to:0x800EEABC add:0x16 module:btlp
+from:0x8007BB84 kind:hi to:0x800EEABC add:0xE module:btlp
+from:0x8007BB88 kind:lo to:0x800EEABC add:0xE module:btlp
+from:0x8007BBC8 kind:hi to:0x800EEAB4 module:btlp
+from:0x8007BBCC kind:lo to:0x800EEAB4 module:btlp
+from:0x8007BBD0 kind:hi to:0x800EEAB8 module:btlp
+from:0x8007BBD4 kind:lo to:0x800EEAB8 module:btlp
+from:0x8007BBD8 kind:jump to:0x8007BAD0 module:btlp
+from:0x8007BBE0 kind:hi to:0x800CEA12 module:btlp
+from:0x8007BBE4 kind:lo to:0x800CEA12 module:btlp
 from:0x8007F1F0 kind:hi to:0x800CEBB8 module:btlp
 from:0x8007F1F4 kind:lo to:0x800CEBB8 module:btlp
 from:0x8007F200 kind:hi to:0x800CEBB4 module:btlp
@@ -796,6 +1229,8 @@ from:0x800C0820 kind:hi to:0x800F732E module:btlp
 from:0x800C0824 kind:lo to:0x800F732E module:btlp
 from:0x800C083C kind:jump to:0x800C0560 module:btlp
 from:0x80079100 kind:jump to:0x800790AC add:0x70 module:btlp
+from:0x800791A0 kind:jump to:0x8007BAD0 module:btlp
+from:0x80079220 kind:jump to:0x80079190 add:0x9C module:btlp
 from:0x800796CC kind:hi to:0x800F7218 module:btlp
 from:0x800796D4 kind:lo to:0x800F7218 module:btlp
 from:0x800796D8 kind:jump to:0x80079280 module:btlp
@@ -815,7 +1250,21 @@ from:0x80082804 kind:lo to:0x800F7E1C module:btlp
 from:0x800939EC kind:jump to:0x8001EF18 module:slus
 from:0x80093A00 kind:jump to:0x80081CFC module:btlp
 from:0x80093A08 kind:jump to:0x800939E4 add:0x8 module:btlp
+from:0x80093A34 kind:hi to:0x800DBEAC module:btlp
+from:0x80093A3C kind:lo to:0x800DBEAC module:btlp
+from:0x80093A40 kind:hi to:0x800F6ECC module:btlp
+from:0x80093A44 kind:lo to:0x800F6ECC module:btlp
+from:0x80093A48 kind:hi to:0x800DBEAC add:0x2 module:btlp
+from:0x80093A50 kind:lo to:0x800DBEAC add:0x2 module:btlp
+from:0x80093A58 kind:jump to:0x80093664 module:btlp
+from:0x80093A60 kind:jump to:0x80093AEC module:btlp
 from:0x800718B0 kind:jump to:0x80071890 add:0x38 module:btlp
+from:0x800718D4 kind:hi to:0x800EB278 module:btlp
+from:0x800718D8 kind:lo to:0x800EB278 module:btlp
+from:0x800718DC kind:hi to:0x8005F1D4 add:0x4A module:slus
+from:0x800718E0 kind:lo to:0x8005F1D4 add:0x4A module:slus
+from:0x800718F0 kind:hi to:0x800EB358 module:btlp
+from:0x800718F4 kind:lo to:0x800EB358 module:btlp
 from:0x80078F60 kind:hi to:0x800CE9AC module:btlp
 from:0x80078F64 kind:lo to:0x800CE9AC module:btlp
 from:0x80078F70 kind:hi to:0x800CE9B0 module:btlp
@@ -843,12 +1292,40 @@ from:0x8007FA68 kind:hi to:0x800CEC6C module:btlp
 from:0x8007FA6C kind:lo to:0x800CEC6C module:btlp
 from:0x8007FA70 kind:hi to:0x800CEC70 module:btlp
 from:0x8007FA74 kind:lo to:0x800CEC70 module:btlp
+from:0x8009ABC0 kind:hi to:0x800D1EE8 module:btlp
+from:0x8009ABC4 kind:lo to:0x800D1EE8 module:btlp
+from:0x8009ABFC kind:hi to:0x800D1844 module:btlp
+from:0x8009AC00 kind:lo to:0x800D1844 module:btlp
+from:0x8009AC04 kind:hi to:0x800D0D94 module:btlp
+from:0x8009AC08 kind:lo to:0x800D0D94 module:btlp
+from:0x8009AC18 kind:hi to:0x800D1844 module:btlp
+from:0x8009AC1C kind:lo to:0x800D1844 module:btlp
+from:0x8009AC20 kind:jump to:0x8009ABC0 add:0x98 module:btlp
+from:0x8009AC40 kind:hi to:0x800D11C4 module:btlp
+from:0x8009AC44 kind:lo to:0x800D11C4 module:btlp
+from:0x8009AC64 kind:hi to:0x800D1EE8 module:btlp
+from:0x8009AC68 kind:lo to:0x800D1EE8 module:btlp
+from:0x8009AC7C kind:jump to:0x800C780C module:btlp
+from:0x8009AC84 kind:jump to:0x8009ABC0 add:0xD0 module:btlp
+from:0x8009ACC4 kind:hi to:0x800D1EE8 module:btlp
+from:0x8009ACC8 kind:lo to:0x800D1EE8 module:btlp
 from:0x8009ACFC kind:hi to:0x800D1EE8 module:btlp
 from:0x8009AD00 kind:lo to:0x800D1EE8 module:btlp
 from:0x8009AD0C kind:hi to:0x800D1848 module:btlp
 from:0x8009AD14 kind:lo to:0x800D1848 module:btlp
 from:0x8009AD18 kind:hi to:0x800D184A module:btlp
 from:0x8009AD20 kind:lo to:0x800D184A module:btlp
+from:0x8009AD54 kind:jump to:0x8007F84C module:btlp
+from:0x8009AD5C kind:jump to:0x8007FA40 module:btlp
+from:0x8009AD64 kind:jump to:0x80081CFC module:btlp
+from:0x8009AD8C kind:jump to:0x8007790C module:btlp
+from:0x8009AD94 kind:jump to:0x8009AD3C add:0x6C module:btlp
+from:0x8009AD9C kind:jump to:0x80077BF8 module:btlp
+from:0x8009ADAC kind:jump to:0x80078218 module:btlp
+from:0x8009ADB4 kind:jump to:0x8007DE08 module:btlp
+from:0x8009ADBC kind:jump to:0x8007D6C4 module:btlp
+from:0x8009ADCC kind:jump to:0x80078244 module:btlp
+from:0x8009ADD4 kind:jump to:0x8007FA80 module:btlp
 from:0x800ABAB0 kind:hi to:0x800E2130 module:btlp
 from:0x800ABAB4 kind:lo to:0x800E2130 module:btlp
 from:0x800ABAB8 kind:hi to:0x800D23BC module:btlp
@@ -866,6 +1343,24 @@ from:0x800AD23C kind:lo to:0x800D259C module:btlp
 from:0x800AD240 kind:jump to:0x800A96D4 module:btlp
 from:0x800AD248 kind:hi to:0x800F6E08 module:btlp
 from:0x800AD24C kind:lo to:0x800F6E08 module:btlp
+from:0x8007B6AC kind:hi to:0x800EBCE8 module:btlp
+from:0x8007B6B0 kind:lo to:0x800EBCE8 module:btlp
+from:0x8007B6BC kind:hi to:0x800EBCEC module:btlp
+from:0x8007B6C0 kind:lo to:0x800EBCEC module:btlp
+from:0x8007B6CC kind:hi to:0x800EBCE8 module:btlp
+from:0x8007B6D0 kind:lo to:0x800EBCE8 module:btlp
+from:0x8007B6E0 kind:hi to:0x80066020 module:btlp
+from:0x8007B6E8 kind:lo to:0x80066020 module:btlp
+from:0x8007B700 kind:jump to:0x80067A14 module:btlp
+from:0x8007B74C kind:jump to:0x8007B6AC add:0xF4 module:btlp
+from:0x8007B754 kind:jump to:0x8007B6AC add:0xC4 module:btlp
+from:0x8007B75C kind:jump to:0x8007B6AC add:0xD8 module:btlp
+from:0x8007B764 kind:jump to:0x8007B6AC add:0xD8 module:btlp
+from:0x8007B778 kind:jump to:0x8007B6AC add:0xF4 module:btlp
+from:0x8007B78C kind:jump to:0x8007B6AC add:0xF4 module:btlp
+from:0x8007B770 kind:jump to:0x8007B5FC module:btlp
+from:0x8007B784 kind:jump to:0x8007B5FC module:btlp
+from:0x8007B798 kind:jump to:0x8007B660 module:btlp
 from:0x8007B7D0 kind:jump to:0x80081CFC module:btlp
 from:0x8008C8A4 kind:jump to:0x800C166C module:btlp
 from:0x8008C8AC kind:jump to:0x8008C888 add:0x34 module:btlp
@@ -906,6 +1401,17 @@ from:0x800AC240 kind:jump to:0x80082670 module:btlp
 from:0x800AC248 kind:hi to:0x800F6F0C module:btlp
 from:0x800AC24C kind:lo to:0x800F6F0C module:btlp
 from:0x800AC250 kind:jump to:0x80082670 module:btlp
+from:0x800AC274 kind:hi to:0x800F6EA8 module:btlp
+from:0x800AC278 kind:lo to:0x800F6EA8 module:btlp
+from:0x800AC27C kind:hi to:0x8005ED98 module:slus
+from:0x800AC280 kind:lo to:0x8005ED98 module:slus
+from:0x800AC288 kind:hi to:0x8005ED76 module:slus
+from:0x800AC290 kind:lo to:0x8005ED76 module:slus
+from:0x800AC2A0 kind:hi to:0x8005ED81 module:slus
+from:0x800AC2A8 kind:lo to:0x8005ED81 module:slus
+from:0x800AC2B8 kind:hi to:0x8005ED9C module:slus
+from:0x800AC2C0 kind:lo to:0x8005ED9C module:slus
+from:0x800AC340 kind:jump to:0x800AC268 add:0xF8 module:btlp
 from:0x800ACB84 kind:hi to:0x800F7D5C module:btlp
 from:0x800ACB88 kind:lo to:0x800F7D5C module:btlp
 from:0x800ACB94 kind:jump to:0x800ACBF4 module:btlp
@@ -995,10 +1501,18 @@ from:0x800B8F24 kind:lo to:0x8005ED9C module:slus
 from:0x800B8F64 kind:jump to:0x800B91C4 module:btlp
 from:0x800B8F78 kind:jump to:0x800B8E64 add:0x128 module:btlp
 from:0x800B8F8C kind:jump to:0x800827EC module:btlp
+from:0x800AE334 kind:jump to:0x800AE28C add:0xC8 module:btlp
+from:0x800AE348 kind:jump to:0x800AE28C add:0xC8 module:btlp
 from:0x800AE3D4 kind:hi to:0x8005ED8F module:slus
 from:0x800AE3DC kind:lo to:0x8005ED8F module:slus
 from:0x800AE3EC kind:hi to:0x8005ED90 module:slus
 from:0x800AE3F0 kind:lo to:0x8005ED90 module:slus
+from:0x80075950 kind:hi to:0x8005FB7C module:slus
+from:0x80075954 kind:lo to:0x8005FB7C module:slus
+from:0x80075988 kind:jump to:0x80075950 add:0x8C module:btlp
+from:0x800759A4 kind:hi to:0x8005FB7C module:slus
+from:0x800759A8 kind:lo to:0x8005FB7C module:slus
+from:0x800759C4 kind:jump to:0x80075950 add:0x8C module:btlp
 from:0x800759F8 kind:hi to:0x800EB460 module:btlp
 from:0x800759FC kind:lo to:0x800EB460 module:btlp
 from:0x80093680 kind:jump to:0x80026A34 module:slus
@@ -1010,11 +1524,34 @@ from:0x800936B4 kind:hi to:0x80057028 module:slus
 from:0x800936B8 kind:lo to:0x80057028 module:slus
 from:0x800936FC kind:jump to:0x80026A34 module:slus
 from:0x8009370C kind:jump to:0x8001203C module:slus
+from:0x80093748 kind:hi to:0x800F852C module:btlp
+from:0x80093750 kind:lo to:0x800F852C module:btlp
+from:0x80093754 kind:hi to:0x800F6E6C module:btlp
+from:0x80093758 kind:lo to:0x800F6E6C module:btlp
+from:0x80093760 kind:hi to:0x800DBEAC add:0x190 module:btlp
+from:0x80093768 kind:lo to:0x800DBEAC add:0x190 module:btlp
+from:0x8009376C kind:hi to:0x800DBEAC add:0x192 module:btlp
+from:0x80093774 kind:lo to:0x800DBEAC add:0x192 module:btlp
+from:0x8009377C kind:jump to:0x80093664 module:btlp
+from:0x800937A8 kind:hi to:0x800F7A48 add:0xC module:btlp
+from:0x800937B0 kind:lo to:0x800F7A48 add:0xC module:btlp
+from:0x800937C0 kind:hi to:0x800F7A48 add:0x4 module:btlp
+from:0x800937C8 kind:lo to:0x800F7A48 add:0x4 module:btlp
+from:0x800937CC kind:hi to:0x800F7A48 module:btlp
+from:0x800937D4 kind:lo to:0x800F7A48 module:btlp
+from:0x800937D8 kind:hi to:0x800F7A48 add:0x8 module:btlp
+from:0x800937E0 kind:lo to:0x800F7A48 add:0x8 module:btlp
 from:0x800B7204 kind:hi to:0x800D1EE8 module:btlp
 from:0x800B7208 kind:lo to:0x800D1EE8 module:btlp
 from:0x800B7224 kind:jump to:0x800B724C module:btlp
 from:0x800B722C kind:jump to:0x800B7200 add:0x3C module:btlp
 from:0x800B7234 kind:jump to:0x800B7348 module:btlp
+from:0x800B7274 kind:jump to:0x800B724C add:0xE8 module:btlp
+from:0x800B7298 kind:jump to:0x80082798 module:btlp
+from:0x800B72D0 kind:jump to:0x800B724C add:0xA4 module:btlp
+from:0x800B72F0 kind:jump to:0x800B7470 module:btlp
+from:0x800B72F8 kind:jump to:0x80093FC4 module:btlp
+from:0x800B730C kind:jump to:0x800B724C add:0xE8 module:btlp
 from:0x80069B10 kind:hi to:0x800EB5B4 module:btlp
 from:0x80069B14 kind:lo to:0x800EB5B4 module:btlp
 from:0x80069B18 kind:hi to:0x800EB5AC module:btlp
@@ -1030,8 +1567,32 @@ from:0x8007A920 kind:lo to:0x800EB9A4 module:btlp
 from:0x8007A924 kind:hi to:0x800EB9A8 module:btlp
 from:0x8007A928 kind:lo to:0x800EB9A8 module:btlp
 from:0x8007A92C kind:jump to:0x80079280 module:btlp
+from:0x8007A970 kind:jump to:0x8007A944 add:0xA0 module:btlp
+from:0x8007A984 kind:jump to:0x8007A944 add:0xA0 module:btlp
+from:0x8007A98C kind:hi to:0x800EB99C module:btlp
+from:0x8007A990 kind:lo to:0x800EB99C module:btlp
+from:0x8007A994 kind:hi to:0x800EB9A0 module:btlp
+from:0x8007A998 kind:lo to:0x800EB9A0 module:btlp
+from:0x8007A99C kind:jump to:0x8007A944 add:0xA0 module:btlp
+from:0x8007A9B4 kind:jump to:0x8007A944 add:0x8C module:btlp
+from:0x8007A9D4 kind:hi to:0x800EB99C module:btlp
+from:0x8007A9D8 kind:lo to:0x800EB99C module:btlp
+from:0x8007A9DC kind:hi to:0x800EB9A0 module:btlp
+from:0x8007A9E0 kind:lo to:0x800EB9A0 module:btlp
+from:0x800C74A0 kind:hi to:0x8005ED98 module:slus
+from:0x800C74A4 kind:lo to:0x8005ED98 module:slus
+from:0x800C74AC kind:hi to:0x8005ED76 module:slus
+from:0x800C74B4 kind:lo to:0x8005ED76 module:slus
+from:0x800C74C4 kind:hi to:0x8005ED81 module:slus
+from:0x800C74CC kind:lo to:0x8005ED81 module:slus
+from:0x800C74DC kind:hi to:0x8005ED9C module:slus
+from:0x800C74E4 kind:lo to:0x8005ED9C module:slus
 from:0x800C7570 kind:hi to:0x8004F4F0 module:slus
 from:0x800C7574 kind:lo to:0x8004F4F0 module:slus
+from:0x800C75C8 kind:hi to:0x8004F4F0 module:slus
+from:0x800C75CC kind:lo to:0x8004F4F0 module:slus
+from:0x800C75F8 kind:hi to:0x8004F4F0 add:0xC8 module:slus
+from:0x800C7600 kind:lo to:0x8004F4F0 add:0xC8 module:slus
 from:0x80096628 kind:hi to:0x800CEDC8 module:btlp
 from:0x8009662C kind:lo to:0x800CEDC8 module:btlp
 from:0x800A986C kind:jump to:0x800C5DD0 module:btlp
@@ -1045,19 +1606,37 @@ from:0x80078CA4 kind:hi to:0x800CE974 module:btlp
 from:0x80078CA8 kind:lo to:0x800CE974 module:btlp
 from:0x80078CC4 kind:jump to:0x80078EB4 module:btlp
 from:0x80078CCC kind:jump to:0x80078F48 module:btlp
+from:0x80093954 kind:hi to:0x800DC1D0 module:btlp
+from:0x8009395C kind:lo to:0x800DC1D0 module:btlp
+from:0x80093960 kind:hi to:0x800F6F18 module:btlp
+from:0x80093964 kind:lo to:0x800F6F18 module:btlp
+from:0x80093968 kind:hi to:0x800DC1D0 add:0x2 module:btlp
+from:0x80093970 kind:lo to:0x800DC1D0 add:0x2 module:btlp
+from:0x80093978 kind:jump to:0x800936E0 module:btlp
 from:0x800939CC kind:jump to:0x80082E5C module:btlp
 from:0x80094754 kind:jump to:0x80082E5C module:btlp
+from:0x8009478C kind:jump to:0x8009476C add:0x108 module:btlp
+from:0x800947A0 kind:jump to:0x8004184C module:slus
+from:0x800947A8 kind:jump to:0x8009476C add:0x108 module:btlp
+from:0x800947E8 kind:jump to:0x8009476C add:0x88 module:btlp
+from:0x8009480C kind:jump to:0x8009476C add:0xAC module:btlp
+from:0x8009485C kind:jump to:0x8004184C module:slus
 from:0x80078FA0 kind:hi to:0x800CEE20 module:btlp
 from:0x80078FA4 kind:lo to:0x800CEE20 module:btlp
 from:0x80078FC4 kind:jump to:0x80078FA0 add:0x40 module:btlp
 from:0x80078FE4 kind:hi to:0x800CE998 module:btlp
 from:0x80078FEC kind:lo to:0x800CE998 module:btlp
+from:0x80079014 kind:jump to:0x8007BAD0 module:btlp
+from:0x80079070 kind:jump to:0x8007BAD0 module:btlp
 from:0x8009F658 kind:jump to:0x8006ACC8 module:btlp
 from:0x8009F660 kind:jump to:0x8006C8E0 module:btlp
 from:0x8009F668 kind:jump to:0x80096944 module:btlp
 from:0x8009F670 kind:jump to:0x800C7778 module:btlp
 from:0x8009F680 kind:jump to:0x80081CFC module:btlp
 from:0x8009F688 kind:jump to:0x8009F650 add:0x20 module:btlp
+from:0x800A1258 kind:jump to:0x800868B0 module:btlp
+from:0x800A1270 kind:hi to:0x8005ED98 module:slus
+from:0x800A1274 kind:lo to:0x8005ED98 module:slus
 from:0x800AD040 kind:hi to:0x800D1EE4 module:btlp
 from:0x800AD044 kind:lo to:0x800D1EE4 module:btlp
 from:0x800AD050 kind:hi to:0x800D23AC module:btlp
@@ -1092,6 +1671,23 @@ from:0x800BAE90 kind:lo to:0x800CEE16 module:btlp
 from:0x800BAEA8 kind:hi to:0x800CEE10 module:btlp
 from:0x800BAEAC kind:lo to:0x800CEE10 module:btlp
 from:0x800BAEB0 kind:jump to:0x800C1A78 module:btlp
+from:0x800BAEDC kind:hi to:0x800F83B0 module:btlp
+from:0x800BAEE0 kind:lo to:0x800F83B0 module:btlp
+from:0x800BAEE8 kind:hi to:0x800CEE12 module:btlp
+from:0x800BAEEC kind:lo to:0x800CEE12 module:btlp
+from:0x800BAEF0 kind:hi to:0x800CEE14 module:btlp
+from:0x800BAEF4 kind:lo to:0x800CEE14 module:btlp
+from:0x800BAEF8 kind:hi to:0x800CEE16 module:btlp
+from:0x800BAEFC kind:lo to:0x800CEE16 module:btlp
+from:0x800BAF10 kind:hi to:0x800CEE10 module:btlp
+from:0x800BAF14 kind:lo to:0x800CEE10 module:btlp
+from:0x800BAF20 kind:hi to:0x800D2730 module:btlp
+from:0x800BAF24 kind:lo to:0x800D2730 module:btlp
+from:0x800BAF28 kind:hi to:0x800D1F04 module:btlp
+from:0x800BAF2C kind:lo to:0x800D1F04 module:btlp
+from:0x800BAF64 kind:hi to:0x800D272C module:btlp
+from:0x800BAF68 kind:lo to:0x800D272C module:btlp
+from:0x800BAF7C kind:jump to:0x80082440 module:btlp
 from:0x8008269C kind:jump to:0x80082670 add:0x4C module:btlp
 from:0x800826B0 kind:hi to:0x800F7D0C module:btlp
 from:0x800826B8 kind:lo to:0x800F7D0C module:btlp
@@ -1129,6 +1725,16 @@ from:0x800AA4CC kind:jump to:0x800C5E08 module:btlp
 from:0x800AA4D4 kind:hi to:0x800F6E18 module:btlp
 from:0x800AA4D8 kind:lo to:0x800F6E18 module:btlp
 from:0x800AA4DC kind:jump to:0x800C5D20 module:btlp
+from:0x80077500 kind:hi to:0x800EB828 module:btlp
+from:0x80077504 kind:lo to:0x800EB828 module:btlp
+from:0x8007750C kind:jump to:0x8002C718 module:slus
+from:0x80077518 kind:jump to:0x8002C650 module:slus
+from:0x80077524 kind:jump to:0x8002C678 module:slus
+from:0x80077570 kind:hi to:0x800EB870 module:btlp
+from:0x80077574 kind:lo to:0x800EB870 module:btlp
+from:0x80077584 kind:jump to:0x8002DEB4 module:slus
+from:0x8007758C kind:hi to:0x800EB87C module:btlp
+from:0x80077590 kind:lo to:0x800EB87C module:btlp
 from:0x800775C4 kind:hi to:0x80065EE0 module:btlp
 from:0x800775C8 kind:lo to:0x80065EE0 module:btlp
 from:0x800775E4 kind:hi to:0x800EB888 module:btlp
@@ -1148,6 +1754,21 @@ from:0x80087048 kind:lo to:0x800CEE1C module:btlp
 from:0x8008704C kind:jump to:0x800C5D20 module:btlp
 from:0x80087058 kind:jump to:0x800C5E38 module:btlp
 from:0x80087060 kind:jump to:0x80082F90 module:btlp
+from:0x8006901C kind:hi to:0x800EB278 module:btlp
+from:0x80069020 kind:lo to:0x800EB278 module:btlp
+from:0x80069038 kind:hi to:0x800EB358 add:0x3E module:btlp
+from:0x8006903C kind:lo to:0x800EB358 add:0x3E module:btlp
+from:0x8006906C kind:hi to:0x800EB278 module:btlp
+from:0x80069070 kind:lo to:0x800EB278 module:btlp
+from:0x80069084 kind:hi to:0x800EB358 add:0x3E module:btlp
+from:0x8006908C kind:lo to:0x800EB358 add:0x3E module:btlp
+from:0x80069090 kind:hi to:0x800EB358 add:0x40 module:btlp
+from:0x80069098 kind:lo to:0x800EB358 add:0x40 module:btlp
+from:0x8006909C kind:hi to:0x800EB358 add:0x42 module:btlp
+from:0x800690A4 kind:lo to:0x800EB358 add:0x42 module:btlp
+from:0x800690A8 kind:hi to:0x800EB358 add:0x44 module:btlp
+from:0x800690B0 kind:lo to:0x800EB358 add:0x44 module:btlp
+from:0x800690B4 kind:jump to:0x80076B48 module:btlp
 from:0x800690D4 kind:hi to:0x800EB470 module:btlp
 from:0x800690D8 kind:lo to:0x800EB470 module:btlp
 from:0x800690EC kind:hi to:0x800CD134 module:btlp
@@ -1204,9 +1825,116 @@ from:0x8006D848 kind:hi to:0x800CD5AE module:btlp
 from:0x8006D84C kind:lo to:0x800CD5AE module:btlp
 from:0x8006D850 kind:hi to:0x800CD5B0 module:btlp
 from:0x8006D854 kind:lo to:0x800CD5B0 module:btlp
+from:0x8006D860 kind:hi to:0x800CD5AC module:btlp
+from:0x8006D864 kind:lo to:0x800CD5AC module:btlp
+from:0x8006D878 kind:hi to:0x800CD5B2 module:btlp
+from:0x8006D87C kind:lo to:0x800CD5B2 module:btlp
+from:0x8006D88C kind:hi to:0x800CD5B0 module:btlp
+from:0x8006D890 kind:lo to:0x800CD5B0 module:btlp
+from:0x8006D894 kind:jump to:0x8006DD08 module:btlp
+from:0x8006D89C kind:hi to:0x800EB27C module:btlp
+from:0x8006D8A0 kind:lo to:0x800EB27C module:btlp
+from:0x8006D8B8 kind:hi to:0x800CD5AE module:btlp
+from:0x8006D8BC kind:lo to:0x800CD5AE module:btlp
+from:0x8006D8C0 kind:jump to:0x8006D57C module:btlp
+from:0x8006D8C8 kind:hi to:0x800EB27C module:btlp
+from:0x8006D8CC kind:lo to:0x800EB27C module:btlp
+from:0x8006D8D4 kind:hi to:0x800CD5B2 module:btlp
+from:0x8006D8D8 kind:lo to:0x800CD5B2 module:btlp
+from:0x8006D8E4 kind:hi to:0x800CD5B0 module:btlp
+from:0x8006D8E8 kind:lo to:0x800CD5B0 module:btlp
+from:0x8006D8F4 kind:hi to:0x800CD5B0 module:btlp
+from:0x8006D8F8 kind:lo to:0x800CD5B0 module:btlp
+from:0x8006D8FC kind:jump to:0x8006D860 add:0x138 module:btlp
+from:0x8006D904 kind:hi to:0x800EB278 module:btlp
+from:0x8006D908 kind:lo to:0x800EB278 module:btlp
+from:0x8006D91C kind:hi to:0x800EB374 module:btlp
+from:0x8006D924 kind:lo to:0x800EB374 module:btlp
+from:0x8006D928 kind:hi to:0x800CD5AC module:btlp
+from:0x8006D92C kind:lo to:0x800CD5AC module:btlp
+from:0x8006D930 kind:jump to:0x8006DD08 module:btlp
+from:0x8006D938 kind:hi to:0x800EB27C module:btlp
+from:0x8006D93C kind:lo to:0x800EB27C module:btlp
+from:0x8006D940 kind:jump to:0x8006D860 add:0x138 module:btlp
+from:0x8006D948 kind:hi to:0x800EB27C module:btlp
+from:0x8006D94C kind:lo to:0x800EB27C module:btlp
+from:0x8006D968 kind:hi to:0x8005F1D4 add:0x60 module:slus
+from:0x8006D970 kind:lo to:0x8005F1D4 add:0x60 module:slus
+from:0x8006D990 kind:hi to:0x800CD5B2 module:btlp
+from:0x8006D994 kind:lo to:0x800CD5B2 module:btlp
+from:0x8006DBE8 kind:hi to:0x8005F1D4 add:0x60 module:slus
+from:0x8006DBEC kind:lo to:0x8005F1D4 add:0x60 module:slus
+from:0x8006DC04 kind:hi to:0x800EB278 module:btlp
+from:0x8006DC08 kind:lo to:0x800EB278 module:btlp
+from:0x8006DC1C kind:hi to:0x800EB374 module:btlp
+from:0x8006DC24 kind:lo to:0x800EB374 module:btlp
+from:0x8006DC48 kind:hi to:0x800E5A7C add:4 module:btlp
+from:0x8006DC50 kind:lo to:0x800E5A7C add:4 module:btlp
+from:0x8006DC64 kind:jump to:0x80082798 module:btlp
+from:0x8006DC80 kind:hi to:0x800F7F10 add:6 module:btlp
+from:0x8006DC84 kind:lo to:0x800F7F10 add:6 module:btlp
+from:0x8006DC90 kind:jump to:0x8001D98C module:slus
+from:0x8006DCA4 kind:hi to:0x800EB278 module:btlp
+from:0x8006DCA8 kind:lo to:0x800EB278 module:btlp
+from:0x8006DCBC kind:hi to:0x800EB374 module:btlp
+from:0x8006DCC4 kind:lo to:0x800EB374 module:btlp
+from:0x8006DCC8 kind:hi to:0x800CD5AC module:btlp
+from:0x8006DCCC kind:lo to:0x800CD5AC module:btlp
+from:0x8006DCD0 kind:jump to:0x8006DD08 module:btlp
+from:0x8006DCD8 kind:hi to:0x800EB27C module:btlp
+from:0x8006DCDC kind:lo to:0x800EB27C module:btlp
+from:0x8006DCE0 kind:jump to:0x8006D718 module:btlp
+from:0x8006DCE8 kind:jump to:0x8007761C module:btlp
+from:0x8009687C kind:jump to:0x80096848 add:0x4C module:btlp
+from:0x800968C8 kind:jump to:0x80096848 add:0x98 module:btlp
 from:0x80096924 kind:jump to:0x800968E8 add:0x54 module:btlp
+from:0x800971E8 kind:jump to:0x80097C1C module:btlp
+from:0x8009720C kind:jump to:0x800971B4 add:0xA8 module:btlp
+from:0x80097218 kind:jump to:0x80097D3C module:btlp
+from:0x80097250 kind:jump to:0x800971B4 add:0xA8 module:btlp
+from:0x800972AC kind:hi to:0x800F7A98 module:btlp
+from:0x800972B0 kind:lo to:0x800F7A98 module:btlp
+from:0x800972B4 kind:hi to:0x800F7B90 module:btlp
+from:0x800972B8 kind:lo to:0x800F7B90 module:btlp
+from:0x800972D8 kind:hi to:0x800CEE2E module:btlp
+from:0x800972DC kind:lo to:0x800CEE2E module:btlp
+from:0x80097310 kind:jump to:0x800972AC add:0xC4 module:btlp
+from:0x80097324 kind:jump to:0x800972AC add:0xC4 module:btlp
+from:0x8009732C kind:jump to:0x8004184C module:slus
+from:0x80097340 kind:jump to:0x800972AC add:0xC0 module:btlp
+from:0x80097348 kind:jump to:0x8004184C module:slus
+from:0x80097350 kind:jump to:0x800972AC add:0xB8 module:btlp
+from:0x80097358 kind:jump to:0x8004184C module:slus
+from:0x80097408 kind:hi to:0x800448CC add:0x11 module:slus
+from:0x80097410 kind:lo to:0x800448CC add:0x11 module:slus
+from:0x80097414 kind:hi to:0x800448CC add:0x12 module:slus
+from:0x8009741C kind:lo to:0x800448CC add:0x12 module:slus
+from:0x80097420 kind:jump to:0x80095E88 module:btlp
+from:0x8009744C kind:hi to:0x8005ED98 add:0x57 module:slus
+from:0x80097454 kind:lo to:0x8005ED98 add:0x57 module:slus
+from:0x8009746C kind:hi to:0x800F7134 module:btlp
+from:0x80097470 kind:lo to:0x800F7134 module:btlp
+from:0x80097474 kind:hi to:0x800F7DB4 module:btlp
+from:0x80097478 kind:lo to:0x800F7DB4 module:btlp
+from:0x80097498 kind:jump to:0x800973D8 add:0xD0 module:btlp
+from:0x80075434 kind:hi to:0x800EB284 module:btlp
+from:0x80075438 kind:lo to:0x800EB284 module:btlp
+from:0x80075448 kind:hi to:0x800EB358 add:0x1A module:btlp
+from:0x80075450 kind:lo to:0x800EB358 add:0x1A module:btlp
+from:0x80075460 kind:hi to:0x800EB284 module:btlp
+from:0x80075464 kind:lo to:0x800EB284 module:btlp
+from:0x80075470 kind:hi to:0x800EB284 module:btlp
+from:0x80075474 kind:lo to:0x800EB284 module:btlp
 from:0x80075490 kind:hi to:0x800C8D00 module:btlp
 from:0x80075494 kind:lo to:0x800C8D00 module:btlp
+from:0x800754F8 kind:hi to:0x800EB298 module:btlp
+from:0x800754FC kind:lo to:0x800EB298 module:btlp
+from:0x80075528 kind:jump to:0x80075490 module:btlp
+from:0x80075568 kind:hi to:0x800EB358 module:btlp
+from:0x8007556C kind:lo to:0x800EB358 module:btlp
+from:0x80075574 kind:hi to:0x8005F1D4 module:slus
+from:0x80075578 kind:lo to:0x8005F1D4 module:slus
+from:0x800755D0 kind:jump to:0x80075564 add:0x78 module:btlp
 from:0x80078EEC kind:hi to:0x800CE9AC module:btlp
 from:0x80078EF0 kind:lo to:0x800CE9AC module:btlp
 from:0x80078F04 kind:hi to:0x800CE998 module:btlp
@@ -1229,6 +1957,11 @@ from:0x8007DE50 kind:lo to:0x800EB9AE module:btlp
 from:0x800826EC kind:jump to:0x800826C8 add:0x44 module:btlp
 from:0x80082700 kind:hi to:0x800F7D0C module:btlp
 from:0x80082708 kind:lo to:0x800F7D0C module:btlp
+from:0x80068820 kind:hi to:0x800CD120 module:btlp
+from:0x80068824 kind:lo to:0x800CD120 module:btlp
+from:0x80068838 kind:jump to:0x80068818 add:0x34 module:btlp
+from:0x80068854 kind:hi to:0x800CD120 module:btlp
+from:0x80068858 kind:lo to:0x800CD120 module:btlp
 from:0x800688CC kind:hi to:0x800CD120 module:btlp
 from:0x800688D0 kind:lo to:0x800CD120 module:btlp
 from:0x80068908 kind:hi to:0x800CD120 module:btlp
@@ -1263,6 +1996,21 @@ from:0x80083094 kind:hi to:0x800F7F10 module:btlp
 from:0x80083098 kind:lo to:0x800F7F10 module:btlp
 from:0x800830BC kind:jump to:0x8001D98C module:slus
 from:0x800830D0 kind:jump to:0x8001D33C module:slus
+from:0x80083118 kind:jump to:0x80082E5C add:0x330 module:btlp
+from:0x80083120 kind:hi to:0x800F7F10 module:btlp
+from:0x80083124 kind:lo to:0x800F7F10 module:btlp
+from:0x8008312C kind:jump to:0x8001D98C module:slus
+from:0x80083138 kind:jump to:0x80083090 module:btlp
+from:0x80083144 kind:hi to:0x800830F0 module:btlp
+from:0x80083148 kind:lo to:0x800830F0 module:btlp
+from:0x8008314C kind:jump to:0x8001BCB4 module:slus
+from:0x80083154 kind:jump to:0x80082E5C add:0x330 module:btlp
+from:0x8008315C kind:hi to:0x800F7F10 module:btlp
+from:0x80083160 kind:lo to:0x800F7F10 module:btlp
+from:0x80083168 kind:jump to:0x8001D98C module:slus
+from:0x80083178 kind:jump to:0x8001BCB4 module:slus
+from:0x80083184 kind:hi to:0x800CEE48 module:btlp
+from:0x80083188 kind:lo to:0x800CEE48 module:btlp
 from:0x800AE418 kind:hi to:0x800F6F1C module:btlp
 from:0x800AE41C kind:lo to:0x800F6F1C module:btlp
 from:0x800AE428 kind:jump to:0x80082828 module:btlp
@@ -1373,6 +2121,7 @@ from:0x80083044 kind:hi to:0x800F7E24 module:btlp
 from:0x80083048 kind:lo to:0x800F7E24 module:btlp
 from:0x80083054 kind:jump to:0x8001DFD8 module:slus
 from:0x800C5D80 kind:jump to:0x800C5D64 module:btlp
+from:0x800C5DB8 kind:jump to:0x800C5D98 module:btlp
 from:0x800C5E20 kind:jump to:0x800C5E08 module:btlp
 from:0x800C5E54 kind:jump to:0x800C5E38 module:btlp
 from:0x800C5DF0 kind:jump to:0x800C5DD0 module:btlp

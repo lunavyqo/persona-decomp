@@ -1,6 +1,38 @@
 #include "types.h"
 #include "casino.h"
 
+void func_80091BB8(void) {
+    if (D_800AC488 != D_800AC489) {
+        if (D_800AC488 != 0) {
+            int *flags;
+
+            flags = &D_800B1284;
+            D_800AC486 = 1;
+            *flags |= 0x14;
+        } else {
+            int *flags;
+
+            flags = &D_800B1284;
+            D_800AC482 = 1;
+            D_800AC484 = 0;
+            *flags &= ~0x10;
+            *flags &= ~4;
+        }
+        D_800AC489 = D_800AC488;
+    }
+}
+
+void func_80091C48(void) {
+    if ((D_800AC488 == 0) && (D_800AC482 == 1)) {
+        D_800AC484++;
+        if ((short)D_800AC484 >= 600) {
+            D_800AC484 = 0;
+            D_800AC482 = 0;
+            D_800AC486 = 0;
+        }
+    }
+}
+
 void func_80091CBC(void) {
     if (D_800AC486 != D_800AC487) {
         if (D_800AC486 == 0) {

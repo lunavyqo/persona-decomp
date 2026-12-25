@@ -31,7 +31,8 @@ typedef struct AdvUnk60 {
     /* 0x4A */ u_char pad_4A[2];
     /* 0x4C */ u_char unk_4C[5];
     /* 0x51 */ u_char unk_51[5];
-    /* 0x56 */ u_char pad_56[2];
+    /* 0x56 */ u_char unk_56;
+    /* 0x57 */ u_char unk_57;
     /* 0x58 */ u_char unk_58[3];
     /* 0x5B */ u_char pad_5B[3];
     /* 0x5E */ u_char unk_5E;
@@ -42,22 +43,26 @@ typedef struct RamUnk44 {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
     /* 0x08 */ u_int flags;
-    /* 0x0C */ u_char pad_0C[8];
+    /* 0x0C */ int unk_0C;
+    /* 0x10 */ int unk_10;
     /* 0x14 */ short unk_14;
     /* 0x16 */ short unk_16;
     /* 0x18 */ short unk_18;
     /* 0x1A */ short unk_1A;
-    /* 0x1C */ u_char pad_1C[4];
+    /* 0x1C */ short unk_1C;
+    /* 0x1E */ short unk_1E;
     /* 0x20 */ u_short unk_20;
     /* 0x22 */ u_short unk_22;
-    /* 0x24 */ u_char pad_24[4];
+    /* 0x24 */ short unk_24;
+    /* 0x26 */ short unk_26;
     /* 0x28 */ u_short unk_28;
-    /* 0x2A */ u_char pad_2A[2];
+    /* 0x2A */ u_short unk_2A;
     /* 0x2C */ u_short unk_2C;
     /* 0x2E */ u_char unk_2E;
     /* 0x2F */ u_char unk_2F;
     /* 0x30 */ u_char unk_30;
-    /* 0x31 */ u_char pad_31[2];
+    /* 0x31 */ u_char pad_31;
+    /* 0x32 */ u_char unk_32;
     /* 0x33 */ u_char unk_33;
     /* 0x34 */ int unk_34;
     /* 0x38 */ int unk_38;
@@ -141,6 +146,9 @@ typedef struct UnkRec44 {
 /* Fixed non-linked high-RAM byte. func_8008B160 loads it with lui 0x801F / lbu 0x2668. */
 #define D_801F2668 (*(u_char *)0x801F2668)
 
+/* Fixed non-linked high-RAM byte. func_8008B094 builds 0x801F2669 with lui/ori. */
+#define D_801F2669 (*(u_char *)0x801F2669)
+
 /* Fixed non-linked high-RAM word. func_8008B240 builds 0x801F266C with lui/ori. */
 #define D_801F266C ((int *)0x801F266C)
 
@@ -188,6 +196,8 @@ typedef struct UnkRec44 {
  * lui+ori, and func_8009D00C reads it via lui+lbu (compile-time constant, not a linker reloc). */
 #define D_801F29C8 ((u_char *)0x801F29C8)
 
+/* Fixed non-linked byte. DNG func_8009526C addresses 0x801F2AC4 with lui+ori. */
+#define D_801F2AC4 ((u_char *)0x801F2AC4)
 /* Fixed non-linked high-RAM byte. S2D.BIN func_8009CF74 reads it with lui+lbu
  * (compile-time constant, not a linker reloc). */
 #define D_801F2AC6 (*(u_char *)0x801F2AC6)
@@ -196,7 +206,15 @@ typedef struct UnkRec44 {
  * (compile-time constants, not linker relocs). */
 #define D_801F2AC9 (*(u_char *)0x801F2AC9)
 #define D_801F2ACA (*(u_char *)0x801F2ACA)
+#define D_801F2ACB (*(u_char *)0x801F2ACB)
 #define D_801F2AEB (*(u_char *)0x801F2AEB)
+/* Fixed non-linked high-RAM byte. ADV.BIN func_80095FBC reads it with lui+lbu. */
+#define D_801F2B30 (*(u_char *)0x801F2B30)
+/* Fixed non-linked high-RAM byte. S2D func_80080DF0 reads it with lui+lbu. */
+/* Fixed non-linked high-RAM byte. DNG.BIN func_80090790 reads it with lui+lbu. */
+/* Fixed non-linked byte bitset. DNG func_800987B0 indexes 0x801F2B38 with lui+lbu,
+ * not a linker reloc. */
+#define D_801F2B38 ((u_char *)0x801F2B38)
 /* Fixed non-linked high-RAM bytes addressed by DNG.BIN with lui+lbu/sb. */
 
 /* Fixed non-linked bitset. BTLP 0x80068BB0 materializes 0x801F2A68 with lui+ori
@@ -220,8 +238,14 @@ typedef struct UnkRec44 {
  * loads 0x801F297C via lui+ori (3C04801F / 3484297C), not a HI/LO linker reloc. */
 
 /* Fixed non-linked work RAM outside S2D.BIN (linked image ends at 0x800BB244).
- * func_800671B4 / func_800671EC / func_80067224 load 0x800FC00C via lui+ori, no reloc. */
+ * func_800671B4 / func_800671EC / func_80067224 load 0x800FC00C via lui+ori, no reloc.
+ * func_8008154C stores 0x800FC010 with lui/sb (compile-time constant, not a reloc). */
 #define D_800FC00C (*(u_char *)0x800FC00C)
+#define D_800FC010 (*(u_char *)0x800FC010)
+
+/* Fixed non-linked byte four bytes after D_800FC00C. S2D func_800815D4 stores it
+ * with lui 0x8010 / sb -0x3FF0 (0x800FC010). Outside every linked section. */
+#define D_800FC010 (*(u_char *)0x800FC010)
 
 /* Fixed non-linked 0x800FD650 table. Records are 0x24 bytes; func_800671B4 clears
  * the three bytes at offset 0x10. 0x800FD660 in other code is that field, not the base. */
@@ -235,6 +259,18 @@ typedef struct UnkRec44 {
 /* Fixed non-linked work RAM. DNG.BIN materializes these with lui+ori (the low
  * half has its sign bit set, so this is not a %hi/%lo linker reloc). */
 #define D_800DC00C ((u_char *)0x800DC00C)
+/* Fixed non-linked 0x44-byte records. DNG.BIN addresses byte 0x1B as
+ * lui 0x800E / sb -0x2FE5 (0x800DD01B), not a linker reloc. */
+typedef struct DngDd44 {
+    /* 0x00 */ u_char unk_00[0x1B];
+    /* 0x1B */ u_char unk_1B;
+    /* 0x1C */ u_char unk_1C;
+    /* 0x1D */ u_char unk_1D[0x27];
+} DngDd44;
+#define D_800DD000 ((DngDd44 *)0x800DD000)
+/* Same 0x44-byte records, 16 entries before D_800DD000. func_8008A6A8 writes
+ * bytes 0x1B/0x1C with lui 0x800E / sb -0x3425, not a linker reloc. */
+#define D_800DCBC0 ((DngDd44 *)0x800DCBC0)
 #define D_800DD662 ((u_char *)0x800DD662)
 
 /* Fixed non-linked ADV.BIN work RAM. func_800960F4 indexes 0x801F256C via lui+addu. */
@@ -321,6 +357,20 @@ struct AdvUnk44;
 /* Fixed non-linked ADV work RAM. ADV.BIN materializes 0x801F297C with lui+ori and
  * indexes it as bytes (compile-time constant, not a linker reloc). */
 
+/* Fixed cell records outside S2D.BIN. func_8007CF4C stores the five header
+ * fields with lui 0x8011 / negative offset, and the grid at 0x80108654 with
+ * lui+ori. None of these are linker relocs. */
+#define D_8010864C (*(u_char *)0x8010864C)
+#define D_8010864D (*(u_char *)0x8010864D)
+#define D_8010864E (*(u_short *)0x8010864E)
+#define D_80108650 (*(u_short *)0x80108650)
+#define D_80108652 (*(u_short *)0x80108652)
+#define D_80108654 (0x80100000 | 0x8654)
+#define D_80108655 ((u_char *)0x80108655)
+#define D_80108656 ((u_char *)0x80108656)
+#define D_80108658 ((u_char *)0x80108658)
+#define D_8010865A ((u_char *)0x8010865A)
+
 /* Fixed non-linked address outside S2D.BIN (linked image ends at 0x800BB244).
  * func_800825CC loads 0x8010B34C via lui+ori (compile-time constant, not a linker reloc). */
 #define D_8010B34C ((u_char *)0x8010B34C)
@@ -347,11 +397,26 @@ struct AdvUnk44;
  * not a %hi/%lo symbol reloc. */
 #define D_800EB34C ((u_char *)0x800EB34C)
 
+/* Fixed non-linked u_short buffer. ADV func_800774D4 passes 0x800DE590 with lui+ori. */
+#define D_800DE590 ((u_short *)(0x800E0000 | 0xE590))
+
 /* Fixed non-linked u_short buffers outside DNG.BIN. func_8007A400 materializes
  * them with lui+ori, so the OR form keeps CC1PSX from sign-adjusting the low half. */
 #define D_800EE180 ((u_short *)(0x800E0000 | 0xE180))
+#define D_800EE590 ((u_short *)(0x800E0000 | 0xE590))
 #define D_800EF580 ((u_short *)(0x800E0000 | 0xF580))
+#define D_800EF58C ((u_short *)(0x800E0000 | 0xF58C))
+#define D_800EF596 ((u_short *)(0x800E0000 | 0xF596))
+#define D_800EF5D0 ((u_short *)(0x800E0000 | 0xF5D0))
+#define D_800EF67C ((u_short *)(0x800E0000 | 0xF67C))
+/* ADV func_80076DF4 materializes these with lui+ori, not a linker reloc. */
+#define D_800EF71C ((u_short *)(0x800E0000 | 0xF71C))
+#define D_800EF736 ((u_short *)(0x800E0000 | 0xF736))
 #define D_800F0980 ((u_short *)(0x800F0000 | 0x0980))
+
+/* 80 halfwords outside DNG.BIN. func_80094510 materializes 0x800F1D80 with
+ * lui+ori, not a linker reloc. */
+#define D_800F1D80 ((u_short *)(0x800F0000 | 0x1D80))
 
 /* Fixed non-linked high-RAM byte. S2D.BIN loads 0x801F5350 with lui+lbu. */
 
@@ -364,6 +429,9 @@ struct AdvUnk44;
 /* Fixed non-linked work RAM. BTLP.BIN at 0x800691F8 passes 0x801C0000 with a bare lui
  * (page-aligned, no linker reloc) and func_800759E4 reads the archive header stored there. */
 #define D_801C0000 ((u_char *)0x801C0000)
+/* Fixed non-linked work RAM. DNG func_80072350 materializes 0x801CD000 with lui+ori.
+ * The OR form keeps the low half unadjusted. It is both the offset table and the base. */
+#define D_801CD000 (0x801C0000 | 0xD000)
 #define D_801DD000 ((u_char *)0x801DD000)
 
 /* Same fixed high-RAM table as D_801F537E, two bytes earlier. S2D at 0x80067454
@@ -471,10 +539,76 @@ typedef struct S2dUnk44 {
 /* Fixed non-linked 0x801F15F2 byte. ADV func_800810D4 stores 1 here with lui+sb. */
 #define D_801F15F2 (*(u_char *)0x801F15F2)
 
+/* 0x2C-byte records at 0x801F15E0. A word is stored at +0x00, the sentinel
+ * halfword is at +0x04 (0x801F15E4), and bytes sit at +0x0E/+0x0F, +0x10,
+ * +0x12, +0x14/+0x15, +0x1A, +0x1C, and +0x1F. lui+addu, not a linker reloc. */
+typedef struct Unk801F15E0 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_short unk_04;
+    /* 0x06 */ u_char pad_06[8];
+    /* 0x0E */ u_char unk_0E;
+    /* 0x0F */ u_char unk_0F;
+    /* 0x10 */ u_char unk_10;
+    /* 0x11 */ u_char pad_11;
+    /* 0x12 */ u_char unk_12;
+    /* 0x13 */ u_char pad_13;
+    /* 0x14 */ u_char unk_14;
+    /* 0x15 */ u_char unk_15;
+    /* 0x16 */ u_char pad_16[4];
+    /* 0x1A */ u_char unk_1A;
+    /* 0x1B */ u_char pad_1B;
+    /* 0x1C */ u_char unk_1C;
+    /* 0x1D */ u_char pad_1D[2];
+    /* 0x1F */ u_char unk_1F;
+    /* 0x20 */ u_char pad_20[0x0C];
+} Unk801F15E0;
+
+#define D_801F15E0 ((Unk801F15E0 *)0x801F15E0)
+
+/* 0x2C-byte records at 0x801F15EC. func_800847D8 writes the halfword at +0x00,
+ * reads the byte at +0x09, and reads the halfword eight bytes before each record
+ * (0x801F15E4). lui+ori, not a linker reloc. 25 records end at 0x801F1A38. */
+typedef struct Unk801F15EC {
+    /* 0x00 */ u_short unk_00;
+    /* 0x02 */ u_char pad_02[7];
+    /* 0x09 */ u_char unk_09;
+    /* 0x0A */ u_char pad_0A[0x22];
+} Unk801F15EC;
+
+#define D_801F15EC ((Unk801F15EC *)0x801F15EC)
+
+/* 0x2C-byte records. func_80084670 reads bytes +0/+1 and writes +2/+3.
+ * lui+addu, not a linker reloc. */
+typedef struct Unk801F15F4 {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_char unk_02;
+    /* 0x03 */ u_char unk_03;
+    /* 0x04 */ u_char pad_04[0x28];
+} Unk801F15F4;
+
+#define D_801F15F4 ((Unk801F15F4 *)0x801F15F4)
+
 /* Fixed non-linked 0x801F15FA byte. ADV stores 1 here with lui+sb. */
 #define D_801F15FA (*(u_char *)0x801F15FA)
 
+/* Work object at 0x801F19F8. func_80081CC4 passes it to func_80084998 and
+ * updates the halfwords at +0x0C..+0x12. lui+offset, not a linker reloc. */
+typedef struct Unk801F19F8 {
+    /* 0x00 */ u_char pad_00[0x0C];
+    /* 0x0C */ short unk_0C;
+    /* 0x0E */ short unk_0E;
+    /* 0x10 */ u_short unk_10;
+    /* 0x12 */ u_short unk_12;
+} Unk801F19F8;
+
+#define D_801F19F8 ((Unk801F19F8 *)0x801F19F8)
+
 struct AdvUnk60;
+
+/* Fixed non-linked high-RAM byte. ADV.BIN func_8007FE18 loads 0x801F1B88 with
+ * lui+lbu. Compile-time constant, not a linker reloc. */
+#define D_801F1B88 (*(u_char *)0x801F1B88)
 
 /* Fixed non-linked high-RAM address outside every linked section. ADV.BIN
  * func_800B19D4 and func_800B1A74 materialize 0x801F1BCC with lui+ori, and callers
@@ -485,6 +619,10 @@ struct AdvUnk60;
  * (preceding function counts 0x17F). func_800968E8 compares the cursor with 0x801F2979
  * via lui+ori, a compile-time constant outside every linked section. */
 #define D_801F2979 ((u_short *)0x801F2979)
+
+/* Fixed non-linked high-RAM word. CASINO.BIN func_80067DD4 loads 0x801F534C with lw
+ * via lui+offset (compile-time constant, not a linker reloc). */
+#define D_801F534C (*(int *)0x801F534C)
 
 /* Fixed non-linked high-RAM byte. S2D.BIN func_8009B4C8 loads 0x801F5350 with lbu
  * via lui+offset (compile-time constant, not a linker reloc). */
@@ -510,6 +648,9 @@ struct AdvUnk60;
 #define D_800DC000 (*(u_long *)0x800DC000)
 #define D_800DC004 (*(u_long *)0x800DC004)
 #define D_800DC008 (*(u_long *)0x800DC008)
+#define D_800DC010 (*(u_char *)0x800DC010)
+/* 68-byte records. ADV func_8008E1A4 materializes 0x800DC838 with lui+ori. */
+#define D_800DC838 ((struct RamUnk44 *)(0x800D0000 | 0xC838))
 
 /* Fixed non-linked work RAM. S2D func_80084518 addresses 0x801F267C with lui+ori
  * (compile-time constant, not a linker reloc). Callers index it as u_short[0x17F]. */
@@ -520,11 +661,18 @@ struct AdvUnk60;
 
 /* Fixed non-linked S2D work buffers, addressed with lui+ori rather than linker relocs. */
 #define D_8010E180 ((u_short *)0x8010E180)
+#define D_8010E590 ((u_short *)0x8010E590)
 #define D_8010F580 ((u_short *)0x8010F580)
 #define D_80110980 ((u_short *)0x80110980)
+/* 80 halfwords. func_80084B8C fills 0x80111D80 with lui+ori (not a linker reloc). */
+#define D_80111D80 ((u_short *)0x80111D80)
 #define D_8010F58C ((u_short *)0x8010F58C)
 #define D_8010F67C ((u_short *)0x8010F67C)
 #define D_801F2AF0 ((u_char *)0x801F2AF0)
+
+/* Fixed non-linked bit table. func_80088E58 addresses 0x801F2B38 with lui 0x801F
+ * plus lbu/sb offset 0x2B38 (compile-time constant, not a linker reloc). */
+#define D_801F2B38 ((u_char *)0x801F2B38)
 
 /* Fixed non-linked 0x801F2584 byte table. ADV.BIN loads it with lui+ori, not a reloc. */
 
@@ -608,6 +756,16 @@ typedef struct DngPartySlot {
 /* DNG.BIN reuses the same fixed buffer as a byte list. */
 #define D_800EAE4C_U8 ((u_char *)0x800EAE4C)
 
+/* Fixed UV cells past DNG.BIN (data ends at 0x800A1F30). func_8008C9A0 writes
+ * the header at 0x800E864C with lui/sb and 0x7C cells at 0x800E8654 with lui+ori.
+ * No linker relocation. The OR form keeps 0x8654 an ori immediate. */
+#define D_800E864C ((struct DngPair8 *)(0x800E0000 | 0x864C))
+#define D_800E8654 ((struct DngPair8 *)(0x800E0000 | 0x8654))
+
+/* Fixed short outside ADV.BIN. func_800710D4 stores 0xCD with lui 0x800F / sh -0x738
+ * and no relocation. */
+#define D_800EF8C8 (*(short *)0x800EF8C8)
+
 /* Fixed non-linked work RAM used by ADV.BIN; all are compile-time constants. */
 #define D_801F2A88 (*(u_short *)0x801F2A88)
 #define D_801F2A8C (*(u_short *)0x801F2A8C)
@@ -624,18 +782,53 @@ typedef struct DngPartySlot {
 #define D_801F2AB8 (*(u_short *)0x801F2AB8)
 #define D_801F2ABC (*(u_short *)0x801F2ABC)
 #define D_801F2AC0 (*(u_short *)0x801F2AC0)
+/* Byte flag. func_8008CC74 loads 0x801F2AC7 with lui 0x801F / lbu 0x2AC7. No reloc. */
+#define D_801F2AC7 (*(u_char *)0x801F2AC7)
 #define D_80118000 0x80118000
 #define D_80118000_TIMS ((u_char *)0x80118000)
 #define D_800C0000 ((u_char *)0x800C0000)
 #define D_800D6000 0x800D6000
 #define D_800D9000 0x800D9000
+
+/* Work object. The base is lui 0x800D / ori 0xCD00. The halfwords at +0x24..+0x2A
+ * are stored through their own %hi/%lo constants. */
+typedef struct AdvDcd00 {
+    /* 0x00 */ u_char unk_00[0x24];
+    /* 0x24 */ u_short unk_24;
+    /* 0x26 */ u_short unk_26;
+    /* 0x28 */ u_short unk_28;
+    /* 0x2A */ u_short unk_2A;
+} AdvDcd00;
+#define D_800DCD00 ((AdvDcd00 *)(0x800D0000 | 0xCD00))
+#define D_800DCD24 (*(u_short *)0x800DCD24)
+#define D_800DCD26 (*(u_short *)0x800DCD26)
+#define D_800DCD28 (*(u_short *)0x800DCD28)
+#define D_800DCD2A (*(u_short *)0x800DCD2A)
 #define D_80118020 ((int *)0x80118020)
 #define D_80130000 ((u_char *)0x80130000)
+/* Fixed non-linked words. CASINO.BIN func_80067588 stores them with lui+sw. */
+#define D_801F29B0 (*(u_int *)0x801F29B0)
+#define D_801F29B4 (*(u_int *)0x801F29B4)
 #define D_801F29BC ((u_char *)0x801F29BC)
 #define D_801F29C0 ((u_char *)0x801F29C0)
 #define D_801F29C4 (*(u_char *)0x801F29C4)
 #define D_800E1E4C (*(int *)0x800E1E4C)
+/* Fixed non-linked bytes and halfword. ADV func_8009699C reads 0x80100066 with lui+lbu. */
+#define D_80100066 (*(u_char *)0x80100066)
+#define D_80100068 (*(u_short *)0x80100068)
+#define D_8010006A (*(u_char *)0x8010006A)
+#define D_8010006B (*(u_char *)0x8010006B)
+/* Fixed non-linked high-RAM. S2D func_800877C0 reads these with lui+lbu/lhu. */
+/* Fixed non-linked word table. ADV func_800AF8D4 indexes 0x801000F0 via lui+lw. */
+#define D_801000F0 ((int *)0x801000F0)
 #define D_80101E4C (*(int *)0x80101E4C)
+/* Fixed non-linked S2D work RAM. func_800677EC uses lui+sh/sw, no reloc. */
+#define D_80101E50 (*(short *)0x80101E50)
+#define D_80101E52 (*(short *)0x80101E52)
+#define D_80101E54 (*(short *)0x80101E54)
+#define D_80101E56 (*(short *)0x80101E56)
+#define D_80101E58 (*(void **)0x80101E58)
+#define D_8010224C ((void *)0x8010224C)
 #define D_800E1E50 (*(short *)0x800E1E50)
 #define D_800E1E52 (*(short *)0x800E1E52)
 #define D_800E1E54 (*(short *)0x800E1E54)
@@ -649,11 +842,16 @@ typedef struct DngPartySlot {
 
 /* Fixed non-linked high-RAM bitmap table. NAME.BIN func_800681A8 builds
  * 0x801E001F + (id & 0xFFFF) * 32 with lui+ori (compile-time constant, not a
- * linker reloc). */
+ * linker reloc). DNG func_80071680 starts one byte earlier and steps by -2. */
+#define D_801E001E ((u_char *)0x801E001E)
 #define D_801E001F ((u_char *)0x801E001F)
 
 /* Fixed non-linked NAME.BIN work buffer and copy source. */
 #define D_801F29A0 ((u_char *)0x801F29A0)
+/* Fixed non-linked high-RAM bytes. ADV.BIN func_80095FBC reads them with lui+lbu. */
+#define D_801F29A8 (*(u_char *)0x801F29A8)
+#define D_801F29A9 (*(u_char *)0x801F29A9)
+/* Fixed non-linked high-RAM bytes. S2D func_80080DF0 reads them with lui+lbu. */
 #define D_801F1C0B ((u_char *)0x801F1C0B)
 
 /* Fixed non-linked END work RAM and staging buffers. */
@@ -663,8 +861,21 @@ typedef struct DngPartySlot {
 #define D_80140004 ((void *)0x80140004)
 #define D_801D0000 ((u_char *)0x801D0000)
 #define D_801D0004 ((void *)0x801D0004)
+/* Fixed non-linked bytes and halfwords. ADV func_8009699C reads them with lui+lbu/lhu. */
+#define D_801F15A4 (*(u_char *)0x801F15A4)
+#define D_801F15A6 (*(u_char *)0x801F15A6)
+#define D_801F15A7 (*(u_char *)0x801F15A7)
+#define D_801F15BE (*(u_short *)0x801F15BE)
+#define D_801F15C0 (*(u_short *)0x801F15C0)
+/* DNG func_8009719C reads these with lui+lbu/lhu. Not linker relocs. */
+/* Fixed non-linked high-RAM. S2D func_800877C0 reads these with lui+lbu/lhu. */
 #define D_801F15C2 (*(u_short *)0x801F15C2)
 #define D_801F15C4 (*(int *)0x801F15C4)
+/* DNG func_8009719C reads 0x80100066..0x8010006B with lui+lbu/lhu. Not linker relocs. */
+#define D_80100066 (*(u_char *)0x80100066)
+#define D_80100068 (*(u_short *)0x80100068)
+#define D_8010006A (*(u_char *)0x8010006A)
+#define D_8010006B (*(u_char *)0x8010006B)
 #define D_801F29CD (*(u_char *)0x801F29CD)
 #define D_801F29CE (*(u_char *)0x801F29CE)
 #define D_801F29EC (*(u_char *)0x801F29EC)
@@ -672,6 +883,7 @@ typedef struct DngPartySlot {
 #define D_801F2AC8 (*(u_char *)0x801F2AC8)
 #define D_801F2AC9 (*(u_char *)0x801F2AC9)
 #define D_801F2ACA (*(u_char *)0x801F2ACA)
+#define D_801F2ACB (*(u_char *)0x801F2ACB)
 #define D_801F2AEB (*(u_char *)0x801F2AEB)
 
 /* Fixed non-linked image data in the low-memory mirror. CASINO.BIN materializes
@@ -683,7 +895,10 @@ typedef struct DngPartySlot {
 #define D_00126FB0 ((u_long *)0x00126FB0)
 #define D_001271F0 ((u_long *)0x001271F0)
 #define D_00127690 ((u_long *)0x00127690)
+#define D_001278D0 ((u_long *)0x001278D0)
 #define D_00127DF0 ((u_long *)0x00127DF0)
+#define D_0012F6CC ((u_long *)0x0012F6CC)
+#define D_00138ED0 ((u_long *)0x00138ED0)
 #define D_001390D4 ((u_long *)0x001390D4)
 #define D_00139194 ((u_long *)0x00139194)
 #define D_00139274 ((u_long *)0x00139274)
@@ -692,10 +907,22 @@ typedef struct DngPartySlot {
 #define D_001394B4 ((u_long *)0x001394B4)
 #define D_00139574 ((u_long *)0x00139574)
 #define D_0013A528 ((u_long *)0x0013A528)
+#define D_0013B9FC ((u_long *)0x0013B9FC)
+#define D_0013BCBC ((u_long *)0x0013BCBC)
+#define D_0013CBFC ((u_long *)0x0013CBFC)
+#define D_0013CF3C ((u_long *)0x0013CF3C)
+#define D_0013D9EC ((u_long *)0x0013D9EC)
 #define D_0013E1D4 ((u_long *)0x0013E1D4)
+#define D_0013E910 ((u_long *)0x0013E910)
 #define D_0013F150 ((u_long *)0x0013F150)
+#define D_00140390 ((u_long *)0x00140390)
+#define D_0014057C ((u_long *)0x0014057C)
+#define D_001408B0 ((u_long *)0x001408B0)
 #define D_00140DD0 ((u_long *)0x00140DD0)
 #define D_001425B4 ((u_long *)0x001425B4)
+#define D_0014270C ((u_long *)0x0014270C)
+#define D_00142C6C ((u_long *)0x00142C6C)
+#define D_0014312C ((u_long *)0x0014312C)
 #define D_00143B10 ((u_long *)0x00143B10)
 #define D_00143E70 ((u_long *)0x00143E70)
 #define D_00143FD0 ((u_long *)0x00143FD0)
@@ -708,7 +935,10 @@ typedef struct DngPartySlot {
 #define D_00144810 ((u_long *)0x00144810)
 #define D_00144D50 ((u_long *)0x00144D50)
 #define D_00145BD0 ((u_long *)0x00145BD0)
+#define D_00145E6C ((u_long *)0x00145E6C)
+#define D_00145F2C ((u_long *)0x00145F2C)
 #define D_00145F30 ((u_long *)0x00145F30)
+#define D_00145FEC ((u_long *)0x00145FEC)
 #define D_00145FF0 ((u_long *)0x00145FF0)
 #define D_001460B0 ((u_long *)0x001460B0)
 #define D_00146170 ((u_long *)0x00146170)
@@ -717,11 +947,21 @@ typedef struct DngPartySlot {
 #define D_001463B0 ((u_long *)0x001463B0)
 #define D_00146470 ((u_long *)0x00146470)
 #define D_00146530 ((u_long *)0x00146530)
+#define D_00146770 ((u_long *)0x00146770)
+#define D_00146C90 ((u_long *)0x00146C90)
+#define D_001471AC ((u_long *)0x001471AC)
 #define D_00147888 ((u_long *)0x00147888)
 #define D_00148974 ((u_long *)0x00148974)
 #define D_0014A414 ((u_long *)0x0014A414)
+#define D_0014ADEC ((u_long *)0x0014ADEC)
+#define D_0014B9BC ((u_long *)0x0014B9BC)
 #define D_0014BC68 ((u_long *)0x0014BC68)
+#define D_0014C20C ((u_long *)0x0014C20C)
 #define D_0014DF08 ((u_long *)0x0014DF08)
+#define D_0014E64C ((u_long *)0x0014E64C)
+#define D_00150AAC ((u_long *)0x00150AAC)
+#define D_00150FEC ((u_long *)0x00150FEC)
+#define D_00151B8C ((u_long *)0x00151B8C)
 #define D_00159634 ((u_long *)0x00159634)
 #define D_0015D128 ((u_long *)0x0015D128)
 #define D_00160228 ((u_long *)0x00160228)

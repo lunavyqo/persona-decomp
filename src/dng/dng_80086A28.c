@@ -3,6 +3,22 @@
 #include "slus.h"
 #include "dng.h"
 
+void func_800865D8(void) {
+    void *sprite;
+
+    sprite = &D_8009B434;
+    func_80076F30(sprite, 2, 0, 0, 0);
+    func_80076F30(sprite, 3, 0, 0, 0);
+    func_80076F30(sprite, 4, 0, 0, 0);
+    func_80077224(2, 0);
+    func_80077224(3, 0);
+    func_80077224(4, 0);
+    func_80077224(D_800A1128[0x1D].unk_00 + 2, 1);
+    func_8007705C(2, 0x42, D_801F2AC9 * 40 + 0xA0, 0x48);
+    func_8007705C(3, 0x42, D_801F2ACA * 40 + 0xA0, 0x60);
+    func_8007705C(4, 0x42, D_801F2AEB * 40 + 0xA0, 0x78);
+}
+
 void func_80086700(void) {
     switch (D_800A1128[0x1D].unk_00) {
     case 0:

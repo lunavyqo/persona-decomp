@@ -2,6 +2,32 @@
 #include "ram.h"
 #include "btlp.h"
 
+int func_80075950(u_char arg0) {
+    u_short *table;
+    int i;
+
+    table = D_8005FB7C;
+    i = 0;
+    for (; i < 0x50; i++) {
+        if ((*table & 0x1FF) == arg0) {
+            if ((*table >> 9) < 0x63) {
+                return (i << 16) | 2;
+            }
+            return i << 16;
+        }
+        table++;
+    }
+
+    table = D_8005FB7C;
+    for (i = 0; i < 0x50; i++) {
+        if ((*table & 0x1FF) == 0) {
+            return (i << 16) | 1;
+        }
+        table++;
+    }
+    /* Not found. The failed loop test is already 0, which is this function's return value. */
+}
+
 int func_800759E4(int arg0, int arg1) {
     u_char *base;
     int off;

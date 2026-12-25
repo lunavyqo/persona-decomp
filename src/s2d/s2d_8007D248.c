@@ -2,6 +2,28 @@
 #include "ram.h"
 #include "s2d.h"
 
+void func_8007CF4C(void) {
+    short i;
+    int base;
+    int off;
+
+    D_8010864C = 0xF8;
+    D_8010864D = 0xF4;
+    D_8010864E = 0x7E80;
+    D_80108650 = 0;
+    D_80108652 = 0x18;
+    i = 0;
+    base = D_80108654;
+    for (; i < 124; i++) {
+        off = i * 8;
+        *(u_char *)(off + base) = (short)(i % 31) * 8;
+        D_80108655[off] = (short)(i / 31) * 12 + 0x50;
+        *(u_short *)(D_80108656 + off) = 0x7E80;
+        *(u_short *)(D_80108658 + off) = 0;
+        *(u_short *)(D_8010865A + off) = 0x18;
+    }
+}
+
 void func_8007D04C(void) {
     u_char *time;
     int count;

@@ -1,6 +1,38 @@
 #include "types.h"
 #include "casino.h"
 
+void func_8008E9FC(void) {
+    int i;
+    u_char idx;
+
+    if (D_800AAC78 == 0) {
+        func_80069464();
+    }
+    if (D_800AAC78 == 1) {
+        func_80069540();
+    }
+    if (D_800AAC78 == 2) {
+        func_80069698();
+    }
+    if (D_800AAC78 == 3) {
+        func_8006E4A4();
+        func_800908A4();
+        func_80094764();
+        func_80090DD0();
+        func_80092488();
+        func_8006D230(0, 0x1A0, 0x80, 0x80, 0x80, 0x20);
+        for (i = 0; i < 11; i++) {
+            idx = (u_char)i;
+            func_80092544(idx);
+            func_80092740(idx, D_800A41B4[i]);
+        }
+    }
+    if (D_800AAC78 == 0x13) {
+        D_800AAC78 = -1;
+        D_800AA278 = 0x12;
+    }
+}
+
 void func_8008EB24(void) {
     int i;
     u_char *ptr;
