@@ -750,7 +750,8 @@
         "src/s2d/s2d_80088E58.c",
         "src/s2d/s2d_8008CC74.c",
         "src/s2d/s2d_8008FBD0.c",
-        "src/s2d/s2d_800816D0.c"
+        "src/s2d/s2d_800816D0.c",
+        "src/s2d/s2d_800702B8.c"
       ]
     },
     {

@@ -684,6 +684,8 @@ struct AdvUnk60;
 #define D_80111D80 ((u_short *)0x80111D80)
 #define D_8010F58C ((u_short *)0x8010F58C)
 #define D_8010F67C ((u_short *)0x8010F67C)
+/* Fixed non-linked short. S2D func_800702B8 stores it with lui+sh, not a linker reloc. */
+#define D_8010F8C8 (*(short *)0x8010F8C8)
 #define D_801F2AF0 ((u_char *)0x801F2AF0)
 
 /* Fixed non-linked bit table. func_80088E58 addresses 0x801F2B38 with lui 0x801F

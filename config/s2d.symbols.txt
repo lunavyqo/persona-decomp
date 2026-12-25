@@ -604,3 +604,7 @@ D_800BB1EC kind:data(word[1]) addr:0x800BB1EC
 D_800BB230 kind:data addr:0x800BB230
 D_8010B680 kind:bss(size=2) addr:0x8010B680
 D_8010B684 kind:bss(size=2) addr:0x8010B684
+func_800692E0 kind:function(size=0x90) addr:0x800692E0
+func_8006F14C kind:function(size=0x42C) addr:0x8006F14C
+func_800702B8 kind:function(size=0x90) addr:0x800702B8
+func_800862B4 kind:function(size=0x6A8) addr:0x800862B4
