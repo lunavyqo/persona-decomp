@@ -942,6 +942,8 @@ from:0x800C0820 kind:hi to:0x800F732E module:btlp
 from:0x800C0824 kind:lo to:0x800F732E module:btlp
 from:0x800C083C kind:jump to:0x800C0560 module:btlp
 from:0x80079100 kind:jump to:0x800790AC add:0x70 module:btlp
+from:0x800791A0 kind:jump to:0x8007BAD0 module:btlp
+from:0x80079220 kind:jump to:0x80079190 add:0x9C module:btlp
 from:0x800796CC kind:hi to:0x800F7218 module:btlp
 from:0x800796D4 kind:lo to:0x800F7218 module:btlp
 from:0x800796D8 kind:jump to:0x80079280 module:btlp

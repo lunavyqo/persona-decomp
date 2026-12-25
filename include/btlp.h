@@ -1065,6 +1065,7 @@ extern BtlRoster D_8005ED38[];
 
 void func_80071890(u_char arg0);
 void func_80078F60(void);
+int func_80079190(BtlTimer *arg0);
 int func_80079240(BtlTimer *arg0);
 int func_800A5014(void);
 void func_800AF1B4(BtlActor *arg0);
