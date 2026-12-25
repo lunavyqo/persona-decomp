@@ -247,6 +247,14 @@ void func_800743EC(void);
 void func_800744FC(void);
 void func_80075D38(void);
 void func_80077784(void);
+void func_80077884(void);
+void func_8007796C(void);
+void func_80077ACC(void);
+void func_80077D34(void);
+void func_80077FF0(void);
+void func_800781F4(void);
+void func_80078360(void);
+void func_800785AC(void);
 void func_80078CAC(void);
 void func_800752FC(void);
 void func_80078C4C(void);
@@ -298,6 +306,7 @@ void func_8006BBA0(CasinoGroup *arg0, short arg1, short arg2, u_char arg3);
 void func_8006BBF4(CasinoGroup *arg0);
 void func_8006C16C(CasinoTransform *arg0);
 extern CasinoCardSet D_800A5380[9];
+extern CasinoCardSet D_800A55FC[6];
 extern CasinoCardSet D_800A7604[3];
 
 void func_80092488(void);
@@ -306,6 +315,7 @@ void func_80092544(u_char arg0);
 void func_80092B30(u_char arg0);
 void func_8006E668(short *arg0, int arg1, short arg2);
 void func_80072F4C(void);
+void func_8008C530(int arg0, int arg1, int arg2, int arg3);
 void func_8008CEB0(short arg0);
 void func_8008CF7C(short arg0);
 void func_8008D048(void);
@@ -782,7 +792,8 @@ typedef struct CasinoGroupMove {
 } CasinoGroupMove;
 
 void func_8006CC94(CasinoGroupMove arg0);
-void func_8006CBD0(CasinoGroup *arg0, short arg1, short arg2, short arg3, short arg4, int arg5,
+void func_8006C0AC(CasinoCardSet *arg0);
+void func_8006CBD0(CasinoGroup *arg0, short arg1, short arg2, int arg3, short arg4, int arg5,
                    int arg6, int arg7, int arg8, int arg9, int arg10);
 void func_80077014(void);
 void func_80070204(u_int arg0);
