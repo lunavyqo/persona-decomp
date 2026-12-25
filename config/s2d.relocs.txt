@@ -2222,3 +2222,60 @@ from:0x8008599C kind:hi to:0x8009F919 module:s2d
 from:0x800859A0 kind:lo to:0x8009F919 module:s2d
 from:0x800859A8 kind:hi to:0x8009F91E module:s2d
 from:0x800859AC kind:lo to:0x8009F91E module:s2d
+from:0x800801B4 kind:jump to:0x8007FA6C module:s2d
+from:0x800801FC kind:hi to:0x800448CC add:0xE module:slus
+from:0x80080204 kind:lo to:0x800448CC add:0xE module:slus
+from:0x80080210 kind:hi to:0x800448CC add:0xE module:slus
+from:0x80080218 kind:lo to:0x800448CC add:0xE module:slus
+from:0x80099E98 kind:hi to:0x800A97BC module:s2d
+from:0x80099E9C kind:lo to:0x800A97BC module:s2d
+from:0x80099EB8 kind:hi to:0x800B77D4 add:0x8 module:s2d
+from:0x80099EC0 kind:lo to:0x800B77D4 add:0x8 module:s2d
+from:0x80099EC4 kind:hi to:0x800A97BC module:s2d
+from:0x80099EC8 kind:lo to:0x800A97BC module:s2d
+from:0x80099ECC kind:hi to:0x800B77D4 module:s2d
+from:0x80099ED4 kind:lo to:0x800B77D4 module:s2d
+from:0x80099ED8 kind:hi to:0x800B77D4 add:0x2 module:s2d
+from:0x80099EE0 kind:lo to:0x800B77D4 add:0x2 module:s2d
+from:0x80099EE4 kind:hi to:0x800B77D4 add:0x4 module:s2d
+from:0x80099EEC kind:lo to:0x800B77D4 add:0x4 module:s2d
+from:0x80099EF0 kind:hi to:0x800B77D4 add:0x6 module:s2d
+from:0x80099EF8 kind:lo to:0x800B77D4 add:0x6 module:s2d
+from:0x80099F08 kind:hi to:0x800B77D4 add:0x9 module:s2d
+from:0x80099F10 kind:lo to:0x800B77D4 add:0x9 module:s2d
+from:0x80099F14 kind:hi to:0x800A97BC module:s2d
+from:0x80099F18 kind:lo to:0x800A97BC module:s2d
+from:0x80099F2C kind:hi to:0x800B77D4 add:0xA module:s2d
+from:0x80099F34 kind:lo to:0x800B77D4 add:0xA module:s2d
+from:0x80099F38 kind:hi to:0x800A97BC module:s2d
+from:0x80099F3C kind:lo to:0x800A97BC module:s2d
+from:0x80099F60 kind:hi to:0x800A97BC module:s2d
+from:0x80099F64 kind:lo to:0x800A97BC module:s2d
+from:0x80075008 kind:jump to:0x80076FF4 module:s2d
+from:0x80075034 kind:jump to:0x800673D4 module:s2d
+from:0x80075050 kind:hi to:0x800BA180 module:s2d
+from:0x80075054 kind:lo to:0x800BA180 module:s2d
+from:0x80075058 kind:hi to:0x8009FA08 module:s2d
+from:0x8007505C kind:lo to:0x8009FA08 module:s2d
+from:0x80075060 kind:hi to:0x8009FA18 module:s2d
+from:0x80075064 kind:lo to:0x8009FA18 module:s2d
+from:0x8007506C kind:hi to:0x8009FAAC module:s2d
+from:0x80075070 kind:lo to:0x8009FAAC module:s2d
+from:0x80075078 kind:hi to:0x8009FA06 module:s2d
+from:0x8007507C kind:lo to:0x8009FA06 module:s2d
+from:0x80075080 kind:hi to:0x8009FA14 module:s2d
+from:0x80075084 kind:lo to:0x8009FA14 module:s2d
+from:0x80075088 kind:hi to:0x8009FA15 module:s2d
+from:0x8007508C kind:lo to:0x8009FA15 module:s2d
+from:0x80075090 kind:hi to:0x8009FA16 module:s2d
+from:0x80075094 kind:lo to:0x8009FA16 module:s2d
+from:0x80075098 kind:hi to:0x8009FA24 module:s2d
+from:0x8007509C kind:lo to:0x8009FA24 module:s2d
+from:0x800750A0 kind:hi to:0x8009FA25 module:s2d
+from:0x800750A4 kind:lo to:0x8009FA25 module:s2d
+from:0x800750A8 kind:hi to:0x8009FA26 module:s2d
+from:0x800750AC kind:lo to:0x8009FA26 module:s2d
+from:0x800750B0 kind:hi to:0x8009FA28 module:s2d
+from:0x800750B4 kind:lo to:0x8009FA28 module:s2d
+from:0x800750B8 kind:jump to:0x8007866C module:s2d
+from:0x800750C4 kind:jump to:0x8007AD4C module:s2d

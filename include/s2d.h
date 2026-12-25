@@ -197,6 +197,17 @@ typedef struct S2dUnk7A88 {
 extern S2dUnk7A64 D_800B7A64[];
 extern S2dUnk7A88 D_800B7A88[];
 
+extern short D_8009FA06;
+extern short D_8009FA08;
+extern u_char D_8009FA14;
+extern u_char D_8009FA15;
+extern short D_8009FA16;
+extern short D_8009FA18;
+extern u_char D_8009FA24;
+extern u_char D_8009FA25;
+extern short D_8009FA26;
+extern short D_8009FA28;
+extern u_int D_8009FAAC;
 extern u_char D_8009FA44;
 extern u_char D_8009FA45;
 extern short D_8009FA46;
@@ -312,6 +323,7 @@ void func_80067454(u_short arg0);
 extern int D_800A9794[8];
 extern int D_800A97B4;
 extern int D_800A97B8;
+extern int D_800A97BC;
 
 void func_800159AC(int arg0, int arg1, short arg2);
 void func_8001BCB4(short arg0, short arg1, void (*fn)(int, int, short));
@@ -384,7 +396,16 @@ typedef struct S2dXferEntry {
     /* 0x08 */ void *data;
 } S2dXferEntry;
 
+typedef struct S2dUnk0C {
+    /* 0x00 */ RECT rect;
+    /* 0x08 */ u_char unk_08;
+    /* 0x09 */ u_char unk_09;
+    /* 0x0A */ u_char unk_0A;
+    /* 0x0B */ u_char pad_0B;
+} S2dUnk0C;
+
 extern S2dXferEntry D_800B74D4[64];
+extern S2dUnk0C D_800B77D4[32];
 
 extern S2dSeqEntry D_800BACE4[];
 extern int D_800BA7E0;
@@ -471,6 +492,8 @@ int func_8007DA98(u_char arg0, int arg1, int arg2);
 u_char func_8007DB40(short arg0);
 int func_8007FA6C(int arg0, short arg1);
 void func_8007FB40(short arg0, u_short *arg1);
+int func_8007FA6C(int arg0, short arg1);
+int func_80080184(short arg0, short arg1);
 int func_80080EA4(int arg0);
 u_char func_80080D64(int arg0, short arg1);
 u_char func_80080DF0(short arg0);
@@ -516,6 +539,7 @@ extern u_short D_8009F258[12];
 extern u_short D_8009F270[32];
 extern u_char D_800BA178;
 extern short D_800BACAC;
+extern short D_800BA180;
 extern short D_800BA1DC;
 extern short D_800BA1E0;
 extern struct RamUnk44 *D_800BA1E4;
@@ -669,6 +693,7 @@ int func_80099DE8(u_char *arg0);
 void func_80099E18(void *arg0, short arg1, short arg2, short arg3, short arg4);
 void func_80099E98(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5, int arg6);
 void func_8009AF30(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5, int arg6);
+                   u_char arg6);
 void func_8009AFB4(int arg0, int arg1);
 void func_8009AFE4(void);
 void func_8009B588(void);
