@@ -381,6 +381,9 @@ typedef struct BtlpEntry {
     /* 0x08 */ u_short flags;
     /* 0x0A */ u_char unk_0A;
     /* 0x0B */ u_char unk_0B;
+    /* 0x0C */ u_char pad_0C[0xC];
+    /* 0x18 */ u_short unk_18;
+    /* 0x1A */ u_short unk_1A;
 } BtlpEntry;
 
 extern u_char D_80065FA0[];
@@ -636,6 +639,7 @@ void func_8007D640(void);
 int func_8007DD88(void);
 void func_80069B08(void);
 void func_8007A8F4(BtlpBytes *arg0);
+void func_8007A944(BtlpEntry *arg0);
 int func_800C756C(int arg0);
 int func_800C75B8(int arg0);
 void func_8007BB08(void);
@@ -1139,6 +1143,7 @@ extern u_char D_800F6CAC[];
 extern short D_800F7E24[];
 extern short D_800F7F10[];
 
+void func_80068818(int arg0);
 int func_800688C4(int arg0);
 void func_8001D98C(short arg0, short arg1);
 void func_8001D33C(short arg0, short arg1, u_char arg2, short arg3);
