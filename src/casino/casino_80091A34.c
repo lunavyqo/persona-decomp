@@ -28,3 +28,33 @@ void func_80091A34(void) {
         }
     }
 }
+
+void func_80091AE8(void) {
+    signed char *flag;
+    int index;
+    u_char count;
+    u_int amount;
+    short *id;
+
+    flag = &D_800B0D27;
+    count = 0;
+    if (*flag != 0) {
+        *flag = 0;
+        index = 0;
+        do {
+            amount = D_800AAC8C[index];
+            if (amount >= 10) {
+                count++;
+                D_800AAC8C[index] = 0;
+                D_800AA938 += amount;
+                func_800924D8(index);
+            }
+            index++;
+        } while (index < 11);
+        if (count != 0) {
+            id = &D_800A9C6E;
+            func_8001D964(*id);
+            func_8001D304(*id, 1, 1);
+        }
+    }
+}
