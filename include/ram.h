@@ -569,6 +569,10 @@ typedef struct Unk801F15F4 {
 
 struct AdvUnk60;
 
+/* Fixed non-linked high-RAM byte. ADV.BIN func_8007FE18 loads 0x801F1B88 with
+ * lui+lbu. Compile-time constant, not a linker reloc. */
+#define D_801F1B88 (*(u_char *)0x801F1B88)
+
 /* Fixed non-linked high-RAM address outside every linked section. ADV.BIN
  * func_800B19D4 and func_800B1A74 materialize 0x801F1BCC with lui+ori, and callers
  * step the same table by 0x60. Compile-time constant, not a linker reloc. */

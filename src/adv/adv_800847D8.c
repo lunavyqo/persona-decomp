@@ -16,7 +16,7 @@ u_char func_80084748(u_char arg0, u_char arg1) {
     return 0xFF;
 }
 
-void func_800847D8(u_short arg0) {
+void func_800847D8(u_short arg0, u_short arg1) {
     int level;
     int sentinel;
     int mark;

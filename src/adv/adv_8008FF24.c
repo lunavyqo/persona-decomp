@@ -16,7 +16,7 @@ short func_8008FF24(u_short arg0) {
     return -1;
 }
 
-int func_8008FF84(u_short arg0) {
+short func_8008FF84(u_short arg0) {
     u_short *table;
     short i;
 
