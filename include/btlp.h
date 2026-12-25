@@ -906,6 +906,8 @@ void func_800807D8(void);
 int func_80098F98(u_char *arg0);
 int func_800868B0(int arg0);
 int func_800A1250(void);
+void func_80098FB0(int arg0);
+extern int D_800F7164[];
 int func_800A1270(void);
 void func_800C6418(void);
 void func_800C66EC(void);
@@ -1338,7 +1340,7 @@ extern short D_800CEE1A;
 extern short D_800CEE1C;
 
 void func_80082F90(int arg0);
-void func_800C5D20(void *arg0, int arg1);
+void func_800C5D20(BtlpNode *node, int arg1);
 void func_800C5E38(BtlpNode *node, u_char value);
 
 void func_800775C0(int arg0);
