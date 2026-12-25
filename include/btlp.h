@@ -922,6 +922,7 @@ void func_80080C7C(void);
 void func_80080C9C(void);
 void func_800B9684(void);
 void func_800B96A4(void);
+void func_800B96C4(BtlpNode *arg0);
 void func_800B99E0(void);
 BtlpNode *func_800B9CBC(void);
 void func_800B9D44(void);

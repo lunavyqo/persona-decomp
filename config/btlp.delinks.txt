@@ -190,7 +190,7 @@ src/btlp/btlp_800B8A50.c:
 src/btlp/btlp_800B8FE0.c:
     .text start:0x800B8FE0 end:0x800B9050
 src/btlp/btlp_800B9684.c:
-    .text start:0x800B9684 end:0x800B96C4
+    .text start:0x800B9684 end:0x800B9820
 src/btlp/btlp_800B99E0.c:
     .text start:0x800B9820 end:0x800B9A68
 src/btlp/btlp_800B9C08.c:
