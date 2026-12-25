@@ -627,7 +627,6 @@ D_800D25AC kind:data(word[4]) addr:0x800D25AC
 D_800D25BC kind:data(word[4]) addr:0x800D25BC
 D_800D25CC kind:data(word[4]) addr:0x800D25CC
 D_800D272C kind:data(word[1]) addr:0x800D272C
-D_800D2730 kind:data(word[1]) addr:0x800D2730
 D_800D2754 kind:data(word[12]) addr:0x800D2754
 D_800D2784 kind:data addr:0x800D2784
 D_800D3774 kind:data addr:0x800D3774
@@ -643,7 +642,7 @@ D_800E20B0 kind:data(word[1]) addr:0x800E20B0
 D_800E20D0 kind:data(word[1]) addr:0x800E20D0
 D_800E2130 kind:data(word[1]) addr:0x800E2130
 D_800E2150 kind:data(word[1]) addr:0x800E2150
-D_800E217C kind:data addr:0x800E217C
+D_800E2170 kind:data addr:0x800E2170
 D_800E2190 kind:data(word[1]) addr:0x800E2190
 D_800E21D0 kind:data(word[1]) addr:0x800E21D0
 D_800E21F0 kind:data(word[1]) addr:0x800E21F0
@@ -703,19 +702,7 @@ D_800EBB3C kind:data(short[1]) addr:0x800EBB3C
 D_800EBB3E kind:data(short[1]) addr:0x800EBB3E
 D_800EBB40 kind:data(short[1]) addr:0x800EBB40
 D_800EBB42 kind:data(short[1]) addr:0x800EBB42
-D_800EBB48 kind:data(byte[2]) addr:0x800EBB48
-D_800EBB4A kind:data(short[1]) addr:0x800EBB4A
-D_800EBB50 kind:data(word[1]) addr:0x800EBB50
-D_800EBB5C kind:data(word[1]) addr:0x800EBB5C
-D_800EBB64 kind:data(word[1]) addr:0x800EBB64
-D_800EBB68 kind:data(word[1]) addr:0x800EBB68
-D_800EBB6C kind:data(short[1]) addr:0x800EBB6C
-D_800EBB6E kind:data(short[1]) addr:0x800EBB6E
-D_800EBCD8 kind:data(short[1]) addr:0x800EBCD8
-D_800EBCDA kind:data(short[1]) addr:0x800EBCDA
-D_800EBCDC kind:data(short[1]) addr:0x800EBCDC
-D_800EBCDE kind:data(short[1]) addr:0x800EBCDE
-D_800EBCE0 kind:data(word[1]) addr:0x800EBCE0
+D_800EBB48 kind:data(byte[0x19C]) addr:0x800EBB48
 D_800EBCE4 kind:data(word[1]) addr:0x800EBCE4
 D_800EBCE8 kind:data(word[1]) addr:0x800EBCE8
 D_800EBCEC kind:data(byte[24]) addr:0x800EBCEC

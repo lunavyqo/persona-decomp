@@ -3,16 +3,13 @@
 
 void func_800BF500(void) {
     int pos[3];
-    BtlUnk8 **field;
     BtlpNode *node;
 
-    /* D_800D2730 is UnkBtlp82728.unk_04; the callee takes the struct base. */
-    field = &D_800D2730;
-    *field = *D_800F83B0;
+    D_800D272C.unk_04 = *D_800F83B0;
     pos[2] = -0x400000;
     pos[0] = 0;
     pos[1] = 0;
-    node = func_80082440((UnkBtlp82728 *)(field - 1), 2, 0, 5, 0, pos, 0x1D, 0xE);
+    node = func_80082440(&D_800D272C, 2, 0, 5, 0, pos, 0x1D, 0xE);
     node->unk_D2 = 0;
     node->unk_00 |= 0x60000001;
 }

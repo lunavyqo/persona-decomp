@@ -7,7 +7,7 @@ void func_80081388(void) {
         D_80100310 = 0;
     }
     func_80083154(&D_801004A8.unk_24, D_801004A8.unk_0C);
-    D_801004A8.unk_24 = (unsigned short)D_801004A8.unk_24 + (unsigned short)D_801004A8.unk_28;
+    D_801004A8.unk_24 += D_801004A8.unk_28;
     if (D_801004A8.unk_24 <
         D_801004A8.unk_10[D_801004A8.unk_20].unk_00 + D_801004A8.unk_10[D_801004A8.unk_20].unk_04) {
         func_80082F2C(0);

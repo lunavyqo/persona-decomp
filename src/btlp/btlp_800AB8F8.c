@@ -3,18 +3,14 @@
 
 void func_800AB798(void) {
     int i;
-    int y;
     int pos[3];
-    u_char *marker;
-    void **slot;
+    BtlpNode **slot;
     BtlpBlockB4 *block;
     BtlpNode *node;
 
     i = 0;
     block = (BtlpBlockB4 *)D_800DCC00;
-    marker = &D_800E217C;
-    y = 0x2C0000;
-    do {
+    for (; i < 5; i++, block++) {
         if (D_8005ED76[i].unk_00 != 0) {
             *D_800D250C[i] = 0xF;
             func_800AF1F0(&D_8005ED38[i], block->unk_30, block->unk_48);
@@ -22,26 +18,23 @@ void func_800AB798(void) {
             *D_800D250C[i] = 1;
         }
         pos[0] = 0xA00000;
-        pos[1] = y;
+        pos[1] = (i * 40 + 44) << 16;
         pos[2] = 0;
-        *marker = (u_char)(i + 5);
-        node = func_800A96D4((BtlpUnk8 *)(marker - 0xC), pos);
+        D_800E2170[1].unk_04 = (u_char)(i + 5);
+        node = func_800A96D4(D_800E2170, pos);
         slot = &D_800D2398[i];
         *slot = node;
-        ((BtlpNode *)*slot)->unk_58 = slot;
+        (*slot)->unk_58 = slot;
         func_800C5DD0(*slot, (short)(i * 4));
-        i++;
         func_800C5D64(*slot, 0x40000000);
         func_80082670(func_800827EC(*slot));
-        block++;
         D_800F7E1C->unk_4C = NULL;
-        y += 0x280000;
-    } while (i < 5);
+    }
 }
 
 void func_800AB8F8(void) {
     int i;
-    void **slot;
+    BtlpNode **slot;
 
     i = 0;
     slot = D_800D2398;

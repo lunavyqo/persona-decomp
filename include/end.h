@@ -156,7 +156,7 @@ extern u_char D_80105DF0[];
 int func_80088DDC(int arg0, u_char *arg1, u_char *arg2);
 int func_8008B72C(int arg0, u_char *arg1, int arg2);
 int func_8008B834(int arg0, int arg1);
-int func_8008B900(int arg0);
+int func_8008B900(void (*callback)(void));
 int func_8008B918(int arg0);
 int func_8008BCA0(u_char **arg0, Unk8008BCA0Slot **arg1);
 void func_8008CBB8(void);

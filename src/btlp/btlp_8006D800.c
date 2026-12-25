@@ -51,8 +51,7 @@ void func_8006D860(void) {
         picked = func_8006DD08(D_800CD5B0);
         D_800EB27C = picked;
         if (picked != -1) {
-            /* D_800CD5AE is stored as a halfword; this call reads its low byte. */
-            func_8006D57C(*(u_char *)&D_800CD5AE);
+            func_8006D57C((u_char)D_800CD5AE);
             D_800CD5B2 = 1;
             D_800CD5B0 &= ~(1 << D_800EB27C);
         } else {

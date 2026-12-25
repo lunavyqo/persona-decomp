@@ -1,11 +1,11 @@
 #include "types.h"
 #include "btlp.h"
 
-int func_800BD3A0(void) {
+BtlpNode *func_800BD3A0(void) {
     return func_800BD408();
 }
 
-int func_800BD3C0(void) {
+BtlpNode *func_800BD3C0(void) {
     return func_800BD408();
 }
 
@@ -13,7 +13,7 @@ void func_800BD3E0(void) {
     func_800C19BC(D_800F6E68, 0);
 }
 
-int func_800BD408(void) {
+BtlpNode *func_800BD408(void) {
     int pos[3];
     int index;
     int i;
@@ -26,7 +26,7 @@ int func_800BD408(void) {
     pos[1] = D_8005ED98[index].actor->unk_0C;
     prev = NULL;
     pos[2] = 0;
-    D_800D2730 = *D_800F83B0;
+    D_800D272C.unk_04 = *D_800F83B0;
     for (; i >= 0; i--) {
         node = func_80082440(&D_800D272C, 2, prev, 5, 0, pos, 0x1D, 0xE);
         node->unk_00 = 0x60000001;
@@ -39,5 +39,5 @@ int func_800BD408(void) {
         }
         prev = node;
     }
-    return (int)node;
+    return node;
 }

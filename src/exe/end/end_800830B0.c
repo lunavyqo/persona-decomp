@@ -13,7 +13,7 @@ void func_80082F44(u_char *arg0, int arg1, u_char *arg2) {
         while (func_8008B72C(arg1, arg2, 0x80) == 0) {
         }
     } while (func_8008B834(1, 0) == -1);
-    func_8008B900((int)func_80083108);
+    func_8008B900(func_80083108);
 }
 
 void func_80083004(u_char *arg0, int arg1, u_char *arg2) {
@@ -36,6 +36,6 @@ void func_800830B0(int arg0, u_char *arg1) {
 }
 
 void func_80083108(void) {
-    func_8008B900(0);
+    func_8008B900(NULL);
     D_800ADF18 = -1;
 }

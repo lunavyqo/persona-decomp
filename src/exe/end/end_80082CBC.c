@@ -129,5 +129,5 @@ void func_80082DF0(u_char *path, u_char *dest) {
         }
         func_800830B0(file.size, dest);
     } while (func_8008B834(1, 0) == -1);
-    func_8008B900((int)func_80083108);
+    func_8008B900(func_80083108);
 }

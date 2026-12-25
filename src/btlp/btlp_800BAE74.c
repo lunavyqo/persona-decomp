@@ -22,7 +22,7 @@ BtlpNode *func_800BAEC8(void) {
     D_800CEE14 = 0xFF;
     D_800CEE16 = 0xFF;
     D_800CEE10 = 0x60;
-    D_800D2730 = *D_800F83B0;
+    D_800D272C.unk_04 = *D_800F83B0;
     i = 2;
     prev = NULL;
     x = 0x3C0000;
