@@ -44,6 +44,10 @@ src/adv/adv_8006E184.c:
     .text start:0x8006E184 end:0x8006E1E4
 src/adv/adv_800710D4.c:
     .text start:0x800710D4 end:0x80071164
+src/adv/adv_80073514.c:
+    .text start:0x80073514 end:0x800735AC
+src/adv/adv_80076DF4.c:
+    .text start:0x80076DF4 end:0x80076E8C
 src/adv/adv_800774D4.c:
     .text start:0x800774D4 end:0x80077558
 src/adv/adv_80077F3C.c:
