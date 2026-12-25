@@ -547,6 +547,7 @@ void func_8007DBA4(int arg0, int arg1);
 void func_8007DF5C(int arg0, int arg1);
 void func_8007E0C8(int arg0, int arg1);
 void func_8008124C(int arg0);
+void func_80081708(u_char arg0, short arg1);
 
 typedef struct CasinoPool {
     /* 0x00 */ u_short *unk_00[2];
@@ -781,6 +782,7 @@ void func_80086774(signed char arg0, u_char arg1);
 void func_80086F58(void);
 void func_800881B0(int arg0);
 void func_800804FC(u_char **arg0, short arg1, short arg2);
+void func_800805AC(u_char arg0);
 void func_800807E4(u_char arg0, u_char arg1, int arg2);
 void func_80080854(u_char arg0, int arg1);
 void func_80080934(u_char arg0, int arg1);
