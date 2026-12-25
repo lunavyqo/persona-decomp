@@ -151,6 +151,7 @@ from:0x80066404 kind:word to:0x8009A800 add:0x40 module:dng
 from:0x80066408 kind:word to:0x8009A800 add:0x3C module:dng
 from:0x8006640C kind:word to:0x8009A800 add:0x38 module:dng
 from:0x80066410 kind:word to:0x8009A800 add:0x34 module:dng
+from:0x80068ED8 kind:jump to:0x80068E94 add:0x78 module:dng
 from:0x8006A24C kind:hi to:0x800A1B7C module:dng
 from:0x8006A250 kind:lo to:0x800A1B7C module:dng
 from:0x8006A254 kind:hi to:0x800A1ADC module:dng
@@ -441,6 +442,19 @@ from:0x80073DE8 kind:hi to:0x800A1EE4 module:dng
 from:0x80073DEC kind:lo to:0x800A1EE4 module:dng
 from:0x80073DFC kind:hi to:0x800A1EE4 module:dng
 from:0x80073E00 kind:lo to:0x800A1EE4 module:dng
+from:0x800821C0 kind:hi to:0x8009BABE module:dng
+from:0x800821C4 kind:lo to:0x8009BABE module:dng
+from:0x800821E8 kind:jump to:0x800821BC add:0x88 module:dng
+from:0x800821FC kind:jump to:0x800821BC add:0x88 module:dng
+from:0x80082204 kind:jump to:0x80082254 module:dng
+from:0x8008220C kind:hi to:0x8009BABE module:dng
+from:0x80082210 kind:lo to:0x8009BABE module:dng
+from:0x8008221C kind:hi to:0x8009BABE module:dng
+from:0x80082220 kind:lo to:0x8009BABE module:dng
+from:0x80082224 kind:jump to:0x800821BC add:0x88 module:dng
+from:0x8008222C kind:jump to:0x800823D8 module:dng
+from:0x80082234 kind:jump to:0x800821BC add:0x88 module:dng
+from:0x8008223C kind:jump to:0x80082CD0 module:dng
 from:0x80085FE4 kind:jump to:0x80094164 module:dng
 from:0x80085FF4 kind:hi to:0x800A10F0 module:dng
 from:0x80085FF8 kind:lo to:0x800A10F0 module:dng
@@ -925,6 +939,17 @@ from:0x8008B8C0 kind:jump to:0x8008B84C add:0x98 module:dng
 from:0x8008B8D4 kind:hi to:0x8009C7D4 module:dng
 from:0x8008B8D8 kind:lo to:0x8009C7D4 module:dng
 from:0x8008B8E4 kind:jump to:0x8007895C module:dng
+from:0x8008B924 kind:jump to:0x8008AB20 module:dng
+from:0x8008B92C kind:hi to:0x8009BEB8 module:dng
+from:0x8008B930 kind:lo to:0x8009BEB8 module:dng
+from:0x8008B93C kind:jump to:0x80078AA0 module:dng
+from:0x8008B944 kind:jump to:0x8008CB8C module:dng
+from:0x8008B94C kind:jump to:0x8008CAA0 module:dng
+from:0x8008B958 kind:jump to:0x8008BCE4 module:dng
+from:0x8008B964 kind:jump to:0x8008BCE4 module:dng
+from:0x8008B970 kind:jump to:0x8008BCE4 module:dng
+from:0x8008B97C kind:jump to:0x8008BCE4 module:dng
+from:0x8008B988 kind:jump to:0x8008BCE4 module:dng
 from:0x8008D118 kind:jump to:0x8007773C module:dng
 from:0x8008D124 kind:hi to:0x8009CF4C module:dng
 from:0x8008D128 kind:lo to:0x8009CF4C module:dng

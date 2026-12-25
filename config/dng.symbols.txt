@@ -3,6 +3,7 @@ D_80065CCC kind:data(word[8]) addr:0x80065CCC
 D_800662D0 kind:data(word[7]) addr:0x800662D0
 D_8006638C kind:data(word[34]) addr:0x8006638C
 func_8006706C kind:function(size=0x1D70) addr:0x8006706C
+func_80068E94 kind:function(size=0x94) addr:0x80068E94
 func_80068F28 kind:function(size=0x234) addr:0x80068F28
 func_8006A24C kind:function(size=0x48) addr:0x8006A24C
 func_8006B0EC kind:function(size=0x68) addr:0x8006B0EC
@@ -103,6 +104,7 @@ func_800870F4 kind:function(size=0x67C) addr:0x800870F4
 func_80087BD4 kind:function(size=0x518) addr:0x80087BD4
 func_80089218 kind:function(size=0xA78) addr:0x80089218
 func_8008B90C kind:function(size=0x94) addr:0x8008B90C
+func_8008BCE4 kind:function(size=0x2E0) addr:0x8008BCE4
 func_8008CAA0 kind:function(size=0xEC) addr:0x8008CAA0
 func_8008CB8C kind:function(size=0x108) addr:0x8008CB8C
 func_800870CC kind:function(size=0x28) addr:0x800870CC
@@ -231,6 +233,10 @@ func_8007BC48 kind:function(size=0x514) addr:0x8007BC48
 func_8007C15C kind:function(size=0x674) addr:0x8007C15C
 func_8007C7D0 kind:function(size=0x8A4) addr:0x8007C7D0
 func_8007D168 kind:function(size=0x60) addr:0x8007D168
+func_800821BC kind:function(size=0x98) addr:0x800821BC
+func_80082254 kind:function(size=0x184) addr:0x80082254
+func_800823D8 kind:function(size=0x8F8) addr:0x800823D8
+func_80082CD0 kind:function(size=0x360) addr:0x80082CD0
 func_80085FDC kind:function(size=0x80) addr:0x80085FDC
 func_80086A74 kind:function(size=0xF8) addr:0x80086A74
 func_80086B6C kind:function(size=0x23C) addr:0x80086B6C
