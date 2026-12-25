@@ -496,6 +496,7 @@
         "src/dng/dng_8008A9DC.c",
         "src/dng/dng_8008ACCC.c",
         "src/dng/dng_8008ADE0.c",
+        "src/dng/dng_80091C24.c",
         "src/dng/dng_80091DF4.c",
         "src/dng/dng_80094048.c",
         "src/dng/dng_800908C8.c",
