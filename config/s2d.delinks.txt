@@ -141,6 +141,8 @@ src/s2d/s2d_800854C4.c:
     .text start:0x800854C4 end:0x8008553C
 src/s2d/s2d_80085794.c:
     .text start:0x80085794 end:0x800857F8
+src/s2d/s2d_80087FAC.c:
+    .text start:0x80087FAC end:0x80088054
 src/s2d/s2d_800886A0.c:
     .text start:0x800886A0 end:0x80088708
 src/s2d/s2d_80088E58.c:
