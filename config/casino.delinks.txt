@@ -19,6 +19,8 @@ src/casino/casino_800686BC.c:
     .text start:0x800686BC end:0x80068AB4
 src/casino/casino_80068AB4.c:
     .text start:0x80068AB4 end:0x80068FD0
+src/casino/casino_80069464.c:
+    .text start:0x80069464 end:0x80069540
 src/casino/casino_800697D0.c:
     .text start:0x800697D0 end:0x80069850
 src/casino/casino_80069B04.c:
@@ -159,6 +161,8 @@ src/casino/casino_800881B0.c:
     .text start:0x800881B0 end:0x80088274
 src/casino/casino_800887A0.c:
     .text start:0x800887A0 end:0x800888A8
+src/casino/casino_8008A034.c:
+    .text start:0x8008A034 end:0x8008A108
 src/casino/casino_8008A81C.c:
     .text start:0x8008A81C end:0x8008A824
 src/casino/casino_8008BFC4.c:
@@ -171,6 +175,8 @@ src/casino/casino_8008DD4C.c:
     .text start:0x8008DC44 end:0x8008DF34
 src/casino/casino_8008E5CC.c:
     .text start:0x8008E5CC end:0x8008E624
+src/casino/casino_8008E6B0.c:
+    .text start:0x8008E6B0 end:0x8008E784
 src/casino/casino_8008EB24.c:
     .text start:0x8008EB24 end:0x8008EC80
 src/casino/casino_8008ED04.c:
