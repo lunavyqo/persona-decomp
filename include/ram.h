@@ -791,7 +791,8 @@ typedef struct AdvDcd00 {
 
 /* Fixed non-linked high-RAM bitmap table. NAME.BIN func_800681A8 builds
  * 0x801E001F + (id & 0xFFFF) * 32 with lui+ori (compile-time constant, not a
- * linker reloc). */
+ * linker reloc). DNG func_80071680 starts one byte earlier and steps by -2. */
+#define D_801E001E ((u_char *)0x801E001E)
 #define D_801E001F ((u_char *)0x801E001F)
 
 /* Fixed non-linked NAME.BIN work buffer and copy source. */

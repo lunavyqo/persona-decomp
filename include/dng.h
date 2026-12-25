@@ -184,7 +184,7 @@ typedef struct DngUnk0C {
 typedef struct DngMemory {
     /* 0x00000 */ NameEntry unk_00000[160];
     /* 0x01680 */ u_char pad_01680[0x6D2FC];
-    /* 0x6E97C */ u_char unk_6E97C[0x80];
+    /* 0x6E97C */ u_int unk_6E97C[16][2];
     /* 0x6E9FC */ DngUnkC unk_6E9FC;
 } DngMemory;
 
@@ -338,6 +338,14 @@ void func_80090AD8(void);
 void func_80090E44(short arg0);
 int func_80090FFC(short arg0, short arg1);
 int func_80091070(short arg0, short arg1);
+void func_80084A60(void);
+void func_80084B44(void);
+void func_80084C20(void);
+void func_80084D6C(void);
+void func_80085670(void);
+void func_80085760(void);
+void func_800859E0(void);
+void func_80085D4C(void);
 void func_80085F08(void);
 void func_80085FDC(void);
 void func_80086354(void);

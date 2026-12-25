@@ -29,6 +29,8 @@ src/dng/dng_800712A0.c:
     .text start:0x800712A0 end:0x80071344
 src/dng/dng_80071518.c:
     .text start:0x80071518 end:0x8007155C
+src/dng/dng_80071680.c:
+    .text start:0x80071680 end:0x80071760
 src/dng/dng_80072350.c:
     .text start:0x80072350 end:0x800723F0
 src/dng/dng_80072AC8.c:
@@ -98,6 +100,9 @@ src/dng/dng_8007D168.c:
     .text start:0x8007D168 end:0x8007D1C8
 src/dng/dng_800821BC.c:
     .text start:0x800821BC end:0x80082254
+src/dng/dng_80084A60.c:
+    .rodata start:0x80065D74 end:0x80065D98
+    .text start:0x80084A60 end:0x80084B44
 src/dng/dng_80085FDC.c:
     .text start:0x80085F08 end:0x8008605C
 src/dng/dng_80086354.c:
