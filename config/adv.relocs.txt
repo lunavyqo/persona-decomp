@@ -1100,6 +1100,14 @@ from:0x8008CF54 kind:hi to:0x800B9A14 add:0x1 module:adv
 from:0x8008CF5C kind:lo to:0x800B9A14 add:0x1 module:adv
 from:0x8008CF60 kind:hi to:0x800B9A14 add:0x2 module:adv
 from:0x8008CF68 kind:lo to:0x800B9A14 add:0x2 module:adv
+from:0x8008CF84 kind:hi to:0x800B9A14 module:adv
+from:0x8008CF88 kind:lo to:0x800B9A14 module:adv
+from:0x8008CFBC kind:hi to:0x800B9A14 module:adv
+from:0x8008CFC4 kind:lo to:0x800B9A14 module:adv
+from:0x8008CFC8 kind:hi to:0x800B9A14 add:0x1 module:adv
+from:0x8008CFD0 kind:lo to:0x800B9A14 add:0x1 module:adv
+from:0x8008CFD4 kind:hi to:0x800B9A14 add:0x2 module:adv
+from:0x8008CFDC kind:lo to:0x800B9A14 add:0x2 module:adv
 from:0x8008D304 kind:hi to:0x800BA8A0 module:adv
 from:0x8008D308 kind:lo to:0x800BA8A0 module:adv
 from:0x8008D328 kind:jump to:0x80069228 module:adv
@@ -1257,6 +1265,9 @@ from:0x8008F17C kind:jump to:0x8008F1B0 module:adv
 from:0x8008F188 kind:jump to:0x8008F1B0 module:adv
 from:0x8008F194 kind:jump to:0x8008F1B0 module:adv
 from:0x8008FE04 kind:jump to:0x8008FF84 module:adv
+from:0x8008FED4 kind:jump to:0x8008FF84 module:adv
+from:0x8008FF58 kind:jump to:0x8008FF24 add:0x58 module:adv
+from:0x8008FFB8 kind:jump to:0x8008FF84 add:0x58 module:adv
 from:0x800901DC kind:jump to:0x8009019C add:0x64 module:adv
 from:0x800901E8 kind:jump to:0x8009019C add:0x58 module:adv
 from:0x800901F4 kind:jump to:0x800679B4 module:adv
@@ -1556,6 +1567,11 @@ from:0x800AAF28 kind:hi to:0x800448C4 module:slus
 from:0x800AAF30 kind:lo to:0x800448C4 module:slus
 from:0x800AAF44 kind:jump to:0x80067C64 module:adv
 from:0x800AAF5C kind:jump to:0x800692D0 module:adv
+from:0x800ABAA4 kind:jump to:0x80069310 module:adv
+from:0x800ABAAC kind:hi to:0x800BDA78 module:adv
+from:0x800ABAB0 kind:lo to:0x800BDA78 module:adv
+from:0x800ABAC0 kind:jump to:0x80067C64 module:adv
+from:0x800ABAD8 kind:jump to:0x800692D0 module:adv
 from:0x800ABB34 kind:jump to:0x80069310 module:adv
 from:0x800ABB48 kind:hi to:0x800BDA78 module:adv
 from:0x800ABB4C kind:lo to:0x800BDA78 module:adv

@@ -344,6 +344,7 @@ func_800A901C kind:function(size=0x208) addr:0x800A901C
 func_800A93D0 kind:function(size=0x38C) addr:0x800A93D0
 func_800A9820 kind:function(size=0x38) addr:0x800A9820
 func_800AAE78 kind:function(size=0x10C) addr:0x800AAE78
+func_800ABA80 kind:function(size=0x74) addr:0x800ABA80
 func_800ABAF4 kind:function(size=0xA8) addr:0x800ABAF4
 func_800ABB9C kind:function(size=0x9C) addr:0x800ABB9C
 func_800ABC38 kind:function(size=0x40) addr:0x800ABC38
