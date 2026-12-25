@@ -460,6 +460,7 @@
       "small_data": "G0",
       "sources": [
         "src/dng/dng_80074730.c",
+        "src/dng/dng_80074CE4.c",
         "src/dng/dng_800750CC.c",
         "src/dng/dng_80076210.c",
         "src/dng/dng_80076428.c",
@@ -556,6 +557,7 @@
         "src/dng/dng_80086354.c",
         "src/dng/dng_80090E8C.c",
         "src/dng/dng_80090FFC.c",
+        "src/dng/dng_800913EC.c",
         "src/dng/dng_80091FA8.c",
         "src/dng/dng_80093E9C.c",
         "src/dng/dng_800970B0.c",

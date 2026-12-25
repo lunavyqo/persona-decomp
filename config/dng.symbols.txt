@@ -25,6 +25,7 @@ func_8006B9A0 kind:function(size=0xFC) addr:0x8006B9A0
 func_8006BBA0 kind:function(size=0x6C) addr:0x8006BBA0
 func_8006E670 kind:function(size=0xC8) addr:0x8006E670
 func_80074730 kind:function(size=0x10) addr:0x80074730
+func_80074CE4 kind:function(size=0x108) addr:0x80074CE4
 func_800750CC kind:function(size=0x6C) addr:0x800750CC
 func_800771FC kind:function(size=0x28) addr:0x800771FC
 func_80078B28 kind:function(size=0x20) addr:0x80078B28
@@ -46,6 +47,7 @@ func_80078EB4 kind:function(size=0x24) addr:0x80078EB4
 func_80078ED8 kind:function(size=0x38) addr:0x80078ED8
 func_800712A0 kind:function(size=0xA4) addr:0x800712A0
 func_80071344 kind:function(size=0xCC) addr:0x80071344
+func_80071410 kind:function(size=0x108) addr:0x80071410
 func_80071518 kind:function(size=0x44) addr:0x80071518
 func_80071680 kind:function(size=0xE0) addr:0x80071680
 func_80072350 kind:function(size=0xA0) addr:0x80072350
@@ -105,12 +107,16 @@ func_800792AC kind:function(size=0xB0) addr:0x800792AC
 func_80090A6C kind:function(size=0x8) addr:0x80090A6C
 func_80090FFC kind:function(size=0x74) addr:0x80090FFC
 func_80091070 kind:function(size=0x74) addr:0x80091070
+func_800913EC kind:function(size=0x104) addr:0x800913EC
 func_80091620 kind:function(size=0xE8) addr:0x80091620
 func_80091708 kind:function(size=0xB4) addr:0x80091708
 func_800917BC kind:function(size=0x8) addr:0x800917BC
 D_8009A880 kind:data addr:0x8009A880
 D_8009A884 kind:data addr:0x8009A884
 D_8009A938 kind:data(byte[1]) addr:0x8009A938
+D_8009AC24 kind:data addr:0x8009AC24
+D_8009ACC4 kind:data addr:0x8009ACC4
+D_8009ADC0 kind:data addr:0x8009ADC0
 D_8009B4B8 kind:data addr:0x8009B4B8
 D_8009BABC kind:data(short[1]) addr:0x8009BABC
 D_8009BABE kind:data(short[1]) addr:0x8009BABE
@@ -193,6 +199,9 @@ D_8009CF6E kind:data addr:0x8009CF6E
 D_8009CF70 kind:data addr:0x8009CF70
 D_8009CF72 kind:data addr:0x8009CF72
 D_8009D4C0 kind:data(short[30]) addr:0x8009D4C0
+D_8009D730 kind:data addr:0x8009D730
+D_8009D760 kind:data addr:0x8009D760
+D_8009DD50 kind:data addr:0x8009DD50
 D_8009DD5C kind:data addr:0x8009DD5C
 D_8009DEC0 kind:data addr:0x8009DEC0
 D_8009DF40 kind:data addr:0x8009DF40

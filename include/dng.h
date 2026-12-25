@@ -26,6 +26,9 @@ extern u_short D_8009CF6E;
 extern u_short D_8009CF70;
 extern u_short D_8009CF72;
 extern u_short D_8009D4C0[2][15];
+extern u_char *D_8009D730[];
+extern u_char *D_8009D760[];
+extern u_char D_8009DD50[];
 extern u_char D_8009DD5C[];
 extern u_char D_8009DEC0[];
 extern u_char D_8009DF40[];
@@ -155,6 +158,8 @@ extern u_short D_800A1808[];
 extern u_char D_800A196C;
 extern short D_800A1970;
 
+int func_80071410(u_char *arg0, u_char *arg1, NameGfxData *arg2, NameGfx *arg3, short arg4,
+                  short arg5);
 void func_80071518(u_short *arg0, u_short arg1);
 void func_80071680(u_short arg0);
 int func_8007764C(u_int arg0, u_char *arg1, u_short arg2);
@@ -175,6 +180,7 @@ void func_80073774(void);
 void func_800737C0(void);
 void func_800739E4(void);
 void func_80073D4C(void);
+void func_80074CE4(int arg0);
 void func_80068F28(int arg0);
 typedef struct DngUnkC {
     /* 0x00 */ short unk_00;
@@ -353,6 +359,7 @@ void func_80090AD8(void);
 void func_80090E44(short arg0);
 int func_80090FFC(short arg0, short arg1);
 int func_80091070(short arg0, short arg1);
+void func_800913EC(void);
 void func_80084A60(void);
 void func_80084B44(void);
 void func_80084C20(void);
