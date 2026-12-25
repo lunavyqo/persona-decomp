@@ -69,7 +69,7 @@ u_char func_80081BB0(u_char arg0) {
     }
 }
 
-u_char func_80081C50(AdvUnk1C *arg0) {
+u_char func_80081C50(AdvUnk2C *arg0) {
     AdvCellMap *map;
     u_char count;
     u_char index;
@@ -80,7 +80,7 @@ u_char func_80081C50(AdvUnk1C *arg0) {
     count = *map->unk_18;
     index = 0;
     if (count != 0) {
-        key = arg0->unk_1C;
+        key = arg0->unk_1C.key;
         entry = map->unk_1C;
         do {
             if (key == entry[index].unk_00) {

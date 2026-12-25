@@ -14,22 +14,16 @@ void func_8006766C(u_char arg0, int arg1, int arg2, int arg3) {
 }
 
 void func_800676C4(void) {
-    volatile u_char *entry;
     u_char *counter;
+    u_char *base;
     int i;
 
-    /* volatile u_char * keeps one pointer. A plain u_char * at -O2 splits the
-     * three stores across 0x800DD661 and 0x800DD662. Retail is sb -2/-1/0 from
-     * 0x800DD662 only. 0x800DC00C and 0x800DD662 are fixed work RAM past the ADV.BIN
-     * image (data ends at 0x800BDE74); both are lui+ori, not linker relocs. */
     counter = D_800DC00C;
-    i = 0;
-    entry = D_800DD662;
-    for (; i < 512; i++) {
-        entry[-2] = 0;
-        entry[-1] = 0;
-        entry[0] = 0;
-        entry += 0x24;
+    base = D_800DD662;
+    for (i = 0; i < 512; i++) {
+        base[i * 0x24 - 2] = 0;
+        base[i * 0x24 - 1] = 0;
+        base[i * 0x24] = 0;
     }
     *counter = 0;
 }

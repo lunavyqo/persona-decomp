@@ -12,27 +12,17 @@ void func_80086F68(u_char arg0, u_char arg1, short arg2, short arg3) {
 
 void func_80086FE4(void) {
     int level;
-    int sentinel;
-    int mark;
-    u_short *cursor;
-    u_short *end;
+    int j;
     u_char i;
 
-    level = D_801F15EC[0].unk_09;
-    sentinel = 0xFFFF;
-    mark = 0x20;
-    cursor = &D_801F15EC[0].unk_00;
-    end = &D_801F15EC[25].unk_00;
-    do {
-        /* Plain loads are split onto a second pointer at -O2. */
-        if (((volatile u_short *)cursor)[-4] != sentinel &&
-            level >= ((volatile u_char *)cursor)[9]) {
-            *cursor = mark;
+    level = D_801F15D8[0].unk_1C.pos.y;
+    for (j = 0; j < 25; j++) {
+        if (D_801F15D8[j].unk_0C != 0xFFFF && level >= D_801F15D8[j].unk_1C.pos.y) {
+            D_801F15D8[j].unk_14 = 0x20;
         } else {
-            *cursor = 0;
+            D_801F15D8[j].unk_14 = 0;
         }
-        cursor += 22;
-    } while ((int)cursor < (int)end);
+    }
     func_80083D80();
     for (i = 0; i < 8; i++) {
         D_800BD0F0 = &D_800DC10C[i];

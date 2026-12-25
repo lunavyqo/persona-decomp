@@ -59,6 +59,7 @@ void func_800698A8(void) {
         }
         if (D_800BD8B8[i].delay == 0) {
         restart:
+            /* Backward goto avoids CC1PSX -O2 loop hoisting of &D_800BD8B8. */
             command = D_800BD8B8[i].command;
             if (*command == -3) {
                 D_800BD8B8[i].command = command + 1;

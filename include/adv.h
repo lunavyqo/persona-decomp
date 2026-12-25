@@ -82,11 +82,6 @@ typedef struct AdvCellMap {
     /* 0x30 */ u_char unk_30;
 } AdvCellMap;
 
-typedef struct AdvUnk1C {
-    /* 0x00 */ u_char pad_00[0x1C];
-    /* 0x1C */ u_short unk_1C;
-} AdvUnk1C;
-
 typedef struct AdvUnk24 {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01;
@@ -146,14 +141,19 @@ extern u_char D_800B4678;
 extern u_char D_800B4679;
 extern u_char D_800B4680[];
 extern u_char D_800B48B4[];
-extern int D_80066114[4];
+typedef struct IntroView {
+    /* 0x00 */ int a;
+    /* 0x04 */ int b;
+    /* 0x08 */ int c;
+    /* 0x0C */ int d;
+} IntroView;
+
+extern IntroView D_80066114;
 extern char D_80066124[];
 extern char D_80066138[];
 extern char D_8006614C[];
 extern u_char D_800B9864[];
 extern u_char D_800B9884[];
-extern u_char D_800B989B[];
-extern u_char D_800B98A0[];
 extern short D_800B98E2;
 extern u_char D_800B98F0[];
 extern u_char D_800B9930[];
@@ -172,12 +172,7 @@ extern int D_800BD094;
 extern int D_800BD098;
 extern short D_800BD0D8;
 extern short D_800BD0DC;
-extern u_short D_800BD0E0;
-extern u_short D_800BD0E2;
-extern u_short D_800BD0E4;
-extern u_short D_800BD0E8;
-extern u_short D_800BD0EA[];
-extern u_short D_800BD0EC;
+extern SVECTOR D_800BD0E0[2];
 extern u_char D_800BD0F4;
 extern u_short D_800BD0F8;
 extern u_short D_800BD0FC;
@@ -348,17 +343,17 @@ extern u_char D_800BDE14;
 extern AdvUnk14 D_800BDE2C[];
 
 typedef struct AdvSpin {
-    /* 0x00 */ short c4;
-    /* 0x02 */ short c6;
+    /* 0x00 */ short x0;
+    /* 0x02 */ short y0;
     /* 0x04 */ int pad_04;
-    /* 0x08 */ short cc;
-    /* 0x0A */ short ce;
+    /* 0x08 */ short x1;
+    /* 0x0A */ short y1;
     /* 0x0C */ int pad_0C;
-    /* 0x10 */ short d4;
-    /* 0x12 */ short d6;
+    /* 0x10 */ short x2;
+    /* 0x12 */ short y2;
     /* 0x14 */ int pad_14;
-    /* 0x18 */ short dc;
-    /* 0x1A */ short de;
+    /* 0x18 */ short x3;
+    /* 0x1A */ short y3;
 } AdvSpin;
 
 extern AdvSpin D_800BDDC4;
@@ -476,7 +471,7 @@ u_char func_800819D0(u_char arg0, u_char arg1);
 u_char func_80081AF8(u_char arg0, u_char arg1, int arg2, u_char arg3);
 u_char func_80081BB0(u_char arg0);
 u_char func_80081A60(u_char arg0, u_char arg1);
-u_char func_80081C50(AdvUnk1C *arg0);
+u_char func_80081C50(struct AdvUnk2C *arg0);
 void func_80081CC4(u_char arg0);
 void func_80084670(u_char arg0, u_char arg1);
 u_char func_80084748(u_char arg0, u_char arg1);
@@ -856,13 +851,6 @@ void func_80094C50(short arg0, u_short *arg1);
 void func_800AC158(void);
 int func_800AC1E8(int arg0);
 int func_800AC24C(int arg0);
-
-typedef struct IntroView {
-    /* 0x00 */ int a;
-    /* 0x04 */ int b;
-    /* 0x08 */ int c;
-    /* 0x0C */ int d;
-} IntroView;
 
 typedef struct RamSlot2AC4 {
     /* 0x00 */ u_char unk_00;

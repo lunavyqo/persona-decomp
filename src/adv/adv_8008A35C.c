@@ -11,7 +11,7 @@ void func_8008A35C(void) {
     short y;
     int v;
 
-    view = *(IntroView *)D_80066114;
+    view = D_80066114;
     D_800BDE14 = 1;
     while (D_80057028 != -1) {
     }
@@ -310,17 +310,17 @@ void func_8008A35C(void) {
             func_80067418(D_801000BC, ((i / 60) & 0xF) | 0x30, 0x80, 0x1E, 0x1B);
             func_80067888(((i / 60) & 0xF) | 0x30, 1);
         }
-        D_800BD0EA[0] += 0x80;
-        D_800BD0EA[-4] += 0x80;
+        D_800BD0E0[1].vy += 0x80;
+        D_800BD0E0[0].vy += 0x80;
         func_8008C78C(1);
         func_8008C024(carry, D_800DC000);
         D_800BD0F0 = D_800DC5D4;
         D_800BD0F0->unk_16 -= (short)(i / 16);
     }
     func_800673B4(0x12);
-    D_800B989B[0] = (u_char)D_801F1BA0[0];
-    D_800B98A0[0] = (u_char)D_801F1BA0[0];
-    func_80067D54(D_800B989B - 0x17, 0);
+    D_800B9884[0x17] = (u_char)D_801F1BA0[0];
+    D_800B9884[0x1C] = (u_char)D_801F1BA0[0];
+    func_80067D54(D_800B9884, 0);
     i = D_800BD0D0[0];
     D_800B9A98 = -0x78;
     D_800B9A9A = 0x2C;
@@ -335,8 +335,8 @@ void func_8008A35C(void) {
             func_80067418(D_801000BC, ((v / 60) & 0xF) | 0x30, 0x80, 0x1E, 0x1B);
             func_80067888(((v / 60) & 0xF) | 0x30, 1);
         }
-        D_800BD0EA[0] += 0x80;
-        D_800BD0EA[-4] += 0x80;
+        D_800BD0E0[1].vy += 0x80;
+        D_800BD0E0[0].vy += 0x80;
         func_8008C024(carry, D_800DC000);
         func_8008C78C(1);
     }
@@ -346,16 +346,16 @@ void func_8008A35C(void) {
     func_8001D75C(D_801F537C[9], 0x7F, 0x7F);
     func_8001D304(D_801F537C[9], 1, 1);
     for (i = 0; i < 64; i++) {
-        D_800BD0EA[0] += 0xA0;
-        D_800BD0EA[-4] += 0xA0;
-        D_800BDDC4.c4 -= 3;
-        D_800BDDC4.c6 -= 3;
-        D_800BDDC4.cc += 3;
-        D_800BDDC4.ce -= 3;
-        D_800BDDC4.d4 -= 3;
-        D_800BDDC4.d6 += 3;
-        D_800BDDC4.dc += 3;
-        D_800BDDC4.de += 3;
+        D_800BD0E0[1].vy += 0xA0;
+        D_800BD0E0[0].vy += 0xA0;
+        D_800BDDC4.x0 -= 3;
+        D_800BDDC4.y0 -= 3;
+        D_800BDDC4.x1 += 3;
+        D_800BDDC4.y1 -= 3;
+        D_800BDDC4.x2 -= 3;
+        D_800BDDC4.y2 += 3;
+        D_800BDDC4.x3 += 3;
+        D_800BDDC4.y3 += 3;
         func_8008C024(carry, D_800DC000);
         func_8008C78C(1);
     }

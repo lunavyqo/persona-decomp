@@ -426,13 +426,35 @@ struct S2dSlot;
 /* Fixed non-linked byte flag. S2D.BIN stores it with lui 0x801F / sb 0x15D4. */
 #define D_801F15D4 ((u_char *)0x801F15D4)
 
-/* Fixed non-linked 0x2C-byte records. ADV.BIN indexes 0x801F15D8 with lui plus
- * a folded field offset (compile-time constant, not a linker reloc). */
+/* Fixed non-linked 0x2C-byte records at 0x801F15D8 (25+ entries). */
 typedef struct AdvUnk2C {
-    /* 0x00 */ u_char pad_00[0x1C];
-    /* 0x1C */ u_char unk_1C;
-    /* 0x1D */ u_char unk_1D;
-    /* 0x1E */ u_char pad_1E[0xE];
+    /* 0x00 */ u_char pad_00[0x08];
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ u_short unk_0C;
+    /* 0x0E */ u_char pad_0E[0x06];
+    /* 0x14 */ u_short unk_14;
+    /* 0x16 */ u_char unk_16;
+    /* 0x17 */ u_char unk_17;
+    /* 0x18 */ u_char unk_18;
+    /* 0x19 */ u_char pad_19;
+    /* 0x1A */ u_char unk_1A;
+    /* 0x1B */ u_char pad_1B;
+    /* 0x1C */ union {
+        u_short key;
+        struct {
+            u_char x;
+            u_char y;
+        } pos;
+    } unk_1C;
+    /* 0x1E */ u_char unk_1E;
+    /* 0x1F */ u_char unk_1F;
+    /* 0x20 */ u_char pad_20[2];
+    /* 0x22 */ u_char unk_22;
+    /* 0x23 */ u_char pad_23;
+    /* 0x24 */ u_char unk_24;
+    /* 0x25 */ u_char pad_25[2];
+    /* 0x27 */ u_char unk_27;
+    /* 0x28 */ u_char pad_28[4];
 } AdvUnk2C;
 
 #define D_801F15D8 ((AdvUnk2C *)(0x801F0000 | 0x15D8))
@@ -509,65 +531,6 @@ typedef struct S2dUnk44 {
 
 /* Fixed non-linked 0x801F5390 halfword. ADV func_800810D4 loads it with lui+lh. */
 #define D_801F5390 (*(short *)0x801F5390)
-
-/* Fixed non-linked 0x801F15EF byte. ADV stores a byte here with lui+sb. */
-#define D_801F15EF (*(u_char *)0x801F15EF)
-
-/* Fixed non-linked 0x801F15F2 byte. ADV func_800810D4 stores 1 here with lui+sb. */
-#define D_801F15F2 (*(u_char *)0x801F15F2)
-
-/* 0x2C-byte records at 0x801F15E0. A word is stored at +0x00, the sentinel
- * halfword is at +0x04 (0x801F15E4), and bytes sit at +0x0E/+0x0F, +0x10,
- * +0x12, +0x14/+0x15, +0x1A, +0x1C, and +0x1F. lui+addu, not a linker reloc. */
-typedef struct Unk801F15E0 {
-    /* 0x00 */ int unk_00;
-    /* 0x04 */ u_short unk_04;
-    /* 0x06 */ u_char pad_06[8];
-    /* 0x0E */ u_char unk_0E;
-    /* 0x0F */ u_char unk_0F;
-    /* 0x10 */ u_char unk_10;
-    /* 0x11 */ u_char pad_11;
-    /* 0x12 */ u_char unk_12;
-    /* 0x13 */ u_char pad_13;
-    /* 0x14 */ u_char unk_14;
-    /* 0x15 */ u_char unk_15;
-    /* 0x16 */ u_char pad_16[4];
-    /* 0x1A */ u_char unk_1A;
-    /* 0x1B */ u_char pad_1B;
-    /* 0x1C */ u_char unk_1C;
-    /* 0x1D */ u_char pad_1D[2];
-    /* 0x1F */ u_char unk_1F;
-    /* 0x20 */ u_char pad_20[0x0C];
-} Unk801F15E0;
-
-#define D_801F15E0 ((Unk801F15E0 *)0x801F15E0)
-
-/* 0x2C-byte records at 0x801F15EC. func_800847D8 writes the halfword at +0x00,
- * reads the byte at +0x09, and reads the halfword eight bytes before each record
- * (0x801F15E4). lui+ori, not a linker reloc. 25 records end at 0x801F1A38. */
-typedef struct Unk801F15EC {
-    /* 0x00 */ u_short unk_00;
-    /* 0x02 */ u_char pad_02[7];
-    /* 0x09 */ u_char unk_09;
-    /* 0x0A */ u_char pad_0A[0x22];
-} Unk801F15EC;
-
-#define D_801F15EC ((Unk801F15EC *)0x801F15EC)
-
-/* 0x2C-byte records. func_80084670 reads bytes +0/+1 and writes +2/+3.
- * lui+addu, not a linker reloc. */
-typedef struct Unk801F15F4 {
-    /* 0x00 */ u_char unk_00;
-    /* 0x01 */ u_char unk_01;
-    /* 0x02 */ u_char unk_02;
-    /* 0x03 */ u_char unk_03;
-    /* 0x04 */ u_char pad_04[0x28];
-} Unk801F15F4;
-
-#define D_801F15F4 ((Unk801F15F4 *)0x801F15F4)
-
-/* Fixed non-linked 0x801F15FA byte. ADV stores 1 here with lui+sb. */
-#define D_801F15FA (*(u_char *)0x801F15FA)
 
 /* Work object at 0x801F19F8. func_80081CC4 passes it to func_80084998 and
  * updates the halfwords at +0x0C..+0x12. lui+offset, not a linker reloc. */
@@ -665,6 +628,8 @@ typedef struct DngPartySlot {
 #define D_801F256C ((u_char *)0x801F256C)
 #define D_801F1C00 ((DngPartySlot *)0x801F1C00)
 #define D_800DC10C ((RamUnk44 *)0x800DC10C)
+/* Element 40 of D_800DC10C; OR keeps low half unsigned so CC1PSX emits lui+ori. */
+#define D_800DCBAC ((RamUnk44 *)(0x800D0000 | 0xCBAC))
 
 /* Fixed non-linked high-RAM shorts. */
 #define D_801F5358 ((short *)0x801F5358)
