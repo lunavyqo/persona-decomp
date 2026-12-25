@@ -160,7 +160,7 @@ src/btlp/btlp_800AAE58.c:
 src/btlp/btlp_800AB160.c:
     .text start:0x800AB160 end:0x800AB188
 src/btlp/btlp_800AB8F8.c:
-    .text start:0x800AB8F8 end:0x800AB948
+    .text start:0x800AB798 end:0x800AB948
 src/btlp/btlp_800ABA84.c:
     .text start:0x800ABA84 end:0x800ABBC4
 src/btlp/btlp_800ABBC4.c:
