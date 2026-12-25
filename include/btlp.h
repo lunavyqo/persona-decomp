@@ -392,6 +392,14 @@ typedef struct BtlFileEnt {
     /* 0x00 */ char name[24];
 } BtlFileEnt;
 
+typedef struct BtlEnt30 {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ u_char unk_04;
+    /* 0x05 */ u_char pad_05[0x2B];
+} BtlEnt30;
+
+extern BtlEnt30 D_800E5A7C[];
+
 typedef struct BtlEnt48 {
     /* 0x00 */ u_short unk_00;
     /* 0x02 */ u_char pad_02[2];
@@ -689,6 +697,7 @@ int func_8006C8E0(void);
 void func_8006CEE0(void *arg0);
 void func_8006D860(void);
 void func_8006DBD0(void);
+void func_8006DBD8(void);
 void func_80078C6C(u_short *arg0);
 typedef struct UnkBtlp790AC {
     /* 0x00 */ u_char pad_00[0x0A];
@@ -722,6 +731,7 @@ void func_800690CC(int arg0);
 void func_80076B48(short arg0, short arg1, short arg2, short arg3);
 void func_8006912C(int arg0, int arg1);
 void func_8006D718(void);
+short func_8006DD08(short arg0);
 void func_8006D800(int arg0, int arg1);
 void func_80075434(void);
 int func_80075490(u_char *arg0);

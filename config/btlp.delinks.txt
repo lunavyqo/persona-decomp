@@ -43,7 +43,7 @@ src/btlp/btlp_8006CEE0.c:
 src/btlp/btlp_8006D800.c:
     .text start:0x8006D718 end:0x8006D860
 src/btlp/btlp_8006DBD0.c:
-    .text start:0x8006DBD0 end:0x8006DBD8
+    .text start:0x8006DBD0 end:0x8006DD08
 src/btlp/btlp_8006DEF4.c:
     .text start:0x8006DEF4 end:0x8006DF58
 src/btlp/btlp_80070944.c:
