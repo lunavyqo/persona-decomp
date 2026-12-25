@@ -113,6 +113,9 @@ void func_8008CCBC(void);
 
 void func_8006A0C8(void);
 void func_8006A24C(void);
+void func_8006A5C8(int arg0);
+void func_8006A694(int arg0);
+void func_8006BBA0(void);
 int func_8006ADE0(void);
 void func_8006B0EC(void);
 void func_8006B154(void);

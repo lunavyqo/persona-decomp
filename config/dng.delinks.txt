@@ -7,6 +7,8 @@ src/dng/dng_8006A0C8.c:
     .text start:0x8006A0C8 end:0x8006A17C
 src/dng/dng_8006A24C.c:
     .text start:0x8006A24C end:0x8006A294
+src/dng/dng_8006A5C8.c:
+    .text start:0x8006A5C8 end:0x8006A694
 src/dng/dng_8006ADE0.c:
     .text start:0x8006ADE0 end:0x8006AE88
 src/dng/dng_8006B0EC.c:
