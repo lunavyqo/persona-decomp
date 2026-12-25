@@ -92,10 +92,14 @@ typedef struct BtlpUnkEC {
     /* 0x4B */ u_char pad_4B[0x15];
     /* 0x60 */ struct BtlpNode *unk_60;
     /* 0x64 */ u_int unk_64;
-    /* 0x68 */ u_char pad_68[0x4F];
+    /* 0x68 */ u_char pad_68[0x18];
+    /* 0x80 */ u_short unk_80;
+    /* 0x82 */ u_char pad_82[0x35];
     /* 0xB7 */ u_char unk_B7;
     /* 0xB8 */ u_char unk_B8;
-    /* 0xB9 */ u_char pad_B9[0x0B];
+    /* 0xB9 */ u_char pad_B9[0x09];
+    /* 0xC2 */ u_char unk_C2;
+    /* 0xC3 */ u_char pad_C3;
     /* 0xC4 */ u_char unk_C4;
     /* 0xC5 */ u_char pad_C5[0x27];
 } BtlpUnkEC;
@@ -137,6 +141,7 @@ extern int D_800F7888[4];
 
 void func_8007DACC(void *arg0, int arg1);
 
+extern u_char D_800F6E64;
 extern u_char D_800F6E68;
 
 struct BtlpNode *func_800C19BC(int arg0, int arg1);
@@ -248,10 +253,15 @@ typedef struct BtlpNode {
     /* 0x44 */ struct BtlpNode *unk_44;
     /* 0x48 */ struct BtlpNode *unk_48;
     /* 0x4C */ struct BtlpNode *unk_4C;
-    /* 0x50 */ u_char pad_50[0x14];
+    /* 0x50 */ u_char pad_50[0x10];
+    /* 0x60 */ BtlUnk8 *unk_60;
     /* 0x64 */ BtlUnk8 *unk_64;
     /* 0x68 */ int unk_68;
-    /* 0x6C */ u_char pad_6C[0x0C];
+    /* 0x6C */ u_char pad_6C[4];
+    /* 0x70 */ u_short unk_70;
+    /* 0x72 */ u_short unk_72;
+    /* 0x74 */ u_short unk_74;
+    /* 0x76 */ u_char pad_76[2];
     /* 0x78 */ int unk_78;
     /* 0x7C */ int unk_7C;
     /* 0x80 */ int unk_80;
@@ -297,7 +307,8 @@ extern int D_800D2754[][2];
 
 typedef struct BtlpUnk10 {
     /* 0x00 */ int unk_00;
-    /* 0x04 */ u_char pad_04[0xC];
+    /* 0x04 */ void (*unk_04)(BtlpNode *);
+    /* 0x08 */ u_char pad_08[8];
 } BtlpUnk10;
 
 extern BtlpUnk10 D_800D2784[];
@@ -667,6 +678,9 @@ extern int D_800CF390[];
 extern void (*D_800CF3D0[])(UnkBtlp *arg0);
 extern void (*D_800CF3EC[])(UnkBtlp *arg0);
 extern void (*D_800CF43C[])(UnkBtlp *arg0);
+extern u_short D_800CEDCC;
+extern u_short D_800CEDCE;
+extern u_short D_800CEDD0;
 extern u_short D_800CEDD8;
 extern u_short *D_800CEDF4;
 extern u_char D_800CEE27;
@@ -678,6 +692,9 @@ void func_8008CA90(UnkBtlp *arg0);
 void func_8008CB0C(UnkBtlp *arg0);
 void func_8008CBCC(UnkBtlp *arg0);
 void func_80081CF4(void);
+void func_800971B4(BtlpUnkEC *arg0, u_char *arg1);
+int func_80097C1C(int arg0);
+int func_80097D3C(int arg0);
 void func_80097274(int arg0, u_char *arg1);
 void func_8009727C(int arg0, u_char *arg1);
 
@@ -692,13 +709,13 @@ void func_8009AD3C(int arg0, void *arg1);
 void func_800ABAAC(void);
 void func_800AD220(void);
 void func_800AD288(void);
-void func_800B8450(u_int *arg0);
-void func_800C166C(u_int *arg0);
+void func_800B8450(BtlpNode *arg0);
+void func_800C166C(BtlpNode *arg0);
 
 extern BtlpUnk8 D_800E20B0[];
 extern void *D_800F6DF8;
 
-void func_8008C888(u_int *arg0);
+void func_8008C888(BtlpNode *arg0);
 void func_800ABBEC(void);
 int func_80082798(BtlUnkB8 *arg0, BtlUnk8 *arg1);
 int func_80082E5C(BtlUnk10 *arg0, int arg1, int arg2);
@@ -802,6 +819,7 @@ void func_800C07A4(void);
 void func_800C07C4(void);
 void func_800C0854(void);
 void func_800C0874(void);
+void func_800C0894(void);
 void func_800C0EA8(void);
 void func_800C0EC8(void);
 void func_800C0F10(void);
