@@ -98,6 +98,8 @@ typedef struct AdvPair8 {
 
 extern u_char D_800B79D4[];
 extern u_char D_800B79D8[];
+extern u_char D_800B79E0[];
+extern u_char D_800B79F0[];
 extern u_char D_800B8054[];
 extern u_char D_800B8B90[];
 extern AdvUnk24 D_800B9A14[];
@@ -302,6 +304,15 @@ typedef struct AdvUnk8 {
     /* 0x06 */ u_short unk_06;
 } AdvUnk8;
 
+/* Fixed cells past the ADV image (ends 0x800BDE74). Header stores are lui+offset
+ * constants. The 124-entry array base is lui+ori. Neither is a linker reloc. */
+#define D_800E864C (*(u_char *)0x800E864C)
+#define D_800E864D (*(u_char *)0x800E864D)
+#define D_800E864E (*(u_short *)0x800E864E)
+#define D_800E8650 (*(u_short *)0x800E8650)
+#define D_800E8652 (*(u_short *)0x800E8652)
+#define D_800E8654 ((AdvUnk8 *)(0x800E0000 | 0x8654))
+
 typedef struct AdvCopyRange {
     /* 0x00 */ u_char count;
     /* 0x01 */ u_char start;
@@ -437,6 +448,7 @@ void func_8006AFB0(void);
 void func_80078608(void);
 void func_800790E8(void);
 void func_8007A72C(short arg0);
+void func_8007E494(void);
 void func_8007E594(void);
 void func_8006B138(void);
 void func_8006E090(void);
@@ -481,6 +493,15 @@ void func_8008A278(void);
 void func_8008A354(void);
 void func_8008C024(int arg0, int arg1);
 void func_8008C510(void);
+
+typedef struct AdvCoord {
+    /* 0x00 */ u_int unk_00;
+    /* 0x04 */ MATRIX coord;
+} AdvCoord;
+
+extern MATRIX D_8005FD94;
+void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
+void func_8008C68C(SVECTOR *arg0, AdvCoord *arg1);
 void func_8008C988(void);
 void func_8008D61C(u_char arg0, u_char arg1, u_char arg2);
 void func_8008D6D0(void);
