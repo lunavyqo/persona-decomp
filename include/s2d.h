@@ -466,6 +466,7 @@ extern u_int D_8009DB40[];
 extern u_int D_8009EBF0;
 extern int D_8009F070;
 extern u_int D_8009F218;
+extern u_short D_8009F270[32];
 extern u_char D_800BA178;
 extern short D_800BACAC;
 extern short D_800BA1DC;

@@ -297,6 +297,7 @@ D_8009E7D8 kind:data addr:0x8009E7D8
 D_8009EA68 kind:data addr:0x8009EA68
 D_8009EBF0 kind:data addr:0x8009EBF0
 D_8009F218 kind:data addr:0x8009F218
+D_8009F270 kind:data(short[32]) addr:0x8009F270
 D_8009F384 kind:data(byte[8]) addr:0x8009F384
 D_8009F3C8 kind:data addr:0x8009F3C8
 D_8009F498 kind:data addr:0x8009F498
