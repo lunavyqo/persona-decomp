@@ -246,6 +246,7 @@ void func_8002B8D4(int arg0);
 void func_8002B914(int arg0, int arg1);
 int func_8002B9B8(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5);
 int func_8002D020(int arg0);
+void func_8002DEB4(u_int *arg0, int arg1, int arg2, int arg3, int arg4);
 int func_80033198(u_short arg0, u_short arg1, u_short arg2, u_short arg3, u_short arg4);
 void func_80033368(u_short arg0, u_short arg1, u_short arg2, u_short arg3, u_short arg4);
 int func_80033798(void);

@@ -2,9 +2,9 @@
 #include "s2d.h"
 
 void func_80094C0C(int arg0) {
-    void *state;
+    S2dUnk1C4 *state;
 
-    state = D_800BAEC8;
+    state = &D_800BAEC8;
     D_800A6190 = arg0;
     func_8009B888(5, state, arg0, 0x1C0, 0x100, 0x200, 0xF8, 0x1E, 1, -0xD0, 0x54);
     D_800BB064 = 0x10;

@@ -614,3 +614,9 @@ D_8009E4B8 kind:data addr:0x8009E4B8
 D_8009E510 kind:data addr:0x8009E510
 D_8009E8A4 kind:data addr:0x8009E8A4
 func_8009BCDC kind:function(size=0xBC) addr:0x8009BCDC
+D_800B7328 kind:data addr:0x800B7328
+func_800979BC kind:function(size=0xC0) addr:0x800979BC
+func_80099250 kind:function(size=0xC0) addr:0x80099250
+D_800B7354 kind:data addr:0x800B7354
+D_800A6B04 kind:data addr:0x800A6B04
+D_800A6B08 kind:data addr:0x800A6B08
