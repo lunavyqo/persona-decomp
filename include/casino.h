@@ -5,6 +5,7 @@
 #include "name.h"
 
 void func_800684D4(u_char *arg0);
+void func_80068510(u_char *arg0, u_char *arg1, int arg2, short arg3);
 extern u_char *D_800B1754;
 extern u_long D_800B5A50;
 
@@ -492,6 +493,10 @@ void func_80078190(void);
 void func_80079774(int arg0);
 void func_8007D710(void);
 void func_8007D774(void);
+void func_8007D948(void);
+void func_8007DBA4(int arg0, int arg1);
+void func_8007DF5C(int arg0, int arg1);
+void func_8007E0C8(int arg0, int arg1);
 void func_8008124C(int arg0);
 
 typedef struct CasinoPool {
@@ -566,6 +571,7 @@ typedef struct CasinoQueue8 {
 extern CasinoQueue16 D_800B5D58;
 extern CasinoQueue8 D_800A9964;
 extern CasinoPool D_800A9C88;
+extern u_char D_800B1FE0;
 extern CasinoTrail D_800B1FE4;
 extern CasinoPoolEntry *D_800B1748[2];
 extern int D_800AA8A0;
