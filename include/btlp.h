@@ -902,7 +902,7 @@ void func_800BA338(void);
 void func_800BA358(void);
 void func_800BA378(void);
 void func_800BA398(void);
-void func_800BB4C4(void);
+BtlpNode *func_800BB4C4(void);
 BtlpNode *func_800BB684(void);
 int func_800BD408(void);
 void func_800BD568(void);
@@ -1131,13 +1131,15 @@ void func_800ABA84(void);
 void func_800ABAEC(void);
 void func_800ABB4C(void);
 
-void func_800BB5EC(int arg0);
+BtlpNode *func_800BB5EC(int arg0);
 
 void func_800BA3B8(void);
 void func_800BA3E0(void);
 void func_800BB49C(void);
 void func_800BBAE4(void);
 void func_800BC300(void);
+BtlpNode *func_800BC328(void);
+BtlpNode *func_800BC454(int arg0, int arg1);
 void func_800BD3E0(void);
 void func_800BDF34(void);
 void func_800BDF88(void);

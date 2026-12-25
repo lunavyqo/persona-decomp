@@ -208,11 +208,11 @@ src/btlp/btlp_800BAE74.c:
 src/btlp/btlp_800BAFE4.c:
     .text start:0x800BAFE4 end:0x800BB004
 src/btlp/btlp_800BB49C.c:
-    .text start:0x800BB49C end:0x800BB4C4
+    .text start:0x800BB49C end:0x800BB5EC
 src/btlp/btlp_800BBAE4.c:
     .text start:0x800BBAE4 end:0x800BBB38
 src/btlp/btlp_800BC2D4.c:
-    .text start:0x800BC2D4 end:0x800BC328
+    .text start:0x800BC2D4 end:0x800BC454
 src/btlp/btlp_800BCA8C.c:
     .text start:0x800BC9F8 end:0x800BCB68
 src/btlp/btlp_800BD3A0.c:
