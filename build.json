@@ -544,6 +544,7 @@
         "src/dng/dng_8007D168.c",
         "src/dng/dng_800821BC.c",
         "src/dng/dng_80084A60.c",
+        "src/dng/dng_80085670.c",
         "src/dng/dng_80085FDC.c",
         "src/dng/dng_80086354.c",
         "src/dng/dng_80090E8C.c",

@@ -87,3 +87,42 @@ void func_8007757C(void) {
     time[1] = 0;
     time[0]++;
 }
+
+int func_8007764C(u_int value, u_char *buf, u_short width) {
+    u_short i;
+    u_int n;
+    u_short last;
+
+    last = 0;
+    n = width;
+    i = 0;
+    if (n != 0) {
+        do {
+            *buf = 0;
+            i++;
+            buf++;
+        } while (i < n);
+    }
+    buf--;
+    if (i != 0) {
+        do {
+            if (value >= D_8009AF90[i]) {
+                *buf = value / D_8009AF90[i];
+                value %= D_8009AF90[i];
+            }
+            i--;
+            buf--;
+        } while (i != 0);
+    }
+    i = 0;
+    if (width != 0) {
+        do {
+            buf++;
+            if (*buf != 0) {
+                last = i;
+            }
+            i++;
+        } while (i < width);
+    }
+    return (short)(last + 1);
+}

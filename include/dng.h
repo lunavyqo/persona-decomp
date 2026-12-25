@@ -98,6 +98,7 @@ extern u_int D_8009AF0C[];
 extern u_int D_8009AF3C[];
 extern u_short D_8009AF48[];
 extern u_int D_8009AF58[];
+extern u_int D_8009AF90[];
 extern u_char D_800A1154;
 extern u_char D_800A10E0;
 extern u_char D_800A10F0;
@@ -240,7 +241,7 @@ typedef struct DngSlot {
     /* 0x18 */ u_char unk_18[0x2C];
 } DngSlot;
 
-void func_8007705C(u_char arg0, int arg1, int arg2, short arg3);
+void func_8007705C(u_char arg0, int arg1, int arg2, int arg3);
 void func_80078A44(u_short *dst, u_short value, u_short width, u_short height, u_short stride);
 void func_80078AA0(u_short *arg0, u_short *arg1, u_short arg2);
 void func_800929C4(void);
@@ -357,6 +358,7 @@ void func_800859E0(void);
 void func_80085D4C(void);
 void func_80085F08(void);
 void func_80085FDC(void);
+void func_8008605C(void);
 void func_80086354(void);
 void func_80086700(void);
 void func_800867D8(void);

@@ -72,7 +72,7 @@ src/dng/dng_800771FC.c:
 src/dng/dng_80077224.c:
     .text start:0x80077224 end:0x800772D4
 src/dng/dng_80077354.c:
-    .text start:0x800772D4 end:0x8007764C
+    .text start:0x800772D4 end:0x8007773C
 src/dng/dng_80077804.c:
     .text start:0x8007773C end:0x80077848
 src/dng/dng_800789BC.c:
@@ -103,6 +103,8 @@ src/dng/dng_800821BC.c:
 src/dng/dng_80084A60.c:
     .rodata start:0x80065D74 end:0x80065D98
     .text start:0x80084A60 end:0x80084B44
+src/dng/dng_80085670.c:
+    .text start:0x80085670 end:0x80085760
 src/dng/dng_80085FDC.c:
     .text start:0x80085F08 end:0x8008605C
 src/dng/dng_80086354.c:
