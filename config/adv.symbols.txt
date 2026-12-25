@@ -67,7 +67,9 @@ D_800BDE40 kind:data addr:0x800BDE40
 D_800BDE44 kind:data addr:0x800BDE44
 func_80069B38 kind:function(size=0x8) addr:0x80069B38
 func_8007C034 kind:function(size=0x108) addr:0x8007C034
+func_8007C13C kind:function(size=0xA4) addr:0x8007C13C
 func_8007C1E0 kind:function(size=0x70) addr:0x8007C1E0
+func_8007C250 kind:function(size=0xA4) addr:0x8007C250
 func_8007C2F4 kind:function(size=0x38) addr:0x8007C2F4
 func_8007C32C kind:function(size=0x114) addr:0x8007C32C
 func_8007C440 kind:function(size=0x70) addr:0x8007C440
