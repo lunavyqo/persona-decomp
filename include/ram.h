@@ -350,6 +350,20 @@ struct AdvUnk44;
 /* Fixed non-linked ADV work RAM. ADV.BIN materializes 0x801F297C with lui+ori and
  * indexes it as bytes (compile-time constant, not a linker reloc). */
 
+/* Fixed cell records outside S2D.BIN. func_8007CF4C stores the five header
+ * fields with lui 0x8011 / negative offset, and the grid at 0x80108654 with
+ * lui+ori. None of these are linker relocs. */
+#define D_8010864C (*(u_char *)0x8010864C)
+#define D_8010864D (*(u_char *)0x8010864D)
+#define D_8010864E (*(u_short *)0x8010864E)
+#define D_80108650 (*(u_short *)0x80108650)
+#define D_80108652 (*(u_short *)0x80108652)
+#define D_80108654 (0x80100000 | 0x8654)
+#define D_80108655 ((u_char *)0x80108655)
+#define D_80108656 ((u_char *)0x80108656)
+#define D_80108658 ((u_char *)0x80108658)
+#define D_8010865A ((u_char *)0x8010865A)
+
 /* Fixed non-linked address outside S2D.BIN (linked image ends at 0x800BB244).
  * func_800825CC loads 0x8010B34C via lui+ori (compile-time constant, not a linker reloc). */
 #define D_8010B34C ((u_char *)0x8010B34C)
