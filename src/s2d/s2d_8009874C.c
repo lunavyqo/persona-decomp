@@ -19,3 +19,37 @@ void func_8009874C(void) {
     }
     D_800A6B20++;
 }
+
+void func_80098800(int arg0) {
+    u_char *time;
+    int frames;
+    u_int hours;
+
+    time = D_801F29BC;
+    frames = time[3];
+    frames += arg0;
+    hours = time[0];
+    if ((u_int)frames >= 60) {
+        if (++time[2] >= 60) {
+            if (++time[1] >= 60) {
+                hours++;
+                if (hours > 100) {
+                    hours = 100;
+                }
+                if (hours == 100) {
+                    hours = 99;
+                    time[1] = 59;
+                    time[2] = 59;
+                    time[0] = hours;
+                    time[3] = 59;
+                    return;
+                }
+                time[1] = 0;
+            }
+            time[2] = 0;
+        }
+        frames = 0;
+    }
+    time[0] = hours;
+    time[3] = frames;
+}
