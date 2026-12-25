@@ -484,7 +484,44 @@ int func_8002A7C8(SVECTOR *arg0, SVECTOR *arg1, SVECTOR *arg2, SVECTOR *arg3, u_
 void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
 void func_8002AC38(void *arg0, u_int *arg1, int arg2, int arg3, int arg4, int arg5, int arg6,
                    int arg7);
+typedef struct POLY_G4 {
+    /* 0x00 */ u_long tag;
+    /* 0x04 */ u_char r0;
+    /* 0x05 */ u_char g0;
+    /* 0x06 */ u_char b0;
+    /* 0x07 */ u_char code;
+    /* 0x08 */ short x0;
+    /* 0x0A */ short y0;
+    /* 0x0C */ u_char r1;
+    /* 0x0D */ u_char g1;
+    /* 0x0E */ u_char b1;
+    /* 0x0F */ u_char pad1;
+    /* 0x10 */ short x1;
+    /* 0x12 */ short y1;
+    /* 0x14 */ u_char r2;
+    /* 0x15 */ u_char g2;
+    /* 0x16 */ u_char b2;
+    /* 0x17 */ u_char pad2;
+    /* 0x18 */ short x2;
+    /* 0x1A */ short y2;
+    /* 0x1C */ u_char r3;
+    /* 0x1D */ u_char g3;
+    /* 0x1E */ u_char b3;
+    /* 0x1F */ u_char pad3;
+    /* 0x20 */ short x3;
+    /* 0x22 */ short y3;
+} POLY_G4;
+
+typedef struct DR_MODE {
+    /* 0x00 */ u_long tag;
+    /* 0x04 */ u_long code[2];
+} DR_MODE;
+
 void func_8002C59C(u_int *arg0, u_int *arg1);
+void func_8002C650(void *arg0, int arg1);
+void func_8002C678(void *arg0, int arg1);
+void func_8002C718(void *arg0);
+void func_8002DEB4(DR_MODE *arg0, int arg1, int arg2, int arg3, RECT *arg4);
 
 typedef struct BtlpUnkC {
     /* 0x00 */ short unk_00;
@@ -762,6 +799,7 @@ int func_8007D734(void);
 void func_800772F0(int arg0, void *arg1);
 void func_800774B8(void);
 void func_800774CC(void);
+void func_800774F8(void);
 void func_8007761C(void);
 void func_80077FA0(int arg0, void *arg1);
 void func_80078244(void);
@@ -870,6 +908,7 @@ void func_800BF5EC(void);
 void func_800BF7CC(void);
 void func_800C0D28(void);
 void func_800C0D50(void);
+void func_800C0DB4(BtlpNode *arg0);
 void func_800C0E80(void);
 void func_800C0EE8(void);
 void func_800C0F50(void);
@@ -1109,6 +1148,8 @@ extern void *D_800F6F0C;
 extern void *D_800F7D5C;
 extern int D_800D256C[4];
 extern short D_800D1F04;
+extern u_char D_800CEE33;
+extern u_char D_800CEE34;
 extern u_char D_800CEE3B;
 extern u_char D_800CEE3C;
 extern u_char D_800CEE3D;
@@ -1161,6 +1202,9 @@ typedef struct BtlpBytes4 {
 } BtlpBytes4;
 
 extern BtlpBytes4 D_80065EE0;
+extern POLY_G4 D_800EB828[2];
+extern DR_MODE D_800EB870;
+extern DR_MODE D_800EB87C;
 extern int D_800EB888;
 extern int D_800EB88C;
 extern int D_800EB890;
