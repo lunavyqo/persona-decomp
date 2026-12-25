@@ -792,6 +792,11 @@ typedef struct AdvDcd00 {
 #define D_801F29C0 ((u_char *)0x801F29C0)
 #define D_801F29C4 (*(u_char *)0x801F29C4)
 #define D_800E1E4C (*(int *)0x800E1E4C)
+/* Fixed non-linked bytes and halfword. ADV func_8009699C reads 0x80100066 with lui+lbu. */
+#define D_80100066 (*(u_char *)0x80100066)
+#define D_80100068 (*(u_short *)0x80100068)
+#define D_8010006A (*(u_char *)0x8010006A)
+#define D_8010006B (*(u_char *)0x8010006B)
 /* Fixed non-linked word table. ADV func_800AF8D4 indexes 0x801000F0 via lui+lw. */
 #define D_801000F0 ((int *)0x801000F0)
 #define D_80101E4C (*(int *)0x80101E4C)
@@ -834,6 +839,12 @@ typedef struct AdvDcd00 {
 #define D_80140004 ((void *)0x80140004)
 #define D_801D0000 ((u_char *)0x801D0000)
 #define D_801D0004 ((void *)0x801D0004)
+/* Fixed non-linked bytes and halfwords. ADV func_8009699C reads them with lui+lbu/lhu. */
+#define D_801F15A4 (*(u_char *)0x801F15A4)
+#define D_801F15A6 (*(u_char *)0x801F15A6)
+#define D_801F15A7 (*(u_char *)0x801F15A7)
+#define D_801F15BE (*(u_short *)0x801F15BE)
+#define D_801F15C0 (*(u_short *)0x801F15C0)
 #define D_801F15C2 (*(u_short *)0x801F15C2)
 #define D_801F15C4 (*(int *)0x801F15C4)
 #define D_801F29CD (*(u_char *)0x801F29CD)
