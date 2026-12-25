@@ -1729,3 +1729,16 @@ from:0x800B1F88 kind:jump to:0x80090158 module:adv
 from:0x800B1F94 kind:jump to:0x8008FF24 module:adv
 from:0x800B1FC4 kind:jump to:0x80090158 module:adv
 from:0x800B2038 kind:jump to:0x800B2018 add:0x34 module:adv
+from:0x8007FD58 kind:jump to:0x8007FD24 add:0x7C module:adv
+from:0x8007FD7C kind:jump to:0x8007FD24 add:0x7C module:adv
+from:0x8007FD98 kind:jump to:0x80083740 module:adv
+from:0x8007CE48 kind:jump to:0x80069310 module:adv
+from:0x8007CE68 kind:hi to:0x80041C60 module:slus
+from:0x8007CE6C kind:lo to:0x80041C60 module:slus
+from:0x8007CE7C kind:jump to:0x80069228 module:adv
+from:0x8008CEB8 kind:jump to:0x8008CF84 module:adv
+from:0x8008CEC8 kind:jump to:0x80067734 module:adv
+from:0x8008CED0 kind:jump to:0x8007E790 module:adv
+from:0x8008CED8 kind:jump to:0x8008CE88 add:0x30 module:adv
+from:0x8008CEE0 kind:jump to:0x80067734 module:adv
+from:0x8008CEE8 kind:jump to:0x8007E790 module:adv

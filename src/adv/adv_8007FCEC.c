@@ -25,3 +25,18 @@ void func_8007FCEC(void) {
         func_8001DF4C(D_801F537C[0], 0x7F, 0x20);
     }
 }
+
+void func_8007FD24(void) {
+    switch (D_801F29B8) {
+    case 0x10:
+    case 0x230:
+    case 0x26B:
+    case 0x26C:
+    case 0x2B9:
+    case 0x2C3:
+    case 0x2CE:
+    case 0x309:
+        func_80083740(0x12C);
+        break;
+    }
+}

@@ -2,7 +2,7 @@
 #include "ram.h"
 #include "adv.h"
 
-int func_80067734(u_char arg0, u_char arg1) {
+int func_80067734(short arg0, short arg1) {
     int clamped;
     u_char *counter;
     int next;
@@ -10,6 +10,8 @@ int func_80067734(u_char arg0, u_char arg1) {
     /* Cleared before the pointer so -O2 keeps the flag in the earlier register. */
     clamped = 0;
     counter = D_800DC00C;
+    arg0 &= 0xFF;
+    arg1 &= 0xFF;
     next = *counter - arg0;
     if (next < arg1) {
         next = arg1;

@@ -531,3 +531,6 @@ D_800BDE40 kind:data addr:0x800BDE40
 D_800BDE44 kind:data addr:0x800BDE44
 D_800EB680 kind:bss(size=2) addr:0x800EB680
 D_800EB684 kind:bss(size=2) addr:0x800EB684
+func_8007FD24 kind:function(size=0x8C) addr:0x8007FD24
+func_80083740 kind:function(size=0x40) addr:0x80083740
+func_8008CE88 kind:function(size=0x88) addr:0x8008CE88

@@ -827,6 +827,7 @@ typedef struct AdvDcd00 {
 #define D_801F29B4 (*(u_int *)0x801F29B4)
 /* ADV.BIN walks this same buffer as 0xFF-terminated halfwords. */
 #define D_80130000_U16 ((u_short *)0x80130000)
+#define D_801F29B8 (*(u_short *)0x801F29B8)
 #define D_801F29BC ((u_char *)0x801F29BC)
 #define D_801F29C0 ((u_char *)0x801F29C0)
 #define D_801F29C4 (*(u_char *)0x801F29C4)
