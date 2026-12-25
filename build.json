@@ -322,6 +322,7 @@
         "src/adv/adv_8006C278.c",
         "src/adv/adv_8007C590.c",
         "src/adv/adv_8007CD80.c",
+        "src/adv/adv_8007CEA0.c",
         "src/adv/adv_80069310.c",
         "src/adv/adv_800808B4.c",
         "src/adv/adv_800810D4.c",
