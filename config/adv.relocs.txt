@@ -997,6 +997,14 @@ from:0x80076E58 kind:jump to:0x80069228 module:adv
 from:0x80076E60 kind:hi to:0x800B2F30 module:adv
 from:0x80076E64 kind:lo to:0x800B2F30 module:adv
 from:0x80076E74 kind:jump to:0x80069228 module:adv
+from:0x8007BBE0 kind:hi to:0x800B39BC module:adv
+from:0x8007BBE4 kind:lo to:0x800B39BC module:adv
+from:0x8007BBF8 kind:hi to:0x800BD100 module:adv
+from:0x8007BBFC kind:lo to:0x800BD100 module:adv
+from:0x8007BC78 kind:hi to:0x800BD100 module:adv
+from:0x8007BC7C kind:lo to:0x800BD100 module:adv
+from:0x8007BC9C kind:jump to:0x8007BEF0 module:adv
+from:0x8007BCB8 kind:jump to:0x80067834 module:adv
 from:0x8007C0A0 kind:jump to:0x8007C13C module:adv
 from:0x8007C0A8 kind:jump to:0x8007C034 add:0xA0 module:adv
 from:0x8007C0B8 kind:jump to:0x8007C250 module:adv
