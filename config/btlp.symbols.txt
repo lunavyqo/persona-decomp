@@ -690,6 +690,7 @@ D_800CEE1C kind:data(short[1]) addr:0x800CEE1C
 func_80069014 kind:function(size=0xB8) addr:0x80069014
 func_800690CC kind:function(size=0x60) addr:0x800690CC
 func_8006912C kind:function(size=0xFC) addr:0x8006912C
+func_8006D57C kind:function(size=0x19C) addr:0x8006D57C
 func_8006D718 kind:function(size=0xE8) addr:0x8006D718
 func_8006D800 kind:function(size=0x60) addr:0x8006D800
 func_80096848 kind:function(size=0xA0) addr:0x80096848
