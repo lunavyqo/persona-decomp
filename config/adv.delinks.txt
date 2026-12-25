@@ -43,7 +43,8 @@ src/adv/adv_8006B138.c:
 src/adv/adv_8006C278.c:
     .text start:0x8006C278 end:0x8006C2CC
 src/adv/adv_8006E184.c:
-    .text start:0x8006E184 end:0x8006E1E4
+    .rodata start:0x80065B18 end:0x80065B40
+    .text start:0x8006E090 end:0x8006E1E4
 src/adv/adv_800710D4.c:
     .text start:0x800710D4 end:0x80071164
 src/adv/adv_80071538.c:
