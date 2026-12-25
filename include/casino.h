@@ -700,6 +700,10 @@ extern CasinoUnk14List D_800A9C10;
 
 extern CasinoUnk18 D_8009AEE4;
 extern CasinoUnk18 D_8009AFBC[2];
+extern u_short D_8009AFC4;
+extern u_short D_8009AFC6;
+extern u_short D_8009AFDC;
+extern u_short D_8009AFDE;
 extern CasinoUnk18 D_8009AFEC;
 extern CasinoUnk18 D_8009B01C;
 extern CasinoUnk18 D_8009B07C[2][4];
