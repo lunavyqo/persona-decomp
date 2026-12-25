@@ -55,6 +55,7 @@ typedef struct BtlpUnk8 {
 } BtlpUnk8;
 
 extern int D_800CE978;
+extern int D_800CE97C;
 extern int D_800CEB80;
 extern int D_800EB9B0;
 extern int D_800EBDAC;
@@ -106,6 +107,7 @@ extern u_int D_800CF6EC[];
 extern short D_800EB928;
 extern short D_800EB92A;
 extern short D_800EB92C;
+extern u_char D_800EB944;
 
 extern u_char D_800EB280;
 extern u_char D_800EB284;
@@ -389,6 +391,8 @@ typedef struct BtlpEntry {
 extern u_char D_80065FA0[];
 extern u_char D_800C8D00[];
 extern BtlpEntry *D_800CE998[];
+extern BtlpEntry D_800CE87C;
+extern int D_800CE96C;
 extern int D_800CE9AC;
 extern int D_800CE9B0;
 extern short D_800EB9AE;
@@ -416,7 +420,10 @@ typedef struct {
 
 typedef struct {
     /* 0x00 */ u_int unk_00;
-    /* 0x04 */ u_char pad_04[0x16];
+    /* 0x04 */ u_char pad_04[3];
+    /* 0x07 */ u_char unk_07[9];
+    /* 0x10 */ u_char unk_10[9];
+    /* 0x19 */ u_char pad_19;
     /* 0x1A */ u_short unk_1A;
     /* 0x1C */ u_short unk_1C;
     /* 0x1E */ u_char pad_1E[0x12];
@@ -615,7 +622,9 @@ void func_8006D800(int arg0, int arg1);
 void func_80075434(void);
 int func_80075490(u_char *arg0);
 void func_800754F0(void);
+void func_80075564(void);
 void func_80078EE8(int arg0);
+int func_80078CF0(BtlpEntry *arg0);
 int func_80078FF8(void *arg0);
 int func_8007F220(void);
 int func_8007F230(void);
@@ -623,6 +632,7 @@ int func_8007FAD8(void);
 void func_800807BC(void);
 void func_8007D6C4(void);
 void func_8007E4A4(void);
+int func_80079000(UnkBtlp790AC *arg0);
 int func_800790AC(UnkBtlp790AC *arg0);
 int func_800790E8(UnkBtlp790AC *arg0);
 void func_800796B4(UnkBtlp796B4 *arg0);
@@ -839,6 +849,8 @@ void func_800C0EE8(void);
 void func_800C0F50(void);
 void func_800C150C(void);
 void func_80078218(int arg0, int arg1, int arg2);
+void func_80078268(void);
+void func_800785B4(void);
 short func_8007ADAC(void);
 void func_8007ADD8(void);
 void func_8007CDEC(void);
@@ -1064,6 +1076,7 @@ extern u_char D_800CEA6A;
 extern void *D_800F6EA8;
 extern int D_800F6ECC;
 extern void *D_800F8480;
+extern u_short D_800F85C8;
 extern int D_800F6F18;
 extern void *D_800F6F0C;
 extern void *D_800F7D5C;

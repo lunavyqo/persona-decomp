@@ -54,3 +54,32 @@ void func_80078FA0(int arg0, int arg1) {
 int func_80078FF8(void *arg0) {
     return 1;
 }
+
+int func_80079000(UnkBtlp790AC *arg0) {
+    int value;
+    int half;
+
+    func_8007BAD0(0);
+    value = arg0->unk_38;
+    half = value / 2;
+    value = half + value;
+    arg0->unk_38 = value;
+    value = value < 0x1000;
+    if (value != 0) {
+        return 1;
+    }
+    value = arg0->unk_3C;
+    arg0->unk_38 = 0x1000;
+    half = value / 2;
+    value = half + value;
+    arg0->unk_3C = value;
+    value = value < 0x1000;
+    if (value == 0) {
+        func_8007BAD0(1);
+        arg0->unk_38 = 0x1000;
+        arg0->unk_3C = 0x1000;
+        arg0->unk_40 = 0x1000;
+        arg0->unk_0A &= 0xF0;
+    }
+    return 1;
+}

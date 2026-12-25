@@ -42,3 +42,34 @@ void func_800754F0(void) {
         slot++;
     }
 }
+
+void func_80075564(void) {
+    BtlpRec48 *rec;
+    BtlpSlot *base;
+    BtlpSlot *slot;
+    u_char copied[2];
+    int group;
+    int i;
+    u_short bits;
+
+    rec = D_800EB358;
+    group = 0;
+    base = D_8005F1D4;
+    do {
+        rec->unk_1A = 0;
+        i = 0;
+        slot = base;
+        do {
+            if ((rec->unk_1C >> i) & 1) {
+                copied[0] = rec->unk_07[i];
+                copied[1] = rec->unk_10[i];
+                bits = rec->unk_1A;
+                rec->unk_1A = (slot->unk_49 == 0) ? (bits | (1 << i)) : bits;
+            }
+            i++;
+            slot++;
+        } while (i < 9);
+        rec++;
+        group++;
+    } while (group < 3);
+}
