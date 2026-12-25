@@ -21,3 +21,23 @@ void func_8008C02C(u_char arg0, short arg1, short arg2) {
     func_80069FD8((u_char *)*slot, 0);
     func_8006C1C0((u_char *)*slot, arg1, 0, 0, 0, arg2);
 }
+
+void func_8008C0B4(u_char arg0, u_char arg1) {
+    int scaled;
+
+    if (arg1 != 0) {
+        scaled = arg0 << 1;
+        scaled += arg0;
+        scaled <<= 3;
+        scaled += arg0;
+        func_8006B51C(scaled + 0x56, 2, 0x7EE4);
+        func_8006B51C(scaled + 0x5B, 2, 0x7EE4);
+    } else {
+        scaled = arg0 << 1;
+        scaled += arg0;
+        scaled <<= 3;
+        scaled += arg0;
+        func_8006B51C(scaled + 0x56, 2, 0x7EA4);
+        func_8006B51C(scaled + 0x5B, 2, 0x7EA4);
+    }
+}

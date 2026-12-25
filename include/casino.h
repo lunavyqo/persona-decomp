@@ -32,12 +32,18 @@ typedef struct CasinoEntry {
     /* 0x23 */ u_char unk_23;
 } CasinoEntry;
 
+typedef struct CasinoTransform {
+    /* 0x00 */ SVECTOR rot;
+    /* 0x08 */ VECTOR trans;
+    /* 0x18 */ VECTOR scale;
+} CasinoTransform;
+
 typedef struct CasinoGroup {
     /* 0x00 */ int unk_00;
     /* 0x04 */ short unk_04;
     /* 0x06 */ short unk_06;
     /* 0x08 */ CasinoEntry *unk_08;
-    /* 0x0C */ int unk_0C;
+    /* 0x0C */ CasinoTransform *unk_0C;
 } CasinoGroup;
 
 typedef struct CasinoCardInfo {
@@ -71,12 +77,6 @@ typedef struct CasinoCardTables {
     /* 0x0C */ short **unk_0C;
     /* 0x10 */ CasinoGroup *unk_10;
 } CasinoCardTables;
-
-typedef struct CasinoTransform {
-    /* 0x00 */ SVECTOR rot;
-    /* 0x08 */ VECTOR trans;
-    /* 0x18 */ VECTOR scale;
-} CasinoTransform;
 
 typedef struct CasinoDrawEnv {
     /* 0x00 */ RECT clip;
@@ -340,6 +340,7 @@ void func_8007EAE8(void);
 void func_8008BFC4(int arg0, int arg1);
 extern CasinoGlyphLine *D_800A4514;
 void func_8008C02C(u_char arg0, short arg1, short arg2);
+void func_8008C0B4(u_char arg0, u_char arg1);
 void func_8008CA74(void);
 void func_8008DC44(CasinoGlyphLine *arg0, u_char *arg1);
 void func_8008DD4C(u_short *arg0, int arg1);
@@ -660,6 +661,7 @@ void func_80071F00(void);
 void func_80072018(void);
 void func_800722C8(void);
 void func_80072358(void);
+void func_8007263C(u_char arg0, CasinoGroup *arg1, int arg2, int arg3);
 void func_80072A38(u_char arg0);
 void func_80073514(int arg0, int arg1);
 void func_800735D0(int arg0, int arg1);
@@ -706,6 +708,7 @@ void func_80080B7C(void);
 void func_80080BFC(void);
 void func_80080C7C(u_char *arg0);
 void func_800887A0(u_char *arg0, signed char *arg1, signed char *arg2);
+void func_80088810(signed char arg0, u_char *arg1, signed char *arg2, signed char *arg3);
 void func_80088B88(u_char *arg0, u_char arg1);
 void func_800891F4(u_char *arg0);
 typedef struct CasinoDoubles {
