@@ -47,6 +47,8 @@ extern u_int D_8009C040;
 extern u_int D_8009C1F0;
 extern u_int D_8009C668;
 extern u_char *D_8009C818[];
+extern u_char D_8009A880[];
+extern int D_8009A884[];
 extern u_char D_800A149C[];
 
 void func_80074730(void);
@@ -101,6 +103,7 @@ extern short D_8009CF4E;
 void func_8003404C(u_long *arg0);
 void func_8008CCBC(void);
 
+void func_8006A0C8(void);
 void func_8006A24C(void);
 int func_8006ADE0(void);
 void func_8006B0EC(void);
