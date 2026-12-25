@@ -203,6 +203,7 @@ typedef struct UnkRec44 {
 #define D_801F2AEB (*(u_char *)0x801F2AEB)
 /* Fixed non-linked high-RAM byte. ADV.BIN func_80095FBC reads it with lui+lbu. */
 #define D_801F2B30 (*(u_char *)0x801F2B30)
+/* Fixed non-linked high-RAM byte. S2D func_80080DF0 reads it with lui+lbu. */
 /* Fixed non-linked byte bitset. DNG func_800987B0 indexes 0x801F2B38 with lui+lbu,
  * not a linker reloc. */
 #define D_801F2B38 ((u_char *)0x801F2B38)
@@ -748,6 +749,7 @@ typedef struct DngPartySlot {
 /* Fixed non-linked high-RAM bytes. ADV.BIN func_80095FBC reads them with lui+lbu. */
 #define D_801F29A8 (*(u_char *)0x801F29A8)
 #define D_801F29A9 (*(u_char *)0x801F29A9)
+/* Fixed non-linked high-RAM bytes. S2D func_80080DF0 reads them with lui+lbu. */
 #define D_801F1C0B ((u_char *)0x801F1C0B)
 
 /* Fixed non-linked END work RAM and staging buffers. */
