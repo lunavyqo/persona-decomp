@@ -2,12 +2,6 @@
 #include "ram.h"
 #include "adv.h"
 
-typedef struct RamSlot2AC4 {
-    /* 0x00 */ u_char unk_00;
-    /* 0x01 */ u_char unk_01;
-    /* 0x02 */ u_char unk_02;
-} RamSlot2AC4;
-
 void func_80091320(int arg0) {
     RamSlot2AC4 *slot;
     u_char i;

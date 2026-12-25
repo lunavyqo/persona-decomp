@@ -1,5 +1,6 @@
 #include "types.h"
 #include "name.h"
+#include "slus.h"
 #include "dng.h"
 
 void func_80071068(SVECTOR *arg0, DngObject *arg1) {

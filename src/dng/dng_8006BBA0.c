@@ -1,4 +1,5 @@
 #include "types.h"
+#include "slus.h"
 #include "dng.h"
 
 void func_8006BBA0(void) {

@@ -1,12 +1,6 @@
 #include "types.h"
 #include "btlp.h"
 
-typedef struct BtlpBlockB4 {
-    /* 0x00 */ u_char pad_00[0x30];
-    /* 0x30 */ u_char unk_30[0x18];
-    /* 0x48 */ u_char unk_48[0x6C];
-} BtlpBlockB4;
-
 void func_800AB798(void) {
     int i;
     int y;

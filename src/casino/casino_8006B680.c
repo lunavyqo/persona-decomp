@@ -1,4 +1,5 @@
 #include "types.h"
+#include "slus.h"
 #include "casino.h"
 
 void func_8006B680(void) {

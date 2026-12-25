@@ -72,7 +72,6 @@ extern u_int D_8009C1F0;
 extern u_int D_8009C668;
 extern u_short D_8009C6A8[];
 extern u_char *D_8009C818[];
-extern u_char D_8009A880[];
 extern int D_8009A884[];
 extern u_char D_800A149C[];
 
@@ -140,7 +139,6 @@ extern short D_8009CF4E;
 extern short D_8009CF50;
 extern short D_8009CF52;
 
-void func_8003404C(u_long *arg0);
 void func_8008CCBC(void);
 
 void func_8006A0C8(void);
@@ -254,12 +252,8 @@ typedef struct DngObject {
     /* 0x04 */ MATRIX coord;
 } DngObject;
 
-extern MATRIX D_8005FD94;
-
-void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
 void func_80071068(SVECTOR *arg0, DngObject *arg1);
 
-void func_8001D1B0(short arg0);
 void func_8001D304(short arg0, u_char arg1, short arg2);
 void func_8001D964(short arg0);
 
@@ -560,5 +554,16 @@ void func_80076504(void *arg0, u_char arg1, int arg2, int arg3, int arg4);
 void func_80075060(int arg0);
 void func_80098070(short arg0, short arg1);
 void func_800980D8(u_char *arg0, u_char *arg1, short arg2);
+
+typedef struct DngWordQuad {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ int unk_0C;
+} DngWordQuad;
+
+extern DngWordQuad D_8009AC24[];
+extern int D_8009ACC4[][7];
+extern int D_8009ADC0[];
 
 #endif /* INCLUDE_DNG_H */

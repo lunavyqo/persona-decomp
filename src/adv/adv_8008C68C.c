@@ -1,4 +1,5 @@
 #include "types.h"
+#include "slus.h"
 #include "adv.h"
 
 void func_8008C68C(SVECTOR *arg0, AdvCoord *arg1) {

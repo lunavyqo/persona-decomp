@@ -1,4 +1,5 @@
 #include "types.h"
+#include "slus.h"
 #include "btlp.h"
 
 u_char *func_80067A14(int arg0, u_char *arg1, int arg2) {

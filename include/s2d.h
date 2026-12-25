@@ -4,52 +4,6 @@
 #include "types.h"
 #include "slus.h"
 
-typedef struct POLY_FT4 {
-    /* 0x00 */ u_long tag;
-    /* 0x04 */ u_char r0;
-    /* 0x05 */ u_char g0;
-    /* 0x06 */ u_char b0;
-    /* 0x07 */ u_char code;
-    /* 0x08 */ u_int xy0;
-    /* 0x0C */ u_char u0;
-    /* 0x0D */ u_char v0;
-    /* 0x0E */ u_short clut;
-    /* 0x10 */ u_int xy1;
-    /* 0x14 */ u_char u1;
-    /* 0x15 */ u_char v1;
-    /* 0x16 */ u_short tpage;
-    /* 0x18 */ u_int xy2;
-    /* 0x1C */ u_char u2;
-    /* 0x1D */ u_char v2;
-    /* 0x1E */ u_short pad1;
-    /* 0x20 */ u_int xy3;
-    /* 0x24 */ u_char u3;
-    /* 0x25 */ u_char v3;
-    /* 0x26 */ u_short pad2;
-} POLY_FT4;
-
-typedef struct TILE {
-    /* 0x00 */ u_long tag;
-    /* 0x04 */ u_char r0;
-    /* 0x05 */ u_char g0;
-    /* 0x06 */ u_char b0;
-    /* 0x07 */ u_char code;
-    /* 0x08 */ short x0;
-    /* 0x0A */ short y0;
-    /* 0x0C */ short w;
-    /* 0x0E */ short h;
-} TILE;
-
-typedef struct TILE_1 {
-    /* 0x00 */ u_long tag;
-    /* 0x04 */ u_char r0;
-    /* 0x05 */ u_char g0;
-    /* 0x06 */ u_char b0;
-    /* 0x07 */ u_char code;
-    /* 0x08 */ short x0;
-    /* 0x0A */ short y0;
-} TILE_1;
-
 typedef struct TIM_IMAGE {
     /* 0x00 */ u_long mode;
     /* 0x04 */ RECT *crect;
@@ -325,7 +279,6 @@ extern int D_800A97B8;
 extern int D_800A97BC;
 
 void func_800159AC(int arg0, int arg1, short arg2);
-void func_8001BCB4(short arg0, short arg1, void (*fn)(int, int, short));
 extern short D_800BACB0;
 extern short D_800BACB4;
 
@@ -708,17 +661,9 @@ void func_8009D754(void);
 void func_8009D84C(void *arg0);
 void func_8009DA50(int arg0);
 void func_8009506C(void);
-void func_8002C59C(u_int *arg0, u_int *arg1);
-void func_8002C704(POLY_FT4 *arg0);
-void func_8002C650(void *arg0, int arg1);
-void func_8002C678(void *arg0, int arg1);
-void func_8002C77C(TILE_1 *arg0);
-void func_8002C7B8(TILE *arg0);
 int func_8002C43C(int arg0, int arg1);
-int func_8002C374(int arg0, int arg1, int arg2, int arg3);
 void func_8002A428(int *arg0, int *arg1);
 void func_8002A448(int arg0, int arg1);
-extern MATRIX D_8005FD94;
 
 typedef struct S2dCoord {
     /* 0x00 */ u_long unk_00;
@@ -726,7 +671,6 @@ typedef struct S2dCoord {
 } S2dCoord;
 
 void func_8008F02C(VECTOR *arg0, SVECTOR *arg1, VECTOR *arg2, S2dCoord *arg3);
-void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
 void func_8002A258(MATRIX *arg0, VECTOR *arg1);
 void func_8002A288(MATRIX *arg0, VECTOR *arg1);
 void func_8002A3B8(MATRIX *arg0);
@@ -999,7 +943,6 @@ extern u_char *D_800B3B20;
 extern S2dTmd D_800B3B24;
 void func_80095FA4(short arg0, short arg1, int arg2);
 u_char func_80096014(short arg0, short arg1);
-void func_8003404C(u_long *arg0);
 extern int D_800A6398;
 extern int D_800A639C;
 int func_8008E0C8(int arg0);
@@ -1009,5 +952,49 @@ void func_8008E39C(void);
 void func_8008E47C(void);
 void func_8008EF90(S2dTmd *arg0, int arg1);
 extern S2dTmdSlot D_800B22E0[];
+
+typedef struct S2dUnkF8D0 {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_short unk_02;
+    /* 0x04 */ u_short unk_04;
+    /* 0x06 */ u_short unk_06;
+} S2dUnkF8D0;
+
+typedef struct S2dUnk26A4 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int *unk_08;
+    /* 0x0C */ S2dTmdObject *obj;
+    /* 0x10 */ int unk_10;
+    /* 0x14 */ int unk_14;
+    /* 0x18 */ u_char unk_18[0x74];
+} S2dUnk26A4;
+
+typedef struct S2dUnk2150 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ int unk_08;
+    /* 0x0C */ int unk_0C;
+    /* 0x10 */ int unk_10;
+} S2dUnk2150;
+
+/* "\2D\MAP00_WA.VB;1". digit is the second '0'. */
+typedef struct S2dMapPath {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ int unk_04;
+    /* 0x08 */ char digit;
+    /* 0x09 */ char unk_09[7];
+    /* 0x10 */ short unk_10;
+} S2dMapPath;
+
+extern S2dUnkF8D0 D_8009F8D0[8];
+extern u_char D_8009F918;
+extern u_char D_8009F919;
+extern u_short D_8009F91E;
+extern S2dUnk26A4 D_800B26A4[];
+extern S2dUnk2150 D_800B2150[];
+extern S2dUnk2150 D_800B2178[];
+extern S2dMapPath D_80066794;
 
 #endif /* INCLUDE_S2D_H */

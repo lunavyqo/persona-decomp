@@ -1,4 +1,5 @@
 #include "types.h"
+#include "slus.h"
 #include "btlp.h"
 
 void func_800774B8(void) {

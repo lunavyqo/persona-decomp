@@ -198,7 +198,6 @@ void func_8002A258(MATRIX *arg0, VECTOR *arg1);
 void func_8002A288(MATRIX *arg0, VECTOR *arg1);
 void func_8002A3B8(MATRIX *arg0);
 void func_8002A3E8(MATRIX *arg0);
-void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
 
 extern u_short *D_800B1750;
 
@@ -422,7 +421,6 @@ extern short D_800B1F8A;
 
 extern u_char D_800AA264;
 extern u_char D_800AA268[];
-extern u_char D_800AA274;
 extern u_char D_800AAB28;
 extern u_char D_800AABC0[];
 extern u_char D_800AABC1;
@@ -765,8 +763,6 @@ extern u_short D_800B1744;
 extern CasinoPoolEntry *D_800B1748[2];
 extern int D_800AA8A0;
 
-void func_8002C59C(u_int *arg0, u_int *arg1);
-void func_8002C650(void *arg0, int arg1);
 void func_8006B680(void);
 void func_8006B74C(short arg0, short arg1, u_char arg2);
 void func_8006B870(void);
@@ -963,5 +959,13 @@ void func_80094230(CasinoDoubles arg0, SVECTOR *arg1);
 void func_80094320(CasinoDoubles arg0, VECTOR *arg1);
 void func_800943D8(CasinoCardSet *arg0, CasinoTransform arg1);
 void func_8009429C(CasinoDoubles arg0, VECTOR *arg1);
+
+typedef struct CasinoNineBytes {
+    /* 0x00 */ u_char bytes[9];
+} CasinoNineBytes;
+
+extern CasinoNineBytes D_800671C8;
+
+void func_80073218(void);
 
 #endif /* INCLUDE_CASINO_H */

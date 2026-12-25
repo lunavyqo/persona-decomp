@@ -145,12 +145,6 @@ void func_8008DE80(u_short *arg0, u_short arg1) {
     *arg0 = 0;
 }
 
-typedef struct CasinoNineBytes {
-    u_char bytes[9];
-} CasinoNineBytes;
-
-extern CasinoNineBytes D_800671C8;
-
 void func_8008DF34(void) {
     CasinoNineBytes used;
     u_char i;

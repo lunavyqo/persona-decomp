@@ -3,13 +3,6 @@
 #include "slus.h"
 #include "adv.h"
 
-typedef struct IntroView {
-    int a;
-    int b;
-    int c;
-    int d;
-} IntroView;
-
 void func_8008A35C(void) {
     IntroView view;
     int i;

@@ -1,4 +1,5 @@
 #include "types.h"
+#include "slus.h"
 #include "s2d.h"
 
 void func_80099228(void) {

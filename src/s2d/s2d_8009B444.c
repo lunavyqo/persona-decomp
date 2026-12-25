@@ -2,17 +2,6 @@
 #include "ram.h"
 #include "s2d.h"
 
-/* "\2D\MAP00_WA.VB;1". digit is the second '0'. */
-typedef struct S2dMapPath {
-    /* 0x00 */ int unk_00;
-    /* 0x04 */ int unk_04;
-    /* 0x08 */ char digit;
-    /* 0x09 */ char unk_09[7];
-    /* 0x10 */ short unk_10;
-} S2dMapPath;
-
-extern S2dMapPath D_80066794;
-
 void func_8009B340(void) {
     S2dMapPath path;
     char *file;

@@ -1,4 +1,5 @@
 #include "types.h"
+#include "slus.h"
 #include "s2d.h"
 
 void func_8008EF90(S2dTmd *arg0, int arg1) {

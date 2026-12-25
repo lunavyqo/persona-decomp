@@ -1,18 +1,6 @@
 #include "types.h"
 #include "s2d.h"
 
-typedef struct S2dUnk26A4 {
-    /* 0x00 */ int unk_00;
-    /* 0x04 */ int unk_04;
-    /* 0x08 */ int *unk_08;
-    /* 0x0C */ S2dTmdObject *obj;
-    /* 0x10 */ int unk_10;
-    /* 0x14 */ int unk_14;
-    /* 0x18 */ u_char unk_18[0x74];
-} S2dUnk26A4;
-
-extern S2dUnk26A4 D_800B26A4[];
-
 void func_800901D4(void) {
     int i;
     S2dTmdSlot *slot;

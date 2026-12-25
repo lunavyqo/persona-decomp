@@ -1,4 +1,5 @@
 #include "types.h"
+#include "slus.h"
 #include "btlp.h"
 
 int func_80082E5C(BtlUnk10 *arg0, int arg1, int arg2) {

@@ -382,15 +382,6 @@ typedef struct AdvUnk8 {
     /* 0x06 */ u_short unk_06;
 } AdvUnk8;
 
-/* Fixed cells past the ADV image (ends 0x800BDE74). Header stores are lui+offset
- * constants. The 124-entry array base is lui+ori. Neither is a linker reloc. */
-#define D_800E864C (*(u_char *)0x800E864C)
-#define D_800E864D (*(u_char *)0x800E864D)
-#define D_800E864E (*(u_short *)0x800E864E)
-#define D_800E8650 (*(u_short *)0x800E8650)
-#define D_800E8652 (*(u_short *)0x800E8652)
-#define D_800E8654 ((AdvUnk8 *)(0x800E0000 | 0x8654))
-
 typedef struct AdvCopyRange {
     /* 0x00 */ u_char count;
     /* 0x01 */ u_char start;
@@ -635,8 +626,6 @@ typedef struct AdvCoord {
     /* 0x04 */ MATRIX coord;
 } AdvCoord;
 
-extern MATRIX D_8005FD94;
-void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
 void func_8008C68C(SVECTOR *arg0, AdvCoord *arg1);
 void func_8008C988(void);
 void func_8008D534(AdvUnk10 *arg0);
@@ -867,5 +856,18 @@ void func_80094C50(short arg0, u_short *arg1);
 void func_800AC158(void);
 int func_800AC1E8(int arg0);
 int func_800AC24C(int arg0);
+
+typedef struct IntroView {
+    /* 0x00 */ int a;
+    /* 0x04 */ int b;
+    /* 0x08 */ int c;
+    /* 0x0C */ int d;
+} IntroView;
+
+typedef struct RamSlot2AC4 {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_char unk_02;
+} RamSlot2AC4;
 
 #endif /* INCLUDE_ADV_H */

@@ -2,19 +2,6 @@
 #include "ram.h"
 #include "s2d.h"
 
-typedef struct S2dUnkF8D0 {
-    /* 0x00 */ u_char unk_00;
-    /* 0x01 */ u_char unk_01;
-    /* 0x02 */ u_short unk_02;
-    /* 0x04 */ u_short unk_04;
-    /* 0x06 */ u_short unk_06;
-} S2dUnkF8D0;
-
-extern S2dUnkF8D0 D_8009F8D0[8];
-extern u_char D_8009F918;
-extern u_char D_8009F919;
-extern u_short D_8009F91E;
-
 void func_800858E8(u_char arg0) {
     u_char i;
     u_char *base;
