@@ -513,15 +513,27 @@ typedef struct S2dUnk44 {
 #define D_801F15F2 (*(u_char *)0x801F15F2)
 
 /* 0x2C-byte records at 0x801F15E0. A word is stored at +0x00, the sentinel
- * halfword is at +0x04 (0x801F15E4), and the key bytes are at +0x14/+0x15.
- * lui+addu, not a linker reloc. */
+ * halfword is at +0x04 (0x801F15E4), and bytes sit at +0x0E/+0x0F, +0x10,
+ * +0x12, +0x14/+0x15, +0x1A, +0x1C, and +0x1F. lui+addu, not a linker reloc. */
 typedef struct Unk801F15E0 {
     /* 0x00 */ int unk_00;
     /* 0x04 */ u_short unk_04;
-    /* 0x06 */ u_char pad_06[0x0E];
+    /* 0x06 */ u_char pad_06[8];
+    /* 0x0E */ u_char unk_0E;
+    /* 0x0F */ u_char unk_0F;
+    /* 0x10 */ u_char unk_10;
+    /* 0x11 */ u_char pad_11;
+    /* 0x12 */ u_char unk_12;
+    /* 0x13 */ u_char pad_13;
     /* 0x14 */ u_char unk_14;
     /* 0x15 */ u_char unk_15;
-    /* 0x16 */ u_char pad_16[0x16];
+    /* 0x16 */ u_char pad_16[4];
+    /* 0x1A */ u_char unk_1A;
+    /* 0x1B */ u_char pad_1B;
+    /* 0x1C */ u_char unk_1C;
+    /* 0x1D */ u_char pad_1D[2];
+    /* 0x1F */ u_char unk_1F;
+    /* 0x20 */ u_char pad_20[0x0C];
 } Unk801F15E0;
 
 #define D_801F15E0 ((Unk801F15E0 *)0x801F15E0)
@@ -733,6 +745,8 @@ typedef struct DngPartySlot {
 #define D_801F29C0 ((u_char *)0x801F29C0)
 #define D_801F29C4 (*(u_char *)0x801F29C4)
 #define D_800E1E4C (*(int *)0x800E1E4C)
+/* Fixed non-linked word table. ADV func_800AF8D4 indexes 0x801000F0 via lui+lw. */
+#define D_801000F0 ((int *)0x801000F0)
 #define D_80101E4C (*(int *)0x80101E4C)
 /* Fixed non-linked S2D work RAM. func_800677EC uses lui+sh/sw, no reloc. */
 #define D_80101E50 (*(short *)0x80101E50)
