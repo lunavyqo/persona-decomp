@@ -335,6 +335,9 @@ typedef struct AdvUnk34 {
 
 #define D_80100000 ((AdvUnk34 *)0x80100000)
 
+extern u_char *D_800BA280[];
+extern u_char *D_800BA2B0[];
+extern u_char D_800BA8A0[];
 extern u_char D_800BA8AC[];
 extern u_char D_800BA8C4[];
 extern u_char D_800BAAEC[];
@@ -575,6 +578,7 @@ void func_800B03AC(u_char arg0, u_char arg1, int arg2);
 void func_800B0B14(void);
 void func_800B0DE8(int arg0);
 void func_800B0E20(int arg0);
+void func_8008D300(void);
 void func_8008D82C(void);
 void func_8008D86C(u_char arg0);
 void func_8008DB44(u_char arg0);

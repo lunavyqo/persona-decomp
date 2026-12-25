@@ -74,3 +74,19 @@ void func_80090294(u_char *arg0, u_char arg1, u_char arg2) {
         arg1++;
     }
 }
+
+void func_80090320(u_char *arg0, short arg1, short arg2, u_char arg3) {
+    u_short(*table)[2];
+    u_short bits;
+    int scaled;
+
+    table = (u_short(*)[2])D_800EAE4C;
+    func_80069310((u_short *)arg0, 0, 12, 1, 0x28);
+    bits = table[arg2][arg1];
+    if ((bits & 0x1FF) != 0 && (bits >> 9) != 0) {
+        scaled = arg3 * 0xD7;
+        func_800911CC(bits & 0x1FF, (u_short *)arg0, (u_short)scaled, 0);
+        func_800692D0(D_800BDA78, (u_short *)(arg0 + 0x16), (u_short)(scaled + 0xC0),
+                      func_80067C64(table[arg2][arg1] >> 9, D_800BDA78, 2));
+    }
+}
