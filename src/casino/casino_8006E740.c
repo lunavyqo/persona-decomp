@@ -25,3 +25,23 @@ void func_8006E794(void) {
         }
     }
 }
+
+void func_8006E80C(u_char arg0) {
+    switch (arg0) {
+    case 1:
+        func_8006E8A0(func_800951F8);
+        break;
+    case 2:
+        func_8006E8A0(D_80095310);
+        break;
+    case 3:
+        func_8006E8A0(D_80095458);
+        break;
+    case 4:
+        func_8006E8A0(D_80095590);
+        break;
+    case 5:
+        func_8006E8A0(D_80095658);
+        break;
+    }
+}
