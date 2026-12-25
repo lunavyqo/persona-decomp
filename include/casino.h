@@ -369,6 +369,10 @@ typedef struct CasinoGlyphPair {
     /* 0x04 */ CasinoGlyphLine *unk_04;
 } CasinoGlyphPair;
 
+typedef struct CasinoUnk9 {
+    u_char unk_00[9];
+} CasinoUnk9;
+
 void func_80092740(u_char arg0, u_char arg1);
 extern CasinoGlyphPair D_800A6BB8[];
 void func_8007EA38(u_char *arg0);
@@ -380,6 +384,8 @@ void func_8008BFC4(int arg0, int arg1);
 extern CasinoGlyphLine *D_800A4514;
 void func_8008C02C(u_char arg0, short arg1, short arg2);
 void func_8008C0B4(u_char arg0, u_char arg1);
+extern CasinoGlyphPair D_800A4D14[];
+void func_8008C148(u_char arg0, CasinoUnk9 arg1);
 void func_8008C9C8(void);
 void func_8008CA74(void);
 void func_8008DC44(CasinoGlyphLine *arg0, u_char *arg1);

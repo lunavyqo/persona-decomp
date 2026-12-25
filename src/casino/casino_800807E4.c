@@ -20,3 +20,36 @@ void func_800807E4(u_char arg0, u_char arg1, int arg2) {
         func_800809EC(arg1, arg2);
     }
 }
+
+void func_80080854(u_char arg0, int arg1) {
+    switch (arg0) {
+    case 0:
+        if (arg1 == 0) {
+            func_80080A7C();
+        }
+        if (arg1 == 2) {
+            func_80080AFC();
+        }
+        if (arg1 == 4) {
+            func_80080B7C();
+        }
+        if (arg1 == 6) {
+            func_80080BFC();
+        }
+        break;
+    case 1:
+        if (arg1 == 0) {
+            func_80080BFC();
+        }
+        if (arg1 == 2) {
+            func_80080B7C();
+        }
+        if (arg1 == 4) {
+            func_80080AFC();
+        }
+        if (arg1 == 6) {
+            func_80080A7C();
+        }
+        break;
+    }
+}

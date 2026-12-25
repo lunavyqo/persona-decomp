@@ -32,3 +32,16 @@ int func_80070564(int arg0, u_char arg1) {
     }
     return value;
 }
+
+void func_800705E0(void) {
+    if (D_800AAC78 == 0) {
+        func_8006CBD0(&D_80096D54, 0x20, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);
+    }
+    if (D_800AAC78 == 16) {
+        func_8006E668(&D_800A9C66, 0x139F60, D_800B1248);
+    }
+    if ((((D_800B175C & 0xF0FF) != 0) && (D_800AAC78 >= 17)) || (D_800AAC78 >= 65)) {
+        D_800AAC78 = -1;
+        D_800AA278 = 0x30;
+    }
+}
