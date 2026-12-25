@@ -468,7 +468,9 @@
         "src/adv/adv_8008CF84.c",
         "src/adv/adv_800870EC.c",
         "src/adv/adv_80098150.c",
-        "src/adv/adv_8007CE14.c"
+        "src/adv/adv_8007CE14.c",
+        "src/adv/adv_8007BEF0.c",
+        "src/adv/adv_80081A60.c"
       ]
     },
     {

@@ -1742,3 +1742,9 @@ from:0x8008CED0 kind:jump to:0x8007E790 module:adv
 from:0x8008CED8 kind:jump to:0x8008CE88 add:0x30 module:adv
 from:0x8008CEE0 kind:jump to:0x80067734 module:adv
 from:0x8008CEE8 kind:jump to:0x8007E790 module:adv
+from:0x8007BEFC kind:hi to:0x800BD100 module:adv
+from:0x8007BF00 kind:lo to:0x800BD100 module:adv
+from:0x80081A60 kind:hi to:0x800BD2E8 module:adv
+from:0x80081A64 kind:lo to:0x800BD2E8 module:adv
+from:0x80081AC4 kind:hi to:0x800BD2E8 module:adv
+from:0x80081AC8 kind:lo to:0x800BD2E8 module:adv

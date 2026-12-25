@@ -737,6 +737,17 @@ typedef struct DngPartySlot {
 #define D_801F1C00 ((DngPartySlot *)0x801F1C00)
 #define D_800DC10C ((RamUnk44 *)0x800DC10C)
 
+/* 0x44-byte records at 0x800DD000, outside ADV.BIN (image ends 0x800BDE74).
+ * func_8007BEF0 writes bytes +0x1B and +0x1C with lui+sb, not a linker reloc. */
+typedef struct Unk800DD000 {
+    /* 0x00 */ u_char pad_00[0x1B];
+    /* 0x1B */ u_char unk_1B;
+    /* 0x1C */ u_char unk_1C;
+    /* 0x1D */ u_char pad_1D[0x27];
+} Unk800DD000;
+
+#define D_800DD000 ((Unk800DD000 *)0x800DD000)
+
 /* Fixed non-linked high-RAM shorts. CASINO.BIN func_8006DFA4 loads 0x801F535C and
  * 0x801F537C with lhu and stores 0x801F5358 with sh (compile-time constants, not linker relocs). */
 #define D_801F5358 ((short *)0x801F5358)
