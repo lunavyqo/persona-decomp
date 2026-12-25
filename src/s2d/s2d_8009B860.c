@@ -8,7 +8,7 @@ void func_8009B860(void) {
     func_80011C38(D_800A9AC4, D_800E0000);
 }
 
-void func_8009B888(short arg0, S2dUnk1C4 *arg1, int arg2, short arg3, short arg4, short arg5,
+void func_8009B888(short arg0, S2dUnk1C4 *arg1, void *arg2, short arg3, short arg4, short arg5,
                    short arg6, short arg7, u_short arg8, short arg9, short arg10) {
     arg1->unk_00 = arg0;
     arg1->unk_06 = 0;

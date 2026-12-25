@@ -90,11 +90,12 @@ typedef struct S2dUnk14 {
 } S2dUnk14;
 
 typedef struct S2dUnk2240 {
-    /* 0x00 */ int unk_00;
+    /* 0x00 */ u_short unk_00;
+    /* 0x02 */ u_short unk_02;
     /* 0x04 */ u_int *unk_04;
     /* 0x08 */ int unk_08;
     /* 0x0C */ int unk_0C;
-    /* 0x10 */ int unk_10;
+    /* 0x10 */ struct S2dUnk2240 *unk_10;
 } S2dUnk2240;
 
 extern u_short D_800A9A74;
@@ -113,13 +114,13 @@ extern S2dDrawMode D_800B7354[2][16];
 extern int D_800B7B34[7];
 
 void func_80068BEC(S2dUnk10 *arg0, int arg1, int arg2, int arg3, int arg4);
-extern int D_800A6190;
+extern void *D_800A6190;
 extern short D_800A619A;
 extern short D_800A619C;
 extern short D_800A619E;
 extern short D_800A61A8;
 extern u_int D_800A61C4;
-extern int D_800A6268[];
+extern void *D_800A6268[];
 extern int D_800BB1B8;
 extern int D_800BB1EC;
 
@@ -292,11 +293,11 @@ void func_80068B08(u_short *dst, u_short value, u_short width, u_short height, u
 void func_80068B64(u_short *src, u_short *dst, u_short stride);
 typedef struct S2dMapEntry {
     /* 0x00 */ u_char unk_00;
-    /* 0x01 */ u_char unk_01[35];
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_char unk_02[34];
 } S2dMapEntry;
 
 extern S2dMapEntry D_800B2D9C[];
-extern S2dMapEntry D_800B2D9D[];
 extern char D_800A9A9E[];
 extern char D_800B7B04[];
 
@@ -586,7 +587,7 @@ extern int D_800B2CCC;
 extern int D_800BB064;
 extern int D_800BB068;
 extern int D_800BB06C;
-void func_80094C0C(int arg0);
+void func_80094C0C(void *arg0);
 int func_8009C150(void *arg0);
 void func_80094CF8(void);
 void func_80094D10(void);
@@ -741,7 +742,7 @@ typedef struct S2dUnk1C4 {
     /* 0x04 */ short unk_04;
     /* 0x06 */ u_short unk_06;
     /* 0x08 */ u_char pad_08[4];
-    /* 0x0C */ int unk_0C;
+    /* 0x0C */ void *unk_0C;
     /* 0x10 */ u_char pad_10[2];
     /* 0x12 */ short unk_12;
     /* 0x14 */ u_char pad_14[4];
@@ -778,7 +779,7 @@ typedef struct S2dUnk1C4 {
 
 extern S2dUnk1C4 D_800BAEC8;
 
-void func_8009B888(short arg0, S2dUnk1C4 *arg1, int arg2, short arg3, short arg4, short arg5,
+void func_8009B888(short arg0, S2dUnk1C4 *arg1, void *arg2, short arg3, short arg4, short arg5,
                    short arg6, short arg7, u_short arg8, short arg9, short arg10);
 void func_8009BCDC(S2dUnk1C4 *arg0, int arg1, int arg2, int arg3);
 void func_8009BD98(S2dUnk1C4 *arg0);
@@ -854,9 +855,9 @@ void func_800702B8(void);
 void func_8006F14C(void *arg0);
 void func_800862B4(void *arg0, int arg1, int arg2);
 void func_80083174(void *arg0, int arg1);
-void func_800834A4(void *arg0);
-void func_80083500(void *arg0, int arg1);
-void func_80083620(void *arg0, int arg1);
+void func_800834A4(u_char *arg0);
+void func_80083500(u_char *arg0, int arg1);
+void func_80083620(u_char *arg0, int arg1);
 int func_8009117C(void);
 void func_800963D8(u_char *arg0, int arg1, short *arg2);
 int func_80096498(u_char *arg0, short arg1);
@@ -979,15 +980,6 @@ typedef struct S2dUnk2150 {
     /* 0x10 */ int unk_10;
 } S2dUnk2150;
 
-/* "\2D\MAP00_WA.VB;1". digit is the second '0'. */
-typedef struct S2dMapPath {
-    /* 0x00 */ int unk_00;
-    /* 0x04 */ int unk_04;
-    /* 0x08 */ char digit;
-    /* 0x09 */ char unk_09[7];
-    /* 0x10 */ short unk_10;
-} S2dMapPath;
-
 extern S2dUnkF8D0 D_8009F8D0[8];
 extern u_char D_8009F918;
 extern u_char D_8009F919;
@@ -995,6 +987,5 @@ extern u_short D_8009F91E;
 extern S2dUnk26A4 D_800B26A4[];
 extern S2dUnk2150 D_800B2150[];
 extern S2dUnk2150 D_800B2178[];
-extern S2dMapPath D_80066794;
 
 #endif /* INCLUDE_S2D_H */

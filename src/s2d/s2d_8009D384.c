@@ -22,10 +22,10 @@ void func_8009D384(void) {
             obj = (S2dUnk2240 *)entry;
             if (obj->unk_0C != -1) {
                 if (func_8009D00C((u_short *)&obj->unk_0C) == 1) {
-                    obj = (S2dUnk2240 *)obj->unk_10;
+                    obj = obj->unk_10;
                 }
             }
-            *out = (u_char) * (u_short *)&obj->unk_00;
+            *out = obj->unk_00;
         } else {
             *out = 0;
         }

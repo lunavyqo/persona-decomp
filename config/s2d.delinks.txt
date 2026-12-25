@@ -284,7 +284,7 @@ src/s2d/s2d_8009AF14.c:
 src/s2d/s2d_8009AFB4.c:
     .text start:0x8009AFB4 end:0x8009B0B8
 src/s2d/s2d_8009B444.c:
-    .text start:0x8009B340 end:0x8009B48C
+    .text start:0x8009B444 end:0x8009B48C
 src/s2d/s2d_8009B48C.c:
     .text start:0x8009B48C end:0x8009B4C8
 src/s2d/s2d_8009B4C8.c:

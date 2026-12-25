@@ -14,7 +14,7 @@ void func_8008B07C(void) {
 
 void func_8008B094(int arg0) {
     u_char *flags;
-    int *slot;
+    void **slot;
 
     /* Fixed non-linked 0x801F2669 / 0x801F266C (see include/ram.h). */
     flags = &D_801F2669;
@@ -23,13 +23,13 @@ void func_8008B094(int arg0) {
     case 3:
         if ((*flags & 1) == 0) {
             *flags |= 1;
-            *slot = (int)D_800ABBEC;
+            *slot = D_800ABBEC;
         }
         break;
     case 5:
         if ((*flags & 2) == 0) {
             *flags |= 2;
-            *slot = (int)D_800ABE44;
+            *slot = D_800ABE44;
         }
         break;
     }

@@ -9,21 +9,21 @@ void func_8008B188(void) {
 }
 
 void func_8008B1A8(void) {
-    int *slot;
+    void **slot;
     int index;
-    int key;
+    void *key;
 
     index = 0;
     slot = D_801F266C;
-    if (D_800A6268[0] != -1) {
-        for (; D_800A6268[index] != -1; index++) {
+    if (D_800A6268[0] != (void *)-1) {
+        for (; D_800A6268[index] != (void *)-1; index++) {
             if (*slot == D_800A6268[index]) {
                 break;
             }
         }
     }
     key = *slot;
-    if (key != 0 && D_800A6268[index] != -1) {
+    if (key != NULL && D_800A6268[index] != (void *)-1) {
         func_80094C0C(key);
     }
 }

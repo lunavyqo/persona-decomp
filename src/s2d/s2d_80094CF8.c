@@ -1,7 +1,7 @@
 #include "types.h"
 #include "s2d.h"
 
-void func_80094C0C(int arg0) {
+void func_80094C0C(void *arg0) {
     S2dUnk1C4 *state;
 
     state = &D_800BAEC8;

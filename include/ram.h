@@ -154,7 +154,7 @@ typedef struct UnkRec44 {
 #define D_801F2669 (*(u_char *)0x801F2669)
 
 /* Fixed non-linked high-RAM word. func_8008B240 builds 0x801F266C with lui/ori. */
-#define D_801F266C ((int *)0x801F266C)
+#define D_801F266C ((void **)0x801F266C)
 
 /* Fixed non-linked high-RAM address. ADV.BIN func_8007E9A4 indexes 0x801F256C via
  * lui+offset (compile-time constant, not a linker reloc). */

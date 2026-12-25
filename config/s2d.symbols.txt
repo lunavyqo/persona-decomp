@@ -518,7 +518,6 @@ D_800B2CCC kind:data(word[1]) addr:0x800B2CCC
 D_800B2CD4 kind:data addr:0x800B2CD4
 D_800B2CE0 kind:data(byte[1]) addr:0x800B2CE0
 D_800B2D9C kind:data(byte[3452]) addr:0x800B2D9C
-D_800B2D9D kind:data(byte[3451]) addr:0x800B2D9D
 D_800B3B18 kind:data addr:0x800B3B18
 D_800B3B1C kind:data addr:0x800B3B1C
 D_800B3B1D kind:data addr:0x800B3B1D

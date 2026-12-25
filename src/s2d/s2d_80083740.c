@@ -1,7 +1,7 @@
 #include "types.h"
 #include "s2d.h"
 
-void func_80083620(void *arg0, int arg1) {
+void func_80083620(u_char *arg0, int arg1) {
     u_char index;
     u_char *prim;
     int value;
@@ -12,19 +12,19 @@ void func_80083620(void *arg0, int arg1) {
     func_80084BE4(prim, 25);
     switch (index) {
     case 0:
-        value = ((u_char *)arg0)[0x15];
+        value = arg0[0x15];
         break;
     case 1:
-        value = ((u_char *)arg0)[0x16];
+        value = arg0[0x16];
         break;
     case 2:
-        value = ((u_char *)arg0)[0x17];
+        value = arg0[0x17];
         break;
     case 3:
-        value = ((u_char *)arg0)[0x18];
+        value = arg0[0x18];
         break;
     case 4:
-        value = ((u_char *)arg0)[0x19];
+        value = arg0[0x19];
         break;
     }
     if (value >= 100) {
