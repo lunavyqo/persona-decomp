@@ -7,3 +7,23 @@ void func_8008B188(void) {
      * byte of D_800A619A and stores byte+1 with lui/sb, not a linker reloc. */
     D_801F2668 = (u_char)D_800A619A + 1;
 }
+
+void func_8008B1A8(void) {
+    int *slot;
+    int index;
+    int key;
+
+    index = 0;
+    slot = D_801F266C;
+    if (D_800A6268[0] != -1) {
+        for (; D_800A6268[index] != -1; index++) {
+            if (*slot == D_800A6268[index]) {
+                break;
+            }
+        }
+    }
+    key = *slot;
+    if (key != 0 && D_800A6268[index] != -1) {
+        func_80094C0C(key);
+    }
+}

@@ -45,6 +45,10 @@ src/s2d/s2d_8006B80C.c:
     .text start:0x8006B80C end:0x8006B860
 src/s2d/s2d_8006D368.c:
     .text start:0x8006D368 end:0x8006D3C8
+src/s2d/s2d_80072580.c:
+    .text start:0x80072580 end:0x80072618
+src/s2d/s2d_80075E60.c:
+    .text start:0x80075E60 end:0x80075EF8
 src/s2d/s2d_80076540.c:
     .text start:0x80076540 end:0x800765C4
 src/s2d/s2d_80076C78.c:
@@ -150,7 +154,7 @@ src/s2d/s2d_8008B148.c:
 src/s2d/s2d_8008B160.c:
     .text start:0x8008B160 end:0x8008B188
 src/s2d/s2d_8008B188.c:
-    .text start:0x8008B188 end:0x8008B1A8
+    .text start:0x8008B188 end:0x8008B240
 src/s2d/s2d_8008B240.c:
     .text start:0x8008B240 end:0x8008B264
 src/s2d/s2d_8008B264.c:
