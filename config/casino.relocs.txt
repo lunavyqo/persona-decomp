@@ -302,6 +302,22 @@ from:0x8007EB08 kind:hi to:0x800AAC78 module:casino
 from:0x8007EB0C kind:lo to:0x800AAC78 module:casino
 from:0x8007EB14 kind:hi to:0x800AA264 module:casino
 from:0x8007EB18 kind:lo to:0x800AA264 module:casino
+from:0x8007EB24 kind:hi to:0x800AAC78 module:casino
+from:0x8007EB28 kind:lo to:0x800AAC78 module:casino
+from:0x8007EB38 kind:hi to:0x8009FE78 module:casino
+from:0x8007EB3C kind:lo to:0x8009FE78 module:casino
+from:0x8007EB64 kind:jump to:0x8006CBD0 module:casino
+from:0x8007EB6C kind:hi to:0x800AAC78 module:casino
+from:0x8007EB70 kind:lo to:0x800AAC78 module:casino
+from:0x8007EB84 kind:hi to:0x800AA268 module:casino
+from:0x8007EB88 kind:lo to:0x800AA268 module:casino
+from:0x8007EB8C kind:hi to:0x800AABC0 module:casino
+from:0x8007EB90 kind:lo to:0x800AABC0 module:casino
+from:0x8007EB94 kind:hi to:0x800AAC78 module:casino
+from:0x8007EB98 kind:lo to:0x800AAC78 module:casino
+from:0x8007EB9C kind:jump to:0x800836B8 module:casino
+from:0x8007EBA8 kind:hi to:0x800AA264 module:casino
+from:0x8007EBAC kind:lo to:0x800AA264 module:casino
 from:0x80080814 kind:jump to:0x80080854 module:casino
 from:0x8008081C kind:jump to:0x800807E4 add:0x60 module:casino
 from:0x80080828 kind:jump to:0x80080934 module:casino
@@ -714,6 +730,12 @@ from:0x80093140 kind:jump to:0x80016C0C module:slus
 from:0x80093444 kind:jump to:0x80017224 module:slus
 from:0x80093458 kind:jump to:0x8001632C module:slus
 from:0x80093470 kind:jump to:0x80016C0C module:slus
+from:0x800939A4 kind:hi to:0x800A9C78 module:casino
+from:0x800939A8 kind:lo to:0x800A9C78 module:casino
+from:0x800939B0 kind:jump to:0x8001D964 module:slus
+from:0x800939C0 kind:jump to:0x8001D304 module:slus
+from:0x800939D0 kind:jump to:0x80017678 module:slus
+from:0x800939E8 kind:jump to:0x80017678 module:slus
 from:0x80094254 kind:jump to:0x80016C0C module:slus
 from:0x80094268 kind:jump to:0x80016C0C module:slus
 from:0x8009427C kind:jump to:0x80016C0C module:slus

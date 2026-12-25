@@ -155,7 +155,9 @@ typedef struct CasinoUnkF0 {
     /* 0xE2 */ u_char unk_E2;
     /* 0xE3 */ u_char unk_E3;
     /* 0xE4 */ u_char unk_E4;
-    /* 0xE5 */ u_char unk_E5[0x0B];
+    /* 0xE5 */ u_char unk_E5[3];
+    /* 0xE8 */ u_char unk_E8;
+    /* 0xE9 */ u_char unk_E9[7];
 } CasinoUnkF0;
 
 void func_8002A258(MATRIX *arg0, VECTOR *arg1);
@@ -243,6 +245,7 @@ void func_80083394(u_char *arg0, u_char *arg1, u_char *arg2);
 void func_80083814(u_char *arg0, u_char arg1);
 void func_80085134(void);
 int func_80083690(int arg0);
+void func_800836B8(u_char *arg0, u_char *arg1);
 int func_8008394C(u_char *arg0);
 u_char func_80083980(u_char *arg0);
 void func_8008A81C(void);
@@ -253,6 +256,7 @@ int func_80092BD0(u_char arg0, int *arg1);
 void func_80092EF8(CasinoUnkF0 *arg0);
 short func_800930EC(CasinoUnkF0 *arg0);
 short func_8009341C(CasinoUnkF0 *arg0);
+void func_80093980(CasinoUnkF0 *arg0);
 void func_80093A1C(u_short *arg0);
 void func_80093BC8(void);
 void func_80093EFC(void);
@@ -322,6 +326,8 @@ extern short D_800B1F88;
 extern short D_800B1F8A;
 
 extern u_char D_800AA264;
+extern u_char D_800AA268[];
+extern u_char D_800AABC0[];
 extern u_char D_800B1288;
 
 u_char func_800900A8(void);
@@ -337,6 +343,7 @@ typedef struct CasinoGlyphPair {
 void func_80092740(u_char arg0, u_char arg1);
 extern CasinoGlyphPair D_800A6BB8[];
 void func_8007EAE8(void);
+void func_8007EB24(void);
 void func_8008BFC4(int arg0, int arg1);
 extern CasinoGlyphLine *D_800A4514;
 void func_8008C02C(u_char arg0, short arg1, short arg2);
@@ -418,6 +425,7 @@ extern CasinoGroup D_8009D2E8;
 extern CasinoGroup D_8009D50C;
 extern CasinoGroup D_8009D5CC;
 extern CasinoGroup D_8009FD28[];
+extern CasinoGroup D_8009FE78;
 extern u_char D_800A9988;
 extern u_char D_800A998C;
 extern u_char D_800A9C5C;
