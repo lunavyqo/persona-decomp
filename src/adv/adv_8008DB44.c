@@ -16,3 +16,25 @@ void func_8008DB44(u_char arg0) {
         }
     }
 }
+
+void func_8008DC28(void) {
+    u_char *table;
+    u_char i;
+    u_char slot;
+
+    table = D_800EB34C;
+    for (i = 0; i < 25; i++) {
+        if (table[i] != 0xFF && D_800BD130 < table[i]) {
+            table[i] = 0xFF;
+        }
+    }
+    for (i = 0; i <= D_800BD130; i++) {
+        if (func_8008DF4C(i) == 0xFF) {
+            slot = 0;
+            while (func_8008E04C(slot) == 0) {
+                slot++;
+            }
+            table[slot] = i;
+        }
+    }
+}
