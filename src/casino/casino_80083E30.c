@@ -27,3 +27,49 @@ int func_80083E30(u_char arg0, u_char arg1) {
         return 0x19;
     }
 }
+
+void func_80083F20(void) {
+    switch (D_800AA278) {
+    case 0x11:
+        func_80084038();
+        break;
+    case 0x12:
+        func_800842C4();
+        break;
+    case 0x26:
+        func_80084460();
+        break;
+    case 0x70:
+        func_80084864();
+        break;
+    case 0x71:
+    case 0x73:
+        func_800849D8();
+        break;
+    case 0x72:
+        func_80084F54();
+        break;
+    case 0x14:
+        func_8008513C();
+        break;
+    case 0x74:
+        func_8008521C();
+        break;
+    case 0x75:
+        func_800853C8();
+        break;
+    case 0x76:
+        func_800855AC();
+        break;
+    case 0x3C:
+        func_80085134();
+        break;
+    case 0x77:
+        func_80089704();
+        break;
+    case 0x13:
+        func_80089CA4();
+        break;
+    }
+    func_80087A30();
+}

@@ -306,6 +306,109 @@ from:0x80066710 kind:word to:0x80083A98 add:0x30 module:casino
 from:0x80066714 kind:word to:0x80083A98 add:0x30 module:casino
 from:0x80066718 kind:word to:0x80083A98 add:0x30 module:casino
 from:0x8006671C kind:word to:0x80083A98 add:0x38 module:casino
+from:0x80066720 kind:word to:0x80083F20 add:0x38 module:casino
+from:0x80066724 kind:word to:0x80083F20 add:0x48 module:casino
+from:0x80066728 kind:word to:0x80083F20 add:0xF8 module:casino
+from:0x8006672C kind:word to:0x80083F20 add:0x98 module:casino
+from:0x80066730 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066734 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066738 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006673C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066740 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066744 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066748 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006674C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066750 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066754 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066758 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006675C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066760 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066764 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066768 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006676C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066770 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066774 kind:word to:0x80083F20 add:0x58 module:casino
+from:0x80066778 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006677C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066780 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066784 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066788 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006678C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066790 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066794 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066798 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006679C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667A0 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667A4 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667A8 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667AC kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667B0 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667B4 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667B8 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667BC kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667C0 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667C4 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667C8 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667CC kind:word to:0x80083F20 add:0xD8 module:casino
+from:0x800667D0 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667D4 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667D8 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667DC kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667E0 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667E4 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667E8 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667EC kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667F0 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667F4 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667F8 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x800667FC kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066800 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066804 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066808 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006680C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066810 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066814 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066818 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006681C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066820 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066824 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066828 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006682C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066830 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066834 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066838 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006683C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066840 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066844 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066848 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006684C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066850 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066854 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066858 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006685C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066860 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066864 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066868 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006686C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066870 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066874 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066878 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006687C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066880 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066884 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066888 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006688C kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066890 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066894 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x80066898 kind:word to:0x80083F20 add:0x100 module:casino
+from:0x8006689C kind:word to:0x80083F20 add:0x68 module:casino
+from:0x800668A0 kind:word to:0x80083F20 add:0x78 module:casino
+from:0x800668A4 kind:word to:0x80083F20 add:0x88 module:casino
+from:0x800668A8 kind:word to:0x80083F20 add:0x78 module:casino
+from:0x800668AC kind:word to:0x80083F20 add:0xA8 module:casino
+from:0x800668B0 kind:word to:0x80083F20 add:0xB8 module:casino
+from:0x800668B4 kind:word to:0x80083F20 add:0xC8 module:casino
+from:0x800668B8 kind:word to:0x80083F20 add:0xE8 module:casino
 from:0x80066928 kind:word to:0x80086438 add:0x4C module:casino
 from:0x8006692C kind:word to:0x80086438 add:0x64 module:casino
 from:0x80066930 kind:word to:0x80086438 add:0x4C module:casino
@@ -1726,6 +1829,36 @@ from:0x80083D40 kind:jump to:0x80083D90 module:casino
 from:0x80083E78 kind:jump to:0x80083E30 add:0xA0 module:casino
 from:0x80083EA0 kind:jump to:0x80083E30 add:0xA0 module:casino
 from:0x80083EF8 kind:jump to:0x80083E30 add:0xE4 module:casino
+from:0x80083F20 kind:hi to:0x800AA278 module:casino
+from:0x80083F24 kind:lo to:0x800AA278 module:casino
+from:0x80083F40 kind:hi to:0x80066720 module:casino
+from:0x80083F48 kind:lo to:0x80066720 module:casino
+from:0x80083F58 kind:jump to:0x80084038 module:casino
+from:0x80083F60 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80083F68 kind:jump to:0x800842C4 module:casino
+from:0x80083F70 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80083F78 kind:jump to:0x80084460 module:casino
+from:0x80083F80 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80083F88 kind:jump to:0x80084864 module:casino
+from:0x80083F90 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80083F98 kind:jump to:0x800849D8 module:casino
+from:0x80083FA0 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80083FA8 kind:jump to:0x80084F54 module:casino
+from:0x80083FB0 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80083FB8 kind:jump to:0x8008513C module:casino
+from:0x80083FC0 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80083FC8 kind:jump to:0x8008521C module:casino
+from:0x80083FD0 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80083FD8 kind:jump to:0x800853C8 module:casino
+from:0x80083FE0 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80083FE8 kind:jump to:0x800855AC module:casino
+from:0x80083FF0 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80083FF8 kind:jump to:0x80085134 module:casino
+from:0x80084000 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80084008 kind:jump to:0x80089704 module:casino
+from:0x80084010 kind:jump to:0x80083F20 add:0x100 module:casino
+from:0x80084018 kind:jump to:0x80089CA4 module:casino
+from:0x80084020 kind:jump to:0x80087A30 module:casino
 from:0x8008513C kind:hi to:0x800AAC78 module:casino
 from:0x80085140 kind:lo to:0x800AAC78 module:casino
 from:0x80085154 kind:hi to:0x800A9E68 module:casino
@@ -2209,6 +2342,32 @@ from:0x8007533C kind:hi to:0x800AAC78 module:casino
 from:0x80075340 kind:lo to:0x800AAC78 module:casino
 from:0x80075348 kind:hi to:0x800A9CF4 module:casino
 from:0x8007534C kind:lo to:0x800A9CF4 module:casino
+from:0x800754A8 kind:hi to:0x8009AF3C module:casino
+from:0x800754AC kind:lo to:0x8009AF3C module:casino
+from:0x800754C0 kind:hi to:0x8009AF2C module:casino
+from:0x800754C4 kind:lo to:0x8009AF2C module:casino
+from:0x800754C8 kind:jump to:0x8006D9D8 module:casino
+from:0x800754D0 kind:hi to:0x800AAC78 module:casino
+from:0x800754D4 kind:lo to:0x800AAC78 module:casino
+from:0x800754E4 kind:hi to:0x8009796C module:casino
+from:0x800754E8 kind:lo to:0x8009796C module:casino
+from:0x80075514 kind:jump to:0x8006CBD0 module:casino
+from:0x8007551C kind:hi to:0x80097A68 module:casino
+from:0x80075520 kind:lo to:0x80097A68 module:casino
+from:0x80075548 kind:jump to:0x8006CBD0 module:casino
+from:0x80075550 kind:hi to:0x800AAC78 module:casino
+from:0x80075554 kind:lo to:0x800AAC78 module:casino
+from:0x80075564 kind:hi to:0x800A9C64 module:casino
+from:0x80075568 kind:lo to:0x800A9C64 module:casino
+from:0x80075570 kind:hi to:0x800B1248 module:casino
+from:0x80075574 kind:lo to:0x800B1248 module:casino
+from:0x80075578 kind:jump to:0x8006E668 module:casino
+from:0x80075580 kind:hi to:0x800AAC78 module:casino
+from:0x80075584 kind:lo to:0x800AAC78 module:casino
+from:0x80075598 kind:hi to:0x800A9CF4 module:casino
+from:0x8007559C kind:lo to:0x800A9CF4 module:casino
+from:0x800755A4 kind:hi to:0x800AAC78 module:casino
+from:0x800755A8 kind:lo to:0x800AAC78 module:casino
 from:0x80078C50 kind:hi to:0x800975A0 module:casino
 from:0x80078C54 kind:lo to:0x800975A0 module:casino
 from:0x80078C58 kind:hi to:0x800AA938 module:casino
