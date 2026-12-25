@@ -531,6 +531,7 @@ extern u_char D_80097C44[];
 extern u_char D_80097CDC[];
 extern CasinoGroup D_80096D54;
 extern u_char D_80096DC8[];
+extern CasinoGroup D_8009DA00;
 extern CasinoGroup D_80097824;
 extern CasinoGroup D_8009796C;
 extern CasinoGroup D_80097A68;
