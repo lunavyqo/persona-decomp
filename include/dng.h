@@ -163,6 +163,7 @@ extern short D_800A1970;
 int func_80071410(u_char *arg0, u_char *arg1, NameGfxData *arg2, NameGfx *arg3, short arg4,
                   short arg5);
 void func_80071518(u_short *arg0, u_short arg1);
+void func_8007155C(u_short arg0);
 void func_80071680(u_short arg0);
 int func_8007764C(u_int arg0, u_char *arg1, u_short arg2);
 void func_8007773C(void *arg0, short arg1);

@@ -30,7 +30,7 @@ src/dng/dng_80071168.c:
 src/dng/dng_800712A0.c:
     .text start:0x800712A0 end:0x80071344
 src/dng/dng_80071518.c:
-    .text start:0x80071410 end:0x8007155C
+    .text start:0x80071410 end:0x80071680
 src/dng/dng_80071680.c:
     .text start:0x80071680 end:0x80071760
 src/dng/dng_80072350.c:

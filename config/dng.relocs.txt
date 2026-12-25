@@ -450,6 +450,8 @@ from:0x800711D8 kind:jump to:0x8002D2E4 module:slus
 from:0x80071220 kind:jump to:0x8002D2E4 module:slus
 from:0x80071288 kind:jump to:0x8002D2E4 module:slus
 from:0x80071304 kind:jump to:0x8002D2E4 module:slus
+from:0x80071578 kind:hi to:0x800A1EE4 module:dng
+from:0x8007157C kind:lo to:0x800A1EE4 module:dng
 from:0x8007169C kind:hi to:0x800A1EE4 module:dng
 from:0x800716A0 kind:lo to:0x800A1EE4 module:dng
 from:0x80072398 kind:jump to:0x8001BE58 module:slus
