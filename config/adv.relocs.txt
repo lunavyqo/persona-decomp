@@ -974,6 +974,9 @@ from:0x80087088 kind:hi to:0x800BD0F0 module:adv
 from:0x8008708C kind:lo to:0x800BD0F0 module:adv
 from:0x800870A8 kind:jump to:0x80086FE4 add:0xDC module:adv
 from:0x800870D4 kind:jump to:0x8008752C module:adv
+from:0x80087104 kind:jump to:0x8008C990 module:adv
+from:0x80087130 kind:jump to:0x80069CA0 module:adv
+from:0x80087150 kind:jump to:0x80069CA0 module:adv
 from:0x80087564 kind:jump to:0x8008CF84 module:adv
 from:0x80087574 kind:jump to:0x80067734 module:adv
 from:0x8008757C kind:hi to:0x800BDE14 module:adv

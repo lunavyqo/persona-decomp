@@ -799,6 +799,7 @@ typedef struct DngPartySlot {
 #define D_801F2AC0 (*(u_short *)0x801F2AC0)
 /* Byte flag. func_8008CC74 loads 0x801F2AC7 with lui 0x801F / lbu 0x2AC7. No reloc. */
 #define D_801F2AC7 (*(u_char *)0x801F2AC7)
+/* Fixed non-linked byte grid. func_80098150 addresses 0x801F2B38 with lui+lbu. */
 #define D_80118000 0x80118000
 #define D_80118000_TIMS ((u_char *)0x80118000)
 #define D_800C0000 ((u_char *)0x800C0000)

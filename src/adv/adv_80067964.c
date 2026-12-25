@@ -3,6 +3,18 @@
 #include "slus.h"
 #include "adv.h"
 
+void func_800678E4(short arg0, short arg1, short arg2, u_char arg3, u_char arg4, u_char arg5,
+                   u_short arg6, u_short arg7) {
+    /* D_800DC10C is fixed work RAM outside ADV.BIN (see include/ram.h). */
+    D_800DC10C[arg0].unk_18 = arg1;
+    D_800DC10C[arg0].unk_1A = arg2;
+    D_800DC10C[arg0].unk_2E = arg3;
+    D_800DC10C[arg0].unk_20 = arg6;
+    D_800DC10C[arg0].unk_22 = arg7;
+    D_800DC10C[arg0].unk_2F = arg4;
+    D_800DC10C[arg0].unk_30 = arg5;
+}
+
 void func_80067964(u_short arg0) {
     /* Fixed non-linked 0x801F537C shared RAM table (see include/ram.h). */
     func_8001D964(D_801F537C[arg0]);
