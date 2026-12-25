@@ -200,6 +200,7 @@ typedef struct UnkRec44 {
  * (compile-time constants, not linker relocs). */
 #define D_801F2AC9 (*(u_char *)0x801F2AC9)
 #define D_801F2ACA (*(u_char *)0x801F2ACA)
+#define D_801F2ACB (*(u_char *)0x801F2ACB)
 #define D_801F2AEB (*(u_char *)0x801F2AEB)
 /* Fixed non-linked high-RAM byte. ADV.BIN func_80095FBC reads it with lui+lbu. */
 #define D_801F2B30 (*(u_char *)0x801F2B30)
