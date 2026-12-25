@@ -2,6 +2,40 @@
 #include "ram.h"
 #include "s2d.h"
 
+int func_8007FA6C(int arg0, short arg1) {
+    int mask;
+    int i;
+    int count;
+    u_short *src;
+    u_short *dst;
+    short lo;
+    short hi;
+    u_short value;
+    int id;
+    /* Retail frame is 8 bytes larger than the saved registers and outgoing area. */
+    u_char unused[8];
+
+    mask = 1 << arg0;
+    func_80084720();
+    func_800846FC();
+    i = 0;
+    count = 0;
+    src = D_801F267C;
+    dst = D_8010AE4C;
+    lo = D_8009F498[arg1].lo;
+    hi = D_8009F498[arg1].hi;
+    for (; i < 383; i++, src++) {
+        value = *src;
+        id = value & 0x1FF;
+        if (id != 0 && id >= lo && hi >= id && (D_800448C8[id].flags & mask) != 0) {
+            *dst = value;
+            dst++;
+            count++;
+        }
+    }
+    return count;
+}
+
 void func_8007FB40(short arg0, u_short *arg1) {
     u_short *table;
     u_short value;

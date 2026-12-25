@@ -103,6 +103,7 @@ extern u_char *D_8004B428[];
 extern SlusUnk2C D_8004B6B4[];
 extern SlusUnk38 D_80041C60[];
 extern SlusUnk20Value D_800448C4[];
+extern SlusUnk20 D_800448C8[];
 extern SlusUnk20 D_800448CA[];
 extern u_char D_800448CC[][0x20];
 extern u_char D_80044772[];
