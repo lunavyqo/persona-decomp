@@ -639,3 +639,8 @@ func_8007BE14 kind:function(size=0x130) addr:0x8007BE14
 func_8007BF44 kind:function(size=0x148) addr:0x8007BF44
 func_8007C08C kind:function(size=0x3E4) addr:0x8007C08C
 func_80081620 kind:function(size=0xE8) addr:0x80081620
+func_800932F8 kind:function(size=0x124) addr:0x800932F8
+D_800972DC kind:data addr:0x800972DC
+D_80097314 kind:data addr:0x80097314
+D_8009734C kind:data addr:0x8009734C
+D_800973F8 kind:data addr:0x800973F8
