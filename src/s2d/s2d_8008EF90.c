@@ -21,3 +21,14 @@ void func_8008EF90(S2dTmd *arg0, int arg1) {
         obj++;
     }
 }
+
+void func_8008F02C(VECTOR *arg0, SVECTOR *arg1, VECTOR *arg2, S2dCoord *arg3) {
+    MATRIX mat;
+
+    mat = D_8005FD94;
+    func_8002A9A8(arg1, &mat);
+    func_8002A258(&mat, arg0);
+    func_8002A288(&mat, arg2);
+    arg3->coord = mat;
+    arg3->unk_00 = 0;
+}

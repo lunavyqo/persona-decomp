@@ -489,7 +489,23 @@ void func_8006BB3C(void);
 void func_8006BD20(void);
 void func_8006C26C(void);
 void func_8006C928(void);
+void func_8006D274(void);
 void func_8006D368(void);
+void func_8006D3C8(void);
+void func_8006D7A0(void);
+short func_8006D898(short arg0);
+void func_8006DB18(void);
+void func_8006DD54(void);
+void func_8006E224(void);
+void func_8006E5D4(void);
+void func_8006E90C(void);
+void func_8006F820(void);
+void func_8006FBC8(void);
+void func_800707DC(void);
+void func_80070C5C(void);
+void func_80070FC8(void);
+void func_80071278(void);
+void func_80071468(void);
 int func_80068C0C(S2dUnk10 *arg0);
 void func_80067030(void *arg0, u_char arg1, int arg2, short arg3, u_short arg4);
 void func_80076FF4(void);
@@ -602,6 +618,14 @@ int func_8002C43C(int arg0, int arg1);
 int func_8002C374(int arg0, int arg1, int arg2, int arg3);
 void func_8002A428(int *arg0, int *arg1);
 void func_8002A448(int arg0, int arg1);
+extern MATRIX D_8005FD94;
+
+typedef struct S2dCoord {
+    /* 0x00 */ u_long unk_00;
+    /* 0x04 */ MATRIX coord;
+} S2dCoord;
+
+void func_8008F02C(VECTOR *arg0, SVECTOR *arg1, VECTOR *arg2, S2dCoord *arg3);
 void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
 void func_8002A258(MATRIX *arg0, VECTOR *arg1);
 void func_8002A288(MATRIX *arg0, VECTOR *arg1);
