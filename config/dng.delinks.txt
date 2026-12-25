@@ -185,6 +185,8 @@ src/dng/dng_80094E48.c:
     .text start:0x80094E48 end:0x80094EC0
 src/dng/dng_80095118.c:
     .text start:0x80095118 end:0x8009517C
+src/dng/dng_80097988.c:
+    .text start:0x80097988 end:0x80097A30
 src/dng/dng_800987B0.c:
     .text start:0x800987B0 end:0x800988A8
 src/dng/dng_8009A734.c:
