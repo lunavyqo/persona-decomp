@@ -80,6 +80,8 @@ src/casino/casino_80074020.c:
 src/casino/casino_80074274.c:
     .rodata start:0x80065E54 end:0x80065E78
     .text start:0x80074274 end:0x800743EC
+src/casino/casino_800744FC.c:
+    .text start:0x800744FC end:0x800745B8
 src/casino/casino_800752FC.c:
     .text start:0x800752FC end:0x80075360
 src/casino/casino_80075A4C.c:

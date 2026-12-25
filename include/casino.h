@@ -235,6 +235,7 @@ void func_80074130(u_char arg0);
 int func_80074274(u_char arg0);
 void func_80074354(void);
 void func_800743EC(void);
+void func_800744FC(void);
 void func_80075D38(void);
 void func_80077784(void);
 void func_80078CAC(void);
