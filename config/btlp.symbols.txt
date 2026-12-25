@@ -362,6 +362,8 @@ func_800C60AC kind:function(size=0x98) addr:0x800C60AC
 func_800C6144 kind:function(size=0xA0) addr:0x800C6144
 func_800C61E4 kind:function(size=0x9C) addr:0x800C61E4
 D_800EB5A8 kind:data(word[1]) addr:0x800EB5A8
+D_800CEA00 kind:data addr:0x800CEA00
+D_800CEA04 kind:data addr:0x800CEA04
 D_800CEA10 kind:data(byte[1]) addr:0x800CEA10
 D_800CEA12 kind:data(byte[1]) addr:0x800CEA12
 D_800CEBB4 kind:data(word[1]) addr:0x800CEBB4
@@ -409,9 +411,13 @@ D_800F6E1C kind:data(word[1]) addr:0x800F6E1C
 D_800F6E24 kind:data(word[1]) addr:0x800F6E24
 D_800F6E28 kind:data(word[1]) addr:0x800F6E28
 D_800F6E34 kind:data(word[1]) addr:0x800F6E34
+D_800F79C4 kind:data addr:0x800F79C4
+D_800F79C8 kind:data addr:0x800F79C8
 D_800F79E0 kind:data addr:0x800F79E0
 D_800F7A20 kind:data addr:0x800F7A20
 D_800F7A48 kind:data addr:0x800F7A48
+D_800F7A8C kind:data addr:0x800F7A8C
+D_800F7A90 kind:data addr:0x800F7A90
 D_800F7A98 kind:data addr:0x800F7A98
 D_800F7AC8 kind:data addr:0x800F7AC8
 D_800F7B90 kind:data addr:0x800F7B90
@@ -436,6 +442,7 @@ func_800C0560 kind:function(size=0x144) addr:0x800C0560
 func_800C081C kind:function(size=0x38) addr:0x800C081C
 D_800CCFA6 kind:data(byte[1]) addr:0x800CCFA6
 D_800EB294 kind:data(byte[1]) addr:0x800EB294
+D_800F72F6 kind:data addr:0x800F72F6
 D_800F732E kind:data(short[1]) addr:0x800F732E
 func_80079000 kind:function(size=0xAC) addr:0x80079000
 func_800790AC kind:function(size=0x3C) addr:0x800790AC
@@ -555,6 +562,7 @@ D_800F83A8 kind:data addr:0x800F83A8
 D_800F83B0 kind:data(word[1]) addr:0x800F83B0
 D_800F8480 kind:data(word[1]) addr:0x800F8480
 D_800F852C kind:data(short[5]) addr:0x800F852C
+D_800F85C0 kind:data addr:0x800F85C0
 D_800F85C8 kind:data addr:0x800F85C8
 func_80075950 kind:function(size=0x94) addr:0x80075950
 func_800759E4 kind:function(size=0x4C) addr:0x800759E4
@@ -602,6 +610,7 @@ func_80082E5C kind:function(size=0x134) addr:0x80082E5C
 func_8009393C kind:function(size=0x54) addr:0x8009393C
 func_80093990 kind:function(size=0x54) addr:0x80093990
 func_80094718 kind:function(size=0x54) addr:0x80094718
+func_8009476C kind:function(size=0x120) addr:0x8009476C
 func_80078FA0 kind:function(size=0x58) addr:0x80078FA0
 func_8009F650 kind:function(size=0x54) addr:0x8009F650
 func_800ACEF4 kind:function(size=0x6C) addr:0x800ACEF4

@@ -1,6 +1,30 @@
 #include "types.h"
 #include "btlp.h"
 
+void func_8007B97C(void) {
+    int count;
+
+    if ((D_800F85C0 & (D_800F7A8C | D_800F79C8 | D_800F79C4 | D_800F7A90)) == 0) {
+        D_800CEA00 = 0;
+        D_800CEA04 = 0;
+    } else {
+        count = D_800CEA00 + 1;
+        if (count >= 31) {
+            count = 30;
+        }
+        D_800CEA00 = count;
+    }
+    if (D_800CEA00 == 1 || D_800CEA00 == 30) {
+        if (D_800CEA04 == 0) {
+            D_800CEA04 = 3;
+            D_800EBDAC = D_800F85C0;
+            return;
+        }
+        D_800CEA04--;
+    }
+    D_800EBDAC = D_800F85C8 & ~(D_800F7A8C | D_800F79C8 | D_800F79C4 | D_800F7A90);
+}
+
 int func_8007BAA0(void) {
     return D_800EBDAC;
 }
