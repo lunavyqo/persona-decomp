@@ -1159,9 +1159,12 @@ extern short D_800F7F10[];
 
 void func_80068818(int arg0);
 int func_800688C4(int arg0);
+void func_8001BCB4(short arg0, short arg1, void (*fn)(int, int, short));
 void func_8001D98C(short arg0, short arg1);
 void func_8001D33C(short arg0, short arg1, u_char arg2, short arg3);
 void func_80083090(int arg0, short arg1);
+void func_800830F0(int arg0, int arg1, short arg2);
+extern u_char D_800CEE48;
 int func_80082828(BtlpNode *arg0, u_char arg1);
 int func_800AE408(void);
 int func_800C6280(int arg0);

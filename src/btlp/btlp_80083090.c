@@ -48,3 +48,18 @@ void func_80083090(int arg0, short arg1) {
     func_8001D98C(D_800F7F10[arg0], arg1);
     func_8001D33C(D_800F7F10[arg0], arg1, 1, 1);
 }
+
+void func_800830F0(int arg0, int arg1, short arg2) {
+    switch (arg2) {
+    case 0x6B:
+        func_8001D98C(D_800F7F10[0], 0);
+        func_80083090(0, 1);
+        func_8001BCB4(D_800F7F10[0], 1, func_800830F0);
+        break;
+    case 0x6C:
+        func_8001D98C(D_800F7F10[0], 1);
+        func_8001BCB4(D_800F7F10[0], 1, NULL);
+        D_800CEE48 = 1;
+        break;
+    }
+}
