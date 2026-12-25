@@ -98,6 +98,8 @@ typedef struct DngPair8 {
     /* 0x06 */ u_short unk_06;
 } DngPair8;
 
+extern DngPair8 *D_8009DD3C[];
+
 extern u_char *D_800A1B7C;
 extern u_int D_8009AF0C[];
 extern u_int D_8009AF3C[];
@@ -324,6 +326,7 @@ void func_800917BC(void);
 void func_800917C4(u_char arg0);
 void func_800870A4(u_short *arg0);
 void func_800870CC(short *arg0);
+void func_80092FA4(u_char *arg0, u_char arg1);
 void func_800930C4(short arg0);
 void func_80093128(short arg0, int arg1);
 void func_80093264(short *arg0, u_char arg1);

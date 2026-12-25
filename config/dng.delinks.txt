@@ -195,7 +195,8 @@ src/dng/dng_80092A9C.c:
 src/dng/dng_80092E28.c:
     .text start:0x80092E28 end:0x80092E84
 src/dng/dng_800930C4.c:
-    .text start:0x800930C4 end:0x80093128
+    .rodata start:0x80066338 end:0x8006634C
+    .text start:0x80092FA4 end:0x80093128
 src/dng/dng_80093264.c:
     .text start:0x80093264 end:0x80093284
 src/dng/dng_80093E9C.c:
