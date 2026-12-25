@@ -388,6 +388,8 @@ from:0x800700DC kind:jump to:0x8001CE48 module:slus
 from:0x800700E4 kind:jump to:0x8001BFD8 module:slus
 from:0x800700EC kind:jump to:0x8001BF88 module:slus
 from:0x80070818 kind:jump to:0x8001DF4C module:slus
+from:0x80070880 kind:jump to:0x8001BE58 module:slus
+from:0x800708B8 kind:jump to:0x8001DFD8 module:slus
 from:0x8007378C kind:jump to:0x80033F34 module:slus
 from:0x80073798 kind:jump to:0x800737C0 module:dng
 from:0x800739EC kind:jump to:0x8006706C module:dng
@@ -622,6 +624,8 @@ from:0x8008D290 kind:jump to:0x8008D1A8 add:0x190 module:dng
 from:0x8008D31C kind:jump to:0x8008D1A8 add:0x190 module:dng
 from:0x8008D330 kind:jump to:0x8008D1A8 add:0x1AC module:dng
 from:0x8008D398 kind:jump to:0x8008D1A8 add:0x220 module:dng
+from:0x8008A9E8 kind:hi to:0x800A1128 module:dng
+from:0x8008A9EC kind:lo to:0x800A1128 module:dng
 from:0x8008ACF4 kind:jump to:0x8008ACCC add:0x54 module:dng
 from:0x8008AD0C kind:jump to:0x8008ACCC add:0x54 module:dng
 from:0x8008AE8C kind:jump to:0x8008AF2C module:dng

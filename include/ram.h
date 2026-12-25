@@ -248,6 +248,15 @@ typedef struct UnkRec44 {
 /* Fixed non-linked work RAM. DNG.BIN materializes these with lui+ori (the low
  * half has its sign bit set, so this is not a %hi/%lo linker reloc). */
 #define D_800DC00C ((u_char *)0x800DC00C)
+/* Fixed non-linked 0x44-byte records. DNG.BIN addresses byte 0x1B as
+ * lui 0x800E / sb -0x2FE5 (0x800DD01B), not a linker reloc. */
+typedef struct DngDd44 {
+    /* 0x00 */ u_char unk_00[0x1B];
+    /* 0x1B */ u_char unk_1B;
+    /* 0x1C */ u_char unk_1C;
+    /* 0x1D */ u_char unk_1D[0x27];
+} DngDd44;
+#define D_800DD000 ((DngDd44 *)0x800DD000)
 #define D_800DD662 ((u_char *)0x800DD662)
 
 /* Fixed non-linked ADV.BIN work RAM. func_800960F4 indexes 0x801F256C via lui+addu. */
