@@ -67,6 +67,7 @@ __muldf3 kind:function(size=0x314) addr:0x80017224
 func_80017224 kind:function(size=0x314) addr:0x80017224
 func_80017628 kind:function(size=0x50) addr:0x80017628
 func_80017678 kind:function(size=0x38) addr:0x80017678
+__subdf3 kind:function(size=0x84) addr:0x800176B0
 func_800176B0 kind:function(size=0x84) addr:0x800176B0
 func_8001779C kind:function(size=0x13C) addr:0x8001779C
 func_80018B64 kind:function(size=0x3C) addr:0x80018B64

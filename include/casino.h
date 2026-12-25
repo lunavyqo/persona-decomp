@@ -542,6 +542,8 @@ extern u_char D_80097B00[];
 extern u_char D_80097BCC[];
 extern u_char D_80097C44[];
 extern u_char D_80097CDC[];
+extern u_char D_80097D54[];
+extern u_char D_80097DEC[];
 extern CasinoGroup D_80096D54;
 extern u_char D_80096DC8[];
 extern CasinoGroup D_8009DA00;
@@ -602,6 +604,7 @@ extern u_char D_800B212D;
 extern u_char D_800B212E;
 extern u_char D_800B212F;
 extern u_int D_800AAC8C[11];
+extern u_char D_800AC364[];
 extern u_char D_800AC36C;
 extern u_char D_800AC480;
 extern u_char D_800AC481;
@@ -844,10 +847,12 @@ void func_800722C8(void);
 void func_80072358(void);
 void func_8007263C(u_char arg0, CasinoGroup *arg1, int arg2, int arg3);
 void func_80072A38(u_char arg0);
+void func_800725B4(void);
 void func_80073514(int arg0, int arg1);
 void func_800735D0(int arg0, int arg1);
 void func_80073950(int arg0, int arg1);
 void func_80072C28(void);
+extern short D_800957BC[];
 extern u_char D_80096AA8[];
 extern u_char *D_800A2C0C;
 extern CasinoGroup D_800A2CE0[];
@@ -922,5 +927,6 @@ typedef struct CasinoDoubles {
 void func_80094230(CasinoDoubles arg0, SVECTOR *arg1);
 void func_80094320(CasinoDoubles arg0, VECTOR *arg1);
 void func_800943D8(CasinoCardSet *arg0, CasinoTransform arg1);
+void func_8009429C(CasinoDoubles arg0, VECTOR *arg1);
 
 #endif /* INCLUDE_CASINO_H */
