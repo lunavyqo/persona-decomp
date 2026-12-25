@@ -30,3 +30,37 @@ int func_8008D220(void) {
     }
     return 0;
 }
+
+void func_8008D274(void) {
+    int step;
+    int value;
+    int next;
+    u_short bits;
+    u_char *byte;
+
+    if (func_8008F6F8(0) & 0x20) {
+        step = 5;
+    } else {
+        step = 1;
+    }
+    if (func_8008F6F8(2) & 0x2000) {
+        value = D_800A61A8 + step;
+        if (value > 0x200) {
+            value = 0x200;
+        }
+        D_800A61A8 = value;
+    }
+    if (func_8008F6F8(2) & 0x8000) {
+        next = D_800A61A8 - step;
+        if (next < 0) {
+            next = 0;
+        }
+        D_800A61A8 = next;
+    }
+    if (func_8008F6F8(1) & 0x80) {
+        bits = (u_short)D_800A61A8;
+        /* Fixed non-linked 0x801F29C8 bit table (see include/ram.h). */
+        byte = &D_801F29C8[(short)bits >> 3];
+        *byte ^= 1 << (bits & 7);
+    }
+}

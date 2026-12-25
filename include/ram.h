@@ -1024,4 +1024,8 @@ typedef struct AdvDcd00 {
 /* Child executable stack top passed to Exec() in SLUS_003.39. */
 #define RAM_EXEC_STACK_ADDR 0x801FBFF0
 
+/* Fixed non-linked 32-byte records. S2D func_800857F8 materializes 0x80220000
+ * with lui and no relocation, then reads the byte string at offset 8. */
+#define D_80220000 ((u_char(*)[0x20])0x80220000)
+
 #endif /* INCLUDE_RAM_H */

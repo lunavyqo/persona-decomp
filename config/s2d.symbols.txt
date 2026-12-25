@@ -652,3 +652,7 @@ D_8009FA26 kind:data addr:0x8009FA26
 D_8009FA28 kind:data addr:0x8009FA28
 D_8009FAAC kind:data addr:0x8009FAAC
 D_800A97BC kind:data addr:0x800A97BC
+D_800A61A8 kind:data addr:0x800A61A8
+func_80099F70 kind:function(size=0xF0) addr:0x80099F70
+func_8008D274 kind:function(size=0xF0) addr:0x8008D274
+func_800857F8 kind:function(size=0xF0) addr:0x800857F8

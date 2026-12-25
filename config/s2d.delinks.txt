@@ -177,7 +177,7 @@ src/s2d/s2d_80084CFC.c:
 src/s2d/s2d_800854C4.c:
     .text start:0x800854C4 end:0x8008553C
 src/s2d/s2d_80085794.c:
-    .text start:0x80085794 end:0x800857F8
+    .text start:0x80085794 end:0x800858E8
 src/s2d/s2d_800858E8.c:
     .text start:0x800858E8 end:0x800859B8
 src/s2d/s2d_800876D4.c:
@@ -210,7 +210,7 @@ src/s2d/s2d_8008B290.c:
 src/s2d/s2d_8008CC74.c:
     .text start:0x8008CC74 end:0x8008CD48
 src/s2d/s2d_8008D220.c:
-    .text start:0x8008D1B0 end:0x8008D274
+    .text start:0x8008D1B0 end:0x8008D364
 src/s2d/s2d_8008D364.c:
     .text start:0x8008D364 end:0x8008D414
 src/s2d/s2d_8008E1E4.c:
@@ -277,6 +277,8 @@ src/s2d/s2d_80099DA0.c:
     .text start:0x80099DA0 end:0x80099DE8
 src/s2d/s2d_80099DE8.c:
     .text start:0x80099DE8 end:0x80099F70
+src/s2d/s2d_80099F70.c:
+    .text start:0x80099F70 end:0x8009A060
 src/s2d/s2d_8009AF14.c:
     .text start:0x8009AF14 end:0x8009AFB4
 src/s2d/s2d_8009AFB4.c:
