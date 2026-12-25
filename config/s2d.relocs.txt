@@ -139,6 +139,11 @@ from:0x80066230 kind:word to:0x8008AE40 add:0x40 module:s2d
 from:0x80066234 kind:word to:0x8008AE40 add:0x3C module:s2d
 from:0x80066238 kind:word to:0x8008AE40 add:0x38 module:s2d
 from:0x8006623C kind:word to:0x8008AE40 add:0x34 module:s2d
+from:0x80066650 kind:word to:0x8009093C add:0x7C module:s2d
+from:0x80066654 kind:word to:0x8009093C add:0x7C module:s2d
+from:0x80066658 kind:word to:0x8009093C add:0x8C module:s2d
+from:0x8006665C kind:word to:0x8009093C add:0x9C module:s2d
+from:0x80066660 kind:word to:0x8009093C add:0xAC module:s2d
 from:0x80066740 kind:word to:0x8009874C add:0x8C module:s2d
 from:0x80066744 kind:word to:0x8009874C add:0x8C module:s2d
 from:0x80066748 kind:word to:0x8009874C add:0x8C module:s2d
@@ -153,6 +158,7 @@ from:0x800667B4 kind:word to:0x8009C824 add:0x44 module:s2d
 from:0x800667B8 kind:word to:0x8009C824 add:0x4C module:s2d
 from:0x800667BC kind:word to:0x8009C824 add:0x54 module:s2d
 from:0x800667C0 kind:word to:0x8009C824 add:0x5C module:s2d
+from:0x8009C114 kind:jump to:0x80099E98 module:s2d
 from:0x8009C824 kind:hi to:0x800B7B34 module:s2d
 from:0x8009C828 kind:lo to:0x800B7B34 module:s2d
 from:0x8009C838 kind:hi to:0x800667A8 module:s2d
@@ -1110,6 +1116,27 @@ from:0x800834C0 kind:jump to:0x80083500 module:s2d
 from:0x800834CC kind:jump to:0x80083500 module:s2d
 from:0x800834D8 kind:jump to:0x80083500 module:s2d
 from:0x800834E4 kind:jump to:0x80083500 module:s2d
+from:0x80090958 kind:hi to:0x800A9D0C module:s2d
+from:0x80090960 kind:lo to:0x800A9D0C module:s2d
+from:0x80090970 kind:hi to:0x800B3B24 module:s2d
+from:0x80090974 kind:lo to:0x800B3B24 module:s2d
+from:0x80090978 kind:jump to:0x80098CD0 module:s2d
+from:0x80090980 kind:jump to:0x800927F8 module:s2d
+from:0x80090988 kind:hi to:0x800A61C4 module:s2d
+from:0x8009098C kind:lo to:0x800A61C4 module:s2d
+from:0x800909A0 kind:hi to:0x80066650 module:s2d
+from:0x800909A8 kind:lo to:0x80066650 module:s2d
+from:0x800909B8 kind:jump to:0x8008E55C module:s2d
+from:0x800909C0 kind:jump to:0x8009093C add:0xB4 module:s2d
+from:0x800909C8 kind:jump to:0x8008D414 module:s2d
+from:0x800909D0 kind:jump to:0x8009093C add:0xB4 module:s2d
+from:0x800909D8 kind:jump to:0x8008D6D4 module:s2d
+from:0x800909E0 kind:jump to:0x8009093C add:0xB4 module:s2d
+from:0x800909E8 kind:jump to:0x8008D9E8 module:s2d
+from:0x800909F0 kind:jump to:0x8008C54C module:s2d
+from:0x800909F8 kind:jump to:0x8008D138 module:s2d
+from:0x80090A00 kind:jump to:0x80090344 module:s2d
+from:0x80090A08 kind:jump to:0x80094D10 module:s2d
 from:0x80090D60 kind:hi to:0x800A64CC module:s2d
 from:0x80090D64 kind:lo to:0x800A64CC module:s2d
 from:0x80090D68 kind:hi to:0x800B4B3C module:s2d
