@@ -19,3 +19,27 @@ u_char *func_8007EEE8(u_char *arg0, u_char *arg1) {
         return arg0;
     }
 }
+
+u_char *func_8007EF28(u_char *arg0, int arg1, int arg2) {
+    int digits;
+    int width;
+    int value;
+
+    value = (short)arg1;
+    width = arg2 & 0xFF;
+    digits = func_80067C64(value, D_800BDA78, width);
+    if (digits < width) {
+        do {
+            *arg0++ = 0;
+            arg2--;
+        } while (digits < (u_char)arg2);
+    }
+    if (digits != 0) {
+        do {
+            *arg0++ = 0x80;
+            *arg0++ = D_800BDA78[digits - 1] + 0xC0;
+            digits--;
+        } while (digits != 0);
+    }
+    return arg0;
+}
