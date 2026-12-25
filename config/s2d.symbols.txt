@@ -536,6 +536,7 @@ func_80087FAC kind:function(size=0xA8) addr:0x80087FAC
 func_800886A0 kind:function(size=0x68) addr:0x800886A0
 func_80088708 kind:function(size=0x59C) addr:0x80088708
 func_80088E58 kind:function(size=0x80) addr:0x80088E58
+func_8008E0C8 kind:function(size=0x11C) addr:0x8008E0C8
 func_8008E1E4 kind:function(size=0xD8) addr:0x8008E1E4
 func_8008E2BC kind:function(size=0xE0) addr:0x8008E2BC
 func_8008E39C kind:function(size=0xE0) addr:0x8008E39C

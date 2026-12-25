@@ -893,6 +893,7 @@ u_char func_80096014(short arg0, short arg1);
 void func_8003404C(u_long *arg0);
 extern int D_800A6398;
 extern int D_800A639C;
+int func_8008E0C8(int arg0);
 void func_8008E1E4(void);
 void func_8008E2BC(void);
 void func_8008E39C(void);
