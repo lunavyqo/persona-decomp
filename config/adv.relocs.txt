@@ -504,6 +504,10 @@ from:0x8007C548 kind:jump to:0x8007C520 add:0x54 module:adv
 from:0x8007C560 kind:jump to:0x8007C520 add:0x54 module:adv
 from:0x8007C5C0 kind:jump to:0x8007C590 add:0x3C module:adv
 from:0x8007C614 kind:jump to:0x8007C5E4 add:0x3C module:adv
+from:0x8007CDB4 kind:jump to:0x80069310 module:adv
+from:0x8007CDDC kind:hi to:0x8004B6B4 add:0x8 module:slus
+from:0x8007CDE0 kind:lo to:0x8004B6B4 add:0x8 module:slus
+from:0x8007CDF0 kind:jump to:0x80069228 module:adv
 from:0x8008C024 kind:hi to:0x800BD040 module:adv
 from:0x8008C028 kind:lo to:0x800BD040 module:adv
 from:0x8008C02C kind:hi to:0x800BD044 module:adv
@@ -564,6 +568,10 @@ from:0x800810F4 kind:jump to:0x8001D964 module:slus
 from:0x800810FC kind:hi to:0x800BD134 module:adv
 from:0x80081100 kind:lo to:0x800BD134 module:adv
 from:0x80081114 kind:jump to:0x80083954 module:adv
+from:0x800819D0 kind:hi to:0x800BD2E8 module:adv
+from:0x800819D4 kind:lo to:0x800BD2E8 module:adv
+from:0x80081A2C kind:hi to:0x800BD2E8 module:adv
+from:0x80081A30 kind:lo to:0x800BD2E8 module:adv
 from:0x80081C50 kind:hi to:0x800BD2E8 module:adv
 from:0x80081C54 kind:lo to:0x800BD2E8 module:adv
 from:0x8008E584 kind:hi to:0x80066178 module:adv

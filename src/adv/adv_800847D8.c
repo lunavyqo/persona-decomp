@@ -2,6 +2,20 @@
 #include "ram.h"
 #include "adv.h"
 
+u_char func_80084748(u_char arg0, u_char arg1) {
+    u_char i;
+
+    i = 0;
+    do {
+        if (arg0 == D_801F15E0[i].unk_14 && arg1 == D_801F15E0[i].unk_15 &&
+            D_801F15E0[i].unk_04 != 0xFFFF) {
+            return i;
+        }
+        i++;
+    } while (i < 32);
+    return 0xFF;
+}
+
 void func_800847D8(u_short arg0) {
     int level;
     int sentinel;

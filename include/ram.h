@@ -492,6 +492,20 @@ typedef struct S2dUnk44 {
 /* Fixed non-linked 0x801F15F2 byte. ADV func_800810D4 stores 1 here with lui+sb. */
 #define D_801F15F2 (*(u_char *)0x801F15F2)
 
+/* 0x2C-byte records at 0x801F15E0. A word is stored at +0x00, the sentinel
+ * halfword is at +0x04 (0x801F15E4), and the key bytes are at +0x14/+0x15.
+ * lui+addu, not a linker reloc. */
+typedef struct Unk801F15E0 {
+    /* 0x00 */ int unk_00;
+    /* 0x04 */ u_short unk_04;
+    /* 0x06 */ u_char pad_06[0x0E];
+    /* 0x14 */ u_char unk_14;
+    /* 0x15 */ u_char unk_15;
+    /* 0x16 */ u_char pad_16[0x16];
+} Unk801F15E0;
+
+#define D_801F15E0 ((Unk801F15E0 *)0x801F15E0)
+
 /* 0x2C-byte records at 0x801F15EC. func_800847D8 writes the halfword at +0x00,
  * reads the byte at +0x09, and reads the halfword eight bytes before each record
  * (0x801F15E4). lui+ori, not a linker reloc. 25 records end at 0x801F1A38. */
