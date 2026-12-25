@@ -2,7 +2,7 @@
   "func_80067FC4": {
     "source": "void func_80067FC4(void) {\n    u_long prev;\n    u_long cur;\n\n    prev = D_800B5A50;\n    cur = func_80025600(1);\n    D_800B5A50 = cur;\n    D_800B175C = (cur & prev) ^ cur;\n}",
     "srcPath": "src/casino/casino_80067FC4.c",
-    "srcLine": 4
+    "srcLine": 55
   },
   "func_800684D4": {
     "source": "void func_800684D4(u_char *arg0) {\n    arg0[0] = 0;\n    arg0[1] = 0;\n    arg0[2] = 0;\n    arg0[3] = 0;\n    arg0[6] = 0;\n    arg0[7] = 0;\n    arg0[8] = 0;\n    arg0[9] = 0;\n    arg0[4] = 0;\n    arg0[5] = 0;\n    arg0[10] = 0;\n    arg0[11] = 0;\n    arg0[12] = 0;\n    arg0[13] = 0;\n}",
@@ -57,7 +57,7 @@
   "func_80069B04": {
     "source": "void func_80069B04(void) {\n}",
     "srcPath": "src/casino/casino_80069B04.c",
-    "srcLine": 4
+    "srcLine": 5
   },
   "func_8006AD38": {
     "source": "void func_8006AD38(short arg0, short arg1, int arg2) {\n    int i;\n\n    for (i = 0; i < arg1; i++) {\n        D_800B1754[i + arg0] = arg2;\n    }\n}",
@@ -72,7 +72,7 @@
   "func_8006C16C": {
     "source": "void func_8006C16C(CasinoTransform *arg0) {\n    MATRIX mat;\n\n    func_8002A9A8(&arg0->rot, &mat);\n    func_8002A258(&mat, &arg0->trans);\n    func_8002A288(&mat, &arg0->scale);\n    func_8002A3E8(&mat);\n    func_8002A3B8(&mat);\n}",
     "srcPath": "src/casino/casino_8006C16C.c",
-    "srcLine": 4
+    "srcLine": 5
   },
   "func_8006DFA4": {
     "source": "void func_8006DFA4(void) {\n    u_short fill;\n    int i;\n    u_short *slot;\n\n    fill = 0xFF;\n    i = 15;\n    slot = &D_800A9C82;\n    do {\n        *slot = fill;\n        i -= 1;\n        slot -= 1;\n    } while (i >= 0);\n    /* Fixed non-linked 0x801F5358/535C/537C shorts (see include/ram.h). */\n    D_800B1CA0 = 1;\n    D_800AA934 = 0;\n    *D_801F5358 = 1;\n    D_800B1248 = *D_801F535C;\n    D_800A9C82 = *D_801F537C;\n}",
@@ -102,7 +102,7 @@
   "func_80073340": {
     "source": "void func_80073340(void) {\n}",
     "srcPath": "src/casino/casino_80073340.c",
-    "srcLine": 4
+    "srcLine": 29
   },
   "func_80073D38": {
     "source": "void func_80073D38(u_char *arg0) {\n    arg0[0] = 0;\n    arg0[1] = 0;\n    arg0[2] = 0;\n    arg0[3] = 0;\n    arg0[4] = 0;\n    arg0[5] = 0xFF;\n    arg0[6] = 0xFF;\n    arg0[7] = 1;\n    arg0[8] = 1;\n}",
@@ -142,12 +142,12 @@
   "func_80079834": {
     "source": "void func_80079834(void) {\n}",
     "srcPath": "src/casino/casino_80079834.c",
-    "srcLine": 4
+    "srcLine": 16
   },
   "func_8007983C": {
     "source": "void func_8007983C(void) {\n}",
     "srcPath": "src/casino/casino_80079834.c",
-    "srcLine": 7
+    "srcLine": 19
   },
   "func_800798C0": {
     "source": "void func_800798C0(void) {\n}",
@@ -167,7 +167,7 @@
   "func_8007EAE8": {
     "source": "void func_8007EAE8(void) {\n    if (D_800AAC78 == 0) {\n        D_800B1288 = 1;\n        D_800AAC78 = -1;\n        D_800AA264 = 0x35;\n    }\n}",
     "srcPath": "src/casino/casino_8007EAE8.c",
-    "srcLine": 4
+    "srcLine": 24
   },
   "func_8007F074": {
     "source": "void func_8007F074(u_char *arg0) {\n    *arg0 = 0x25;\n}",
@@ -182,7 +182,7 @@
   "func_80083690": {
     "source": "int func_80083690(int arg0) {\n    if (arg0 == 7) {\n        return 9;\n    }\n    if (arg0 == 6) {\n        return 10;\n    }\n    return 0xFF;\n}",
     "srcPath": "src/casino/casino_80083690.c",
-    "srcLine": 4
+    "srcLine": 18
   },
   "func_8008394C": {
     "source": "int func_8008394C(u_char *arg0) {\n    if (arg0[0] >= 22 && arg0[1] >= 22) {\n        return 2;\n    }\n    return 1;\n}",
@@ -207,7 +207,7 @@
   "func_8008DD4C": {
     "source": "void func_8008DD4C(u_short *arg0, int arg1) {\n    arg1 &= 0xFFFF;\n    if (arg1 == 0x5181) {\n        *arg0 = 0;\n    } else if (arg1 < 0x5182) {\n        *arg0 = 0;\n    } else if (arg1 == 0x5B81) {\n        *arg0 = 0xAC;\n    } else if (arg1 == 0x7C81) {\n        *arg0 = 0xAC;\n    } else {\n        *arg0 = 0;\n    }\n}",
     "srcPath": "src/casino/casino_8008DD4C.c",
-    "srcLine": 47
+    "srcLine": 80
   },
   "func_8008E5CC": {
     "source": "void func_8008E5CC(u_short arg0, u_short arg1) {\n    for (; arg0 <= arg1; arg0++) {\n        func_8008E624(arg0);\n    }\n}",
@@ -242,7 +242,7 @@
   "func_80095158": {
     "source": "void func_80095158(void) {\n}",
     "srcPath": "src/casino/casino_80095158.c",
-    "srcLine": 5
+    "srcLine": 17
   },
   "func_800685D4": {
     "source": "void func_800685D4(u_char *arg0) {\n    u_char digit;\n\n    digit = arg0[3]++;\n    if (digit == 60) {\n        arg0[3] = 0;\n        digit = arg0[2]++;\n        if (digit == 60) {\n            arg0[2] = 0;\n            digit = arg0[1]++;\n            if (digit == 60) {\n                arg0[1] = 0;\n                arg0[0]++;\n            }\n        }\n    }\n    if (arg0[1] == 59 && arg0[0] == 99) {\n        D_800B5C78 = 0;\n        arg0[3] = 59;\n        arg0[2] = 59;\n        arg0[1] = 59;\n        arg0[0] = 99;\n    }\n}",
@@ -252,17 +252,17 @@
   "func_8006B680": {
     "source": "void func_8006B680(void) {\n    int i;\n    short idx;\n\n    for (i = 0; i < D_800A9C88.unk_10[D_800AA8A0]; i++) {\n        idx = D_800A9C88.unk_08[D_800AA8A0][i];\n        D_800B1748[D_800AA8A0][idx].unk_0E = D_800A9C88.unk_00[D_800AA8A0][i];\n    }\n    D_800A9C88.unk_10[D_800AA8A0] = 0;\n}",
     "srcPath": "src/casino/casino_8006B680.c",
-    "srcLine": 4
+    "srcLine": 5
   },
   "func_8006B74C": {
     "source": "void func_8006B74C(short arg0, short arg1, u_char arg2) {\n    short count;\n    short otherCount;\n\n    otherCount = D_800B1FE4.unk_50[!D_800AA8A0];\n    count = D_800B1FE4.unk_50[D_800AA8A0];\n    D_800B1FE4.unk_00[!D_800AA8A0][otherCount] = arg0;\n    D_800B1FE4.unk_00[D_800AA8A0][count] = arg0;\n    D_800B1FE4.unk_20[!D_800AA8A0][otherCount] = arg1;\n    D_800B1FE4.unk_20[D_800AA8A0][count] = arg1;\n    D_800B1FE4.unk_40[!D_800AA8A0][otherCount] = arg2;\n    D_800B1FE4.unk_40[D_800AA8A0][count] = arg2;\n    D_800B1FE4.unk_50[!D_800AA8A0]++;\n    D_800B1FE4.unk_50[D_800AA8A0]++;\n}",
     "srcPath": "src/casino/casino_8006B680.c",
-    "srcLine": 15
+    "srcLine": 16
   },
   "func_8006B870": {
     "source": "void func_8006B870(void) {\n    int i;\n    int j;\n    int start;\n    int duration;\n    u_char attr;\n    CasinoPoolEntry *entry;\n\n    for (i = 0; i < (short)D_800B1FE4.unk_50[D_800AA8A0]; i++) {\n        start = D_800B1FE4.unk_00[D_800AA8A0][i];\n        duration = D_800B1FE4.unk_20[D_800AA8A0][i];\n        attr = D_800B1FE4.unk_40[D_800AA8A0][i];\n        for (j = start; j < start + duration; j++) {\n            entry = D_800B1748[D_800AA8A0];\n            func_8002C650(entry + j, attr);\n        }\n    }\n    D_800B1FE4.unk_50[D_800AA8A0] = 0;\n}",
     "srcPath": "src/casino/casino_8006B680.c",
-    "srcLine": 31
+    "srcLine": 32
   },
   "func_8006B9C8": {
     "source": "void func_8006B9C8(u_long *arg0, short arg1, short arg2, short arg3, short arg4) {\n    RECT rect;\n    ImageInfo info;\n\n    func_80034C50(arg0 + 1, &info);\n    rect.x = arg1;\n    rect.y = arg2;\n    rect.w = info.w;\n    rect.h = info.h;\n    func_8006BA64(info.pixels, &rect);\n    rect.x = arg3;\n    rect.y = arg4;\n    rect.w = info.clut_w;\n    rect.h = info.clut_h;\n    func_8006BA64(info.clut, &rect);\n}",
@@ -292,7 +292,7 @@
   "func_80079844": {
     "source": "void func_80079844(void) {\n    u_int buttons;\n\n    buttons = D_800B175C;\n    if ((buttons & 0x30) != 0) {\n        D_800B2208 = 22;\n        func_8006C1C0(D_80097CDC, 0x140, 0, 0, 0, 32);\n    } else if ((buttons & 0xC0) != 0) {\n        D_800B2208 = 23;\n        func_8006C1C0(D_80097C44, -0x140, 0, 0, 0, 32);\n    }\n}",
     "srcPath": "src/casino/casino_80079834.c",
-    "srcLine": 10
+    "srcLine": 22
   },
   "func_800832CC": {
     "source": "void func_800832CC(void) {\n    short *slot;\n\n    slot = &D_800A9C6C;\n    func_8001D964(*slot);\n    func_8001D304(*slot, 1, 1);\n    D_800B20E7 = 119;\n    D_800AA278 = 122;\n    D_800AAC78 = -1;\n}",
@@ -317,7 +317,7 @@
   "func_80095160": {
     "source": "void func_80095160(CasinoUnk28 *arg0) {\n    int rem;\n\n    rem = func_8004184C() % 4;\n    switch (rem) {\n    case 0:\n        arg0[1].unk_02 = 0;\n        arg0[0].unk_02 = 0;\n        break;\n    case 1:\n        arg0[1].unk_02 = 0x400;\n        arg0[0].unk_02 = 0x400;\n        break;\n    case 2:\n        arg0[1].unk_02 = 0x800;\n        arg0[0].unk_02 = 0x800;\n        break;\n    case 3:\n        arg0[1].unk_02 = 0xC00;\n        arg0[0].unk_02 = 0xC00;\n        break;\n    default:\n        arg0[1].unk_02 = 0;\n        arg0[0].unk_02 = 0;\n        break;\n    }\n}",
     "srcPath": "src/casino/casino_80095158.c",
-    "srcLine": 8
+    "srcLine": 20
   },
   "func_800686FC": {
     "source": "void func_800686FC(CasinoDisplay *arg0) {\n    func_800295C8();\n    func_8002A448(160, 120);\n    func_8002A468(512);\n    func_8002B7C8(arg0->draw0, 0, 0, 320, 240);\n    func_8002B898(arg0->disp0, 0, 240, 320, 240);\n    func_8002B7C8(arg0->draw1, 0, 240, 320, 240);\n    func_8002B898(arg0->disp1, 0, 0, 320, 240);\n    arg0->draw0->isbg = arg0->draw1->isbg = 1;\n    arg0->draw0->r0 = 0;\n    arg0->draw0->g0 = 0;\n    arg0->draw0->b0 = 0;\n    arg0->draw1->r0 = 0;\n    arg0->draw1->g0 = 0;\n    arg0->draw1->b0 = 0;\n}",
@@ -462,22 +462,22 @@
   "func_8008DC44": {
     "source": "void func_8008DC44(CasinoGlyphLine *arg0, u_char *arg1) {\n    int i;\n    int index;\n    u_short *glyphs;\n    CasinoGlyphCode *codes;\n\n    for (i = 0; i < 20; i++) {\n        arg0->unk_14[i] = 0;\n    }\n\n    index = 0;\n    codes = (CasinoGlyphCode *)arg1;\n    /* Separate base loads keep CC1PSX's output-address operand order. */\n    while (codes[index + 1].bytes.lead != 0xA) {\n        switch (codes[index + 1].bytes.lead) {\n        case 0x81:\n            glyphs = arg0->unk_14;\n            func_8008DD4C(&glyphs[index], codes[index + 1].code);\n            break;\n        case 0x82:\n            glyphs = arg0->unk_14;\n            func_8008DD8C(&glyphs[index], codes[index + 1].code);\n            break;\n        case 0x83:\n            glyphs = arg0->unk_14;\n            func_8008DE80(&glyphs[index], codes[index + 1].code);\n            break;\n        }\n        index++;\n        func_8006A604(arg0);\n    }\n}",
     "srcPath": "src/casino/casino_8008DD4C.c",
-    "srcLine": 14
+    "srcLine": 47
   },
   "func_8008DD8C": {
     "source": "void func_8008DD8C(u_short *arg0, u_short arg1) {\n    if ((u_short)(arg1 - 0x9F82) < 0x5201) {\n        switch (arg1) {\n        case 0xED82:\n            *arg0 = 0x4E;\n            return;\n        case 0xF082:\n        case 0xF182:\n            *arg0 = (arg1 >> 8) - 0xA1;\n            return;\n        default:\n            *arg0 = (arg1 >> 8) - 0x9E;\n            return;\n        }\n    }\n    if ((u_short)(arg1 - 0x4F82) < 0x901) {\n        *arg0 = (arg1 >> 8) + 0x53;\n        return;\n    }\n    if ((u_short)(arg1 - 0x6082) < 0x1901) {\n        *arg0 = (arg1 >> 8) + 0x60;\n        return;\n    }\n    if ((u_short)(arg1 - 0x8082) < 0x1901) {\n        *arg0 = (arg1 >> 8) - 0x63;\n        return;\n    }\n    *arg0 = 0;\n}",
     "srcPath": "src/casino/casino_8008DD4C.c",
-    "srcLine": 62
+    "srcLine": 95
   },
   "func_8008DE80": {
     "source": "void func_8008DE80(u_short *arg0, u_short arg1) {\n    if ((u_short)(arg1 - 0x4083) < 0x3E01) {\n        *arg0 = (arg1 >> 8) + 0x11;\n        return;\n    }\n    if ((u_short)(arg1 - 0x8083) < 0x1401) {\n        switch (arg1) {\n        case 0x8F83:\n            *arg0 = 0x9E;\n            return;\n        case 0x9283:\n        case 0x9383:\n        case 0x9483:\n            *arg0 = (arg1 >> 8) + 0xD;\n            return;\n        default:\n            *arg0 = (arg1 >> 8) + 0x10;\n            return;\n        }\n    }\n    *arg0 = 0;\n}",
     "srcPath": "src/casino/casino_8008DD4C.c",
-    "srcLine": 92
+    "srcLine": 125
   },
   "func_8008EB24": {
     "source": "void func_8008EB24(void) {\n    int i;\n    u_char *ptr;\n    int *flags;\n\n    if (D_800AAC78 == 0) {\n        func_8006C1C0(D_800A6E18, 0x140, 0, 0, 0, 0x20);\n        func_8006C1C0(D_800A6E74, -0x140, 0, 0, 0, 0x20);\n        func_8006C1C0(D_800A6ED0, 0x140, 0, 0, 0, 0x20);\n        D_800A9B98 = 0;\n        for (i = 7, ptr = &D_800B212F; i >= 0; i--, ptr--) {\n            *ptr = 0;\n        }\n        func_800684D4(D_800B0D20);\n        func_800684D4(D_800AA254);\n    }\n    if (D_800AAC78 == 0x18) {\n        func_8006C1C0(D_800A6C8C, 0, -0x28, 0, 0x50, 8);\n    }\n    if (D_800AAC78 >= 0x20) {\n        func_8006AD38(0xDA, 0xC, 1);\n        D_800AAC78 = -1;\n        D_800AA278 = 0x26;\n        flags = &D_800B1284;\n        *flags = *flags | 1;\n    }\n}",
     "srcPath": "src/casino/casino_8008EB24.c",
-    "srcLine": 4
+    "srcLine": 36
   },
   "func_8008EC80": {
     "source": "void func_8008EC80(void) {\n    /* CC1PSX folds a plain second read of D_800AAC78 into the first load. */\n    int *state;\n\n    state = &D_800AAC78;\n    if (D_800AAC78 == 0) {\n        D_800AC481 = 1;\n        D_800AC480 = 1;\n    }\n    if (*state >= 0) {\n        func_800681E8(&D_800A9D78, 2, 4);\n        func_80091508();\n        func_80091788(D_800AAC8C);\n        func_800923C0();\n        func_80091C48();\n    }\n}",
@@ -502,7 +502,7 @@
   "func_8009341C": {
     "source": "short func_8009341C(CasinoUnkF0 *arg0) {\n    double position;\n    double step;\n\n    step = arg0->unk_A0;\n    step *= 0.1;\n    position = arg0->unk_58;\n    position += step;\n    arg0->unk_58 = position;\n    return (int)position * 11;\n}",
     "srcPath": "src/casino/casino_8009341C.c",
-    "srcLine": 4
+    "srcLine": 29
   },
   "func_8006AD80": {
     "source": "void func_8006AD80(short arg0, short arg1, short arg2, short arg3, u_short arg4, u_short arg5,\n                   u_short arg6, u_short arg7, int arg8) {\n    int count;\n    int otherCount;\n\n    otherCount = D_800B5D58.unk_10[!D_800AA8A0];\n    count = D_800B5D58.unk_10[D_800AA8A0];\n    D_800B5D58.unk_00[!D_800AA8A0][otherCount].unk_00 = arg0;\n    D_800B5D58.unk_00[!D_800AA8A0][otherCount].unk_02 = arg1;\n    D_800B5D58.unk_00[!D_800AA8A0][otherCount].unk_04 = arg2;\n    D_800B5D58.unk_00[!D_800AA8A0][otherCount].unk_06 = arg3;\n    D_800B5D58.unk_00[!D_800AA8A0][otherCount].unk_08 = arg4;\n    D_800B5D58.unk_00[!D_800AA8A0][otherCount].unk_0A = arg5;\n    D_800B5D58.unk_00[!D_800AA8A0][otherCount].unk_0C = arg6;\n    D_800B5D58.unk_00[!D_800AA8A0][otherCount].unk_0E = arg7;\n    D_800B5D58.unk_00[D_800AA8A0][count].unk_00 = arg0;\n    D_800B5D58.unk_00[D_800AA8A0][count].unk_02 = arg1;\n    D_800B5D58.unk_00[D_800AA8A0][count].unk_04 = arg2;\n    D_800B5D58.unk_00[D_800AA8A0][count].unk_06 = arg3;\n    D_800B5D58.unk_00[D_800AA8A0][count].unk_08 = arg4;\n    D_800B5D58.unk_00[D_800AA8A0][count].unk_0A = arg5;\n    D_800B5D58.unk_00[D_800AA8A0][count].unk_0C = arg6;\n    D_800B5D58.unk_00[D_800AA8A0][count].unk_0E = arg7;\n    D_800B5D58.unk_08[!D_800AA8A0][otherCount] = arg8;\n    D_800B5D58.unk_08[D_800AA8A0][count] = arg8;\n    D_800B5D58.unk_10[!D_800AA8A0]++;\n    D_800B5D58.unk_10[D_800AA8A0]++;\n}",
@@ -572,12 +572,12 @@
   "func_80091CBC": {
     "source": "void func_80091CBC(void) {\n    if (D_800AC486 != D_800AC487) {\n        if (D_800AC486 == 0) {\n            func_8006C1C0(D_800A6E18, -8, -8, 0x16, 0x16, 8);\n            func_8006C1C0(D_800A6E74, -8, -8, 0x16, 0x16, 8);\n            func_8006C1C0(D_800A6ED0, -8, -8, 0x16, 0x16, 8);\n            func_8006C1C0(D_800A6C8C, -8, -8, 0x16, 0x16, 8);\n        } else {\n            func_8006C1C0(D_800A6E18, 8, 8, -0x16, -0x16, 8);\n            func_8006C1C0(D_800A6E74, 8, 8, -0x16, -0x16, 8);\n            func_8006C1C0(D_800A6ED0, 8, 8, -0x16, -0x16, 8);\n            func_8006C1C0(D_800A6C8C, 8, 8, -0x16, -0x16, 8);\n        }\n        D_800AC487 = D_800AC486;\n    }\n}",
     "srcPath": "src/casino/casino_80091CBC.c",
-    "srcLine": 4
+    "srcLine": 36
   },
   "func_80091E14": {
     "source": "void func_80091E14(void) {\n    short *slot;\n    u_short *object;\n    int *flags;\n\n    slot = &D_800A9C6C;\n    func_8001D964(*slot);\n    func_8001D304(*slot, 1, 1);\n    D_800AC480 = 0;\n    D_800AC481 = 0;\n    D_800B5488 = 0;\n    D_800AC493 = 1;\n    object = &D_800B1D0C;\n    func_80093A1C(object);\n    func_80093BC8();\n    func_80093A1C(object + 0x78);\n    func_80093EFC();\n    func_8006AD38(0xED, 0xF, 0);\n    func_8006AD38(0xFC, 0xF, 0);\n    func_8006AD38(0x10B, 0xF, 0);\n    func_8006AD38(0x11A, 0x10, 0);\n    flags = &D_800B1284;\n    *flags &= ~1;\n    *flags &= ~4;\n    *flags &= ~0x10;\n    func_800684D4(D_800B0D20);\n    func_800684D4(D_800AA254);\n    func_8006C1C0(D_800A6CE0, 0x140, 0, 0, 0, 0x20);\n    func_8006CBD0(D_800A6DC4, 0x20, 0, 0, 0, -0x140, 0, 0, 0, 0, 0);\n    func_8006C1C0(D_800A6E18, -0x140, 0, 0, 0, 1);\n    func_8006C1C0(D_800A6E74, 0x140, 0, 0, 0, 1);\n    func_8006C1C0(D_800A6ED0, -0x140, 0, 0, 0, 1);\n    func_8006CBD0(D_800A7390, 0x18, 0, 0, 0, -0x18, 0, 0, 0, 0, 0);\n    D_800AA278 = 0x70;\n    D_800AC48A = 0;\n    D_800AAC78 = -1;\n}",
     "srcPath": "src/casino/casino_80091CBC.c",
-    "srcLine": 21
+    "srcLine": 53
   },
   "func_80092244": {
     "source": "void func_80092244(void) {\n    /* Separate scopes preserve the retail flags-address reload between update groups. */\n    int offset;\n\n    {\n        int *flags;\n\n        flags = &D_800B1284;\n        if ((((u_int)*flags >> 4) & 1) != (((u_int)*flags >> 5) & 1)) {\n            if (*flags & 0x10) {\n                offset = 0x800;\n            } else {\n                offset = -0x800;\n            }\n            func_8006CBD0(D_800A6DC4, 0x20, offset, 0, 0, 0, 0, 0, 0, 0, 0);\n            *flags = (*flags & ~0x20) | ((*flags << 1) & 0x20);\n        }\n    }\n\n    {\n        int *flags;\n\n        flags = &D_800B1284;\n        if ((*flags & 1) != (((u_int)*flags >> 1) & 1)) {\n            func_8006CBD0(D_800A7418, 0x10, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n            *flags = (*flags & ~2) | ((*flags & 1) << 1);\n        }\n\n        if ((((u_int)*flags >> 2) & 1) != (((u_int)*flags >> 3) & 1)) {\n            func_8006CBD0(D_800A74A0, 0x10, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n            *flags = (*flags & ~8) | ((*flags << 1) & 8);\n        }\n    }\n}",
@@ -588,5 +588,635 @@
     "source": "void func_800923C0(void) {\n    short *param;\n    int diff;\n\n    diff = (signed char)D_800A9D79 - (signed char)D_800A9D7B;\n    if (diff != 0) {\n        param = &D_800A9C7A;\n        func_8001D964(*param);\n        func_8001D304(*param, 1, 1);\n        func_8006CBD0(D_800A7390, 1, 0, 0, 0, 0, diff * 0x10, 0, 0, 0, 0);\n        if (D_800AC488 == 0) {\n            D_800AC482 = 1;\n            D_800AC486 = 1;\n            D_800AC484 = 0;\n        }\n    }\n}",
     "srcPath": "src/casino/casino_80092488.c",
     "srcLine": 39
+  },
+  "func_80067490": {
+    "source": "void func_80067490(void) {\n    func_8004181C(D_800C0000, 0x40000);\n    func_80067840();\n    func_80067DD4();\n    func_800676AC();\n    func_80068698();\n    func_800686C4();\n    func_8006DFA4();\n    func_8002D020(1);\n    do {\n        func_80067FC4();\n        func_800675F4();\n        func_80068670(&D_800AA82C);\n        func_80069984();\n        if (D_800A9BA0 == 0xEC) {\n            break;\n        }\n        if (D_800AAC78 == 0x7FFFFFFE) {\n            D_800AAC78 = 0x7FFFFFFF;\n        }\n        if (D_800B5C78 != 0) {\n            func_800685D4(D_801F29BC);\n        }\n    } while (1);\n    func_80067588();\n}",
+    "srcPath": "src/casino/casino_80067588.c",
+    "srcLine": 6
+  },
+  "func_80067588": {
+    "source": "void func_80067588(void) {\n    func_8006E794();\n    func_8001DFD8(D_800B124A);\n    D_80057050 = 3;\n    D_801F2678 = D_800AA938;\n    D_801F29B0 = D_800AC504;\n    D_801F29B4 = D_800B21A8;\n}",
+    "srcPath": "src/casino/casino_80067588.c",
+    "srcLine": 33
+  },
+  "func_800675F4": {
+    "source": "void func_800675F4(void) {\n    switch (D_800A9BA0) {\n    case 1:\n        func_8006E9FC();\n        break;\n    case 2:\n        func_8007994C();\n        break;\n    case 3:\n        func_80083F20();\n        break;\n    case 4:\n        func_80089DD0();\n        break;\n    case 5:\n        func_8008E8B0();\n        break;\n    case 31:\n        if (D_800AAC78 >= 0x49) {\n            D_800A9BA0 = 0xEC;\n        }\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_80067588.c",
+    "srcLine": 42
+  },
+  "func_80067DD4": {
+    "source": "void func_80067DD4(void) {\n    int value;\n\n    value = D_801F534C;\n    D_800AA278 = 0x11;\n    D_800B1F5C = value;\n    switch (value & 0xFF) {\n    case 0xD0:\n    case 0xD1:\n    case 0xD2:\n    case 0xD3:\n        D_800A9BA0 = 1;\n        D_800B1744 = 0x2F6;\n        break;\n    case 0xD4:\n    case 0xD5:\n    case 0xD6:\n    case 0xD7:\n        D_800A9BA0 = 2;\n        D_800B1744 = 0x3C1;\n        break;\n    case 0xD8:\n    case 0xD9:\n    case 0xDA:\n    case 0xDB:\n    case 0xDC:\n    case 0xDD:\n    case 0xDE:\n    case 0xDF:\n    case 0xE0:\n    case 0xE1:\n    case 0xE2:\n    case 0xE3:\n    case 0xE4:\n    case 0xE5:\n    case 0xE6:\n    case 0xE7:\n        D_800A9BA0 = 3;\n        D_800B1744 = 0x22E;\n        break;\n    case 0xE9:\n    case 0xEA:\n    case 0xEB:\n    case 0xEC:\n    case 0xED:\n    case 0xEE:\n    case 0xEF:\n    case 0xF0:\n    case 0xF1:\n    case 0xF2:\n    case 0xF3:\n    case 0xF4:\n    case 0xF5:\n    case 0xF6:\n    case 0xF7:\n    case 0xF8:\n    case 0xF9:\n    case 0xFA:\n    case 0xFB:\n    case 0xFC:\n    case 0xFD:\n    case 0xFE:\n    case 0xFF:\n        D_800A9BA0 = 4;\n        D_800B1744 = 0x14D;\n        break;\n    case 0xE8:\n        D_800A9BA0 = 5;\n        D_800B1744 = 0x1A0;\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_80067E8C.c",
+    "srcLine": 5
+  },
+  "func_80067E8C": {
+    "source": "void func_80067E8C(void) {\n    u_short *entry;\n    u_short value;\n\n    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h). */\n    entry = &D_801F267C[(short)func_80067F1C(0x23)];\n    D_800A9B9C = entry;\n    value = *entry;\n    if ((value & 0x1FF) == 0x23) {\n        D_800A9D74 = value >> 9;\n    } else {\n        D_800B20DC = 0;\n        D_800A9D74 = 0;\n        *entry = 0;\n        *D_800A9B9C |= 0x23;\n    }\n}",
+    "srcPath": "src/casino/casino_80067E8C.c",
+    "srcLine": 78
+  },
+  "func_80067F1C": {
+    "source": "int func_80067F1C(short arg0) {\n    int id;\n    u_short *entry;\n    int index;\n    int first_high;\n    int first_low;\n    u_char high_count;\n    u_char low_count;\n    u_short value;\n    int low;\n    int high;\n\n    /* Fixed non-linked 0x801F267C halfword table (see include/ram.h). */\n    first_high = 0;\n    first_low = 0;\n    high_count = 0;\n    low_count = 0;\n    index = 0;\n    id = arg0;\n    entry = D_801F267C;\n    for (; index < 383; index++) {\n        value = *entry;\n        high = value >> 9;\n        low = value & 0x1FF;\n        if (low == id) {\n            return (u_short)index;\n        }\n        if (low == 0) {\n            if (low_count == 0) {\n                first_low = index;\n                low_count++;\n            }\n        }\n        if (high == 0) {\n            if (high_count == 0) {\n                first_high = index;\n                high_count++;\n            }\n        }\n        entry++;\n    }\n    if (high_count != 0) {\n        return (u_short)first_high;\n    }\n    if (low_count != 0) {\n        return (u_short)first_low;\n    }\n    return 0xFFFF;\n}",
+    "srcPath": "src/casino/casino_80067FC4.c",
+    "srcLine": 5
+  },
+  "func_80068510": {
+    "source": "void func_80068510(u_char *arg0, u_char *arg1, int arg2, short arg3) {\n    signed char value;\n\n    if (arg2 != 0) {\n        *arg1 += 1;\n    } else {\n        *arg1 = 0;\n    }\n    value = *arg1;\n    if ((value == 1) || ((value >= 31) && ((D_800AAC78 % arg3) == 0))) {\n        if (value >= 31) {\n            *arg1 = 31;\n        }\n        *arg0 += 1;\n    }\n}",
+    "srcPath": "src/casino/casino_800684D4.c",
+    "srcLine": 21
+  },
+  "func_800686A8": {
+    "source": "void func_800686A8(CasinoUnk10 arg0) {\n}",
+    "srcPath": "src/casino/casino_80068670.c",
+    "srcLine": 17
+  },
+  "func_80068FD0": {
+    "source": "void func_80068FD0(void) {\n    func_8006B9C8(D_00138ED0, 448, 376, 640, 501);\n    func_8006B9C8(D_0013E910, 468, 256, 640, 500);\n    func_8006B9C8(D_001408B0, 880, 256, 320, 498);\n    func_8006B9C8(D_00140390, 880, 272, 320, 499);\n    func_8006B9C8(D_00146C90, 904, 256, 320, 500);\n    func_8006B9C8(D_00146770, 904, 272, 320, 501);\n    func_8006B9C8(D_001278D0, 928, 256, 320, 502);\n}",
+    "srcPath": "src/casino/casino_80068AB4.c",
+    "srcLine": 57
+  },
+  "func_80069250": {
+    "source": "void func_80069250(void) {\n    func_8006B9C8(D_0014312C, 320, 256, 576, 496);\n    func_8006B9C8(D_001471AC, 320, 352, 576, 497);\n    func_8006B9C8(D_00151B8C, 752, 256, 576, 498);\n    func_8006B9C8(D_00150AAC, 384, 272, 576, 499);\n    func_8006B9C8(D_0014C20C, 384, 336, 576, 500);\n    func_8006B9C8(D_00145F2C, 424, 272, 576, 501);\n    func_8006B9C8(D_00145E6C, 428, 272, 576, 502);\n}",
+    "srcPath": "src/casino/casino_80069250.c",
+    "srcLine": 5
+  },
+  "func_80069348": {
+    "source": "void func_80069348(void) {\n    func_8006B9C8(D_00145FEC, 420, 288, 576, 503);\n    func_8006B9C8(D_00150FEC, 384, 288, 576, 506);\n    func_8006B9C8(D_00142C6C, 420, 400, 576, 508);\n    func_8006B9C8(D_0014270C, 420, 448, 576, 509);\n    func_8006B9C8(D_0012F6CC, 448, 256, 320, 496);\n    func_8006B9C8(D_0013D9EC, 576, 256, 320, 496);\n    func_8006B9C8(D_0014ADEC, 616, 256, 320, 497);\n    func_8006B9C8(D_0014E64C, 704, 256, 576, 504);\n}",
+    "srcPath": "src/casino/casino_80069250.c",
+    "srcLine": 15
+  },
+  "func_80069464": {
+    "source": "void func_80069464(void) {\n    func_8006B9C8(D_0014057C, 320, 256, 576, 496);\n    func_8006B9C8(D_0014B9BC, 320, 352, 592, 501);\n    func_8006B9C8(D_0013BCBC, 360, 352, 576, 498);\n    func_8006B9C8(D_0013CBFC, 320, 480, 592, 500);\n    func_8006B9C8(D_0013CF3C, 480, 480, 592, 496);\n    func_8006B9C8(D_0013B9FC, 360, 480, 576, 510);\n}",
+    "srcPath": "src/casino/casino_80069464.c",
+    "srcLine": 5
+  },
+  "func_800697D0": {
+    "source": "void func_800697D0(void) {\n    D_800AAD88 = 0;\n    D_800B5D58.unk_10[1] = 0;\n    D_800B5D58.unk_10[0] = 0;\n    D_800A9964.unk_20[1] = 0;\n    D_800A9964.unk_20[0] = 0;\n    D_800B1F8A = 0;\n    D_800B1F88 = 0;\n    D_800A9C88.unk_10[1] = 0;\n    D_800A9C88.unk_10[0] = 0;\n    D_800B1FE4.unk_50[1] = 0;\n    D_800B1FE4.unk_50[0] = 0;\n    D_800AA70A = 0;\n    D_800AA708 = 0;\n    D_800AC508.count = 0;\n    D_800A9C10.count = 0;\n}",
+    "srcPath": "src/casino/casino_800697D0.c",
+    "srcLine": 4
+  },
+  "func_80069B0C": {
+    "source": "void func_80069B0C(CasinoDisplay *arg0) {\n    short i;\n\n    for (i = 0; i < (short)D_800B1744; i++) {\n        if (D_800B1754[i] != 0) {\n            func_8002C59C(&arg0->unk_08[(short)D_800B1750[i]], (u_int *)&D_800B1748[D_800AA8A0][i]);\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_80069B04.c",
+    "srcLine": 8
+  },
+  "func_8006A604": {
+    "source": "void func_8006A604(CasinoGlyphLine *arg0) {\n    int index;\n    short *glyphs;\n    CasinoCardData *table;\n    int glyph;\n    u_short clut;\n\n    index = arg0->unk_02;\n    glyphs = (short *)arg0->unk_14;\n    if (index < arg0->unk_02 + arg0->unk_04) {\n        do {\n            glyph = *glyphs;\n            table = (CasinoCardData *)arg0->unk_0C;\n            clut = table[glyph].unk_0A;\n            func_8006B130(table[glyph].unk_00, table[glyph].unk_02, table[glyph].unk_04,\n                          table[glyph].unk_06, table[glyph].unk_08, clut, index);\n            glyphs++;\n            index++;\n        } while (index < arg0->unk_02 + arg0->unk_04);\n    }\n}",
+    "srcPath": "src/casino/casino_8006A604.c",
+    "srcLine": 4
+  },
+  "func_8006C6E8": {
+    "source": "void func_8006C6E8(u_char *arg0, int arg1, int arg2, int arg3, u_short arg4, u_short arg5) {\n    D_800A9934.unk_00 = arg1;\n    D_800A9934.unk_02 = arg2;\n    D_800A9934.unk_04 = arg3;\n    D_800A9934.unk_08 = arg0;\n    D_800A9934.unk_06 = arg4;\n    D_800A9934.unk_0C = arg5;\n    func_8006C75C(D_800A9934);\n}",
+    "srcPath": "src/casino/casino_8006C6E8.c",
+    "srcLine": 4
+  },
+  "func_8006CBD0": {
+    "source": "void func_8006CBD0(CasinoGroup *arg0, short arg1, short arg2, int arg3, short arg4, int arg5,\n                   int arg6, int arg7, int arg8, int arg9, int arg10) {\n    CasinoGroupMove move = {\n        {arg2, arg3, arg4, 0}, {arg5, arg6, arg7, 0}, {arg8, arg9, arg10, 0}, arg0, arg1};\n\n    func_8006CC94(move);\n}",
+    "srcPath": "src/casino/casino_8006CBD0.c",
+    "srcLine": 4
+  },
+  "func_8006D9D8": {
+    "source": "int func_8006D9D8(CasinoUnk18 *arg0) {\n    short index;\n    int flag;\n\n    index = D_800AC508.count;\n    D_800AC508.entries[index] = arg0;\n    D_800AC508.unk_20[index] = arg0->unk_14 + arg0->unk_12 * arg0->unk_14;\n    D_800AC508.unk_30[index] = 0;\n    D_800AC508.count++;\n    flag = 1;\n    arg0->unk_10 = flag;\n    return flag;\n}",
+    "srcPath": "src/casino/casino_8006D9D8.c",
+    "srcLine": 4
+  },
+  "func_8006DC58": {
+    "source": "int func_8006DC58(CasinoUnk14 *arg0) {\n    short index;\n    int flag;\n\n    index = D_800A9C10.count;\n    D_800A9C10.entries[index] = arg0;\n    D_800A9C10.unk_20[index] = arg0->unk_04 + arg0->unk_04 * arg0->unk_10;\n    D_800A9C10.unk_30[index] = 0;\n    D_800A9C10.count++;\n    flag = 1;\n    arg0->unk_0E = flag;\n    return flag;\n}",
+    "srcPath": "src/casino/casino_8006DC58.c",
+    "srcLine": 4
+  },
+  "func_8006E794": {
+    "source": "void func_8006E794(void) {\n    int i;\n    u_short *slot;\n\n    slot = (u_short *)&D_800A9C64;\n    for (i = 0; i < 15; i++) {\n        if (slot[i] != 0xFF) {\n            func_8001D964((short)slot[i]);\n            func_8001BE58(slot[i]);\n            slot[i] = 0xFF;\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_8006E740.c",
+    "srcLine": 15
+  },
+  "func_8006E80C": {
+    "source": "void func_8006E80C(u_char arg0) {\n    switch (arg0) {\n    case 1:\n        func_8006E8A0(func_800951F8);\n        break;\n    case 2:\n        func_8006E8A0(D_80095310);\n        break;\n    case 3:\n        func_8006E8A0(D_80095458);\n        break;\n    case 4:\n        func_8006E8A0(D_80095590);\n        break;\n    case 5:\n        func_8006E8A0(D_80095658);\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_8006E740.c",
+    "srcLine": 29
+  },
+  "func_80070464": {
+    "source": "void func_80070464(u_int *arg0) {\n    short *slot;\n\n    if (D_800B2128[D_800A9B98] != 0) {\n        D_800AA938 += func_80070564(D_800B2128[D_800A9B98], (u_char)(7 - D_800A9B98));\n        *arg0 -= func_80070564(D_800B2128[D_800A9B98], (u_char)(7 - D_800A9B98));\n        slot = &D_800A9C72;\n        D_800B2128[D_800A9B98]--;\n        func_8001D964(*slot);\n        func_8001D304(*slot, 1, 1);\n    } else {\n        D_800A9B98++;\n    }\n}",
+    "srcPath": "src/casino/casino_80070564.c",
+    "srcLine": 4
+  },
+  "func_80070564": {
+    "source": "int func_80070564(int arg0, u_char arg1) {\n    int value;\n\n    switch (arg1) {\n    case 7:\n        value = 10000000;\n        break;\n    case 6:\n        value = 1000000;\n        break;\n    case 5:\n        value = 100000;\n        break;\n    case 4:\n        value = 10000;\n        break;\n    case 3:\n        value = 1000;\n        break;\n    case 2:\n        value = 100;\n        break;\n    case 1:\n        value = 10;\n        break;\n    case 0:\n        value = 1;\n        break;\n    }\n    return value;\n}",
+    "srcPath": "src/casino/casino_80070564.c",
+    "srcLine": 19
+  },
+  "func_800705E0": {
+    "source": "void func_800705E0(void) {\n    if (D_800AAC78 == 0) {\n        func_8006CBD0(&D_80096D54, 0x20, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n    }\n    if (D_800AAC78 == 16) {\n        func_8006E668(&D_800A9C66, 0x139F60, D_800B1248);\n    }\n    if ((((D_800B175C & 0xF0FF) != 0) && (D_800AAC78 >= 17)) || (D_800AAC78 >= 65)) {\n        D_800AAC78 = -1;\n        D_800AA278 = 0x30;\n    }\n}",
+    "srcPath": "src/casino/casino_80070564.c",
+    "srcLine": 51
+  },
+  "func_80071F00": {
+    "source": "void func_80071F00(void) {\n    u_char saved;\n\n    saved = D_800A9E68;\n    D_800B5C48[0] = 0;\n    D_800B5C7C[0] = 0;\n    D_800B5C49 = 0;\n    D_800B5C7D = 0;\n    D_800B5C4A = 0;\n    D_800B5C7E = 0;\n    D_800B5C4B = 0;\n    D_800B5C7F = 0;\n    D_800B5C4C = 0;\n    D_800B5C80 = 0;\n    D_800B5C81 = 0;\n    D_800B5C82 = 0;\n    D_800B5C83 = 0;\n    D_800B5C84 = 0;\n    D_800B5C85 = 0;\n    D_800AADCC = 0;\n    D_800AADCD = 0;\n    D_800AADCE = 0;\n    D_800AADCF = 0;\n    D_800AADD0 = 0;\n    D_800B2128[0] = 0;\n    D_800B2129 = 0;\n    D_800B212A = 0;\n    D_800B212B = 0;\n    D_800B212C = 0;\n    D_800B212D = 0;\n    D_800B212E = 0;\n    D_800B212F = 0;\n    D_800A9E68 = 0;\n    D_800B2088 = 0;\n    D_800A9B98 = 0;\n    D_800A9DBC = saved;\n    D_800B5488 = 0;\n}",
+    "srcPath": "src/casino/casino_80072018.c",
+    "srcLine": 4
+  },
+  "func_80072018": {
+    "source": "void func_80072018(void) {\n    D_800A9D7C = 5;\n    D_800A9D7D = 5;\n    D_800A9D7A = 0;\n    D_800A9D78 = 0;\n    D_800A9D7B = 0;\n    D_800A9D79 = 0;\n    D_800A9D7E = 1;\n    D_800A9D7F = 1;\n    D_800A9D80 = 0;\n    D_800A9D81 = 0;\n    D_800A9D82 = 0;\n    D_800A9D83 = 0;\n}",
+    "srcPath": "src/casino/casino_80072018.c",
+    "srcLine": 43
+  },
+  "func_800722C8": {
+    "source": "void func_800722C8(void) {\n    if (D_800A9DBC == 0) {\n        if (D_800A9E68 == 1) {\n            int *flags;\n\n            flags = &D_800B1284;\n            *flags |= 0x14;\n        }\n    }\n    if (D_800A9DBC != 0) {\n        if (D_800A9E68 == 0) {\n            int *flags;\n\n            flags = &D_800B1284;\n            *flags &= ~0x10;\n            *flags &= ~0x4;\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_80072358.c",
+    "srcLine": 4
+  },
+  "func_80072358": {
+    "source": "void func_80072358(void) {\n    if (D_800A9E68 < 6) {\n        func_80073514(D_800A9E68, D_800A9DBC);\n    }\n    if ((D_800A9E68 == 0) || (D_800A9E68 >= 6)) {\n        func_80073950(D_800A9E68, 2);\n        func_800735D0(D_800A9E68, 2);\n    }\n}",
+    "srcPath": "src/casino/casino_80072358.c",
+    "srcLine": 24
+  },
+  "func_800725B4": {
+    "source": "void func_800725B4(void) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        if (D_800AC364[i] == 1) {\n            func_8006B51C(D_800957BC[i] + 0x12, 2, func_8002C43C(0x390, 0x1F0));\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_800725B4.c",
+    "srcLine": 5
+  },
+  "func_8007263C": {
+    "source": "void func_8007263C(u_char arg0, CasinoGroup *arg1, int arg2, int arg3) {\n    int adjusted;\n\n    if (arg0 == 1) {\n        adjusted = ((short)arg3 << 12) - (u_short)arg1->unk_0C->rot.vx;\n    } else if (arg0 == 0) {\n        adjusted = ((short)arg3 << 12) - (u_short)arg1->unk_0C->rot.vx + 0x800;\n    }\n    func_8006CBD0(arg1, arg2, adjusted, 0, 0, 0, 0, 0, 0, 0, 0);\n}",
+    "srcPath": "src/casino/casino_8007263C.c",
+    "srcLine": 4
+  },
+  "func_80072A38": {
+    "source": "void func_80072A38(u_char arg0) {\n    func_80083B10(arg0, D_800B5C48[arg0], func_80083A98(D_800B5C48[arg0]), arg0 * 21 + 0x8D);\n    func_80083BE4(D_800B5C48[arg0], arg0 * 21 + 0x8D);\n}",
+    "srcPath": "src/casino/casino_80072A38.c",
+    "srcLine": 4
+  },
+  "func_80073218": {
+    "source": "void func_80073218(void) {\n    signed char *slot;\n    short *id;\n    u_char state;\n\n    if ((D_800B175C & 0xF0) == 0) {\n        return;\n    }\n    slot = (signed char *)&D_800A9D78;\n    state = (&D_800AADCC)[*slot];\n    if (state == 0) {\n        id = &D_800A9C6C;\n        func_8001D964(*id);\n        func_8001D304(*id, 1, 1);\n        (&D_800AADCC)[*slot] = 1;\n        func_8006C1C0(&D_80096DC8[*slot * 24], -0x10, 0, 0x20, 8, 8);\n    } else if (state == 1) {\n        id = &D_800A9C6E;\n        func_8001D964(*id);\n        func_8001D304(*id, 1, 1);\n        (&D_800AADCC)[*slot] = 0;\n        func_8006C1C0(&D_80096DC8[*slot * 24], 0x10, 0, -0x20, -8, 8);\n    }\n}",
+    "srcPath": "src/casino/casino_80073340.c",
+    "srcLine": 4
+  },
+  "func_80073950": {
+    "source": "void func_80073950(int arg0, int arg1) {\n    if ((short)arg0 < 6) {\n        arg0 = 1;\n    } else {\n        arg0 -= 4;\n    }\n    D_80096380.unk_14[0] = arg0;\n    D_80096380.unk_14[1] = arg0 + 1;\n    D_80096380.unk_14[2] = arg0 + 2;\n    D_80096380.unk_14[3] = arg0 + 3;\n    D_80096380.unk_14[4] = arg0 + 4;\n    func_8006A604(&D_80096380);\n}",
+    "srcPath": "src/casino/casino_80073950.c",
+    "srcLine": 4
+  },
+  "func_80073ED0": {
+    "source": "void func_80073ED0(u_char *arg0, u_char *arg1) {\n    int count;\n    int match;\n    int i;\n\n    count = 0;\n    if (arg1[0] == 4) {\n        match = arg1[1];\n        for (i = 2; i < 5; i++) {\n            if (match == arg1[i]) {\n                count++;\n            }\n        }\n    } else {\n        match = arg1[0];\n        for (i = 1; i < 5; i++) {\n            if (match == arg1[i]) {\n                count++;\n            }\n        }\n    }\n    if (count == 4) {\n        arg0[1] = 1;\n    }\n    if (count == 3) {\n        if (arg0[0] == 1) {\n            arg0[1] = 1;\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_80073D38.c",
+    "srcLine": 137
+  },
+  "func_800744FC": {
+    "source": "void func_800744FC(void) {\n    D_800B21AC = 0;\n    D_800B21B0 = D_800B0CD4 * 2;\n    if ((u_int)D_800B21B0 > 999999) {\n        D_800B21B0 = 1000000;\n    }\n    func_80078C4C();\n    func_8006C1C0(D_80097B00, 0, -0x10, 0, 0, 1);\n    func_8006C1C0(D_80097BCC, 0, -0x10, 0, 0, 1);\n    D_800AAC78 = -1;\n    D_800A9CF4 = 0x12;\n}",
+    "srcPath": "src/casino/casino_800744FC.c",
+    "srcLine": 4
+  },
+  "func_800754A8": {
+    "source": "void func_800754A8(void) {\n    if (D_8009AF3C == 0) {\n        func_8006D9D8(&D_8009AF2C);\n    }\n    if (D_800AAC78 == 4) {\n        func_8006CBD0(&D_8009796C, 0x10, 0, -0x800, 0, 0, -0x40, 0, 0, 0, 0);\n        func_8006CBD0(&D_80097A68, 0x20, 0, -0x800, 0, 0, -0x40, 0, 0, 0, 0);\n    }\n    if (D_800AAC78 == 0x24) {\n        func_8006E668(&D_800A9C64, 0x13A45C, D_800B1248);\n    }\n    if (D_800AAC78 >= 0x79) {\n        D_800A9CF4 = 0x3A;\n        D_800AAC78 = -1;\n    }\n}",
+    "srcPath": "src/casino/casino_800754A8.c",
+    "srcLine": 4
+  },
+  "func_80075E80": {
+    "source": "void func_80075E80(void) {\n    if (D_800AAC78 != 0) {\n        return;\n    }\n    D_800B21AC = 0;\n    D_800B21B0 = D_800B0CD4 * 2;\n    if ((u_int)D_800B21B0 > 999999) {\n        D_800B21B0 = 1000000;\n    }\n    D_800A998C = 0;\n    func_80078C4C();\n    func_8006C1C0(D_80097B00, 0, 0x10, 0, 0, 1);\n    func_8006C1C0(D_80097BCC, 0, 8, 0, 0, 1);\n    func_80069FD8(D_80097C44, 0);\n    func_80069FD8(D_80097CDC, 0);\n    D_800AAC78 = -1;\n    D_800A9CF4 = 0x12;\n}",
+    "srcPath": "src/casino/casino_80075E80.c",
+    "srcLine": 4
+  },
+  "func_80075F70": {
+    "source": "void func_80075F70(void) {\n    if (D_800A998C == 0) {\n        func_80077188();\n    } else {\n        func_80077394();\n    }\n    D_800978C8.unk_0C->rot.vy = -0x800;\n    D_800978C8.unk_0C->trans.vx = 0x31;\n    D_800978C8.unk_0C->trans.vy = 0x50;\n    D_80097824.unk_0C->rot.vy = -0x800;\n    D_80097824.unk_0C->trans.vx = 0x31;\n    D_80097824.unk_0C->trans.vy = 0x50;\n    D_80096D54.unk_0C->rot.vy = 0;\n    D_80096D54.unk_0C->rot.vx = 0x800;\n    D_80096D54.unk_0C->trans.vx = 0;\n    D_80096D54.unk_0C->trans.vy = 0x60;\n    D_800B2208 = 0xFF;\n    D_80097A68.unk_0C->rot.vy = -0x800;\n    D_800A9CF4 = 0x34;\n    D_80097A68.unk_0C->trans.vx = 0x31;\n    D_800AAC78 = -1;\n    D_80097A68.unk_0C->trans.vy = 0x50;\n}",
+    "srcPath": "src/casino/casino_80075E80.c",
+    "srcLine": 23
+  },
+  "func_80077784": {
+    "source": "void func_80077784(void) {\n    switch (D_800A9CF4) {\n    case 0x11:\n        func_80077884();\n        break;\n    case 0x12:\n        func_8007796C();\n        break;\n    case 0x34:\n        func_80077ACC();\n        break;\n    case 0x35:\n        func_80077C10();\n        break;\n    case 0x36:\n        func_80077C84();\n        break;\n    case 0x16:\n        func_80077D34();\n        break;\n    case 0x37:\n        func_80077FF0();\n        break;\n    case 0x38:\n        func_80078190();\n        break;\n    case 0x31:\n        func_800781F4();\n        break;\n    case 0x17:\n        func_80078360();\n        break;\n    case 0x3A:\n        func_800785AC();\n        break;\n    case 0x13:\n        func_80077F8C();\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_80077784.c",
+    "srcLine": 4
+  },
+  "func_80077884": {
+    "source": "void func_80077884(void) {\n    if (D_800AAC78 != 0) {\n        return;\n    }\n    D_800B21AC = 0;\n    D_800B21B0 = D_800B0CD4 * 2;\n    if ((u_int)D_800B21B0 > 999999) {\n        D_800B21B0 = 1000000;\n    }\n    func_80078C4C();\n    func_8006C1C0(D_80097B00, 0, 0x10, 0, 0, 1);\n    func_8006C1C0(D_80097BCC, 0, 8, 0, 0, 1);\n    func_80069FD8(D_80097D54, 0);\n    func_80069FD8(D_80097DEC, 0);\n    D_800AAC78 = -1;\n    D_800A9CF4 = 0x12;\n}",
+    "srcPath": "src/casino/casino_80077884.c",
+    "srcLine": 4
+  },
+  "func_80077C10": {
+    "source": "void func_80077C10(void) {\n    short *slot;\n\n    func_800798C8();\n    if (D_800B2154 != 0xFF) {\n        slot = &D_800A9C6C;\n        func_8001D964(*slot);\n        func_8001D304(*slot, 1, 1);\n        D_800A9CF4 = 0x36;\n        D_800AAC78 = -1;\n    }\n}",
+    "srcPath": "src/casino/casino_80077C10.c",
+    "srcLine": 4
+  },
+  "func_80077C84": {
+    "source": "void func_80077C84(void) {\n    func_8006E668(&D_800A9C66, 0x139E40, D_800B1248);\n    func_8006CBD0(D_8009FD28, 0x20, 0, 0x800, 0, 0, 0, 0, 0, 0, 0);\n    if (D_800B2154 == func_80083DD8(D_800B5C48[0])) {\n        D_800A9E64 = 0x16;\n        D_800A9CF4 = 0x16;\n    } else {\n        D_800A9E64 = 0x17;\n        D_800A9CF4 = 0x17;\n    }\n    D_800AAC78 = -1;\n}",
+    "srcPath": "src/casino/casino_80077C10.c",
+    "srcLine": 17
+  },
+  "func_80078844": {
+    "source": "void func_80078844(void) {\n    func_8006AD38(0x295, 1, 1);\n    func_8006AD38(0x296, 1, 1);\n    func_8006AD38(0x297, 1, 1);\n    func_8006AD38(0x299, 1, 1);\n    func_8006AD38(0x29A, 8, 1);\n    func_8006AD38(0x2A2, 8, 1);\n    func_8006AD38(0x2AA, 8, 1);\n    func_8006C1C0(D_800972DC, 0, -0x10, 0, 0x20, 0x10);\n    func_8006C1C0(D_80097314, 0, -0x10, 0, 0x20, 0x10);\n    func_8006C1C0(D_8009734C, 0, -0x10, 0, 0x20, 0x10);\n    func_8006C1C0(D_800973F8, 0, 0, 0, 8, 8);\n}",
+    "srcPath": "src/casino/casino_80078844.c",
+    "srcLine": 4
+  },
+  "func_80079618": {
+    "source": "void func_80079618(void) {\n    if ((D_800B21B0 != 0) && ((u_int)D_800B21B0 < 100)) {\n        func_8006E668(&D_800A9C66, 0x13A418, D_800B1248);\n    } else if (((u_int)D_800B21B0 >= 100) && ((u_int)D_800B21B0 < 1000)) {\n        func_8006E668(&D_800A9C66, 0x13A338, D_800B1248);\n    } else if (((u_int)D_800B21B0 >= 1000) && ((u_int)D_800B21B0 <= 999999)) {\n        func_8006E668(&D_800A9C66, 0x13A208, D_800B1248);\n    } else if ((u_int)D_800B21B0 > 999999) {\n        func_8006E668(&D_800A9C66, 0x139FB8, D_800B1248);\n    }\n}",
+    "srcPath": "src/casino/casino_80079618.c",
+    "srcLine": 4
+  },
+  "func_80079774": {
+    "source": "void func_80079774(int arg0) {\n    u_char step;\n\n    step = arg0;\n    if ((D_800AAC78 % step) == 0) {\n        func_8006AD38(0x299, 1, 1);\n    }\n    if ((D_800AAC78 % step) == (step >> 1)) {\n        func_8006AD38(0x299, 1, 0);\n    }\n}",
+    "srcPath": "src/casino/casino_80079834.c",
+    "srcLine": 4
+  },
+  "func_800798C8": {
+    "source": "void func_800798C8(void) {\n    u_int buttons;\n\n    buttons = D_800B175C;\n    if ((buttons & 0x30) != 0) {\n        D_800B2154 = 0;\n        func_8006C1C0(D_80097DEC, 0x140, 0, 0, 0, 0x20);\n    } else if ((buttons & 0xC0) != 0) {\n        D_800B2154 = 1;\n        func_8006C1C0(D_80097D54, -0x140, 0, 0, 0, 0x20);\n    }\n}",
+    "srcPath": "src/casino/casino_800798C0.c",
+    "srcLine": 7
+  },
+  "func_8007AE08": {
+    "source": "void func_8007AE08(void) {\n    int state;\n\n    state = D_800AAC78;\n    if (state == 4) {\n        func_8006C1C0(D_8009D054, 0, 8, 0, -0x10, state);\n        func_8006C1C0(D_8009CFCC, 0, 8, 0, -0x10, state);\n        func_8006C1C0(D_8009CF64, 0x58, 0x28, -0xB0, -0x50, 8);\n    }\n    if (D_800AAC78 == 12) {\n        func_8006AD38(0x39B, 1, 0);\n        func_8006AD38(0x39C, 0x15, 0);\n        if (D_800B1D04[0] == 8) {\n            D_800AA278 = 0x76;\n            D_800A9988 = 0x71;\n        } else {\n            D_800AA278 = 0x1B;\n        }\n        D_800AAC78 = -1;\n    }\n}",
+    "srcPath": "src/casino/casino_8007AE08.c",
+    "srcLine": 4
+  },
+  "func_8007B090": {
+    "source": "void func_8007B090(void) {\n    switch (D_800A9988) {\n    case 0x1B:\n        func_8007B178();\n        break;\n    case 0x70:\n        func_8007B2C8();\n        break;\n    case 0x71:\n        func_8007B7AC();\n        break;\n    case 0x74:\n        func_8007EA38(&D_800A9988);\n        break;\n    case 0x25:\n        func_8007B91C();\n        break;\n    case 0x16:\n        func_8007BA3C();\n        break;\n    case 0x17:\n        func_8007BCEC();\n        break;\n    case 0x19:\n        func_8007BE14();\n        break;\n    case 0x13:\n        func_8007BF44();\n        break;\n    case 0x30:\n        func_8007C08C();\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_8007B090.c",
+    "srcLine": 4
+  },
+  "func_8007B91C": {
+    "source": "void func_8007B91C(void) {\n    u_char state;\n    u_char flag;\n\n    state = D_800B1D04[0];\n    if (state == 2) {\n        D_800A9988 = 0x17;\n    } else {\n        flag = D_800B1288;\n        if (flag == 2) {\n            if (state != 8) {\n                D_800B1D04[0] = 0xB;\n            }\n            D_800A9988 = 0x16;\n        } else if (state == 8) {\n            if (flag == 8) {\n                D_800A9988 = 0x19;\n            } else {\n                D_800A9988 = 0x16;\n            }\n        } else if (D_800B0CCD > D_800AABC1) {\n            D_800A9988 = 0x16;\n            D_800B1D04[0] = 0xB;\n        } else if (D_800AABC1 > D_800B0CCD) {\n            D_800A9988 = 0x17;\n            D_800B1D04[0] = 0xC;\n        } else if (D_800B0CCD == D_800AABC1) {\n            if (flag == 8) {\n                D_800A9988 = 0x17;\n                D_800B1D04[0] = 0xC;\n            } else {\n                D_800A9988 = 0x19;\n                D_800B1D04[0] = 0xD;\n            }\n        }\n    }\n    D_800AAC78 = -1;\n}",
+    "srcPath": "src/casino/casino_8007B91C.c",
+    "srcLine": 4
+  },
+  "func_8007BCEC": {
+    "source": "void func_8007BCEC(void) {\n    if (D_800AAC78 == 0) {\n        if (D_800B1D04[0] != 2) {\n            func_8006B51C(0x383, 0xC, 0x7CA4);\n            func_8006CBD0(&D_8009DA00, 0x20, 0, 0x800, 0, 0, 0, 0, 0, 0, 0);\n        }\n    }\n    if (D_800AAC78 == 0x1C) {\n        if (D_800B1D04[0] != 2) {\n            func_8006E668(&D_800A9C64, 0x138B0C, D_800B1248);\n        }\n    }\n    if (D_800AAC78 >= 0x49) {\n        func_8006CBD0(&D_8009DA00, 0x20, 0, 0, 0, -0x140, 0, 0, 0, 0, 0);\n        D_800A9988 = 0x30;\n        D_800A9E68 = 0;\n        D_800AAC78 = -1;\n    }\n}",
+    "srcPath": "src/casino/casino_8007BCEC.c",
+    "srcLine": 4
+  },
+  "func_8007C7BC": {
+    "source": "void func_8007C7BC(void) {\n    CasinoGroup *group;\n\n    group = &D_8009FEA8;\n    func_8006CBD0(group, 10, 0, 0, 0, -0x48, 0, 0, 0, 0, 0);\n    func_8006CBD0(group, 2, 0, 0, 0, -2, 0, 0, 0, 0, 0);\n    func_8006CBD0(group - 2, 10, 0, 0, 0, 0x50, 0, 0, 0, 0, 0);\n    D_800A9988 = 46;\n    D_800AAC78 = -1;\n}",
+    "srcPath": "src/casino/casino_8007C898.c",
+    "srcLine": 4
+  },
+  "func_8007C898": {
+    "source": "void func_8007C898(void) {\n    int below;\n\n    func_8007C918();\n    func_8007CB6C();\n    if ((D_800B1D04[0] != 1) || (D_800B1D05 != 1)) {\n        below = D_800AAC78 < 0x81;\n    } else {\n        below = D_800AAC78 < 0x61;\n    }\n    if (below == 0) {\n        D_800A9988 = 33;\n    }\n}",
+    "srcPath": "src/casino/casino_8007C898.c",
+    "srcLine": 15
+  },
+  "func_8007D774": {
+    "source": "void func_8007D774(void) {\n    if ((D_800B1D04[0] == 1) || (D_800B1D04[0] == 2) || (D_800B1D05 == 1) || (D_800B1D05 == 2)) {\n        D_800A9988 = 116;\n        D_800AA264 = 18;\n        D_800AAC78 = -1;\n    } else {\n        D_800A9988 = 37;\n    }\n}",
+    "srcPath": "src/casino/casino_8007D710.c",
+    "srcLine": 12
+  },
+  "func_8007D948": {
+    "source": "void func_8007D948(void) {\n    if (D_800AAC78 == 0) {\n        D_800A9E68 = D_800B1FE0;\n    }\n    switch (D_800A9D50[0]) {\n    case 11:\n        func_8007DBA4(0, 0x79);\n        break;\n    case 12:\n        func_8007DF5C(0, 0x79);\n        break;\n    case 13:\n        func_8007E0C8(0, 0x79);\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_8007D948.c",
+    "srcLine": 4
+  },
+  "func_8007EA38": {
+    "source": "void func_8007EA38(u_char *arg0) {\n    switch (D_800AA264) {\n    case 0x12:\n        func_8007EAE8();\n        break;\n    case 0x35:\n        func_8007EB24();\n        break;\n    case 0x14:\n        func_8007EBC0();\n        break;\n    case 0x70:\n        func_8007ED94();\n        break;\n    case 0x71:\n        func_8007F074(arg0);\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_8007EAE8.c",
+    "srcLine": 4
+  },
+  "func_8007EB24": {
+    "source": "void func_8007EB24(void) {\n    if (D_800AAC78 == 0) {\n        func_8006CBD0(&D_8009FE78, 0x20, 0, 0x800, 0, 0, 0, 0, 0, 0, 0);\n    }\n    if (D_800AAC78 >= 0x21) {\n        D_800AAC78 = 0;\n        func_800836B8(D_800AA268, D_800AABC0);\n        D_800AA264 = 0x14;\n    }\n}",
+    "srcPath": "src/casino/casino_8007EAE8.c",
+    "srcLine": 32
+  },
+  "func_8007F17C": {
+    "source": "void func_8007F17C(void) {\n    D_800AA274 = 24;\n    D_800B1D04[0] = 1;\n    D_800B1D05 = 1;\n    D_800B1288 = 1;\n    D_800A9C5C = 0;\n    D_800A9B98 = 0;\n    D_800B5488 = 0;\n    D_800AAB28 = 0;\n    D_800A9E00 = 0;\n    D_800A9E01 = 0;\n    D_800B0CCC = 0;\n    D_800B0CCD = 0;\n    D_800B0CD0 = 0;\n    D_800B0CD1 = 0;\n    D_800AABC0[0] = 0;\n    D_800AABC1 = 0;\n    D_800AA264 = 18;\n    D_800B20E0 = 0;\n    D_800B20E1 = 0;\n    D_800B1D08 = 0;\n    D_800A9B44 = 0;\n    D_800A9B45 = 0;\n    D_800A9B46 = 0;\n}",
+    "srcPath": "src/casino/casino_8007F17C.c",
+    "srcLine": 4
+  },
+  "func_8007FBE8": {
+    "source": "void func_8007FBE8(void) {\n    if (D_800A9DBC == 0) {\n        if (D_800A9E68 == 1) {\n            if (D_800AAC5C == 0) {\n                int *flags;\n\n                flags = &D_800B1284;\n                *flags |= 0x14;\n            }\n        }\n    }\n    if (D_800A9DBC != 0) {\n        if (D_800A9E68 == 0) {\n            int *flags;\n\n            flags = &D_800B1284;\n            *flags &= ~0x10;\n            *flags &= ~0x4;\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_8007FBE8.c",
+    "srcLine": 4
+  },
+  "func_800804FC": {
+    "source": "void func_800804FC(u_char **arg0, short arg1, short arg2) {\n    func_8006C1C0(arg0[1], -(arg1 * 8), 0, 0, 0, arg2);\n    func_8006C1C0(arg0[3], arg1 * 8, 0, 0, 0, arg2);\n    func_8006C1C0(arg0[5], -(arg1 * 8), 0, arg1 * 16, 0, arg2);\n}",
+    "srcPath": "src/casino/casino_800804FC.c",
+    "srcLine": 4
+  },
+  "func_800805AC": {
+    "source": "void func_800805AC(u_char arg0) {\n    int x;\n    CasinoTransform *transform;\n\n    switch (arg0) {\n    case 0:\n        transform = D_8009D180.unk_0C;\n        x = 0x108;\n        break;\n    case 2:\n        transform = D_8009D180.unk_0C;\n        x = 0xAC;\n        break;\n    case 1:\n        transform = D_8009D180.unk_0C;\n        x = 0xA8;\n        break;\n    default:\n        return;\n    }\n    transform->trans.vx = x;\n    D_8009D1F8.unk_0C->trans.vx = x;\n    D_8009D270.unk_0C->trans.vx = x;\n    D_8009D2E8.unk_0C->trans.vx = x;\n    D_8009D37C.unk_0C->trans.vx = x;\n    D_8009D43C.unk_0C->trans.vx = x;\n    D_8009D50C.unk_0C->trans.vx = x;\n    D_8009D5CC.unk_0C->trans.vx = x;\n}",
+    "srcPath": "src/casino/casino_800804FC.c",
+    "srcLine": 10
+  },
+  "func_800807E4": {
+    "source": "void func_800807E4(u_char arg0, u_char arg1, int arg2) {\n    int code;\n\n    code = arg0;\n    if (code < 0x70) {\n        return;\n    }\n    if (code >= 0x72) {\n        if (code != 0x72) {\n            if (code == 0x73) {\n                func_80080854(arg1, arg2);\n            }\n        } else {\n            func_80080934(arg1, arg2);\n        }\n    } else {\n        func_800809EC(arg1, arg2);\n    }\n}",
+    "srcPath": "src/casino/casino_800807E4.c",
+    "srcLine": 4
+  },
+  "func_80080854": {
+    "source": "void func_80080854(u_char arg0, int arg1) {\n    switch (arg0) {\n    case 0:\n        if (arg1 == 0) {\n            func_80080A7C();\n        }\n        if (arg1 == 2) {\n            func_80080AFC();\n        }\n        if (arg1 == 4) {\n            func_80080B7C();\n        }\n        if (arg1 == 6) {\n            func_80080BFC();\n        }\n        break;\n    case 1:\n        if (arg1 == 0) {\n            func_80080BFC();\n        }\n        if (arg1 == 2) {\n            func_80080B7C();\n        }\n        if (arg1 == 4) {\n            func_80080AFC();\n        }\n        if (arg1 == 6) {\n            func_80080A7C();\n        }\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_800807E4.c",
+    "srcLine": 24
+  },
+  "func_80080934": {
+    "source": "void func_80080934(u_char arg0, int arg1) {\n    switch (arg0) {\n    case 0:\n        if (arg1 == 0) {\n            func_80080A7C();\n        }\n        if (arg1 == 2) {\n            func_80080AFC();\n        }\n        if (arg1 == 4) {\n            func_80080B7C();\n        }\n        break;\n    case 1:\n        if (arg1 == 0) {\n            func_80080B7C();\n        }\n        if (arg1 == 2) {\n            func_80080AFC();\n        }\n        if (arg1 == 4) {\n            func_80080A7C();\n        }\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_80080A7C.c",
+    "srcLine": 4
+  },
+  "func_800809EC": {
+    "source": "void func_800809EC(u_char arg0, int arg1) {\n    switch (arg0) {\n    case 0:\n        if (arg1 == 0) {\n            func_80080A7C();\n        }\n        if (arg1 == 2) {\n            func_80080AFC();\n        }\n        break;\n    case 1:\n        if (arg1 == 0) {\n            func_80080AFC();\n        }\n        if (arg1 == 2) {\n            func_80080A7C();\n        }\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_80080A7C.c",
+    "srcLine": 31
+  },
+  "func_80080A7C": {
+    "source": "void func_80080A7C(void) {\n    func_8006CBD0(&D_8009D180, 0x10, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n    func_8006CBD0(&D_8009D37C, 0x10, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n}",
+    "srcPath": "src/casino/casino_80080A7C.c",
+    "srcLine": 52
+  },
+  "func_80080AFC": {
+    "source": "void func_80080AFC(void) {\n    func_8006CBD0(&D_8009D1F8, 0x10, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n    func_8006CBD0(&D_8009D43C, 0x10, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n}",
+    "srcPath": "src/casino/casino_80080A7C.c",
+    "srcLine": 57
+  },
+  "func_80080B7C": {
+    "source": "void func_80080B7C(void) {\n    func_8006CBD0(&D_8009D270, 0x10, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n    func_8006CBD0(&D_8009D50C, 0x10, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n}",
+    "srcPath": "src/casino/casino_80080C7C.c",
+    "srcLine": 4
+  },
+  "func_80080BFC": {
+    "source": "void func_80080BFC(void) {\n    func_8006CBD0(&D_8009D2E8, 0x10, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n    func_8006CBD0(&D_8009D5CC, 0x10, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n}",
+    "srcPath": "src/casino/casino_80080C7C.c",
+    "srcLine": 9
+  },
+  "func_80080C7C": {
+    "source": "void func_80080C7C(u_char *arg0) {\n    switch (*arg0) {\n    case 3:\n        *arg0 = 0;\n        break;\n    case 4:\n        *arg0 = 1;\n        break;\n    case 5:\n    case 6:\n    case 7:\n        *arg0 = 2;\n        break;\n    case 9:\n        *arg0 = 3;\n        break;\n    case 10:\n        *arg0 = 4;\n        break;\n    case 8:\n        *arg0 = 5;\n        break;\n    case 11:\n        *arg0 = 6;\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_80080C7C.c",
+    "srcLine": 14
+  },
+  "func_8008124C": {
+    "source": "void func_8008124C(int arg0) {\n    CasinoGroup *group;\n\n    switch (arg0 & 0xFF) {\n    case 0:\n        group = D_8009D878;\n        break;\n    case 1:\n        group = D_8009D898;\n        break;\n    default:\n        return;\n    }\n    func_8006CBD0(group, 0x20, 0, 0, 0, -0x140, 0, 0, 0, 0, 0);\n    func_8006CBD0(group + 1, 0x20, 0, 0, 0, 0x140, 0, 0, 0, 0, 0);\n}",
+    "srcPath": "src/casino/casino_8008124C.c",
+    "srcLine": 4
+  },
+  "func_80081620": {
+    "source": "void func_80081620(u_char arg0, short arg1) {\n    switch (arg0) {\n    case 3:\n        func_8006E668(&D_800A9C64 + arg1, 0x138E40, D_800B1248);\n        break;\n    case 4:\n    case 9:\n        func_8006E668(&D_800A9C64 + arg1, 0x138C6C, D_800B1248);\n        break;\n    case 5:\n    case 6:\n    case 7:\n    case 10:\n        func_8006E668(&D_800A9C64 + arg1, 0x138B8C, D_800B1248);\n        break;\n    case 8:\n    case 11:\n        func_8006E668(&D_800A9C64 + arg1, 0x139090, D_800B1248);\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_80081620.c",
+    "srcLine": 4
+  },
+  "func_80081708": {
+    "source": "void func_80081708(u_char arg0, short arg1) {\n    switch (arg0) {\n    case 0:\n        func_8006E668(&D_800A9C64 + arg1, 0x138E40, D_800B1248);\n        break;\n    case 1:\n    case 3:\n        func_8006E668(&D_800A9C64 + arg1, 0x138C6C, D_800B1248);\n        break;\n    case 2:\n    case 4:\n        func_8006E668(&D_800A9C64 + arg1, 0x138B8C, D_800B1248);\n        break;\n    case 5:\n    case 6:\n        func_8006E668(&D_800A9C64 + arg1, 0x139090, D_800B1248);\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_80081708.c",
+    "srcLine": 4
+  },
+  "func_800817EC": {
+    "source": "void func_800817EC(u_char *arg0, u_char arg1, u_char arg2) {\n    if (arg2 != 0) {\n        *arg0 += 1;\n        if (*arg0 >= 0x34) {\n            *arg0 = 0;\n        }\n    } else {\n        *arg0 -= 1;\n        if ((signed char)*arg0 < 0) {\n            *arg0 = 0x33;\n        }\n    }\n    func_80083B10(arg1, *arg0, (u_char)func_80083A98(*arg0), arg1 * 20 + 0x8C);\n    func_80083BE4(*arg0, arg1 * 20 + 0x8C);\n    func_8006C16C(&D_800A9E6C[arg1]);\n    func_8006BBF4(&D_8009FD28[arg1]);\n}",
+    "srcPath": "src/casino/casino_80081708.c",
+    "srcLine": 24
+  },
+  "func_80082478": {
+    "source": "void func_80082478(void) {\n    CasinoGroup *group;\n    CasinoGroup *base;\n\n    if (D_800AAC78 == 0) {\n        group = &D_8009FE78;\n        func_8006CBD0(group, 0x40, 0, 0x800, 0, 0, 0, 0, 0, 0, 0);\n        /* D_8009FE78 sits 21 CasinoGroup entries above D_8009FD28. */\n        base = group - 21;\n        func_8006CBD0(&base[D_800AA274], 0x20, 0, 0, 0, 0x140, 0, 0, 0, 0, 0);\n    }\n    if (D_800AAC78 >= 0x21) {\n        func_8006AD38(0, 0x8C, 1);\n        func_8006AD38(0x1C, 2, 0);\n        func_8006AD38(0x26, 2, 0);\n        D_800B20E5 = 0;\n        D_800AAC78 = 8;\n        D_800AA278 = D_800B20E7;\n    }\n}",
+    "srcPath": "src/casino/casino_80082478.c",
+    "srcLine": 4
+  },
+  "func_80082BDC": {
+    "source": "void func_80082BDC(void) {\n    short *slot;\n\n    slot = &D_800A9C6C;\n    func_8001D964(*slot);\n    func_8001D304(*slot, 1, 1);\n    D_800B20E7 = 27;\n    D_800AA278 = 122;\n    D_800AAC78 = -1;\n}",
+    "srcPath": "src/casino/casino_80082BDC.c",
+    "srcLine": 4
+  },
+  "func_80082D50": {
+    "source": "void func_80082D50(void) {\n    short *slot;\n\n    slot = &D_800A9C6C;\n    func_8001D964(*slot);\n    func_8001D304(*slot, 1, 1);\n    D_800B20E7 = 118;\n    D_800AA278 = 122;\n    D_800AAC78 = -1;\n}",
+    "srcPath": "src/casino/casino_80082D50.c",
+    "srcLine": 4
+  },
+  "func_80083394": {
+    "source": "void func_80083394(u_char *arg0, u_char *arg1, u_char *arg2) {\n    u_char next;\n\n    arg0[*arg1] = D_800B5C7C[D_800A9D54];\n    next = D_800A9D54 + 1;\n    D_800A9D54 = next;\n    if (next >= 0xCF) {\n        D_800A9D54 = 0;\n        D_800AAA1C = 1;\n    }\n    func_80083814(arg2, arg0[*arg1]);\n}",
+    "srcPath": "src/casino/casino_800832CC.c",
+    "srcLine": 27
+  },
+  "func_800835DC": {
+    "source": "int func_800835DC(u_char *arg0) {\n    u_char first;\n    u_char second;\n\n    first = arg0[0] % 13;\n    if (first == 6) {\n        second = arg0[1] % 13;\n        if (second == first && (arg0[2] % 13) == second) {\n            return 3;\n        }\n    }\n    return 0xFF;\n}",
+    "srcPath": "src/casino/casino_80083690.c",
+    "srcLine": 4
+  },
+  "func_80083980": {
+    "source": "u_char func_80083980(u_char *arg0) {\n    u_char count;\n    int i;\n\n    count = 0;\n    for (i = 0; i < 2; i++) {\n        if ((arg0[i] % 13) == 0) {\n            count++;\n        }\n    }\n    return count;\n}",
+    "srcPath": "src/casino/casino_8008394C.c",
+    "srcLine": 11
+  },
+  "func_80083A98": {
+    "source": "int func_80083A98(u_char arg0) {\n    switch (arg0) {\n    case 0:\n        return 0xB;\n    case 10:\n    case 11:\n    case 12:\n    case 23:\n    case 24:\n    case 25:\n    case 36:\n    case 37:\n    case 38:\n    case 49:\n    case 50:\n    case 51:\n        return 0xA;\n    case 52:\n        return 0xC;\n    default:\n        return arg0 % 13;\n    }\n}",
+    "srcPath": "src/casino/casino_80083A44.c",
+    "srcLine": 22
+  },
+  "func_80083D90": {
+    "source": "int func_80083D90(u_char *arg0, u_char arg1, int arg2, int arg3) {\n    int count;\n    int i;\n\n    count = 0;\n    for (i = 0; i < arg2; i++) {\n        if (arg0[i] == arg1) {\n            count++;\n        }\n    }\n    return count < arg3;\n}",
+    "srcPath": "src/casino/casino_80083C98.c",
+    "srcLine": 20
+  },
+  "func_80083E30": {
+    "source": "int func_80083E30(u_char arg0, u_char arg1) {\n    int vals[2];\n    int i;\n\n    vals[0] = arg0;\n    vals[1] = arg1;\n    for (i = 0; i < 2; i++) {\n        if (vals[i] == 52) {\n            vals[i] = 14;\n        } else if ((vals[i] == 0) || (vals[i] == 13) || (vals[i] == 26) || (vals[i] == 39)) {\n            vals[i] = 13;\n        } else {\n            vals[i] %= 13;\n        }\n    }\n    vals[0] = vals[1] - vals[0];\n    if (vals[0] > 0) {\n        return 0x16;\n    }\n    if (vals[0] < 0) {\n        return 0x17;\n    }\n    if (vals[0] == 0) {\n        return 0x19;\n    }\n}",
+    "srcPath": "src/casino/casino_80083E30.c",
+    "srcLine": 4
+  },
+  "func_80083F20": {
+    "source": "void func_80083F20(void) {\n    switch (D_800AA278) {\n    case 0x11:\n        func_80084038();\n        break;\n    case 0x12:\n        func_800842C4();\n        break;\n    case 0x26:\n        func_80084460();\n        break;\n    case 0x70:\n        func_80084864();\n        break;\n    case 0x71:\n    case 0x73:\n        func_800849D8();\n        break;\n    case 0x72:\n        func_80084F54();\n        break;\n    case 0x14:\n        func_8008513C();\n        break;\n    case 0x74:\n        func_8008521C();\n        break;\n    case 0x75:\n        func_800853C8();\n        break;\n    case 0x76:\n        func_800855AC();\n        break;\n    case 0x3C:\n        func_80085134();\n        break;\n    case 0x77:\n        func_80089704();\n        break;\n    case 0x13:\n        func_80089CA4();\n        break;\n    }\n    func_80087A30();\n}",
+    "srcPath": "src/casino/casino_80083E30.c",
+    "srcLine": 31
+  },
+  "func_80085B2C": {
+    "source": "void func_80085B2C(u_char arg0) {\n    int pos;\n    CasinoUnk18 *obj;\n\n    pos = D_800A9C07;\n    func_8006B51C(((pos << 24) >> 21) + 0xA0, 1,\n                  func_8002C43C(D_8009B07C[arg0 == 0][0].unk_08, D_8009B07C[arg0 == 0][0].unk_0A));\n    obj = &D_8009B07C[0][0];\n    if (arg0 == 0) {\n        obj += 4;\n    }\n    func_8006D9D8(obj);\n}",
+    "srcPath": "src/casino/casino_80085B2C.c",
+    "srcLine": 5
+  },
+  "func_80086438": {
+    "source": "void func_80086438(signed char arg0, u_char arg1) {\n    short x;\n    short y;\n\n    if (arg1 != 0) {\n        if (arg1 == 1) {\n            switch (arg0) {\n            case 0:\n            case 2:\n            case 5:\n            case 7:\n                x = D_8009AFC4;\n                y = D_8009AFC6;\n                break;\n            case 1:\n            case 3:\n            case 4:\n            case 6:\n                x = D_8009AFDC;\n                y = D_8009AFDE;\n                break;\n            }\n        }\n    } else {\n        switch (arg0) {\n        case 0:\n        case 2:\n        case 5:\n        case 7:\n            x = 0x250;\n            y = 0x1F2;\n            break;\n        case 1:\n        case 3:\n        case 4:\n        case 6:\n            x = 0x250;\n            y = 0x1F4;\n            break;\n        }\n    }\n    func_8006B51C(arg0 + 0x178, 1, func_8002C43C(x, y));\n}",
+    "srcPath": "src/casino/casino_80086438.c",
+    "srcLine": 5
+  },
+  "func_800866A8": {
+    "source": "void func_800866A8(signed char arg0, u_char arg1) {\n    signed char id;\n\n    id = D_800A9BE0[arg0] - 3;\n    func_8006B51C(\n        id * 8 + 0xA0, 1,\n        func_8002C43C(D_8009B034[arg1 == 0][id].unk_08, D_8009B034[arg1 == 0][id].unk_0A));\n    func_8006D9D8(&D_8009B034[arg1 == 0][id]);\n}",
+    "srcPath": "src/casino/casino_80086774.c",
+    "srcLine": 5
+  },
+  "func_80086774": {
+    "source": "void func_80086774(signed char arg0, u_char arg1) {\n    signed char id;\n\n    id = ((signed char *)D_800A9BED)[arg0];\n    func_8006B51C(\n        id + 0x99, 1,\n        func_8002C43C(D_8009B0F4[arg1 == 0][id].unk_08, D_8009B0F4[arg1 == 0][id].unk_0A));\n    func_8006D9D8(&D_8009B0F4[arg1 == 0][id]);\n}",
+    "srcPath": "src/casino/casino_80086774.c",
+    "srcLine": 15
+  },
+  "func_80086F58": {
+    "source": "void func_80086F58(void) {\n    if (D_800A9DBC == 0) {\n        if (D_800A9E68 == 1) {\n            if (D_800AAC5C == 0) {\n                int *flags;\n\n                flags = &D_800B1284;\n                *flags |= 0x14;\n            }\n        }\n    }\n    if (D_800A9DBC != 0) {\n        if (D_800A9E68 == 0) {\n            if (D_800A9DBC != 0xFF) {\n                int *flags;\n\n                flags = &D_800B1284;\n                *flags &= ~0x10;\n                *flags &= ~4;\n            }\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_80086F58.c",
+    "srcLine": 4
+  },
+  "func_800881B0": {
+    "source": "void func_800881B0(int arg0) {\n    switch (((short *)&D_800B0EFA)[arg0]) {\n    case 0:\n        D_800B0F24[arg0] = 8;\n        D_800B0F39[arg0] = 8;\n        break;\n    case 1:\n        D_800B0F24[arg0] = 0xC;\n        D_800B0F39[arg0] = 0x18;\n        break;\n    case 2:\n        D_800B0F24[arg0] = 8;\n        D_800B0F39[arg0] = 0x20;\n        D_800B0ED0[arg0] = 2;\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_800881B0.c",
+    "srcLine": 4
+  },
+  "func_80088274": {
+    "source": "void func_80088274(int arg0) {\n    short kind;\n\n    kind = ((short *)&D_800B0EFA)[arg0];\n    switch (kind) {\n    case 0:\n        D_800B0F24[arg0] = 4;\n        D_800B0F39[arg0] = 4;\n        break;\n    case 1:\n        D_800B0F24[arg0] = 6;\n        D_800B0F39[arg0] = 12;\n        break;\n    case 2:\n        D_800B0F24[arg0] = 4;\n        D_800B0F39[arg0] = 16;\n        D_800B0ED0[arg0] = 2;\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_80088274.c",
+    "srcLine": 4
+  },
+  "func_80088338": {
+    "source": "void func_80088338(int arg0) {\n    switch (((short *)&D_800B0EFA)[arg0]) {\n    case 0:\n        D_800B0F24[arg0] = 8;\n        D_800B0F39[arg0] = 8;\n        break;\n    case 1:\n        D_800B0F24[arg0] = 0xC;\n        D_800B0F39[arg0] = 0x18;\n        break;\n    case 2:\n        D_800B0F24[arg0] = 8;\n        D_800B0F39[arg0] = 0x20;\n        break;\n    case 3:\n        D_800B0F24[arg0] = 4;\n        D_800B0F39[arg0] = 0x20;\n        D_800B0ED0[arg0] = 2;\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_80088338.c",
+    "srcLine": 4
+  },
+  "func_800887A0": {
+    "source": "void func_800887A0(u_char *arg0, signed char *arg1, signed char *arg2) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        if (arg1[i] == 0) {\n            arg2[i] = 0x1B;\n        } else {\n            arg2[i] = arg1[i] - 1;\n        }\n        arg0[i] = D_800B5418[i][arg2[i]];\n    }\n}",
+    "srcPath": "src/casino/casino_800887A0.c",
+    "srcLine": 4
+  },
+  "func_80088810": {
+    "source": "void func_80088810(signed char arg0, u_char *arg1, signed char *arg2, signed char *arg3) {\n    int base;\n    int i;\n\n    base = arg0 * 4;\n    for (i = base + 5; i < base + 9; i++) {\n        if (arg2[i] == 0) {\n            arg3[i] = 0x1B;\n        } else {\n            arg3[i] = arg2[i] - 1;\n        }\n        arg1[i] = D_800B5418[i][arg3[i]];\n    }\n}",
+    "srcPath": "src/casino/casino_800887A0.c",
+    "srcLine": 17
+  },
+  "func_80089DD0": {
+    "source": "void func_80089DD0(void) {\n    switch (D_800AA278) {\n    case 0x11:\n        func_80089EF8();\n        break;\n    case 0x12:\n        func_8008A034();\n        break;\n    case 0x26:\n        func_8008A108();\n        break;\n    case 0x1E:\n        func_8008A35C();\n        break;\n    case 0x70:\n        func_8008A534();\n        break;\n    case 0x71:\n        func_8008A824();\n        break;\n    case 0x72:\n        func_8008AB24();\n        break;\n    case 0x73:\n        func_8008AD04();\n        break;\n    case 0x74:\n        func_8008B0D0();\n        break;\n    case 0x75:\n        func_8008B218();\n        break;\n    case 0x76:\n        func_8008B2B4();\n        break;\n    case 0x77:\n        func_8008B52C();\n        break;\n    case 0x78:\n        func_8008B660();\n        break;\n    case 0x3C:\n        func_8008A81C();\n        break;\n    }\n    func_8008BC78();\n}",
+    "srcPath": "src/casino/casino_80089DD0.c",
+    "srcLine": 4
+  },
+  "func_8008A034": {
+    "source": "void func_8008A034(void) {\n    int row;\n    int col;\n\n    if (D_800AAC78 < 0) {\n        return;\n    }\n    func_800684D4(D_800B0D20);\n    func_800684D4(D_800AA254);\n    for (row = 0; row < 4; row++) {\n        for (col = 0; col < 3; col++) {\n            D_800B5A54[row][col] = 0;\n            D_800B5D4C[row][col] = 0;\n        }\n    }\n    D_800A9CE4 = 1;\n    D_800A9CE6 = 1;\n    D_800AAC78 = -1;\n    D_800A9CEB = 0;\n    D_800A9CEC = 0;\n    D_800A9CE9 = 0;\n    D_800AA278 = 0x26;\n}",
+    "srcPath": "src/casino/casino_8008A034.c",
+    "srcLine": 4
+  },
+  "func_8008BFC4": {
+    "source": "void func_8008BFC4(int arg0, int arg1) {\n    signed char *base;\n    signed char *cell;\n\n    base = &D_800AAA0C[0][0];\n    cell = base + arg0 * 3 + arg1;\n    if (*cell == 1) {\n        *cell = 0;\n        func_8006B51C((arg1 * 3 + arg0) * 2 + 0x1A, 2, 0x7E24);\n    }\n}",
+    "srcPath": "src/casino/casino_8008BFC4.c",
+    "srcLine": 4
+  },
+  "func_8008C02C": {
+    "source": "void func_8008C02C(u_char arg0, short arg1, short arg2) {\n    CasinoGlyphLine **slot;\n\n    *D_800A4514->unk_14 = arg0;\n    slot = &D_800A4514;\n    func_80069FD8((u_char *)*slot, 0);\n    func_8006C1C0((u_char *)*slot, arg1, 0, 0, 0, arg2);\n}",
+    "srcPath": "src/casino/casino_8008BFC4.c",
+    "srcLine": 16
+  },
+  "func_8008C0B4": {
+    "source": "void func_8008C0B4(u_char arg0, u_char arg1) {\n    int scaled;\n\n    if (arg1 != 0) {\n        scaled = arg0 << 1;\n        scaled += arg0;\n        scaled <<= 3;\n        scaled += arg0;\n        func_8006B51C(scaled + 0x56, 2, 0x7EE4);\n        func_8006B51C(scaled + 0x5B, 2, 0x7EE4);\n    } else {\n        scaled = arg0 << 1;\n        scaled += arg0;\n        scaled <<= 3;\n        scaled += arg0;\n        func_8006B51C(scaled + 0x56, 2, 0x7EA4);\n        func_8006B51C(scaled + 0x5B, 2, 0x7EA4);\n    }\n}",
+    "srcPath": "src/casino/casino_8008BFC4.c",
+    "srcLine": 25
+  },
+  "func_8008C148": {
+    "source": "void func_8008C148(u_char arg0, CasinoUnk9 arg1) {\n    int i;\n    u_char *src;\n\n    src = arg1.unk_00;\n    for (i = 0; i < 3; i++) {\n        D_800A4D14[arg0].unk_04->unk_14[i * 5] = (signed char)src[i * 3] + 0x25;\n        D_800A4D14[arg0].unk_04->unk_14[i * 5 + 1] = (signed char)src[i * 3 + 1] + 0x25;\n        D_800A4D14[arg0].unk_04->unk_14[i * 5 + 2] = (signed char)src[i * 3 + 2] + 0x25;\n    }\n    func_8006A604(D_800A4D14[arg0].unk_04);\n}",
+    "srcPath": "src/casino/casino_8008BFC4.c",
+    "srcLine": 45
+  },
+  "func_8008C228": {
+    "source": "void func_8008C228(u_char arg0, CasinoUnk12 arg1) {\n    int i;\n\n    for (i = 0; i < 3; i++) {\n        D_800A4D14[arg0].unk_04->unk_14[i * 5 + 3] = (signed char)arg1.unk_00[i] + 0x2F;\n        D_800A4D14[arg0].unk_04->unk_14[i * 5 + 4] = (signed char)arg1.unk_03[i] + 0x34;\n        D_800A4D14[arg0].unk_04->unk_14[i + 15] = (signed char)arg1.unk_06[i] + 0x39;\n        D_800A4D14[arg0].unk_04->unk_14[i + 20] = (signed char)arg1.unk_09[i] + 0x3E;\n    }\n    func_8006A604(D_800A4D14[arg0].unk_04);\n}",
+    "srcPath": "src/casino/casino_8008BFC4.c",
+    "srcLine": 58
+  },
+  "func_8008C530": {
+    "source": "void func_8008C530(int arg0, int arg1, int arg2, int arg3) {\n    int index;\n    u_char value;\n    u_int which;\n\n    index = arg0 * 3 + arg1;\n    value = D_800B5A54[arg0][arg1];\n    which = value & 1;\n    which = which < 1;\n    D_800A55FC[index].unk_0C[which] = (signed char)value;\n    func_8006C0AC(&D_800A55FC[index]);\n    func_8006CBD0(D_800A55FC[index].unk_10, 0x800 / (short)arg3, 0, (signed char)arg2 << 11, 0, 0,\n                  0, 0, 0, 0, 0);\n}",
+    "srcPath": "src/casino/casino_8008C530.c",
+    "srcLine": 4
+  },
+  "func_8008C9C8": {
+    "source": "void func_8008C9C8(void) {\n    int group;\n    int j;\n    u_short *init;\n    u_short *bits;\n    u_short *flags;\n\n    init = &D_800A9CE4;\n    *init = 0;\n    group = 0;\n    bits = init;\n    for (; group < 3; group++) {\n        for (j = 0; j < 3; j++) {\n            *bits |= 1 << D_800B11EC[group][j];\n        }\n    }\n    flags = &D_800A9CE4;\n    if (*flags != D_800A9CE6) {\n        func_8008CA74();\n        D_800A9CE6 = *flags;\n    }\n}",
+    "srcPath": "src/casino/casino_8008CA74.c",
+    "srcLine": 4
+  },
+  "func_8008CA74": {
+    "source": "void func_8008CA74(void) {\n    int i;\n    int pos;\n\n    for (i = 0, pos = 6; i < 9; i++) {\n        if (((D_800A9CE4 >> i) & 1) != 0) {\n            func_8006B51C(pos, 1, 0x7FA4);\n        } else {\n            func_8006B51C(pos, 1, 0x7F64);\n        }\n        pos++;\n    }\n}",
+    "srcPath": "src/casino/casino_8008CA74.c",
+    "srcLine": 27
+  },
+  "func_8008CEB0": {
+    "source": "void func_8008CEB0(short arg0) {\n    u_char col;\n    u_char row;\n\n    col = D_800A9D78;\n    row = D_800A9D79;\n    func_8008D048();\n    func_8006CBD0(D_800A5380[row * 3 + col].unk_10, 0x800 / arg0, 0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n}",
+    "srcPath": "src/casino/casino_8008CEB0.c",
+    "srcLine": 4
+  },
+  "func_8008CF7C": {
+    "source": "void func_8008CF7C(short arg0) {\n    u_char col;\n    u_char row;\n\n    col = D_800A9D78;\n    row = D_800A9D79;\n    func_8008D048();\n    func_8006CBD0(D_800A5380[row * 3 + col].unk_10, 0x800 / arg0, -0x800, 0, 0, 0, 0, 0, 0, 0, 0);\n}",
+    "srcPath": "src/casino/casino_8008CEB0.c",
+    "srcLine": 14
+  },
+  "func_8008DB38": {
+    "source": "void func_8008DB38(void) {\n    switch (D_800B10A8) {\n    case 0:\n        func_8006AD38(0x10, 1, 0);\n        func_8006AD38(0x11, 1, 1);\n        func_8006E668(&D_800A9C64, 0x12E818, D_800B124A);\n        break;\n    case 16:\n    case 48:\n        func_8006AD38(0x11, 1, 1);\n        break;\n    case 8:\n    case 24:\n    case 40:\n    case 56:\n        func_8006AD38(0x11, 1, 0);\n        break;\n    case 32:\n    case 64:\n        func_8006AD38(0x11, 1, 1);\n        func_8006E668(&D_800A9C64, 0x12E818, D_800B124A);\n        break;\n    case 72:\n        func_8006AD38(0x11, 1, 0);\n        func_8006AD38(0x10, 1, 1);\n        D_800AAC58 = 0;\n        D_800AAC54 = 1;\n        break;\n    }\n    D_800B10A8++;\n}",
+    "srcPath": "src/casino/casino_8008DD4C.c",
+    "srcLine": 5
+  },
+  "func_8008DF34": {
+    "source": "void func_8008DF34(void) {\n    CasinoNineBytes used;\n    u_char i;\n    u_char roll;\n\n    used = D_800671C8;\n    i = 0;\n    while (i < 9) {\n        roll = func_8004184C() % 9;\n        if (used.bytes[roll] == 0) {\n            D_800A9DC8[i / 3][i % 3] = roll;\n            used.bytes[roll] = 1;\n            i++;\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_8008DD4C.c",
+    "srcLine": 148
+  },
+  "func_8008E6B0": {
+    "source": "void func_8008E6B0(void) {\n    switch (D_800A9CE9) {\n    case 0:\n        D_800AA938 += 1000000;\n        if (D_800AA938 > 99999999) {\n            D_800AA938 = 99999999;\n        }\n        break;\n    case 1:\n        D_800AA938 += 5000;\n        if (D_800AA938 > 99999999) {\n            D_800AA938 = 99999999;\n        }\n        break;\n    case 2:\n        D_800A9D74++;\n        break;\n    }\n}",
+    "srcPath": "src/casino/casino_8008E6B0.c",
+    "srcLine": 4
+  },
+  "func_8008E9FC": {
+    "source": "void func_8008E9FC(void) {\n    int i;\n    u_char idx;\n\n    if (D_800AAC78 == 0) {\n        func_80069464();\n    }\n    if (D_800AAC78 == 1) {\n        func_80069540();\n    }\n    if (D_800AAC78 == 2) {\n        func_80069698();\n    }\n    if (D_800AAC78 == 3) {\n        func_8006E4A4();\n        func_800908A4();\n        func_80094764();\n        func_80090DD0();\n        func_80092488();\n        func_8006D230(0, 0x1A0, 0x80, 0x80, 0x80, 0x20);\n        for (i = 0; i < 11; i++) {\n            idx = (u_char)i;\n            func_80092544(idx);\n            func_80092740(idx, D_800A41B4[i]);\n        }\n    }\n    if (D_800AAC78 == 0x13) {\n        D_800AAC78 = -1;\n        D_800AA278 = 0x12;\n    }\n}",
+    "srcPath": "src/casino/casino_8008EB24.c",
+    "srcLine": 4
+  },
+  "func_8008FD0C": {
+    "source": "void func_8008FD0C(void) {\n    if ((u_int)D_800AAC78 < 11) {\n        D_800AAC8C[D_800AAC78] = 0;\n        func_800924D8(D_800AAC78);\n    }\n    if (D_800AAC78 == 0) {\n        func_80070204(D_800B2088);\n    }\n    if (D_800B2088 != 0) {\n        if ((D_800AA82C & 1) == 0) {\n            func_80070464(&D_800B2088);\n        }\n        if (D_800AA938 > 0x5F5E0FE) {\n            D_800B2088 = 0;\n            D_800AA938 = 0x5F5E0FF;\n        }\n    }\n    if (D_800B2088 == 0) {\n        if (D_800AAC78 >= 11) {\n            D_800AA278 = 0x24;\n            D_800AAC78 = -1;\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_8008FD0C.c",
+    "srcLine": 4
+  },
+  "func_80091788": {
+    "source": "void func_80091788(u_int *arg0) {\n    int count;\n    int i;\n    int pos;\n    u_int *entry;\n\n    count = 0;\n    for (i = 0, pos = 0x40, entry = arg0; i < 11; pos++, i++, entry++) {\n        if (*entry != 0) {\n            func_8006B51C(pos, 1, 0x7CE5);\n            count++;\n        } else {\n            func_8006B51C(pos, 1, 0x7CA5);\n        }\n    }\n    if (count != 0) {\n        D_800AC488 = 1;\n    } else {\n        D_800AC488 = 0;\n    }\n}",
+    "srcPath": "src/casino/casino_80091788.c",
+    "srcLine": 4
+  },
+  "func_80091834": {
+    "source": "void func_80091834(void) {\n    signed char *flag;\n    int index;\n    u_int *base;\n    u_int *slot;\n    short *id;\n    u_int slot_val;\n    u_int total;\n\n    index = (signed char)D_800A9D79;\n    flag = &D_800B0D26;\n    if (*flag == 0) {\n        return;\n    }\n    *flag = 0;\n    if (D_800AA938 >= 10) {\n        base = D_800AAC8C;\n        slot = base + index;\n        if (*slot < 100) {\n            id = &D_800A9C70;\n            func_8001D964(*id);\n            func_8001D304(*id, 1, 1);\n            slot_val = *slot;\n            total = D_800AA938;\n            *slot = slot_val + 10;\n            D_800AA938 = total - 10;\n        }\n    } else {\n        func_8006E668(&D_800A9C64, 0x13B1F8, D_800B1248);\n    }\n}",
+    "srcPath": "src/casino/casino_80091788.c",
+    "srcLine": 26
+  },
+  "func_80091A34": {
+    "source": "void func_80091A34(void) {\n    signed char *flag;\n    short *id;\n    int index;\n    u_int amount;\n\n    index = (signed char)D_800A9D79;\n    flag = &D_800B0D29;\n    if (*flag != 0) {\n        *flag = 0;\n        if (D_800AAC8C[index] >= 10) {\n            amount = D_800AAC8C[index];\n            id = &D_800A9C6E;\n            func_8001D964(*id);\n            func_8001D304(*id, 1, 1);\n            D_800AAC8C[index] -= amount;\n            D_800AA938 += amount;\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_80091A34.c",
+    "srcLine": 4
+  },
+  "func_80091AE8": {
+    "source": "void func_80091AE8(void) {\n    signed char *flag;\n    int index;\n    u_char count;\n    u_int amount;\n    short *id;\n\n    flag = &D_800B0D27;\n    count = 0;\n    if (*flag != 0) {\n        *flag = 0;\n        index = 0;\n        do {\n            amount = D_800AAC8C[index];\n            if (amount >= 10) {\n                count++;\n                D_800AAC8C[index] = 0;\n                D_800AA938 += amount;\n                func_800924D8(index);\n            }\n            index++;\n        } while (index < 11);\n        if (count != 0) {\n            id = &D_800A9C6E;\n            func_8001D964(*id);\n            func_8001D304(*id, 1, 1);\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_80091A34.c",
+    "srcLine": 25
+  },
+  "func_80091BB8": {
+    "source": "void func_80091BB8(void) {\n    if (D_800AC488 != D_800AC489) {\n        if (D_800AC488 != 0) {\n            int *flags;\n\n            flags = &D_800B1284;\n            D_800AC486 = 1;\n            *flags |= 0x14;\n        } else {\n            int *flags;\n\n            flags = &D_800B1284;\n            D_800AC482 = 1;\n            D_800AC484 = 0;\n            *flags &= ~0x10;\n            *flags &= ~4;\n        }\n        D_800AC489 = D_800AC488;\n    }\n}",
+    "srcPath": "src/casino/casino_80091CBC.c",
+    "srcLine": 4
+  },
+  "func_80091C48": {
+    "source": "void func_80091C48(void) {\n    if ((D_800AC488 == 0) && (D_800AC482 == 1)) {\n        D_800AC484++;\n        if ((short)D_800AC484 >= 600) {\n            D_800AC484 = 0;\n            D_800AC482 = 0;\n            D_800AC486 = 0;\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_80091CBC.c",
+    "srcLine": 25
+  },
+  "func_80092740": {
+    "source": "void func_80092740(u_char arg0, u_char arg1) {\n    D_800A6BB8[arg0].unk_04->unk_14[0] = arg1 / 10;\n    D_800A6BB8[arg0].unk_04->unk_14[1] = arg1 % 10;\n    func_8006A604(D_800A6BB8[arg0].unk_04);\n}",
+    "srcPath": "src/casino/casino_80092740.c",
+    "srcLine": 4
+  },
+  "func_80092DDC": {
+    "source": "int func_80092DDC(CasinoUnkF0 *arg0) {\n    int value;\n\n    if (arg0->unk_E2 == 0) {\n        /* Decimal -0.98 rounds to the neighboring double. */\n        arg0->unk_C0 += -0.9800000000000002;\n    }\n    arg0->unk_78 += arg0->unk_C0 * 0.1;\n    value = (int)(762.0 - arg0->unk_78);\n    if (value >= 762) {\n        if ((signed char)arg0->unk_E0 == 0) {\n            func_8006E668(&D_800A9C64, 0x13AF54, D_800B124A);\n        }\n        func_80092EF8(arg0);\n        arg0->unk_E0 += 1;\n    }\n    return value;\n}",
+    "srcPath": "src/casino/casino_80092EF8.c",
+    "srcLine": 4
+  },
+  "func_80092EF8": {
+    "source": "void func_80092EF8(CasinoUnkF0 *arg0) {\n    arg0->unk_C0 *= -0.2;\n    arg0->unk_78 += 7.7;\n    if ((signed char)arg0->unk_E0 == 0) {\n        arg0->unk_98 = 100.0;\n    }\n}",
+    "srcPath": "src/casino/casino_80092EF8.c",
+    "srcLine": 23
+  },
+  "func_800932F8": {
+    "source": "void func_800932F8(CasinoUnkF0 *arg0) {\n    int angle;\n    u_int sector;\n    short *slot;\n\n    angle = (int)arg0->unk_50;\n    sector = angle % 360;\n    if (sector < 90) {\n        arg0->unk_E3 = 0;\n    } else if (sector - 180 < 90) {\n        arg0->unk_E3 = 1;\n    }\n    if ((signed char)arg0->unk_E4 != (signed char)arg0->unk_E3) {\n        if ((signed char)arg0->unk_E0 > 0) {\n            slot = &D_800A9C76;\n            func_8001D964(*slot);\n            func_8001D304(*slot, 1, 1);\n            if ((signed char)arg0->unk_E3 != 0) {\n                arg0->unk_B8 *= 0.777;\n            }\n            arg0->unk_E4 = arg0->unk_E3;\n        }\n    }\n}",
+    "srcPath": "src/casino/casino_8009341C.c",
+    "srcLine": 4
+  },
+  "func_80093980": {
+    "source": "void func_80093980(CasinoUnkF0 *arg0) {\n    short *slot;\n\n    if (arg0->unk_E8 == 1) {\n        slot = &D_800A9C78;\n        func_8001D964(*slot);\n        func_8001D304(*slot, 1, 1);\n        arg0->unk_B8 = func_80017678(arg0->unk_B8);\n        arg0->unk_98 = func_80017678(arg0->unk_98);\n        arg0->unk_E1 = 1;\n        arg0->unk_E8 = 0;\n    }\n}",
+    "srcPath": "src/casino/casino_80093980.c",
+    "srcLine": 5
+  },
+  "func_80094230": {
+    "source": "void func_80094230(CasinoDoubles arg0, SVECTOR *arg1) {\n    arg1->vx = (short)arg0.unk_00;\n    arg1->vy = (short)arg0.unk_08;\n    arg1->vz = (short)arg0.unk_10;\n}",
+    "srcPath": "src/casino/casino_80094230.c",
+    "srcLine": 4
+  },
+  "func_8009429C": {
+    "source": "void func_8009429C(CasinoDoubles arg0, VECTOR *arg1) {\n    arg1->vx = (long)arg0.unk_00;\n    arg1->vy = (long)arg0.unk_08;\n    arg1->vz = (long)(762.0 - arg0.unk_10);\n}",
+    "srcPath": "src/casino/casino_80094230.c",
+    "srcLine": 10
+  },
+  "func_80094320": {
+    "source": "void func_80094320(CasinoDoubles arg0, VECTOR *arg1) {\n    arg1->vx = (long)(arg0.unk_00 * 4096.0);\n    arg1->vy = (long)(arg0.unk_08 * 4096.0);\n    arg1->vz = (long)(arg0.unk_10 * 4096.0);\n}",
+    "srcPath": "src/casino/casino_80094320.c",
+    "srcLine": 4
+  },
+  "func_800943D8": {
+    "source": "void func_800943D8(CasinoCardSet *arg0, CasinoTransform arg1) {\n    arg0->unk_10->unk_0C->rot.vx = arg1.rot.vx;\n    arg0->unk_10->unk_0C->rot.vy = arg1.rot.vy;\n    arg0->unk_10->unk_0C->rot.vz = arg1.rot.vz;\n    arg0->unk_10->unk_0C->trans.vx = arg1.trans.vx;\n    arg0->unk_10->unk_0C->trans.vy = arg1.trans.vy;\n    arg0->unk_10->unk_0C->trans.vz = arg1.trans.vz;\n    arg0->unk_10->unk_0C->scale.vx = arg1.scale.vx;\n    arg0->unk_10->unk_0C->scale.vy = arg1.scale.vy;\n    arg0->unk_10->unk_0C->scale.vz = arg1.scale.vz;\n    func_8006C0AC(arg0);\n    func_8006C16C(arg0->unk_10->unk_0C);\n    func_8006BBF4(arg0->unk_10);\n}",
+    "srcPath": "src/casino/casino_80094320.c",
+    "srcLine": 10
+  },
+  "func_800950B4": {
+    "source": "void func_800950B4(u_int arg0) {\n    if (arg0 < 100) {\n        func_8006E668(&D_800A9C66, 0x13B9B8, D_800B1248);\n    } else if (arg0 < 1000) {\n        func_8006E668(&D_800A9C66, 0x13B8D8, D_800B1248);\n    } else if (arg0 < 10000) {\n        func_8006E668(&D_800A9C66, 0x13B7A8, D_800B1248);\n    } else {\n        func_8006E668(&D_800A9C66, 0x13B558, D_800B1248);\n    }\n}",
+    "srcPath": "src/casino/casino_80095158.c",
+    "srcLine": 5
   }
 }

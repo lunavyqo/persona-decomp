@@ -159,11 +159,6 @@
     "srcPath": "src/slus/slus_80012748.c",
     "srcLine": 28
   },
-  "func_800176B0": {
-    "source": "double func_800176B0(double arg0, double arg1) {\n    DoubleBits left;\n    DoubleBits right;\n\n    left.value = arg0;\n    right.value = arg1;\n    if (((right.words.hi & 0x7FFFFFFF) == 0) && (right.words.lo == 0)) {\n        return arg0;\n    }\n    if (((left.words.hi & 0x7FFFFFFF) == 0) && (left.words.lo == 0)) {\n        return func_80017678(right.value);\n    }\n    right.words.hi ^= 0x80000000;\n    return func_8001632C(arg0, right.value);\n}",
-    "srcPath": "src/slus/slus_80017678.c",
-    "srcLine": 26
-  },
   "func_80012600": {
     "source": "void func_80012600(void) {\n    u_char mode;\n\n    func_8001911C(0, 0, 1);\n    func_800191B0(0, 0x7F, 0x7F);\n    mode = 5;\n    while (func_80026864(14, &mode, 0) == 0) {\n    }\n    func_800265E8(func_80012B44);\n    while (func_80026864(3, D_8005703C, 0) == 0) {\n    }\n}",
     "srcPath": "src/slus/slus_800125D0.c",
@@ -283,5 +278,8 @@
     "source": "void func_80015760(short value, char *end, short digits) {\n    short i;\n    short nibble;\n\n    for (i = 0; i < digits; i++) {\n        nibble = value % 16;\n        value /= 16;\n        if (nibble < 10) {\n            *end = nibble + '0';\n        } else {\n            *end = nibble + 'A' - 10;\n        }\n        end--;\n    }\n}",
     "srcPath": "src/slus/slus_80015760.c",
     "srcLine": 4
+  },
+  "__subdf3": {
+    "srcPath": "src/slus/slus_80017678.c"
   }
 }
