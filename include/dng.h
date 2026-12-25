@@ -40,6 +40,8 @@ extern u_short D_800A190C[];
 extern u_short D_800A1926;
 extern u_short D_800A1946;
 extern u_short D_800A194A;
+extern short D_800A1978;
+extern short D_800A1990;
 extern u_int D_800A1AD8;
 extern int D_800A1ADC;
 extern int D_800A1AE4;
@@ -245,6 +247,7 @@ extern MATRIX D_8005FD94;
 void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
 void func_80071068(SVECTOR *arg0, DngObject *arg1);
 
+void func_8001D1B0(short arg0);
 void func_8001D304(short arg0, u_char arg1, short arg2);
 void func_8001D964(short arg0);
 
@@ -301,6 +304,7 @@ typedef struct DngLoadQueueEntry {
     /* 0x04 */ RECT rect;
 } DngLoadQueueEntry;
 
+extern volatile u_char D_800A1430;
 extern short D_800A147C;
 extern short D_800A1480;
 extern int D_800A1498;
@@ -521,10 +525,15 @@ void func_80094048(u_short *src, u_short *dst, u_short count);
 
 extern u_int *D_800A1B84;
 extern u_int *D_800A1B88;
+extern u_char D_800A1B8C;
 extern u_char D_800A1BE8;
 
 void func_800750CC(int arg0, int arg1);
 void func_80076210(void);
 void func_80076504(void *arg0, u_char arg1, int arg2, int arg3, int arg4);
+void func_80075060(int arg0);
+void func_800750CC(int arg0, int arg1);
+void func_80098070(short arg0, short arg1);
+void func_800980D8(u_char *arg0, u_char *arg1, short arg2);
 
 #endif /* INCLUDE_DNG_H */
