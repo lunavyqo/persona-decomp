@@ -228,6 +228,16 @@ from:0x8006B110 kind:lo to:0x800A1B7C module:dng
 from:0x8006B12C kind:jump to:0x8006B154 module:dng
 from:0x8006B134 kind:jump to:0x8006B0EC add:0x58 module:dng
 from:0x8006B13C kind:jump to:0x8006B58C module:dng
+from:0x8006E678 kind:jump to:0x8002CC20 module:slus
+from:0x8006E690 kind:jump to:0x80033198 module:slus
+from:0x8006E6A4 kind:jump to:0x80033F34 module:slus
+from:0x8006E6AC kind:jump to:0x80033FD4 module:slus
+from:0x8006E6D8 kind:jump to:0x8002D250 module:slus
+from:0x8006E6E0 kind:jump to:0x8002D0BC module:slus
+from:0x8006E6EC kind:jump to:0x8002B914 module:slus
+from:0x8006E710 kind:jump to:0x8002B9B8 module:slus
+from:0x8006E718 kind:jump to:0x8002B8D4 module:slus
+from:0x8006E720 kind:jump to:0x8002D0BC module:slus
 from:0x80074730 kind:hi to:0x8009A938 module:dng
 from:0x80074734 kind:lo to:0x8009A938 module:dng
 from:0x800750F0 kind:hi to:0x800A1B7C module:dng
@@ -239,6 +249,28 @@ from:0x8007625C kind:lo to:0x800A1B88 module:dng
 from:0x80076260 kind:hi to:0x800A1BE8 module:dng
 from:0x80076264 kind:lo to:0x800A1BE8 module:dng
 from:0x80076274 kind:jump to:0x80076504 module:dng
+from:0x80077754 kind:hi to:0x8009CE94 module:dng
+from:0x80077758 kind:lo to:0x8009CE94 module:dng
+from:0x80077760 kind:hi to:0x8009CE95 module:dng
+from:0x80077764 kind:lo to:0x8009CE95 module:dng
+from:0x8007776C kind:hi to:0x8009CE96 module:dng
+from:0x80077770 kind:lo to:0x8009CE96 module:dng
+from:0x80077778 kind:hi to:0x8009CE98 module:dng
+from:0x8007777C kind:lo to:0x8009CE98 module:dng
+from:0x80077780 kind:hi to:0x800A1808 module:dng
+from:0x80077784 kind:lo to:0x800A1808 module:dng
+from:0x8007778C kind:hi to:0x8009CE9C module:dng
+from:0x80077790 kind:lo to:0x8009CE9C module:dng
+from:0x80077794 kind:hi to:0x8009CEA0 module:dng
+from:0x80077798 kind:lo to:0x8009CEA0 module:dng
+from:0x8007779C kind:hi to:0x8009CF50 module:dng
+from:0x800777A0 kind:lo to:0x8009CF50 module:dng
+from:0x800777A4 kind:hi to:0x8009CF52 module:dng
+from:0x800777A8 kind:lo to:0x8009CF52 module:dng
+from:0x800777D4 kind:jump to:0x80077804 module:dng
+from:0x800777DC kind:jump to:0x80077804 module:dng
+from:0x800777E4 kind:jump to:0x80077804 module:dng
+from:0x800777EC kind:jump to:0x80077804 module:dng
 from:0x80078B6C kind:jump to:0x80078B48 add:0x44 module:dng
 from:0x80078BA0 kind:jump to:0x80078B48 add:0x70 module:dng
 from:0x80078C08 kind:jump to:0x80078B48 add:0xD0 module:dng
