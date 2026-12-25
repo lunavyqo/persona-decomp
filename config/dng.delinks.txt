@@ -14,7 +14,7 @@ src/dng/dng_8006ADE0.c:
 src/dng/dng_8006B0EC.c:
     .text start:0x8006B0EC end:0x8006B154
 src/dng/dng_8006B9A0.c:
-    .text start:0x8006B9A0 end:0x8006BA9C
+    .text start:0x8006B9A0 end:0x8006BBA0
 src/dng/dng_8006E670.c:
     .text start:0x8006E670 end:0x8006E738
 src/dng/dng_8006E998.c:
