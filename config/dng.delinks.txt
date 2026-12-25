@@ -6,7 +6,7 @@ src/dng/dng_80068E94.c:
 src/dng/dng_8006A0C8.c:
     .text start:0x8006A0C8 end:0x8006A24C
 src/dng/dng_8006A24C.c:
-    .text start:0x8006A24C end:0x8006A294
+    .text start:0x8006A24C end:0x8006A314
 src/dng/dng_8006A5C8.c:
     .text start:0x8006A5C8 end:0x8006A694
 src/dng/dng_8006ADE0.c:
@@ -211,6 +211,8 @@ src/dng/dng_80094080.c:
     .text start:0x80094080 end:0x800940A4
 src/dng/dng_800940A4.c:
     .text start:0x800940A4 end:0x80094164
+src/dng/dng_80094164.c:
+    .text start:0x80094164 end:0x800941E0
 src/dng/dng_800941E0.c:
     .text start:0x800941E0 end:0x8009426C
 src/dng/dng_8009436C.c:

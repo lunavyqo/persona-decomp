@@ -4,6 +4,7 @@
 #include "types.h"
 #include "name.h"
 
+extern u_char D_8009A880[];
 extern u_char D_8009A938;
 extern short D_8009BABC;
 extern short D_8009BABE;
@@ -140,6 +141,7 @@ void func_8006A5C8(int arg0);
 void func_8006A694(int arg0);
 void func_8006BBA0(void);
 int func_8006ADE0(void);
+void func_8006A294(void);
 void func_8006B0EC(void);
 void func_8006B154(void);
 void func_8006B58C(void);
