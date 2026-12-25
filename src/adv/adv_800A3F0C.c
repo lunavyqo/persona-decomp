@@ -29,3 +29,27 @@ int func_800A3F0C(void) {
     }
     return count;
 }
+
+void func_800A3F98(void) {
+    switch (D_800BD8A0) {
+    case 0:
+        func_800A404C();
+        D_800BD8A0++;
+        break;
+    case 1:
+        func_800A42D4();
+        break;
+    case 2:
+        func_800A45F0();
+        break;
+    case 3:
+        func_800A4980();
+        break;
+    case 4:
+        func_800A4F80();
+        break;
+    case 5:
+        func_800A530C();
+        break;
+    }
+}
