@@ -742,6 +742,20 @@ from:0x800BCACC kind:jump to:0x800C1A78 module:btlp
 from:0x800BCAF8 kind:jump to:0x800C1A78 module:btlp
 from:0x800BCB24 kind:jump to:0x800C1A78 module:btlp
 from:0x800BCB50 kind:jump to:0x800C1A78 module:btlp
+from:0x800BCB70 kind:hi to:0x800D2730 module:btlp
+from:0x800BCB74 kind:lo to:0x800D2730 module:btlp
+from:0x800BCB8C kind:hi to:0x800F6E68 module:btlp
+from:0x800BCB90 kind:lo to:0x800F6E68 module:btlp
+from:0x800BCBC4 kind:hi to:0x8005ED98 module:slus
+from:0x800BCBCC kind:lo to:0x8005ED98 module:slus
+from:0x800BCBE0 kind:hi to:0x8005ED98 module:slus
+from:0x800BCBE8 kind:lo to:0x8005ED98 module:slus
+from:0x800BCBEC kind:hi to:0x800F83B0 module:btlp
+from:0x800BCBF0 kind:lo to:0x800F83B0 module:btlp
+from:0x800BCC1C kind:jump to:0x80082440 module:btlp
+from:0x800BCC38 kind:hi to:0x800F83B0 module:btlp
+from:0x800BCC3C kind:lo to:0x800F83B0 module:btlp
+from:0x800BCC60 kind:jump to:0x80082440 module:btlp
 from:0x800BDF70 kind:jump to:0x800C1A78 module:btlp
 from:0x800BDF88 kind:hi to:0x800D1F04 module:btlp
 from:0x800BDF8C kind:lo to:0x800D1F04 module:btlp
@@ -1245,6 +1259,23 @@ from:0x8007FA68 kind:hi to:0x800CEC6C module:btlp
 from:0x8007FA6C kind:lo to:0x800CEC6C module:btlp
 from:0x8007FA70 kind:hi to:0x800CEC70 module:btlp
 from:0x8007FA74 kind:lo to:0x800CEC70 module:btlp
+from:0x8009ABC0 kind:hi to:0x800D1EE8 module:btlp
+from:0x8009ABC4 kind:lo to:0x800D1EE8 module:btlp
+from:0x8009ABFC kind:hi to:0x800D1844 module:btlp
+from:0x8009AC00 kind:lo to:0x800D1844 module:btlp
+from:0x8009AC04 kind:hi to:0x800D0D94 module:btlp
+from:0x8009AC08 kind:lo to:0x800D0D94 module:btlp
+from:0x8009AC18 kind:hi to:0x800D1844 module:btlp
+from:0x8009AC1C kind:lo to:0x800D1844 module:btlp
+from:0x8009AC20 kind:jump to:0x8009ABC0 add:0x98 module:btlp
+from:0x8009AC40 kind:hi to:0x800D11C4 module:btlp
+from:0x8009AC44 kind:lo to:0x800D11C4 module:btlp
+from:0x8009AC64 kind:hi to:0x800D1EE8 module:btlp
+from:0x8009AC68 kind:lo to:0x800D1EE8 module:btlp
+from:0x8009AC7C kind:jump to:0x800C780C module:btlp
+from:0x8009AC84 kind:jump to:0x8009ABC0 add:0xD0 module:btlp
+from:0x8009ACC4 kind:hi to:0x800D1EE8 module:btlp
+from:0x8009ACC8 kind:lo to:0x800D1EE8 module:btlp
 from:0x8009ACFC kind:hi to:0x800D1EE8 module:btlp
 from:0x8009AD00 kind:lo to:0x800D1EE8 module:btlp
 from:0x8009AD0C kind:hi to:0x800D1848 module:btlp
