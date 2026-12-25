@@ -53,6 +53,10 @@ D_800B99F0 kind:data(word[1]) addr:0x800B99F0
 D_800B9A14 kind:data addr:0x800B9A14
 D_800B9AA0 kind:data(short[1]) addr:0x800B9AA0
 D_800B9AA2 kind:data(short[1]) addr:0x800B9AA2
+D_800B9ABC kind:data addr:0x800B9ABC
+D_800B9ABE kind:data addr:0x800B9ABE
+D_800B9AC0 kind:data addr:0x800B9AC0
+D_800B9AC2 kind:data addr:0x800B9AC2
 D_800B9FFC kind:data(word[5]) addr:0x800B9FFC
 func_8006C278 kind:function(size=0x54) addr:0x8006C278
 func_80067540 kind:function(size=0x12C) addr:0x80067540
@@ -67,6 +71,8 @@ func_80069A38 kind:function(size=0x78) addr:0x80069A38
 func_80069AB0 kind:function(size=0x88) addr:0x80069AB0
 D_800BD3D8 kind:data(word[1]) addr:0x800BD3D8
 D_800BD42C kind:data(byte[768]) addr:0x800BD42C
+D_800BD838 kind:data addr:0x800BD838
+D_800BD852 kind:data addr:0x800BD852
 D_800BD898 kind:data addr:0x800BD898
 D_800BD8B8 kind:data(word[1]) addr:0x800BD8B8
 D_800BDA78 kind:data(byte[12]) addr:0x800BDA78
@@ -110,6 +116,7 @@ func_800785E0 kind:function(size=0x28) addr:0x800785E0
 func_80078608 kind:function(size=0x67C) addr:0x80078608
 func_8007E494 kind:function(size=0x100) addr:0x8007E494
 func_8007E594 kind:function(size=0xF4) addr:0x8007E594
+func_8007E688 kind:function(size=0x108) addr:0x8007E688
 func_8007E7B8 kind:function(size=0x1EC) addr:0x8007E7B8
 func_8007E9A4 kind:function(size=0x2C) addr:0x8007E9A4
 func_8007E9D0 kind:function(size=0x204) addr:0x8007E9D0
@@ -208,6 +215,7 @@ func_800855FC kind:function(size=0x624) addr:0x800855FC
 func_80085C20 kind:function(size=0xFC) addr:0x80085C20
 func_80085D1C kind:function(size=0xA28) addr:0x80085D1C
 func_80086F68 kind:function(size=0x7C) addr:0x80086F68
+func_80086FE4 kind:function(size=0x108) addr:0x80086FE4
 func_8008752C kind:function(size=0xE0) addr:0x8008752C
 func_800878E4 kind:function(size=0x140) addr:0x800878E4
 func_80087D6C kind:function(size=0xE4) addr:0x80087D6C
@@ -381,6 +389,7 @@ D_800BD048 kind:data addr:0x800BD048
 D_800BD090 kind:data addr:0x800BD090
 D_800BD094 kind:data addr:0x800BD094
 D_800BD098 kind:data addr:0x800BD098
+D_800BD0D2 kind:data addr:0x800BD0D2
 D_800BD0D8 kind:data addr:0x800BD0D8
 D_800BD0DC kind:data addr:0x800BD0DC
 D_800BD0E0 kind:data addr:0x800BD0E0
