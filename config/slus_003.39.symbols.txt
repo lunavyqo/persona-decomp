@@ -83,6 +83,7 @@ func_800347FC kind:function(size=0xC) addr:0x800347FC
 func_80034870 kind:function(size=0xC) addr:0x80034870
 func_8003487C kind:function(size=0xC) addr:0x8003487C
 func_80034888 kind:function(size=0xC) addr:0x80034888
+func_800348B4 kind:function(size=0x28) addr:0x800348B4
 D_8004B060 kind:data addr:0x8004B060
 D_8004B428 kind:data addr:0x8004B428
 D_8004B6B4 kind:data addr:0x8004B6B4
