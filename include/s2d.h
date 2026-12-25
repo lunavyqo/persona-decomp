@@ -540,6 +540,7 @@ void func_80082374(void);
 void func_80082460(void);
 void func_80082498(u_char arg0);
 void func_80082824(void);
+void func_80082B44(u_char arg0, u_char arg1, u_short arg2);
 int func_80082CA8(u_char arg0, u_char arg1, u_short arg2, u_short arg3);
 void func_80082D5C(void);
 void func_80082DEC(u_char arg0, u_char arg1);

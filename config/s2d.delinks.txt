@@ -103,6 +103,9 @@ src/s2d/s2d_80082614.c:
     .text start:0x80082614 end:0x80082674
 src/s2d/s2d_80082674.c:
     .text start:0x80082674 end:0x800826CC
+src/s2d/s2d_80082B44.c:
+    .rodata start:0x800660BC end:0x800660D8
+    .text start:0x80082B44 end:0x80082BE8
 src/s2d/s2d_80082CA8.c:
     .rodata start:0x800660FC end:0x80066118
     .text start:0x80082CA8 end:0x80082DEC
