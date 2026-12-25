@@ -3,26 +3,19 @@
 
 void func_8008C9C8(void) {
     int group;
-    signed char *row;
-    signed char *cell;
-    signed char *end;
+    int j;
     u_short *init;
     u_short *bits;
-    int mask;
     u_short *flags;
 
     init = &D_800A9CE4;
     *init = 0;
     group = 0;
     bits = init;
-    mask = 1;
-    row = D_800B11EC;
-    for (; group < 3; group++, row += 3) {
-        cell = row;
-        end = row + 3;
-        do {
-            *bits |= mask << *cell++;
-        } while ((int)cell < (int)end);
+    for (; group < 3; group++) {
+        for (j = 0; j < 3; j++) {
+            *bits |= 1 << D_800B11EC[group][j];
+        }
     }
     flags = &D_800A9CE4;
     if (*flags != D_800A9CE6) {

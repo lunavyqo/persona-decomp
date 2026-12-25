@@ -406,7 +406,7 @@ extern u_char D_800AA274;
 extern u_char D_800AA278;
 extern signed char D_800A9DC8[3][3];
 extern short D_800B10A8;
-extern signed char D_800B11EC[9];
+extern signed char D_800B11EC[3][3];
 extern short D_800B124A;
 extern u_short D_800B1D0C;
 extern u_short D_800B1D0E;

@@ -2,17 +2,17 @@
 #include "dng.h"
 
 int func_8006ADE0(void) {
-    u_char *base;
+    DngState *base;
     u_char col;
     u_char row;
     u_char id;
 
     base = D_800A1B7C;
-    col = base[0x15A4];
+    col = base->unk_15A4;
     if (col >= 24) {
         return 1;
     }
-    row = base[0x15A6];
+    row = base->unk_15A6;
     if (row >= 24) {
         return 1;
     }

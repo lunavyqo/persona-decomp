@@ -8,7 +8,7 @@ void func_8007D598(void) {
     }
 
     D_8009BABE = 10;
-    /* A do-while keeps the case table in a saved register across this loop. */
+    /* Structured loops hoist the switch jump table into $s0 under CC1PSX -O2. */
 loop:
     func_8008CC94();
     if (D_800A10F0 == 0 && (D_800DC004 & D_801F2A94) != 0) {

@@ -51,10 +51,8 @@ extern u_short D_800A194A;
 extern short D_800A1978;
 extern short D_800A1990;
 extern u_int D_800A1AD8;
-extern int D_800A1ADC;
-extern int D_800A1AE4;
-extern int D_800A1AE8;
-extern int D_800A1AF0;
+extern int D_800A1ADC[3];
+extern int D_800A1AE8[3];
 extern int D_800A1EE8;
 extern int D_800A1EEC;
 extern u_char D_800A1B68[];
@@ -112,7 +110,26 @@ extern DngPair8 *D_8009DD3C[];
 extern DngPair8 D_8009B908[];
 extern DngPair8 D_8009B960[];
 
-extern u_char *D_800A1B7C;
+typedef struct DngState {
+    /* 0x0000 */ u_char pad_0000[0x1580];
+    /* 0x1580 */ int unk_1580;
+    /* 0x1584 */ int unk_1584;
+    /* 0x1588 */ int unk_1588;
+    /* 0x158C */ int unk_158C;
+    /* 0x1590 */ u_char pad_1590[0x04];
+    /* 0x1594 */ int unk_1594;
+    /* 0x1598 */ u_char pad_1598[0x0C];
+    /* 0x15A4 */ u_char unk_15A4;
+    /* 0x15A5 */ u_char pad_15A5;
+    /* 0x15A6 */ u_char unk_15A6;
+    /* 0x15A7 */ u_char unk_15A7;
+    /* 0x15A8 */ u_char unk_15A8;
+    /* 0x15A9 */ u_char pad_15A9[0x03];
+    /* 0x15AC */ int unk_15AC;
+    /* 0x15B0 */ u_char unk_15B0;
+} DngState;
+
+extern DngState *D_800A1B7C;
 extern u_int D_8009AF0C[];
 extern u_int D_8009AF3C[];
 extern u_short D_8009AF48[];
@@ -310,7 +327,7 @@ typedef struct DngLoadQueueEntry {
     /* 0x04 */ RECT rect;
 } DngLoadQueueEntry;
 
-extern volatile u_char D_800A1430;
+extern u_char D_800A1430;
 extern short D_800A147C;
 extern short D_800A1480;
 extern int D_800A1498;

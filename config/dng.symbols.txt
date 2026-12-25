@@ -405,9 +405,7 @@ D_800A19A4 kind:data(short[1]) addr:0x800A19A4
 D_800A19A6 kind:data(short[1]) addr:0x800A19A6
 D_800A1AD8 kind:data addr:0x800A1AD8
 D_800A1ADC kind:data addr:0x800A1ADC
-D_800A1AE4 kind:data addr:0x800A1AE4
 D_800A1AE8 kind:data addr:0x800A1AE8
-D_800A1AF0 kind:data addr:0x800A1AF0
 D_800A1AF8 kind:data addr:0x800A1AF8
 D_800A1B08 kind:data addr:0x800A1B08
 D_800A1B18 kind:data addr:0x800A1B18
