@@ -6,6 +6,7 @@
 
 extern u_char D_8009A880[];
 extern u_char D_8009A8D4[];
+extern u_char D_8009A8FD;
 extern u_char D_8009A938;
 extern short D_8009BABC;
 extern short D_8009BABE;
@@ -19,6 +20,7 @@ extern u_char D_8009BC04[];
 extern u_char D_8009BC10[];
 extern u_char D_8009BC1C[];
 extern u_char D_8009BC28[];
+extern u_char D_8009BCF4[][10];
 extern u_short D_8009BEB8[];
 extern u_char D_8009CE94;
 extern u_char D_8009CE95;
@@ -108,6 +110,8 @@ typedef struct DngPair8 {
 } DngPair8;
 
 extern DngPair8 *D_8009DD3C[];
+extern DngPair8 D_8009B908[];
+extern DngPair8 D_8009B960[];
 
 extern u_char *D_800A1B7C;
 extern u_int D_8009AF0C[];
@@ -321,6 +325,10 @@ extern DngSeqEntry D_800A1994[16];
 
 void func_8006706C(void);
 void func_80068E94(u_char *arg0);
+void func_80069D7C(void);
+void func_80069E38(void);
+void func_8006BA9C(void);
+void func_8006E9CC(int arg0);
 void func_80076108(u_short arg0);
 void func_8007628C(void);
 void func_800763B4(int arg0);
@@ -412,6 +420,7 @@ void func_80085FDC(void);
 void func_8008605C(void);
 void func_80086354(void);
 void func_800865D8(void);
+void func_8008629C(void);
 void func_80086700(void);
 void func_800867D8(void);
 void func_8008685C(void);
@@ -494,6 +503,7 @@ struct AdvUnk60;
 void func_8007EEA8(struct AdvUnk60 *arg0);
 void func_8007FF94(void);
 void func_80095C38(struct AdvUnk60 *arg0, int arg1, int arg2);
+void func_800803F0(u_char *arg0);
 void func_80086A74(void);
 void func_80086B6C(void);
 short func_80086DA8(void);
@@ -541,7 +551,9 @@ void func_80094048(u_short *src, u_short *dst, u_short count);
 extern u_int *D_800A1B84;
 extern u_int *D_800A1B88;
 extern u_char D_800A1B8C;
+extern u_int *D_800A1BD4;
 extern u_char D_800A1BE8;
+extern u_int *D_800A1EC8;
 
 void func_800750CC(int arg0, int arg1);
 void func_80076210(void);

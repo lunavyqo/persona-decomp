@@ -3,6 +3,8 @@
 .data start:0x8009A88C end:0x800A1F30 kind:data align:4
 src/dng/dng_80068E94.c:
     .text start:0x80068E94 end:0x80068F28
+src/dng/dng_80069D7C.c:
+    .text start:0x80069D7C end:0x80069E38
 src/dng/dng_8006A0C8.c:
     .text start:0x8006A0C8 end:0x8006A24C
 src/dng/dng_8006A24C.c:
@@ -116,6 +118,8 @@ src/dng/dng_8007D598.c:
     .text start:0x8007D598 end:0x8007D690
 src/dng/dng_8007FF94.c:
     .text start:0x8007FF94 end:0x80080024
+src/dng/dng_800803F0.c:
+    .text start:0x800803F0 end:0x800804B0
 src/dng/dng_800821BC.c:
     .text start:0x800821BC end:0x80082254
 src/dng/dng_80084A60.c:
@@ -127,6 +131,8 @@ src/dng/dng_80085948.c:
     .text start:0x80085948 end:0x800859E0
 src/dng/dng_80085FDC.c:
     .text start:0x80085F08 end:0x8008605C
+src/dng/dng_8008629C.c:
+    .text start:0x8008629C end:0x80086354
 src/dng/dng_80086354.c:
     .text start:0x80086354 end:0x80086414
 src/dng/dng_80086A28.c:

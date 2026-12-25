@@ -1730,3 +1730,40 @@ from:0x800859AC kind:jump to:0x8007895C module:dng
 from:0x800859B4 kind:hi to:0x8009BC1C module:dng
 from:0x800859B8 kind:lo to:0x8009BC1C module:dng
 from:0x800859C8 kind:jump to:0x8007895C module:dng
+from:0x80069D80 kind:hi to:0x800A1BD4 module:dng
+from:0x80069D84 kind:lo to:0x800A1BD4 module:dng
+from:0x80069DB4 kind:jump to:0x800712A0 module:dng
+from:0x80069DBC kind:jump to:0x8002D0BC module:slus
+from:0x80069DC4 kind:hi to:0x800A1EC8 module:dng
+from:0x80069DC8 kind:lo to:0x800A1EC8 module:dng
+from:0x80069DD8 kind:jump to:0x80071198 module:dng
+from:0x80069DE0 kind:hi to:0x800A1EC8 module:dng
+from:0x80069DE4 kind:lo to:0x800A1EC8 module:dng
+from:0x80069DF4 kind:jump to:0x80071198 module:dng
+from:0x80069DFC kind:jump to:0x8002D0BC module:slus
+from:0x80069E04 kind:jump to:0x8006E9CC module:dng
+from:0x80069E0C kind:hi to:0x8009A8FD module:dng
+from:0x80069E10 kind:lo to:0x8009A8FD module:dng
+from:0x80069E14 kind:jump to:0x80069E38 module:dng
+from:0x80069E1C kind:jump to:0x8006BA9C module:dng
+from:0x8008629C kind:hi to:0x800A1128 module:dng
+from:0x800862A0 kind:lo to:0x800A1128 module:dng
+from:0x800862CC kind:jump to:0x8008629C add:0xA8 module:dng
+from:0x800862E0 kind:jump to:0x8008629C add:0x88 module:dng
+from:0x800862FC kind:jump to:0x8008629C add:0xA0 module:dng
+from:0x8008631C kind:jump to:0x8008629C add:0xA0 module:dng
+from:0x80086328 kind:hi to:0x800A1128 module:dng
+from:0x8008632C kind:lo to:0x800A1128 module:dng
+from:0x8008633C kind:jump to:0x80078B28 module:dng
+from:0x80080400 kind:hi to:0x8009B908 module:dng
+from:0x80080404 kind:lo to:0x8009B908 module:dng
+from:0x80080414 kind:jump to:0x80094568 module:dng
+from:0x8008041C kind:hi to:0x8009B960 module:dng
+from:0x80080420 kind:lo to:0x8009B960 module:dng
+from:0x80080428 kind:jump to:0x80094568 module:dng
+from:0x80080450 kind:hi to:0x8009BCF4 module:dng
+from:0x80080454 kind:lo to:0x8009BCF4 module:dng
+from:0x80080458 kind:jump to:0x800946E4 module:dng
+from:0x80080484 kind:hi to:0x8004B6B4 add:0x8 module:slus
+from:0x80080488 kind:lo to:0x8004B6B4 add:0x8 module:slus
+from:0x8008048C kind:jump to:0x800946E4 module:dng
