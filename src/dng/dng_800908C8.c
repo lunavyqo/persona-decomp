@@ -24,3 +24,16 @@ int func_800908C8(u_char arg0, u_char arg1) {
     value = D_801F1C15[index * 96];
     return value == arg1;
 }
+
+int func_80090904(u_char arg0) {
+    int found;
+    int i;
+
+    found = 0;
+    for (i = 0; i <= D_800A1154; i++) {
+        if (func_80090988(i, arg0) != 0) {
+            found = 1;
+        }
+    }
+    return found;
+}

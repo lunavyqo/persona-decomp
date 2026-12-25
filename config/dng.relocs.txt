@@ -1692,3 +1692,9 @@ from:0x8009A7D0 kind:hi to:0x800A196C module:dng
 from:0x8009A7D4 kind:lo to:0x800A196C module:dng
 from:0x8009A81C kind:hi to:0x8006638C module:dng
 from:0x8009A824 kind:lo to:0x8006638C module:dng
+from:0x80094640 kind:jump to:0x800945FC add:0x58 module:dng
+from:0x80090904 kind:hi to:0x800A1154 module:dng
+from:0x80090908 kind:lo to:0x800A1154 module:dng
+from:0x80090938 kind:jump to:0x80090988 module:dng
+from:0x80090950 kind:hi to:0x800A1154 module:dng
+from:0x80090954 kind:lo to:0x800A1154 module:dng

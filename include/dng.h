@@ -353,6 +353,7 @@ void func_8009436C(void);
 void func_80094510(void);
 void func_80094568(DngPair8 *arg0, u_char arg1);
 void func_80094598(DngPair8 *arg0, u_char *arg1, u_short arg2);
+void func_800945FC(DngPair8 *arg0, u_char *arg1, u_short arg2);
 void func_80094680(DngPair8 *arg0, u_char *arg1, u_short arg2);
 void func_800946E4(DngPair8 *arg0, u_char *arg1, u_char arg2, u_short arg3);
 void func_80095118(int arg0, u_short *arg1, int arg2, int arg3);
