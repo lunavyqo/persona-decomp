@@ -734,6 +734,13 @@ typedef struct DngPartySlot {
 #define D_801F29C4 (*(u_char *)0x801F29C4)
 #define D_800E1E4C (*(int *)0x800E1E4C)
 #define D_80101E4C (*(int *)0x80101E4C)
+/* Fixed non-linked S2D work RAM. func_800677EC uses lui+sh/sw, no reloc. */
+#define D_80101E50 (*(short *)0x80101E50)
+#define D_80101E52 (*(short *)0x80101E52)
+#define D_80101E54 (*(short *)0x80101E54)
+#define D_80101E56 (*(short *)0x80101E56)
+#define D_80101E58 (*(void **)0x80101E58)
+#define D_8010224C ((void *)0x8010224C)
 #define D_800E1E50 (*(short *)0x800E1E50)
 #define D_800E1E52 (*(short *)0x800E1E52)
 #define D_800E1E54 (*(short *)0x800E1E54)

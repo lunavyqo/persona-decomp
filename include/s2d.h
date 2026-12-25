@@ -149,6 +149,15 @@ typedef struct S2dUnk7A88 {
 extern S2dUnk7A64 D_800B7A64[];
 extern S2dUnk7A88 D_800B7A88[];
 
+extern u_char D_8009FA44;
+extern u_char D_8009FA45;
+extern short D_8009FA46;
+extern short D_8009FA48;
+extern void *D_8009FA4C;
+extern void *D_8009FA50;
+extern short D_8009FB00;
+extern short D_8009FB02;
+
 typedef struct S2dUnkFA74 {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01;
@@ -690,6 +699,7 @@ void func_800837A4(short arg0, int arg1);
 void func_80083740(short arg0);
 void func_80084C14(S2dCell *arg0, u_char *arg1, u_short arg2);
 void func_80084CFC(S2dCell *arg0, u_char *arg1, u_short arg2);
+void func_80084D60(S2dCell *arg0, u_char *arg1, u_char arg2, u_short arg3);
 void func_80085794(short arg0, u_short *arg1, u_short arg2, short arg3);
 void func_800854C4(short arg0);
 void func_80087D20(short arg0, short arg1, short arg2, short arg3, short *arg4, short *arg5);
@@ -715,9 +725,12 @@ extern int D_800B2C50;
 extern int D_800B2C54;
 extern int D_800B2C58;
 extern int D_800B2C8C;
+extern int D_800B2C90;
 extern int D_800B2C94;
 extern int D_800B2C98;
+extern int D_800B2C9C;
 int func_8008F6F8(int arg0);
+void func_8008F760(void);
 extern int D_800B3B18;
 extern u_char D_800B3B1C;
 extern u_char D_800B3B1D;
