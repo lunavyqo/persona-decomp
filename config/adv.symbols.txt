@@ -558,3 +558,16 @@ D_800B3FD8 kind:data addr:0x800B3FD8
 D_800B4020 kind:data addr:0x800B4020
 D_800B4021 kind:data addr:0x800B4021
 D_800B4026 kind:data addr:0x800B4026
+D_80066160 kind:data(word[6]) addr:0x80066160
+D_800BDA04 kind:data addr:0x800BDA04
+D_800BDA14 kind:data addr:0x800BDA14
+D_800BDA24 kind:data addr:0x800BDA24
+D_800BDA34 kind:data addr:0x800BDA34
+D_800BDA44 kind:data addr:0x800BDA44
+D_800BDA54 kind:data addr:0x800BDA54
+func_80087F08 kind:function(size=0xE8) addr:0x80087F08
+func_8008D534 kind:function(size=0xE8) addr:0x8008D534
+func_800970A0 kind:function(size=0xE8) addr:0x800970A0
+D_800BCFBC kind:data addr:0x800BCFBC
+D_800B848C kind:data(byte[768]) addr:0x800B848C
+D_800BAA6C kind:data addr:0x800BAA6C

@@ -1,4 +1,5 @@
 #include "types.h"
+#include "slus.h"
 #include "adv.h"
 
 void func_80087D6C(void) {
@@ -49,4 +50,16 @@ void func_80087E50(void) {
 }
 
 void func_80087F00(void) {
+}
+
+void func_80087F08(void) {
+    u_char i;
+    int numer;
+    int denom;
+
+    for (i = 0; i < 64; i++) {
+        numer = func_80029338(((D_800BCFBC & 0x1FF) + (i << 4)) << 3);
+        denom = func_8002926C(((D_800BCFBC + i) & 0xFF) << 4);
+        D_800B848C[i].unk_04 = numer / ((denom / 100) + 200);
+    }
 }
