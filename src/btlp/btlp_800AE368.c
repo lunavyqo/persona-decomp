@@ -1,6 +1,39 @@
 #include "types.h"
 #include "btlp.h"
 
+void func_800AE28C(signed char *buf, int value, int width) {
+    int neg;
+    int i;
+
+    neg = 0;
+    if (width <= 0) {
+        width = 1;
+    }
+    if (value < 0) {
+        value = -value;
+        neg = 1;
+    }
+    i = width;
+    buf[i - 1] = value % 10;
+    value /= 10;
+    if (width < 2) {
+        return;
+    }
+    i = width - 2;
+    while (i >= 0) {
+        if (value != 0) {
+            buf[i] = value % 10;
+            value /= 10;
+        } else if (neg != 0) {
+            buf[i] = -2;
+            neg = 0;
+        } else {
+            buf[i] = -1;
+        }
+        i--;
+    }
+}
+
 void func_800AE368(int arg0, int arg1, int arg2) {
     int sum;
     u_char digit;

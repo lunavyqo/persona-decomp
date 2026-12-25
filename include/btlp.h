@@ -254,7 +254,9 @@ typedef struct BtlpNode {
     /* 0x44 */ struct BtlpNode *unk_44;
     /* 0x48 */ struct BtlpNode *unk_48;
     /* 0x4C */ struct BtlpNode *unk_4C;
-    /* 0x50 */ u_char pad_50[0x10];
+    /* 0x50 */ u_int *unk_50;
+    /* 0x54 */ u_char pad_54[8];
+    /* 0x5C */ u_int *unk_5C;
     /* 0x60 */ BtlUnk8 *unk_60;
     /* 0x64 */ BtlUnk8 *unk_64;
     /* 0x68 */ int unk_68;
@@ -605,6 +607,7 @@ void func_80067FE4(int arg0, u_short *arg1, u_char *arg2);
 void func_800681EC(u_char *arg0);
 void func_80068248(void);
 void func_800AA49C(void);
+void func_800AE28C(signed char *arg0, int arg1, int arg2);
 void func_800AE368(int arg0, int arg1, int arg2);
 
 extern int D_800C79AC;
@@ -703,6 +706,7 @@ int func_8007DD88(void);
 void func_80069B08(void);
 void func_8007A8F4(BtlpBytes *arg0);
 void func_8007A944(BtlpEntry *arg0);
+void func_800C7494(int arg0);
 int func_800C756C(int arg0);
 int func_800C75B8(int arg0);
 void func_8007BB08(void);
