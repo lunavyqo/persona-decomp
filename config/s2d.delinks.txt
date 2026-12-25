@@ -205,7 +205,7 @@ src/s2d/s2d_80099310.c:
 src/s2d/s2d_800999C0.c:
     .text start:0x800999C0 end:0x80099CCC
 src/s2d/s2d_80099D70.c:
-    .text start:0x80099D70 end:0x80099DA0
+    .text start:0x80099CCC end:0x80099DA0
 src/s2d/s2d_80099DA0.c:
     .text start:0x80099DA0 end:0x80099DE8
 src/s2d/s2d_80099DE8.c:

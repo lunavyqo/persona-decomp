@@ -295,6 +295,7 @@ func_8009BDF8 kind:function(size=0x40) addr:0x8009BDF8
 func_80084720 kind:function(size=0x44) addr:0x80084720
 D_800BAB48 kind:data(short[128]) addr:0x800BAB48
 func_8009029C kind:function(size=0x48) addr:0x8009029C
+func_80099CCC kind:function(size=0xA4) addr:0x80099CCC
 func_80099D70 kind:function(size=0x30) addr:0x80099D70
 func_80099DA0 kind:function(size=0x48) addr:0x80099DA0
 D_800A64A4 kind:data(word[1]) addr:0x800A64A4
