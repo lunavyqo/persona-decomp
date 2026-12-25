@@ -179,6 +179,7 @@ from:0x80066E10 kind:word to:0x800B1D20 add:0x12C module:adv
 from:0x80066E14 kind:word to:0x800B1D20 add:0x148 module:adv
 from:0x80067390 kind:jump to:0x800673B4 module:adv
 from:0x80067858 kind:jump to:0x80067834 add:0x40 module:adv
+from:0x800678B0 kind:jump to:0x80067888 add:0x48 module:adv
 from:0x80067988 kind:jump to:0x8001D964 module:slus
 from:0x80067998 kind:jump to:0x8001D304 module:slus
 from:0x800679F4 kind:jump to:0x8001BE58 module:slus
@@ -954,6 +955,7 @@ from:0x800846A4 kind:hi to:0x800B79D4 module:adv
 from:0x800846AC kind:lo to:0x800B79D4 module:adv
 from:0x800846B0 kind:hi to:0x800B79D8 module:adv
 from:0x800846B8 kind:lo to:0x800B79D8 module:adv
+from:0x80084738 kind:jump to:0x800846E4 add:0xC module:adv
 from:0x80084838 kind:jump to:0x800847D8 add:0x6C module:adv
 from:0x80084B04 kind:hi to:0x800B79E0 module:adv
 from:0x80084B0C kind:lo to:0x800B79E0 module:adv

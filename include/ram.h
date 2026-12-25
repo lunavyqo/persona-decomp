@@ -464,6 +464,17 @@ struct S2dSlot;
 /* Fixed non-linked byte flag. S2D.BIN stores it with lui 0x801F / sb 0x15D4. */
 #define D_801F15D4 ((u_char *)0x801F15D4)
 
+/* Fixed non-linked 0x2C-byte records. ADV.BIN indexes 0x801F15D8 with lui plus
+ * a folded field offset (compile-time constant, not a linker reloc). */
+typedef struct AdvUnk2C {
+    /* 0x00 */ u_char pad_00[0x1C];
+    /* 0x1C */ u_char unk_1C;
+    /* 0x1D */ u_char unk_1D;
+    /* 0x1E */ u_char pad_1E[0xE];
+} AdvUnk2C;
+
+#define D_801F15D8 ((AdvUnk2C *)0x801F15D8)
+
 /* Fixed non-linked u_short table. S2D.BIN addresses 0x8010AE4C as
  * lui 0x8011 plus signed offset -0x51B4. */
 

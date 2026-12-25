@@ -85,6 +85,7 @@ extern AdvCellMap *D_800BD2E8;
 
 void func_8006780C(u_char arg0, u_char arg1);
 void func_80067834(u_char arg0, u_char arg1);
+void func_80067888(u_char arg0, u_char arg1);
 typedef struct AdvSlot {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
@@ -421,6 +422,7 @@ void func_80085448(int arg0);
 void func_800855FC(void);
 void func_80085C20(void);
 void func_80085D1C(void);
+int func_800846E4(u_char arg0, u_char arg1);
 void func_8007C034(u_short *arg0, u_char arg1, u_char arg2, u_char arg3);
 void func_8007C13C(u_short *arg0, u_char arg1);
 void func_8007C1E0(u_short *arg0, u_char arg1);
