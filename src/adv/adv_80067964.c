@@ -65,3 +65,31 @@ void func_80067B94(void) {
         }
     }
 }
+
+short func_80067C64(u_int arg0, u_char *arg1, u_short arg2) {
+    u_short i;
+    u_short last;
+
+    last = 0;
+    for (i = 0; i < arg2; i++) {
+        *arg1++ = 0;
+    }
+    arg1--;
+    if (i != 0) {
+        do {
+            if (arg0 >= D_800B22A4[i]) {
+                *arg1 = arg0 / D_800B22A4[i];
+                arg0 %= D_800B22A4[i];
+            }
+            i--;
+            arg1--;
+        } while (i != 0);
+    }
+    for (i = 0; i < arg2; i++) {
+        arg1++;
+        if (*arg1 != 0) {
+            last = i;
+        }
+    }
+    return (short)(last + 1);
+}
