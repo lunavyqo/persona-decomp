@@ -67,6 +67,7 @@ typedef struct UintPair {
     /* 0x04 */ u_int hi;
 } UintPair;
 extern u_char D_8004F4F0[][25];
+extern u_char D_8004F688;
 
 typedef struct SlusUnk20 {
     /* 0x00 */ u_short flags;

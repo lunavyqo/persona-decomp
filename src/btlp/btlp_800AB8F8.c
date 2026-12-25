@@ -56,3 +56,36 @@ void func_800AB8F8(void) {
         i++;
     } while (i < 5);
 }
+
+void func_800AB948(void) {
+    BtlpRec9 *entry;
+    int i;
+    BtlpByte0C *flag;
+    u_char mark;
+
+    entry = D_800F7F60;
+    i = 0;
+    flag = D_800DD5F5;
+    do {
+        if (func_800C756C(i) != 0) {
+            entry->unk_00 = D_800E1F28;
+            mark = 0x23;
+            if (D_800D1EF2 == 0) {
+                mark = 0x20;
+            }
+            flag->unk_00 = mark;
+        } else {
+            entry->unk_00.unk_00 = D_800D2520;
+            entry->unk_00.unk_05 = i - 0x5A;
+            flag->unk_00 = 0x20;
+            if (func_800C75B8(i) == 0) {
+                flag->unk_00 = 0x23;
+            }
+        }
+        i++;
+        flag++;
+        entry++;
+    } while (i < 8);
+    *(BtlpBytes8 *)entry = D_800D2528;
+    D_800F6DEC = func_800A96D4(D_800E20F0, D_800D252C);
+}

@@ -191,6 +191,7 @@ extern u_short D_800F732E;
 
 extern short D_800CEC3C;
 extern u_char D_800CEC3E;
+extern u_char D_800CEC3F;
 extern int D_800CEC6C;
 extern int D_800CEC70;
 
@@ -207,6 +208,7 @@ typedef struct BtlEnt16 {
 extern BtlEnt16 D_800D0D94[][9];
 extern BtlEnt16 D_800D11C4[][9];
 extern int D_800D1844;
+extern int D_800CEC74;
 extern u_short D_800D1848[];
 extern u_short D_800D184A[];
 extern short D_800D1EEE;
@@ -761,6 +763,7 @@ int func_80078FF8(BtlpEntry *arg0);
 int func_8007F220(void);
 int func_8007F230(void);
 int func_8007FAD8(void);
+void func_8007FAE8(void);
 void func_800807BC(void);
 void func_8007D6C4(void);
 void func_8007E4A4(void);
@@ -1320,15 +1323,50 @@ extern int *D_800D250C[];
 extern u_char D_800DCC00[];
 extern u_char D_800E217C;
 
+extern u_char D_800D068F;
+
 int func_80096620(void);
+int func_80096670(void);
 void func_800A985C(void *arg0);
 void func_800AF1F0(BtlRoster *arg0, u_char *arg1, u_char *arg2);
 void func_800AB798(void);
 void func_800AB8F8(void);
+void func_800AB948(void);
 
 typedef struct BtlpBytes4 {
     /* 0x00 */ u_char bytes[4];
 } BtlpBytes4;
+
+typedef struct BtlpBytes5 {
+    /* 0x00 */ u_char bytes[5];
+} BtlpBytes5;
+
+typedef struct BtlpBytes6 {
+    /* 0x00 */ BtlpBytes5 unk_00;
+    /* 0x05 */ u_char unk_05;
+} BtlpBytes6;
+
+typedef struct BtlpBytes8 {
+    /* 0x00 */ u_char bytes[8];
+} BtlpBytes8;
+
+typedef struct BtlpRec9 {
+    /* 0x00 */ BtlpBytes6 unk_00;
+    /* 0x06 */ u_char pad_06[3];
+} BtlpRec9;
+
+typedef struct BtlpByte0C {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char pad_01[0xB];
+} BtlpByte0C;
+
+extern BtlpBytes5 D_800D2520;
+extern BtlpBytes8 D_800D2528;
+extern int D_800D252C[];
+extern BtlpByte0C D_800DD5F5[];
+extern BtlpBytes6 D_800E1F28;
+extern BtlpUnk8 D_800E20F0[];
+extern BtlpRec9 D_800F7F60[];
 
 extern BtlpBytes4 D_80065EE0;
 extern POLY_G4 D_800EB828[2];

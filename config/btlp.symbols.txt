@@ -792,3 +792,16 @@ D_800F85C8 kind:data addr:0x800F85C8
 D_8017801E kind:bss(size=2) addr:0x8017801E
 D_80178020 kind:bss(size=2) addr:0x80178020
 D_80178028 kind:bss(size=4) addr:0x80178028
+func_8007FAE8 kind:function(size=0x140) addr:0x8007FAE8
+D_800D068F kind:data addr:0x800D068F
+D_800D2520 kind:data addr:0x800D2520
+D_800D2528 kind:data addr:0x800D2528
+D_800D252C kind:data addr:0x800D252C
+D_800DD5F5 kind:data addr:0x800DD5F5
+D_800E1F28 kind:data addr:0x800E1F28
+D_800CEC3F kind:data addr:0x800CEC3F
+D_800CEC74 kind:data addr:0x800CEC74
+D_800E20F0 kind:data addr:0x800E20F0
+func_80096670 kind:function(size=0x144) addr:0x80096670
+func_800AB948 kind:function(size=0x13C) addr:0x800AB948
+D_800F7F60 kind:data addr:0x800F7F60
