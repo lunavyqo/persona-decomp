@@ -586,3 +586,14 @@ D_800B45EC kind:data addr:0x800B45EC
 D_800B45FC kind:data addr:0x800B45FC
 D_800B7A01 kind:data addr:0x800B7A01
 func_80081130 kind:function(size=0x118) addr:0x80081130
+D_800665D0 kind:data(word[34]) addr:0x800665D0
+func_80087334 kind:function(size=0x118) addr:0x80087334
+func_80095C58 kind:function(size=0x11C) addr:0x80095C58
+D_800BC430 kind:data addr:0x800BC430
+D_800BC434 kind:data addr:0x800BC434
+D_800BC438 kind:data addr:0x800BC438
+D_800BC43C kind:data addr:0x800BC43C
+D_800BC440 kind:data addr:0x800BC440
+D_800BC444 kind:data addr:0x800BC444
+D_800BC448 kind:data addr:0x800BC448
+D_800BC44C kind:data addr:0x800BC44C
