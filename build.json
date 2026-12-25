@@ -324,6 +324,7 @@
         "src/adv/adv_800810D4.c",
         "src/adv/adv_800819D0.c",
         "src/adv/adv_8006AE50.c",
+        "src/adv/adv_8006AFB0.c",
         "src/adv/adv_80081C50.c",
         "src/adv/adv_8006B138.c",
         "src/adv/adv_8006E184.c",
