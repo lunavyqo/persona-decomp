@@ -202,6 +202,8 @@ typedef struct UnkRec44 {
 
 /* Fixed non-linked byte. DNG func_8009526C addresses 0x801F2AC4 with lui+ori. */
 #define D_801F2AC4 ((u_char *)0x801F2AC4)
+/* Fixed non-linked high-RAM base. S2D func_800858E8 keeps 0x801F2AC4 in a
+ * register and reads the byte at offset 2 (compile-time constant, not a reloc). */
 /* Fixed non-linked high-RAM byte. S2D.BIN func_8009CF74 reads it with lui+lbu
  * (compile-time constant, not a linker reloc). */
 #define D_801F2AC6 (*(u_char *)0x801F2AC6)
