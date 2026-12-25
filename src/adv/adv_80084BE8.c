@@ -1,5 +1,42 @@
 #include "types.h"
 #include "adv.h"
 
+void func_80084AE8(short *arg0, short *arg1, u_char arg2, u_char arg3, u_char arg4) {
+    int sum0;
+    int sum1;
+
+    sum0 = 0;
+    sum1 = 0;
+    if (arg4 != 0) {
+        do {
+            u_char idx;
+
+            arg4--;
+            idx = arg3 & 0xF;
+            arg3 = idx + 1;
+            sum0 += D_800B79E0[idx];
+            sum1 += D_800B79F0[idx];
+        } while (arg4 != 0);
+    }
+    switch (arg2) {
+    case 0:
+        *arg0 -= sum0;
+        *arg1 -= sum1;
+        break;
+    case 1:
+        *arg0 += sum0;
+        *arg1 += sum1;
+        break;
+    case 2:
+        *arg0 += sum0;
+        *arg1 -= sum1;
+        break;
+    case 3:
+        *arg0 -= sum0;
+        *arg1 += sum1;
+        break;
+    }
+}
+
 void func_80084BE8(void *arg0, void *arg1, int arg2, int arg3, int arg4, int arg5) {
 }

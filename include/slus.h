@@ -6,6 +6,7 @@
 extern short D_8005FC80;
 extern int D_8004C810[];
 extern int D_8004C998[];
+extern u_char D_8004EC5C[];
 extern u_char D_8004EC88[];
 extern int D_8004F6E0;
 extern char str_80010258[];
@@ -66,6 +67,7 @@ typedef struct UintPair {
     /* 0x04 */ u_int hi;
 } UintPair;
 extern u_char D_8004F4F0[][25];
+extern u_char D_8004F688;
 
 typedef struct SlusUnk20 {
     /* 0x00 */ u_short flags;
@@ -102,6 +104,7 @@ extern u_char *D_8004B428[];
 extern SlusUnk2C D_8004B6B4[];
 extern SlusUnk38 D_80041C60[];
 extern SlusUnk20Value D_800448C4[];
+extern SlusUnk20 D_800448C8[];
 extern SlusUnk20 D_800448CA[];
 extern u_char D_800448CC[][0x20];
 extern u_char D_80044772[];
@@ -239,7 +242,12 @@ void *func_8002D834(void *arg0);
 void func_8002A468(int arg0);
 int func_8003300C(void);
 void func_80033F34(int arg0, int arg1, int arg2, int arg3);
+void func_80033FD4(void);
+void func_8002B8D4(int arg0);
+void func_8002B914(int arg0, int arg1);
+int func_8002B9B8(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5);
 int func_8002D020(int arg0);
+void func_8002DEB4(void *arg0, int arg1, int arg2, int arg3, int arg4);
 int func_80033198(u_short arg0, u_short arg1, u_short arg2, u_short arg3, u_short arg4);
 void func_80033368(u_short arg0, u_short arg1, u_short arg2, u_short arg3, u_short arg4);
 int func_80033798(void);
@@ -249,9 +257,12 @@ void func_80034D34(void *arg0);
 void func_800347FC(int arg0);
 void func_80033F24(int arg0);
 void func_800340C4(int arg0);
+void func_800340E4(int arg0, void *arg1);
+void func_800346A8(int arg0);
 void func_80034870(int arg0);
 void func_8003487C(int arg0);
 void func_80034888(int arg0);
+void func_800348B4(int arg0, int arg1, int arg2);
 void func_80015470(void);
 void func_80015CE0(void);
 void func_80016044(void);
@@ -273,14 +284,31 @@ int func_80041A68(int fd);
 void func_80034D54(int *arg0);
 int func_80029080(int sectors, void *buf, int mode);
 
+extern MATRIX D_8005FD94;
+
 void func_80011C38(char *path, void *dest);
+void func_80015D8C(int arg0, int arg1, int arg2);
+void func_8001BCB4(short arg0, short arg1, void (*fn)(int, int, short));
+void func_8001D1B0(short arg0);
+void func_80032874(int *arg0, u_long *arg1, int arg2);
 int func_8001C2DC(void);
 int func_8001CCDC(int arg0);
 int func_8001CEF8(int arg0, short arg1, short arg2);
 int func_8001F418(int arg0);
 int func_80020200(void);
 int func_80020280(short arg0, short arg1);
-void func_8002D0BC(int arg0);
+void func_8002A9A8(SVECTOR *arg0, MATRIX *arg1);
+int func_8002C374(int arg0, int arg1, int arg2, int arg3);
+void func_8002C59C(u_int *arg0, u_int *arg1);
+void func_8002C650(void *arg0, int arg1);
+void func_8002C678(void *arg0, int arg1);
+void func_8002C704(POLY_FT4 *arg0);
+void func_8002C718(void *arg0);
+void func_8002C77C(TILE_1 *arg0);
+void func_8002C7B8(TILE *arg0);
+void func_8002D250(RECT *rect, u_char arg1, u_char arg2, u_char arg3);
 void func_8002D2E4(RECT *rect, void *data);
+void func_8002DDC4(void *arg0, RECT *arg1);
+void func_8003404C(u_long *arg0);
 
 #endif /* INCLUDE_SLUS_H */

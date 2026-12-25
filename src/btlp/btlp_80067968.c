@@ -31,3 +31,39 @@ void func_80067874(int arg0) {
 
 void func_80067968(void) {
 }
+
+void func_80067970(BtlpUvQuad *arg0, int arg1, int arg2, int arg3, int arg4) {
+    int dx;
+    int dy;
+
+    dx = arg0->x1 - arg0->x0;
+    dy = arg0->y1 - arg0->y0;
+    if (dx < 0) {
+        arg1--;
+        if (arg1 < 0) {
+            arg1 = 0;
+            arg3--;
+        }
+    }
+    if (dy < 0) {
+        arg2--;
+        if (arg2 < 0) {
+            arg2 = 0;
+            arg4--;
+        }
+    }
+    if (arg1 + arg3 >= 0x100) {
+        arg3--;
+    }
+    if (arg2 + arg4 >= 0x100) {
+        arg4--;
+    }
+    arg0->u0 = arg1;
+    arg0->v0 = arg2;
+    arg0->u1 = arg1 + arg3;
+    arg0->v1 = arg2;
+    arg0->u2 = arg1;
+    arg0->v2 = arg2 + arg4;
+    arg0->u3 = arg1 + arg3;
+    arg0->v3 = arg2 + arg4;
+}

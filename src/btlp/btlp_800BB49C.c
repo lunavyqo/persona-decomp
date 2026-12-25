@@ -4,3 +4,29 @@
 void func_800BB49C(void) {
     func_800BB5EC(D_800F6E68);
 }
+
+BtlpNode *func_800BB4C4(void) {
+    int i;
+    int mask;
+    BtlpNode *prev;
+    BtlpNode *node;
+
+    i = 0;
+    mask = 1;
+    prev = NULL;
+    do {
+        if ((D_8005ED38[D_800D1F04].unk_80 & mask) && D_8005ED76[i].unk_00 != 0 &&
+            D_8005ED81[i].unk_00 != 0x11 && !(D_8005ED9C[i].unk_00 & 0x4000)) {
+            node = func_800BB5EC(i);
+            node->unk_D2 += 1;
+            if (prev != NULL) {
+                func_800827EC(node)->unk_4C = prev;
+            }
+            prev = node;
+        }
+        i++;
+        mask <<= 1;
+    } while (i < 14);
+    node->unk_D2 = 0x10;
+    return node;
+}

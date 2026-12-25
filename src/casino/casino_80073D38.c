@@ -133,3 +133,34 @@ int func_80073D68(u_char *arg0, u_char *arg1) {
     }
     return 1;
 }
+
+void func_80073ED0(u_char *arg0, u_char *arg1) {
+    int count;
+    int match;
+    int i;
+
+    count = 0;
+    if (arg1[0] == 4) {
+        match = arg1[1];
+        for (i = 2; i < 5; i++) {
+            if (match == arg1[i]) {
+                count++;
+            }
+        }
+    } else {
+        match = arg1[0];
+        for (i = 1; i < 5; i++) {
+            if (match == arg1[i]) {
+                count++;
+            }
+        }
+    }
+    if (count == 4) {
+        arg0[1] = 1;
+    }
+    if (count == 3) {
+        if (arg0[0] == 1) {
+            arg0[1] = 1;
+        }
+    }
+}

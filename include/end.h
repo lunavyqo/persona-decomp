@@ -28,16 +28,19 @@ typedef struct EndRect {
     /* 0x06 */ short h;
 } EndRect;
 
+typedef struct EndCdFile {
+    /* 0x00 */ u_char pos[4];
+    /* 0x04 */ int size;
+    /* 0x08 */ char name[16];
+} EndCdFile;
+
 typedef struct Unk80082CBC {
     /* 0x00 */ u_char *buffers[2];
     /* 0x08 */ int buffer_index;
     /* 0x0C */ u_char *unk_0C;
     /* 0x10 */ EndRect rects[2];
     /* 0x20 */ int unk_20;
-    /* 0x24 */ short unk_24;
-    /* 0x26 */ short unk_26;
-    /* 0x28 */ short unk_28;
-    /* 0x2A */ short unk_2A;
+    /* 0x24 */ EndRect slice;
     /* 0x2C */ int unk_2C;
 } Unk80082CBC;
 
@@ -146,11 +149,14 @@ extern EndSpriteHalf D_80105C74[2];
 extern EndSprite D_80105CBC[2];
 extern Unk80105EB0 D_80105EB0[];
 extern Unk8010FF5C D_8010FF5C;
+extern int D_80105B38;
+extern Unk80082CBC D_80105E80;
 extern u_char D_80105DF0[];
 
 int func_80088DDC(int arg0, u_char *arg1, u_char *arg2);
 int func_8008B72C(int arg0, u_char *arg1, int arg2);
 int func_8008B834(int arg0, int arg1);
+int func_8008B900(void (*callback)(void));
 int func_8008B918(int arg0);
 int func_8008BCA0(u_char **arg0, Unk8008BCA0Slot **arg1);
 void func_8008CBB8(void);
@@ -158,12 +164,17 @@ void func_800833D8(int arg0);
 
 void func_800840F8(u_char *frame, u_char *buffer);
 void func_8008BBA4(u_char *frame);
+void func_8008BD84(void);
+void func_80083108(void);
+void func_80082A14(void);
 void func_80082B40(Unk80082CBC *movie);
 u_char *func_80082BC8(void);
 void func_80082C44(Unk80082CBC *arg0);
 void func_80082CBC(Unk80082CBC *arg0, short arg1, short arg2, short arg3, int arg4);
 void func_80082D30(u_char *arg0);
 void func_80082D7C(short arg0, char *arg1, short arg2);
+void func_80082EA4(u_char *arg0, u_char *arg1);
+void func_80082DF0(u_char *path, u_char *dest);
 void func_80083004(u_char *arg0, int arg1, u_char *arg2);
 void func_800830B0(int arg0, u_char *arg1);
 void func_80083148(int arg0);

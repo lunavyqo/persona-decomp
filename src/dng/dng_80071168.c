@@ -1,5 +1,6 @@
 #include "types.h"
 #include "name.h"
+#include "slus.h"
 #include "dng.h"
 
 void func_80071068(SVECTOR *arg0, DngObject *arg1) {
@@ -41,4 +42,26 @@ void func_80071198(u_long *image, int arg1) {
             func_8002D2E4(&rect, info.clut);
         }
     }
+}
+
+void func_8007123C(u_long *arg0, short arg1, short arg2) {
+    RECT rect;
+    u_long packed;
+
+    arg0 += 3;
+    rect.x = arg1;
+    rect.y = arg2;
+    packed = *arg0;
+    arg0 += 1;
+    if (arg1 < 0) {
+        rect.x = packed;
+    }
+    if (arg2 < 0) {
+        rect.y = packed >> 16;
+    }
+    packed = *arg0;
+    arg0 += 1;
+    rect.w = packed;
+    rect.h = packed >> 16;
+    func_8002D2E4(&rect, arg0);
 }

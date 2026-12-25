@@ -1,5 +1,30 @@
 #include "types.h"
+#include "slus.h"
 #include "btlp.h"
+
+u_char *func_80067A14(int arg0, u_char *arg1, int arg2) {
+    u_int value;
+    u_int div;
+    u_int digit;
+
+    div = 1000000000;
+    if (arg0 < 0) {
+        /* ~arg0 + 1 is the negation CC1PSX leaves as nor/addiu. */
+        arg0 = ~arg0 + 1;
+        *arg1++ = 0xCC;
+    }
+    value = arg0;
+    while (div != 0) {
+        digit = value / div;
+        if (digit != 0 || arg2 != 0 || div == 1) {
+            arg2 = 1;
+            *arg1++ = digit % 10;
+        }
+        div /= 10;
+    }
+    *arg1 = 0xFF;
+    return arg1;
+}
 
 void func_80067AB8(u_char *arg0, u_char *arg1) {
     int term;
@@ -65,4 +90,16 @@ void func_80067C48(VECTOR *arg0, SVECTOR *arg1, VECTOR *arg2, void *arg3, u_int 
     func_8002A3E8(&mat);
     func_8002AC38(arg3, arg4, arg5, arg6, 0, 0, 0, 0);
     func_80029F74();
+}
+
+void func_80067D18(u_char *arg0, int arg1, int arg2, int arg3, u_short arg4) {
+    int index;
+
+    index = D_800C79A4;
+    D_800EAB6C[index].unk_00 = arg1;
+    D_800EAB6C[index].unk_02 = arg2;
+    D_800EAB6C[index].unk_04 = arg3;
+    D_800EAB6C[index].unk_08 = arg0;
+    D_800EAB6C[index].unk_06 = arg4;
+    D_800C79A4 = (index + 1) % 72;
 }

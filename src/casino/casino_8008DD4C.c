@@ -1,5 +1,38 @@
 #include "types.h"
+#include "slus.h"
 #include "casino.h"
+
+void func_8008DB38(void) {
+    switch (D_800B10A8) {
+    case 0:
+        func_8006AD38(0x10, 1, 0);
+        func_8006AD38(0x11, 1, 1);
+        func_8006E668(&D_800A9C64, 0x12E818, D_800B124A);
+        break;
+    case 16:
+    case 48:
+        func_8006AD38(0x11, 1, 1);
+        break;
+    case 8:
+    case 24:
+    case 40:
+    case 56:
+        func_8006AD38(0x11, 1, 0);
+        break;
+    case 32:
+    case 64:
+        func_8006AD38(0x11, 1, 1);
+        func_8006E668(&D_800A9C64, 0x12E818, D_800B124A);
+        break;
+    case 72:
+        func_8006AD38(0x11, 1, 0);
+        func_8006AD38(0x10, 1, 1);
+        D_800AAC58 = 0;
+        D_800AAC54 = 1;
+        break;
+    }
+    D_800B10A8++;
+}
 
 typedef struct CasinoGlyphBytes {
     u_char lead;
@@ -110,4 +143,21 @@ void func_8008DE80(u_short *arg0, u_short arg1) {
         }
     }
     *arg0 = 0;
+}
+
+void func_8008DF34(void) {
+    CasinoNineBytes used;
+    u_char i;
+    u_char roll;
+
+    used = D_800671C8;
+    i = 0;
+    while (i < 9) {
+        roll = func_8004184C() % 9;
+        if (used.bytes[roll] == 0) {
+            D_800A9DC8[i / 3][i % 3] = roll;
+            used.bytes[roll] = 1;
+            i++;
+        }
+    }
 }

@@ -1,6 +1,18 @@
 #include "types.h"
 #include "casino.h"
 
+void func_80079774(int arg0) {
+    u_char step;
+
+    step = arg0;
+    if ((D_800AAC78 % step) == 0) {
+        func_8006AD38(0x299, 1, 1);
+    }
+    if ((D_800AAC78 % step) == (step >> 1)) {
+        func_8006AD38(0x299, 1, 0);
+    }
+}
+
 void func_80079834(void) {
 }
 

@@ -2,6 +2,38 @@
 #include "ram.h"
 #include "adv.h"
 
+void func_8008D534(AdvUnk10 *arg0) {
+    u_char *base;
+
+    base = D_801F2AC4;
+    switch (D_800BDA04.unk_00) {
+    case 0:
+        return;
+    case 1:
+        arg0 = &D_800BDA14;
+        break;
+    case 2:
+        arg0 = &D_800BDA24;
+        break;
+    case 3:
+        arg0 = &D_800BDA34;
+        break;
+    case 4:
+        arg0 = &D_800BDA44;
+        break;
+    case 5:
+        arg0 = &D_800BDA54;
+        break;
+    }
+    if (func_80069414(arg0) != 0) {
+        base[0x22] = D_800BDA14.unk_00;
+        base[0x23] = D_800BDA24.unk_00;
+        base[0x24] = D_800BDA34.unk_00;
+        base[0x25] = D_800BDA44.unk_00;
+        base[0x26] = D_800BDA54.unk_00;
+    }
+}
+
 void func_8008D61C(u_char arg0, u_char arg1, u_char arg2) {
     RamUnk44 *record;
     u_char i;

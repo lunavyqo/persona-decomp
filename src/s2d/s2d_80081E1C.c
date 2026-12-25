@@ -2,6 +2,39 @@
 #include "ram.h"
 #include "s2d.h"
 
+void func_80081C80(void) {
+    S2dUnk10 *entry;
+    u_char *base;
+
+    base = D_801F2AC4;
+    switch (D_800BAE34) {
+    case 0:
+        return;
+    case 1:
+        entry = &D_800BAE44;
+        break;
+    case 2:
+        entry = &D_800BAE54;
+        break;
+    case 3:
+        entry = &D_800BAE68;
+        break;
+    case 4:
+        entry = &D_800BAE78;
+        break;
+    case 5:
+        entry = &D_800BAE88;
+        break;
+    }
+    if (func_80068C0C(entry) != 0) {
+        base[0x22] = D_800BAE44.unk_00;
+        base[0x23] = D_800BAE54.unk_00;
+        base[0x24] = D_800BAE68.unk_00;
+        base[0x25] = D_800BAE78.unk_00;
+        base[0x26] = D_800BAE88.unk_00;
+    }
+}
+
 void func_80081D68(u_char arg0, u_char arg1, u_char arg2) {
     RamUnk44 *entry;
     u_char end;

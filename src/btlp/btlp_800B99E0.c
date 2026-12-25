@@ -14,7 +14,7 @@ int func_800B9820(void) {
     BtlpNode *prev;
     BtlpNode *node;
 
-    D_800D2730 = *D_800F83B0;
+    D_800D272C.unk_04 = *D_800F83B0;
     rows = D_8005ED98[D_800D1F04].unk_5B == 0x11 ? 3 : 1;
     state = rows * 5 - 1;
     prev = NULL;

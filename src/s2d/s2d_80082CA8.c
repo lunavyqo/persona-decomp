@@ -2,6 +2,45 @@
 #include "ram.h"
 #include "s2d.h"
 
+void func_80082BE8(u_char arg0, u_char arg1, u_short arg2) {
+    AdvUnk60 *slot;
+
+    slot = &D_801F1BCC[arg0];
+    switch (arg1) {
+    case 0:
+        arg2 = slot->unk_20;
+        slot->unk_20 = 0;
+        break;
+    case 1:
+        arg2 = slot->unk_22;
+        slot->unk_22 = 0;
+        break;
+    case 2:
+        arg2 = slot->unk_24;
+        slot->unk_24 = 0;
+        break;
+    case 3:
+        arg2 = slot->unk_26;
+        slot->unk_26 = 0;
+        break;
+    case 4:
+        arg2 = slot->unk_28;
+        slot->unk_28 = 0;
+        break;
+    case 5:
+        arg2 = slot->unk_2A;
+        slot->unk_2A = 0;
+        break;
+    case 6:
+        arg2 = slot->unk_2C;
+        slot->unk_2C = 0;
+        break;
+    }
+    if ((arg2 & 0x1FF) != 0) {
+        func_800843D4(arg2 & 0x1FF, 1);
+    }
+}
+
 int func_80082CA8(u_char arg0, u_char arg1, u_short arg2, u_short arg3) {
     AdvUnk60 *slot;
     u_short value;

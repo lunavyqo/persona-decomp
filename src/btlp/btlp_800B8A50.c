@@ -63,7 +63,7 @@ BtlpNode *func_800B8BF4(void) {
     D_8005ED98[index].actor->unk_C8 = 0x80;
     D_8005ED98[index].actor->unk_CA = 0xFF;
     D_8005ED98[index].actor->unk_CC = 1;
-    D_800D2730 = *D_800F83B0;
+    D_800D272C.unk_04 = *D_800F83B0;
 
     prev = NULL;
     for (; i >= 0; i--) {

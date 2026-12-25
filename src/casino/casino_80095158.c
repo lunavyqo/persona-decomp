@@ -2,6 +2,18 @@
 #include "slus.h"
 #include "casino.h"
 
+void func_800950B4(u_int arg0) {
+    if (arg0 < 100) {
+        func_8006E668(&D_800A9C66, 0x13B9B8, D_800B1248);
+    } else if (arg0 < 1000) {
+        func_8006E668(&D_800A9C66, 0x13B8D8, D_800B1248);
+    } else if (arg0 < 10000) {
+        func_8006E668(&D_800A9C66, 0x13B7A8, D_800B1248);
+    } else {
+        func_8006E668(&D_800A9C66, 0x13B558, D_800B1248);
+    }
+}
+
 void func_80095158(void) {
 }
 
