@@ -514,6 +514,7 @@
         "src/dng/dng_8007D168.c",
         "src/dng/dng_800821BC.c",
         "src/dng/dng_80085FDC.c",
+        "src/dng/dng_80086354.c",
         "src/dng/dng_80090E8C.c",
         "src/dng/dng_80090FFC.c",
         "src/dng/dng_80091FA8.c",
@@ -521,6 +522,7 @@
         "src/dng/dng_80097988.c",
         "src/dng/dng_800987B0.c",
         "src/dng/dng_8009A734.c",
+        "src/dng/dng_8008F4C4.c",
         "src/dng/dng_800902D4.c",
         "src/dng/dng_80090704.c",
         "src/dng/dng_800941E0.c"
