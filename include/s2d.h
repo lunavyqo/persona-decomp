@@ -766,6 +766,9 @@ void func_8003404C(u_long *arg0);
 extern int D_800A6398;
 extern int D_800A639C;
 void func_8008E1E4(void);
+void func_8008E2BC(void);
+void func_8008E39C(void);
+void func_8008E47C(void);
 void func_8008EF90(S2dTmd *arg0, int arg1);
 extern S2dTmdSlot D_800B22E0[];
 
