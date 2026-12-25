@@ -2,6 +2,18 @@
 #include "ram.h"
 #include "adv.h"
 
+void func_800ABAF4(u_char arg0, u_char arg1) {
+    u_int *entries;
+    u_int *slot;
+
+    entries = D_800EB5D0;
+    slot = &entries[arg0];
+    func_80069310(D_800F0980 + 11 * 40 + 16, 0, 9, 1, 0x28);
+    func_800692D0(D_800BDA78, D_800F0980 + 11 * 40 + 24, 0xC0,
+                  (u_char)func_80067C64((int)*slot * arg1, D_800BDA78, 9));
+    D_800F0980[2 * 40 + 12] = 0xD0;
+}
+
 void func_800ABB9C(u_char arg0, u_char arg1) {
     u_int *entries;
     u_int *slot;
