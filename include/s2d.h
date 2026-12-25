@@ -608,6 +608,27 @@ void func_800999C0(int arg0);
 void func_80099A10(void);
 void func_80099A60(void);
 void func_80099B48(void);
+
+typedef struct S2dPrimFt4 {
+    /* 0x00 */ u_char pad_00[8];
+    /* 0x08 */ short x0;
+    /* 0x0A */ short y0;
+    /* 0x0C */ u_char u0;
+    /* 0x0D */ u_char v0;
+    /* 0x0E */ u_char pad_0E[2];
+    /* 0x10 */ short x1;
+    /* 0x12 */ short y1;
+    /* 0x14 */ u_char u1;
+    /* 0x15 */ u_char v1;
+    /* 0x16 */ u_char pad_16[6];
+    /* 0x1C */ u_char u2;
+    /* 0x1D */ u_char v2;
+    /* 0x1E */ u_char pad_1E[6];
+    /* 0x24 */ u_char u3;
+    /* 0x25 */ u_char v3;
+} S2dPrimFt4;
+
+void func_80099C28(S2dPrimFt4 *prim, int u, int v, int w, int h);
 u_char func_80082514(u_char arg0, u_char arg1);
 void func_80083040(void);
 void func_800830A8(void);

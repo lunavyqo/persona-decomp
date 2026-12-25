@@ -49,3 +49,39 @@ void func_80099B48(void) {
     D_801F5392 = func_80019AC4(D_801D8024 + D_801D8000, D_801F535E);
     D_801F5394 = func_80019AC4(D_801D8028 + D_801D8000, D_801F535E);
 }
+
+void func_80099C28(S2dPrimFt4 *prim, int u, int v, int w, int h) {
+    int dx;
+    int dy;
+
+    dx = prim->x1 - prim->x0;
+    dy = prim->y1 - prim->y0;
+    if (dx < 0) {
+        u--;
+        if (u < 0) {
+            u = 0;
+            w--;
+        }
+    }
+    if (dy < 0) {
+        v--;
+        if (v < 0) {
+            v = 0;
+            h--;
+        }
+    }
+    if (u + w >= 256) {
+        w--;
+    }
+    if (v + h >= 256) {
+        h--;
+    }
+    prim->u0 = u;
+    prim->v0 = v;
+    prim->u1 = u + w;
+    prim->v1 = v;
+    prim->u2 = u;
+    prim->v2 = v + h;
+    prim->u3 = u + w;
+    prim->v3 = v + h;
+}
