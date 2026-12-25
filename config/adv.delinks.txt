@@ -41,7 +41,8 @@ src/adv/adv_8006AE50.c:
 src/adv/adv_8006AFB0.c:
     .text start:0x8006AFB0 end:0x8006B064
 src/adv/adv_8006B138.c:
-    .text start:0x8006B138 end:0x8006B198
+    .rodata start:0x80065AF8 end:0x80065B18
+    .text start:0x8006B064 end:0x8006B198
 src/adv/adv_8006C278.c:
     .text start:0x8006C278 end:0x8006C2CC
 src/adv/adv_8006E184.c:
@@ -216,6 +217,8 @@ src/adv/adv_80090EFC.c:
     .text start:0x80090EFC end:0x80090F74
 src/adv/adv_800911CC.c:
     .text start:0x800911CC end:0x80091230
+src/adv/adv_80091320.c:
+    .text start:0x80091320 end:0x800913F0
 src/adv/adv_80094C50.c:
     .text start:0x80094C50 end:0x80094D10
 src/adv/adv_80095F30.c:

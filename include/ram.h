@@ -208,6 +208,10 @@ typedef struct UnkRec44 {
  * (compile-time constant, not a linker reloc). */
 #define D_801F2AC6 (*(u_char *)0x801F2AC6)
 
+/* Fixed non-linked high-RAM bytes. ADV func_80091320 builds 0x801F2AC4 with lui+ori
+ * and reads the byte at offset 2 (the same address as D_801F2AC6). */
+#define D_801F2AC4 ((u_char *)(0x801F0000 | 0x2AC4))
+
 /* Fixed non-linked high-RAM bytes. S2D.BIN accesses them with lui+lbu/sb
  * (compile-time constants, not linker relocs). */
 #define D_801F2AC9 (*(u_char *)0x801F2AC9)
