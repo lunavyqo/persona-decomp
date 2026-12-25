@@ -319,6 +319,26 @@ from:0x8009CA24 kind:hi to:0x800ABB38 module:s2d
 from:0x8009CA28 kind:lo to:0x800ABB38 module:s2d
 from:0x8009CA30 kind:hi to:0x800ABB14 module:s2d
 from:0x8009CA34 kind:lo to:0x800ABB14 module:s2d
+from:0x8009CA40 kind:hi to:0x800ABB14 module:s2d
+from:0x8009CA44 kind:lo to:0x800ABB14 module:s2d
+from:0x8009CA64 kind:jump to:0x8009CA40 add:0xF8 module:s2d
+from:0x8009CA6C kind:hi to:0x800ABB30 module:s2d
+from:0x8009CA70 kind:lo to:0x800ABB30 module:s2d
+from:0x8009CA90 kind:hi to:0x800ABB34 module:s2d
+from:0x8009CA94 kind:lo to:0x800ABB34 module:s2d
+from:0x8009CAB0 kind:hi to:0x800ABB34 module:s2d
+from:0x8009CAB4 kind:lo to:0x800ABB34 module:s2d
+from:0x8009CACC kind:jump to:0x8009CA40 add:0xF8 module:s2d
+from:0x8009CAD4 kind:hi to:0x800ABB30 module:s2d
+from:0x8009CAD8 kind:lo to:0x800ABB30 module:s2d
+from:0x8009CAF4 kind:hi to:0x800ABB34 module:s2d
+from:0x8009CAF8 kind:lo to:0x800ABB34 module:s2d
+from:0x8009CB10 kind:hi to:0x800ABB34 module:s2d
+from:0x8009CB14 kind:lo to:0x800ABB34 module:s2d
+from:0x8009CB28 kind:hi to:0x800ABB12 module:s2d
+from:0x8009CB2C kind:lo to:0x800ABB12 module:s2d
+from:0x8009CB30 kind:hi to:0x800ABB14 module:s2d
+from:0x8009CB34 kind:lo to:0x800ABB14 module:s2d
 from:0x8009CF90 kind:hi to:0x800A9DB4 module:s2d
 from:0x8009CF94 kind:lo to:0x800A9DB4 module:s2d
 from:0x8009CFA4 kind:jump to:0x80099E18 module:s2d

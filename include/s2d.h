@@ -607,6 +607,7 @@ void func_8009AFE4(void);
 void func_8009B588(void);
 void func_8009B5B4(void);
 void func_8009CA10(void);
+void func_8009CA40(void);
 void func_8009CF74(void);
 void func_8009CFDC(u_short arg0);
 void func_800849E8(void);
