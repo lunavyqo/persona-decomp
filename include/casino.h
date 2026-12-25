@@ -221,6 +221,7 @@ void func_80073340(void);
 int func_80073BDC(u_char *arg0);
 void func_80073D38(u_char *arg0);
 int func_80073D68(u_char *arg0, u_char *arg1);
+void func_80073ED0(u_char *arg0, u_char *arg1);
 int func_80073F80(u_char *arg0, u_char arg1);
 void func_80074020(int arg0, u_char *arg1);
 void func_800740BC(int arg0, u_char *arg1, int arg2, int arg3);
@@ -347,8 +348,11 @@ typedef struct CasinoGlyphPair {
 
 void func_80092740(u_char arg0, u_char arg1);
 extern CasinoGlyphPair D_800A6BB8[];
+void func_8007EA38(u_char *arg0);
 void func_8007EAE8(void);
 void func_8007EB24(void);
+void func_8007EBC0(void);
+void func_8007ED94(void);
 void func_8008BFC4(int arg0, int arg1);
 extern CasinoGlyphLine *D_800A4514;
 void func_8008C02C(u_char arg0, short arg1, short arg2);
@@ -493,6 +497,7 @@ void func_80076ADC(void);
 void func_80076C48(void);
 void func_80076E94(void);
 void func_80077C10(void);
+void func_80077C84(void);
 void func_80077F8C(void);
 void func_800798C8(void);
 void func_80078190(void);
@@ -591,6 +596,7 @@ extern CasinoCardTables D_8009FEB8;
 
 void func_80083B10(int arg0, u_char arg1, short arg2, int arg3);
 int func_80083A98(u_char arg0);
+int func_80083DD8(u_char arg0);
 int func_80083E30(u_char arg0, u_char arg1);
 void func_80083BE4(u_char arg0, int arg1);
 void func_8006B130(short arg0, short arg1, short arg2, short arg3, u_short arg4, u_short arg5,
