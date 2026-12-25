@@ -25,6 +25,7 @@ extern u_short D_8009CF6C;
 extern u_short D_8009CF6E;
 extern u_short D_8009CF70;
 extern u_short D_8009CF72;
+extern void *D_8009D4AC[];
 extern u_short D_8009D4C0[2][15];
 extern u_char *D_8009D730[];
 extern u_char *D_8009D760[];
@@ -87,7 +88,7 @@ typedef struct DngUnk44 {
 void func_800771FC(u_char arg0, u_char arg1);
 void func_80078B28(DngUnk10 *arg0, int arg1, int arg2, int arg3, int arg4);
 int func_80078B48(DngUnk10 *arg0);
-void func_80076F30(void *arg0, u_char arg1, u_short arg2, short arg3, u_short arg4);
+void func_80076F30(void *arg0, int arg1, u_short arg2, short arg3, u_short arg4);
 typedef struct DngPair8 {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01;
@@ -106,6 +107,7 @@ extern u_char D_800A1154;
 extern u_char D_800A10E0;
 extern u_char D_800A10B0;
 extern u_char D_800A10F0;
+extern struct RamUnk44 *D_800A1110;
 extern u_char D_800A1114;
 extern u_int D_800A10E4;
 extern DngUnk10 *D_800A1128;
@@ -216,7 +218,13 @@ extern int D_800A1164;
 extern int D_800A13E8;
 extern DngUnk0C *D_800A1138;
 extern u_char (*D_800A1140)[24];
+extern u_short D_800A13F8;
+extern u_short D_800A13FC;
+extern u_short D_800A1400;
+extern u_short D_800A1408;
+extern u_short D_800A140C;
 extern u_short *D_800A142C;
+extern u_short D_800A1488;
 
 typedef struct DngObject {
     /* 0x00 */ u_int unk_00;

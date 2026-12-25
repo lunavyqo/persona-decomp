@@ -845,8 +845,14 @@ typedef struct AdvDcd00 {
 #define D_801F15A7 (*(u_char *)0x801F15A7)
 #define D_801F15BE (*(u_short *)0x801F15BE)
 #define D_801F15C0 (*(u_short *)0x801F15C0)
+/* DNG func_8009719C reads these with lui+lbu/lhu. Not linker relocs. */
 #define D_801F15C2 (*(u_short *)0x801F15C2)
 #define D_801F15C4 (*(int *)0x801F15C4)
+/* DNG func_8009719C reads 0x80100066..0x8010006B with lui+lbu/lhu. Not linker relocs. */
+#define D_80100066 (*(u_char *)0x80100066)
+#define D_80100068 (*(u_short *)0x80100068)
+#define D_8010006A (*(u_char *)0x8010006A)
+#define D_8010006B (*(u_char *)0x8010006B)
 #define D_801F29CD (*(u_char *)0x801F29CD)
 #define D_801F29CE (*(u_char *)0x801F29CE)
 #define D_801F29EC (*(u_char *)0x801F29EC)
