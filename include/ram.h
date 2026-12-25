@@ -565,6 +565,10 @@ struct AdvUnk60;
  * via lui+ori, a compile-time constant outside every linked section. */
 #define D_801F2979 ((u_short *)0x801F2979)
 
+/* Fixed non-linked high-RAM word. CASINO.BIN func_80067DD4 loads 0x801F534C with lw
+ * via lui+offset (compile-time constant, not a linker reloc). */
+#define D_801F534C (*(int *)0x801F534C)
+
 /* Fixed non-linked high-RAM byte. S2D.BIN func_8009B4C8 loads 0x801F5350 with lbu
  * via lui+offset (compile-time constant, not a linker reloc). */
 #define D_801F5350 (*(u_char *)0x801F5350)

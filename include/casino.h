@@ -19,6 +19,7 @@ void func_8007994C(void);
 void func_80083F20(void);
 void func_80089DD0(void);
 void func_8008E8B0(void);
+void func_80067DD4(void);
 void func_80067E8C(void);
 int func_80067F1C(short arg0);
 void func_80067FC4(void);
@@ -335,6 +336,7 @@ extern u_short D_800B1DFE;
 extern short D_800AA708;
 extern short D_800AA70A;
 extern short D_800AAD88;
+extern u_char D_800B1F5C;
 extern short D_800B1F88;
 extern short D_800B1F8A;
 
@@ -593,6 +595,7 @@ extern CasinoQueue8 D_800A9964;
 extern CasinoPool D_800A9C88;
 extern u_char D_800B1FE0;
 extern CasinoTrail D_800B1FE4;
+extern u_short D_800B1744;
 extern CasinoPoolEntry *D_800B1748[2];
 extern int D_800AA8A0;
 
@@ -754,5 +757,6 @@ typedef struct CasinoDoubles {
 } CasinoDoubles;
 
 void func_80094230(CasinoDoubles arg0, SVECTOR *arg1);
+void func_80094320(CasinoDoubles arg0, VECTOR *arg1);
 
 #endif /* INCLUDE_CASINO_H */
