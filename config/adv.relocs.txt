@@ -674,6 +674,11 @@ from:0x800A7CD8 kind:jump to:0x80077F88 module:adv
 from:0x800A7D00 kind:jump to:0x800678E4 module:adv
 from:0x800A7D0C kind:jump to:0x80079FE0 module:adv
 from:0x800A7D18 kind:jump to:0x8007BDEC module:adv
+from:0x800A8420 kind:jump to:0x80069310 module:adv
+from:0x800A842C kind:hi to:0x800BB2FC module:adv
+from:0x800A8430 kind:lo to:0x800BB2FC module:adv
+from:0x800A8438 kind:jump to:0x800A85A4 module:adv
+from:0x800A84A8 kind:jump to:0x800911CC module:adv
 from:0x800AC7F8 kind:jump to:0x800673B4 module:adv
 from:0x800AC800 kind:jump to:0x800673B4 module:adv
 from:0x800AC808 kind:jump to:0x800673B4 module:adv

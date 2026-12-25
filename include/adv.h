@@ -305,6 +305,7 @@ typedef struct AdvCopyRange {
 
 extern u_int D_800BAEE4[];
 extern u_int D_800BB1AC[];
+extern short D_800BB2FC[];
 extern u_short D_800BB420[];
 extern u_short D_800BB584[];
 extern AdvCopyRange D_800BB740[];
@@ -613,6 +614,8 @@ int func_8008DF94(u_char arg0, u_char arg1);
 void func_800A7C1C(void);
 void func_800A7CD0(void);
 void func_800A7D30(void);
+void func_800A83F8(void);
+short func_800A85A4(short arg0);
 void func_800A86C0(void);
 void func_800A8C94(void);
 void func_800A901C(void);
