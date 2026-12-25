@@ -192,6 +192,8 @@ typedef struct UnkRec44 {
  * lui+ori, and func_8009D00C reads it via lui+lbu (compile-time constant, not a linker reloc). */
 #define D_801F29C8 ((u_char *)0x801F29C8)
 
+/* Fixed non-linked byte. DNG func_8009526C addresses 0x801F2AC4 with lui+ori. */
+#define D_801F2AC4 ((u_char *)0x801F2AC4)
 /* Fixed non-linked high-RAM byte. S2D.BIN func_8009CF74 reads it with lui+lbu
  * (compile-time constant, not a linker reloc). */
 #define D_801F2AC6 (*(u_char *)0x801F2AC6)
