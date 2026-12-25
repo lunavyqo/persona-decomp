@@ -1,7 +1,7 @@
 #include "types.h"
 #include "btlp.h"
 
-void func_80080C7C(void) {
+void func_80080C7C(int arg0) {
     func_8007C23C();
 }
 
