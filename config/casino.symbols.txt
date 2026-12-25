@@ -410,7 +410,6 @@ D_800A998C kind:data addr:0x800A998C
 D_800A9C5C kind:data(byte[1]) addr:0x800A9C5C
 D_800A9CF4 kind:data(byte[1]) addr:0x800A9CF4
 D_800A9D50 kind:data(byte[1]) addr:0x800A9D50
-D_800AAC5C kind:data addr:0x800AAC5C
 D_800AAC78 kind:data(word[1]) addr:0x800AAC78
 D_800AAC8C kind:data(word[11]) addr:0x800AAC8C
 D_800AC36C kind:data(byte[1]) addr:0x800AC36C
