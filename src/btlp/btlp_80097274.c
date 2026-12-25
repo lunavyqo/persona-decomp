@@ -51,3 +51,32 @@ void func_8009729C(int arg0, u_char *arg1) {
 
 void func_800972A4(int arg0, u_char *arg1) {
 }
+
+void func_800972AC(BtlpUnkEC *arg0, u_char *arg1) {
+    signed char kind;
+    int masked;
+
+    if ((D_800F7A98 - D_800F7B90) >= 10 || D_800CEE2E != 0) {
+        return;
+    }
+    kind = arg0->unk_4A;
+    switch (kind) {
+    case 0:
+        if ((func_8004184C() & 3) == 0) {
+            *arg1 = 0xE;
+        }
+        break;
+    case 1:
+        masked = func_8004184C() & 1;
+        if (masked != 0) {
+            *arg1 = 0xE;
+        }
+        break;
+    case 2:
+        masked = func_8004184C() & 3;
+        if (masked != 0) {
+            *arg1 = 0xE;
+        }
+        break;
+    }
+}

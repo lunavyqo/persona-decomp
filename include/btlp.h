@@ -143,6 +143,7 @@ void func_8007DACC(void *arg0, int arg1);
 
 extern u_char D_800F6E64;
 extern u_char D_800F6E68;
+extern int D_800F6E6C;
 
 struct BtlpNode *func_800C19BC(int arg0, int arg1);
 
@@ -779,6 +780,10 @@ void func_8009728C(int arg0, u_char *arg1);
 void func_80097294(int arg0, u_char *arg1);
 void func_8009729C(int arg0, u_char *arg1);
 void func_800972A4(int arg0, u_char *arg1);
+extern u_char D_800CEE2E;
+extern int D_800F7A98;
+extern int D_800F7B90;
+void func_800972AC(BtlpUnkEC *arg0, u_char *arg1);
 void func_80097384(signed char *arg0, u_char *arg1);
 void func_800973A0(int arg0, u_char *arg1);
 void func_800973A8(int arg0, u_char *arg1);
@@ -986,6 +991,17 @@ void func_8007B5FC(u_char *arg0, u_char *arg1, int arg2);
 void func_8007B660(u_char *arg0, u_char *arg1, int arg2);
 void func_80093664(void *arg0, int arg1, int arg2);
 void func_800936E0(void *arg0, int arg1, int arg2);
+
+typedef struct BtlpLoadSlot {
+    /* 0x00 */ void *unk_00;
+    /* 0x04 */ void *unk_04;
+    /* 0x08 */ void *unk_08;
+    /* 0x0C */ short unk_0C;
+} BtlpLoadSlot;
+
+extern short D_800F852C[];
+extern BtlpLoadSlot D_800F7A48[];
+void func_8009372C(int *arg0, int arg1);
 void func_800B7200(void *arg0);
 void func_80078C9C(void);
 void func_80078EB4(int arg0);
