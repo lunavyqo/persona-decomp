@@ -223,6 +223,7 @@ void func_80068BAC(void);
 void func_80068CC8(void);
 void func_80068DE0(void);
 void func_80068EF8(void);
+void func_80069250(void);
 void func_80069464(void);
 void func_800697D0(void);
 void func_80069850(void);

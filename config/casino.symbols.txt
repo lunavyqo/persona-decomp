@@ -43,6 +43,7 @@ func_80068BAC kind:function(size=0x11C) addr:0x80068BAC
 func_80068CC8 kind:function(size=0x118) addr:0x80068CC8
 func_80068DE0 kind:function(size=0x118) addr:0x80068DE0
 func_80068EF8 kind:function(size=0xD8) addr:0x80068EF8
+func_80069250 kind:function(size=0xF8) addr:0x80069250
 func_80069464 kind:function(size=0xDC) addr:0x80069464
 func_800697D0 kind:function(size=0x80) addr:0x800697D0
 func_80069850 kind:function(size=0x134) addr:0x80069850
