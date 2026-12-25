@@ -5,6 +5,7 @@
 #include "name.h"
 
 extern u_char D_8009A880[];
+extern u_char D_8009A8D4[];
 extern u_char D_8009A938;
 extern short D_8009BABC;
 extern short D_8009BABE;
@@ -13,6 +14,10 @@ extern u_char D_8009C7D4[];
 extern u_char D_8009BAEC[];
 extern u_char D_8009BB04[];
 extern u_char D_8009BB24[];
+extern u_char D_8009BBF8[];
+extern u_char D_8009BC04[];
+extern u_char D_8009BC10[];
+extern u_char D_8009BC1C[];
 extern u_char D_8009BC28[];
 extern u_short D_8009BEB8[];
 extern u_char D_8009CE94;
@@ -173,6 +178,7 @@ int func_80071410(u_char *arg0, u_char *arg1, NameGfxData *arg2, NameGfx *arg3, 
 void func_80071518(u_short *arg0, u_short arg1);
 void func_8007155C(u_short arg0);
 void func_80071680(u_short arg0);
+void func_80071760(void);
 int func_8007764C(u_int arg0, u_char *arg1, u_short arg2);
 void func_8007773C(void *arg0, short arg1);
 void func_80077804(u_short arg0);
@@ -401,6 +407,7 @@ void func_80085760(void);
 void func_800859E0(void);
 void func_80085D4C(void);
 void func_80085F08(void);
+void func_80085948(short arg0);
 void func_80085FDC(void);
 void func_8008605C(void);
 void func_80086354(void);

@@ -216,6 +216,8 @@ typedef struct UnkRec44 {
 #define D_801F2B30 (*(u_char *)0x801F2B30)
 /* Fixed non-linked high-RAM byte. S2D func_80080DF0 reads it with lui+lbu. */
 /* Fixed non-linked high-RAM byte. DNG.BIN func_80090790 reads it with lui+lbu. */
+/* Fixed non-linked high-RAM byte. DNG func_80071760 addresses 0x801F2B30 with
+ * lui+ori (compile-time constant, not a linker reloc). */
 /* Fixed non-linked byte bitset. DNG func_800987B0 indexes 0x801F2B38 with lui+lbu,
  * not a linker reloc. */
 #define D_801F2B38 ((u_char *)0x801F2B38)
@@ -403,6 +405,11 @@ struct AdvUnk44;
 
 /* Fixed non-linked u_short buffer. ADV func_800774D4 passes 0x800DE590 with lui+ori. */
 #define D_800DE590 ((u_short *)(0x800E0000 | 0xE590))
+
+/* Fixed non-linked u_short buffers. DNG func_80085948 materializes these with
+ * lui+ori, so the OR form keeps CC1PSX from sign-adjusting the low half. */
+#define D_800DF71C ((u_short *)(0x800E0000 | 0xF71C))
+#define D_800DF736 ((u_short *)(0x800E0000 | 0xF736))
 
 /* Fixed non-linked u_short buffers outside DNG.BIN. func_8007A400 materializes
  * them with lui+ori, so the OR form keeps CC1PSX from sign-adjusting the low half. */

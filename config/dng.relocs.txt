@@ -1709,3 +1709,24 @@ from:0x8008000C kind:jump to:0x80092A9C module:dng
 from:0x80079228 kind:jump to:0x80034C50 module:slus
 from:0x80079254 kind:jump to:0x80079104 module:dng
 from:0x80079294 kind:jump to:0x80079104 module:dng
+from:0x8007176C kind:hi to:0x8009A8D4 module:dng
+from:0x80071774 kind:lo to:0x8009A8D4 module:dng
+from:0x800717A8 kind:hi to:0x800A1EE4 module:dng
+from:0x800717AC kind:lo to:0x800A1EE4 module:dng
+from:0x800717BC kind:hi to:0x8009A8D4 module:dng
+from:0x800717C4 kind:lo to:0x8009A8D4 module:dng
+from:0x800717E8 kind:hi to:0x800A1EE4 module:dng
+from:0x800717EC kind:lo to:0x800A1EE4 module:dng
+from:0x80085968 kind:jump to:0x80085948 add:0x88 module:dng
+from:0x80085970 kind:hi to:0x8009BBF8 module:dng
+from:0x80085974 kind:lo to:0x8009BBF8 module:dng
+from:0x80085984 kind:jump to:0x8007895C module:dng
+from:0x8008598C kind:hi to:0x8009BC04 module:dng
+from:0x80085990 kind:lo to:0x8009BC04 module:dng
+from:0x80085994 kind:jump to:0x80085948 add:0x78 module:dng
+from:0x8008599C kind:hi to:0x8009BC10 module:dng
+from:0x800859A0 kind:lo to:0x8009BC10 module:dng
+from:0x800859AC kind:jump to:0x8007895C module:dng
+from:0x800859B4 kind:hi to:0x8009BC1C module:dng
+from:0x800859B8 kind:lo to:0x8009BC1C module:dng
+from:0x800859C8 kind:jump to:0x8007895C module:dng

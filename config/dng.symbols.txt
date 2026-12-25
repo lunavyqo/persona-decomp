@@ -428,3 +428,10 @@ func_8007921C kind:function(size=0x90) addr:0x8007921C
 func_80095C38 kind:function(size=0x6A8) addr:0x80095C38
 func_8007EEA8 kind:function(size=0x3E0) addr:0x8007EEA8
 func_8007FF94 kind:function(size=0x90) addr:0x8007FF94
+func_80071760 kind:function(size=0x9C) addr:0x80071760
+D_8009A8D4 kind:data addr:0x8009A8D4
+D_8009BBF8 kind:data addr:0x8009BBF8
+D_8009BC04 kind:data addr:0x8009BC04
+D_8009BC10 kind:data addr:0x8009BC10
+D_8009BC1C kind:data addr:0x8009BC1C
+func_80085948 kind:function(size=0x98) addr:0x80085948
