@@ -67,3 +67,15 @@ void func_800C0F98(void) {
 void func_800C0FB8(void) {
     func_800C1C0C(0);
 }
+
+void func_800C0FD8(void) {
+    BtlUnk8 **slot;
+    BtlpNode *node;
+
+    slot = &D_800D2730;
+    *slot = *D_800F83B0;
+    /* UnkBtlp82728 starts one word before D_800D2730. */
+    node = func_80082440((UnkBtlp82728 *)(slot - 1), 2, NULL, 5, 0, D_800D3824, 0x1D, 0xE);
+    node->unk_D2 = 0x10;
+    node->unk_00 |= 1;
+}

@@ -359,6 +359,7 @@ extern BtlpUnk10 D_800D2784[];
 extern int D_800D3774[4];
 extern int D_800D3814[4];
 extern BtlUnkB8 *D_800F83A8[2];
+extern int D_800D3824[];
 extern BtlUnk8 **D_800F83B0;
 
 BtlUnkB8 *func_80082440(UnkBtlp82728 *arg0, u_char arg1, BtlUnkB8 *arg2, u_char arg3, int arg4,
@@ -773,6 +774,7 @@ void func_8007CDB0(int arg0);
 void func_8007D688(void);
 int func_8007E2B0(void);
 void func_8007EC64(void);
+void func_8007ECA4(void);
 void func_8007FA40(void);
 void func_8007B7B4(int arg0);
 void func_8007C05C(void);
@@ -921,6 +923,7 @@ void func_8007E484(void);
 void func_8007F1C8(void);
 void func_80080C7C(void);
 void func_80080C9C(void);
+BtlpNode *func_800B9610(void);
 void func_800B9684(void);
 void func_800B96A4(void);
 void func_800B96C4(BtlpNode *arg0);
