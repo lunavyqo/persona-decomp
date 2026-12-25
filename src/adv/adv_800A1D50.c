@@ -47,3 +47,38 @@ int func_800A1D50(void) {
     }
     return 7;
 }
+
+int func_800A1E18(short arg0) {
+    int val;
+
+    val = func_8004184C() & 0xFF;
+    switch (arg0) {
+    case 0:
+        if (val < 0x40) {
+            return 4;
+        }
+        if (val < 0x48) {
+            return 3;
+        }
+        if (val < 0x80) {
+            return 2;
+        }
+        return val < 0xC0;
+    case 1:
+        if (val < 0x20) {
+            return 4;
+        }
+        if (val < 0x40) {
+            return 3;
+        }
+        return val < 0xC0;
+    case 2:
+        if (val < 0x20) {
+            return 4;
+        }
+        if (val < 0x30) {
+            return 3;
+        }
+        return (val < 0xB0) << 1;
+    }
+}
