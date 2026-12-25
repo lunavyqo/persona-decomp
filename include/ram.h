@@ -384,6 +384,8 @@ struct AdvUnk44;
 #define D_800EE180 ((u_short *)(0x800E0000 | 0xE180))
 #define D_800EE590 ((u_short *)(0x800E0000 | 0xE590))
 #define D_800EF580 ((u_short *)(0x800E0000 | 0xF580))
+#define D_800EF58C ((u_short *)(0x800E0000 | 0xF58C))
+#define D_800EF67C ((u_short *)(0x800E0000 | 0xF67C))
 /* ADV func_80076DF4 materializes these with lui+ori, not a linker reloc. */
 #define D_800EF71C ((u_short *)(0x800E0000 | 0xF71C))
 #define D_800EF736 ((u_short *)(0x800E0000 | 0xF736))

@@ -98,6 +98,8 @@ typedef struct AdvPair8 {
 
 extern u_char D_800B79D4[];
 extern u_char D_800B79D8[];
+extern u_char D_800B8054[];
+extern u_char D_800B8B90[];
 extern AdvUnk24 D_800B9A14[];
 extern short D_800B9A98;
 extern short D_800B9A9A;
@@ -450,6 +452,7 @@ void func_80084AE8(short *arg0, short *arg1, u_char arg2, u_char arg3, u_char ar
 void func_80084BE8(void *arg0, void *arg1, int arg2, int arg3, int arg4, int arg5);
 void func_80086F68(u_char arg0, u_char arg1, short arg2, short arg3);
 void func_800878E4(void);
+void func_80087D6C(void);
 void func_80087E50(void);
 void func_80087FF0(void);
 void func_80088170(void);
@@ -535,6 +538,7 @@ void func_800B0DE8(int arg0);
 void func_800B0E20(int arg0);
 void func_8008D82C(void);
 void func_8008D86C(u_char arg0);
+void func_8008DB44(u_char arg0);
 u_char func_800AC2EC(u_int arg0);
 void func_800AF19C(int arg0);
 short func_800B2018(void);
