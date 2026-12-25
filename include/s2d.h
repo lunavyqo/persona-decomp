@@ -64,6 +64,19 @@ typedef struct S2dTmd {
     /* 0x0C */ S2dTmdObject obj[2];
 } S2dTmd;
 
+typedef struct S2dTmdCounts {
+    /* 0x00 */ short nvert;
+    /* 0x02 */ short nnormal;
+    /* 0x04 */ short nprim;
+    /* 0x06 */ short unk_06;
+} S2dTmdCounts;
+
+typedef struct S2dTmdSlot {
+    /* 0x00 */ S2dTmdObject *obj;
+    /* 0x04 */ int nobj;
+    /* 0x08 */ S2dTmdCounts counts[16];
+} S2dTmdSlot;
+
 typedef struct S2dHalfwords {
     /* 0x00 */ u_short unk_00;
     /* 0x02 */ u_short unk_02;
@@ -633,5 +646,8 @@ extern u_char D_800B3B1D;
 extern u_char *D_800B3B20;
 void func_80095FA4(short arg0, short arg1, int arg2);
 u_char func_80096014(short arg0, short arg1);
+void func_8003404C(u_long *arg0);
+void func_8008EF90(S2dTmd *arg0, int arg1);
+extern S2dTmdSlot D_800B22E0[];
 
 #endif /* INCLUDE_S2D_H */
