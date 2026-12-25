@@ -92,10 +92,12 @@ void func_8003404C(u_long *arg0);
 void func_8008CCBC(void);
 
 void func_8006A24C(void);
+int func_8006ADE0(void);
 void func_8006B0EC(void);
 void func_8006B154(void);
 void func_8006B58C(void);
 void func_8006E998(void);
+void func_8006FB08(void);
 void func_80070000(u_char arg0, u_char arg1);
 u_long *func_80071168(u_long *arg0);
 void func_80071198(u_long *image, int arg1);
@@ -116,6 +118,7 @@ extern u_short D_800A1808[];
 extern u_char D_800A196C;
 
 void func_80071518(u_short *arg0, u_short arg1);
+void func_80071680(u_short arg0);
 int func_8007764C(u_int arg0, u_char *arg1, u_short arg2);
 void func_8007773C(void *arg0, short arg1);
 void func_80077804(u_short arg0);
@@ -143,13 +146,23 @@ typedef struct DngUnkC {
     /* 0x0C */ u_int *unk_0C;
 } DngUnkC;
 
+typedef struct DngUnk0C {
+    /* 0x00 */ u_char unk_00[0x0A];
+    /* 0x0A */ u_short unk_0A;
+} DngUnk0C;
+
 typedef struct DngMemory {
     /* 0x00000 */ NameEntry unk_00000[160];
-    /* 0x01680 */ u_char pad_01680[0x6D37C];
+    /* 0x01680 */ u_char pad_01680[0x6D2FC];
+    /* 0x6E97C */ u_char unk_6E97C[0x80];
     /* 0x6E9FC */ DngUnkC unk_6E9FC;
 } DngMemory;
 
 extern DngMemory *D_800A1EE4;
+extern u_char D_800A10D4;
+extern DngUnk0C *D_800A1138;
+extern u_char (*D_800A1140)[24];
+extern u_short *D_800A142C;
 
 typedef struct DngObject {
     /* 0x00 */ u_int unk_00;
@@ -361,6 +374,7 @@ void func_80091E2C(u_char arg0);
 void func_80091EFC(void);
 void func_800921B8(void);
 short func_800922C4(u_char arg0);
+void func_800924D4(u_char arg0, u_char arg1, u_short arg2);
 int func_80092638(u_char arg0, u_char arg1, u_short arg2, u_short arg3);
 void func_800926EC(void);
 void func_8009277C(u_char arg0, u_char arg1);
