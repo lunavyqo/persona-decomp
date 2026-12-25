@@ -397,6 +397,9 @@ struct AdvUnk44;
 /* Fixed non-linked work RAM. BTLP.BIN at 0x800691F8 passes 0x801C0000 with a bare lui
  * (page-aligned, no linker reloc) and func_800759E4 reads the archive header stored there. */
 #define D_801C0000 ((u_char *)0x801C0000)
+/* Fixed non-linked work RAM. DNG func_80072350 materializes 0x801CD000 with lui+ori.
+ * The OR form keeps the low half unadjusted. It is both the offset table and the base. */
+#define D_801CD000 (0x801C0000 | 0xD000)
 #define D_801DD000 ((u_char *)0x801DD000)
 
 /* Same fixed high-RAM table as D_801F537E, two bytes earlier. S2D at 0x80067454
