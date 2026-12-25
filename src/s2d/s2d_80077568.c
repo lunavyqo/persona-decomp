@@ -56,3 +56,16 @@ u_char func_80077568(short arg0) {
     }
     return 0xFF;
 }
+
+void func_800775AC(short arg0) {
+    do {
+        if (arg0 != 0) {
+            func_80067A3C();
+        }
+        func_8007D248();
+    } while (D_800FC004 == 0);
+    if (arg0 != 0) {
+        func_80067A3C();
+    }
+    func_8007D248();
+}

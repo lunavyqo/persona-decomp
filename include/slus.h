@@ -255,6 +255,8 @@ void func_80034D34(void *arg0);
 void func_800347FC(int arg0);
 void func_80033F24(int arg0);
 void func_800340C4(int arg0);
+void func_800340E4(int arg0, void *arg1);
+void func_800346A8(int arg0);
 void func_80034870(int arg0);
 void func_8003487C(int arg0);
 void func_80034888(int arg0);
