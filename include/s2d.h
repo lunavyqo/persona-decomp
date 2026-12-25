@@ -170,6 +170,11 @@ typedef struct S2dUnk7A64 {
     /* 0x18 */ int unk_18;
     /* 0x1C */ u_char unk_1C[8];
     /* 0x24 */ int unk_24;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ short unk_06;
+    /* 0x08 */ short unk_08;
+    /* 0x0A */ short unk_0A;
+    /* 0x0C */ u_char unk_0C[28];
 } S2dUnk7A64;
 
 typedef struct S2dUnk7A88 {
@@ -640,6 +645,7 @@ void func_80084BE4(u_char *arg0, u_char arg1);
 int func_80099DE8(u_char *arg0);
 void func_80099E18(void *arg0, short arg1, short arg2, short arg3, short arg4);
 void func_80099E98(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5, int arg6);
+void func_8009AF30(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5, int arg6);
 void func_8009AFB4(int arg0, int arg1);
 void func_8009AFE4(void);
 void func_8009B588(void);
@@ -839,6 +845,7 @@ int func_800825CC(u_char arg0);
 void func_800837A4(short arg0, int arg1);
 void func_80083740(short arg0);
 void func_80084C14(S2dCell *arg0, u_char *arg1, u_short arg2);
+void func_80084C78(S2dCell *arg0, u_char *arg1, u_short arg2);
 void func_80084CFC(S2dCell *arg0, u_char *arg1, u_short arg2);
 void func_80084D60(S2dCell *arg0, u_char *arg1, u_char arg2, u_short arg3);
 void func_80085794(short arg0, u_short *arg1, u_short arg2, short arg3);
