@@ -28,6 +28,9 @@ typedef struct AdvUnk0E {
     /* 0x0B */ u_char unk_0B;
     /* 0x0C */ u_char unk_0C;
     /* 0x0D */ u_char pad_0D;
+    /* 0x02 */ u_char pad_02[3];
+    /* 0x05 */ u_char unk_05;
+    /* 0x06 */ u_char pad_06[8];
 } AdvUnk0E;
 
 typedef struct AdvUnk0C {
@@ -85,6 +88,9 @@ typedef struct AdvUnk1C {
     /* 0x1C */ u_short unk_1C;
 } AdvUnk1C;
 
+/* Fixed work RAM. func_80081248 materializes 0x801F15D8 with lui+ori. */
+#define D_801F15D8 ((AdvUnk1C *)(0x801F0000 | 0x15D8))
+
 typedef struct AdvUnk24 {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01;
@@ -119,6 +125,7 @@ extern u_char D_800B79D4[];
 extern u_char D_800B79D8[];
 extern u_char D_800B79E0[];
 extern u_char D_800B79F0[];
+extern u_char D_800B7A01[];
 extern u_char D_800B8054[];
 extern u_char D_800B8B90[];
 extern AdvUnk24 D_800B9A14[];
@@ -139,6 +146,9 @@ extern u_char D_800B397C[];
 extern u_short D_800B39BC[];
 extern u_char D_800B3AE8[];
 extern u_char D_800B3FC0[];
+extern AdvPair8 D_800B45AC[];
+extern u_char D_800B45EC[];
+extern short D_800B45FC;
 extern AdvPair8 D_800B4628[];
 extern u_char D_800B4678;
 extern u_char D_800B4679;
@@ -282,6 +292,8 @@ extern AdvUnk10 D_800BDA34;
 extern AdvUnk10 D_800BDA44;
 extern AdvUnk10 D_800BDA54;
 extern u_char D_800BDA78[];
+extern u_short D_800BD872[];
+extern short D_800BD876;
 
 extern AdvUnk44 D_8004B6D4[];
 
@@ -502,6 +514,7 @@ void func_8007C590(u_short *arg0, u_char arg1);
 void func_8007C5E4(u_short *arg0, u_char arg1);
 void func_8007ECA4(int arg0, int arg1, int arg2);
 void func_800810D4(void);
+void func_80081248(void);
 void func_80083954(int arg0);
 extern short D_800B2DD0;
 extern short D_800B2DD2;
@@ -545,6 +558,12 @@ void func_8006F728(void);
 void func_8007063C(void);
 void func_800709E4(void);
 void func_800715F8(void);
+void func_8006E5BC(void);
+short func_8006E6B4(int arg0);
+void func_80071AE8(void);
+void func_80071E54(void);
+void func_80072104(void);
+void func_800722F4(void);
 void func_8006FF68(void *arg0);
 struct RamUnk1DAC;
 void func_80071538(struct RamUnk1DAC *slot);
