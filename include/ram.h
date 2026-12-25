@@ -733,6 +733,12 @@ typedef struct DngPartySlot {
 /* DNG.BIN reuses the same fixed buffer as a byte list. */
 #define D_800EAE4C_U8 ((u_char *)0x800EAE4C)
 
+/* Fixed UV cells past DNG.BIN (data ends at 0x800A1F30). func_8008C9A0 writes
+ * the header at 0x800E864C with lui/sb and 0x7C cells at 0x800E8654 with lui+ori.
+ * No linker relocation. The OR form keeps 0x8654 an ori immediate. */
+#define D_800E864C ((struct DngPair8 *)(0x800E0000 | 0x864C))
+#define D_800E8654 ((struct DngPair8 *)(0x800E0000 | 0x8654))
+
 /* Fixed short outside ADV.BIN. func_800710D4 stores 0xCD with lui 0x800F / sh -0x738
  * and no relocation. */
 #define D_800EF8C8 (*(short *)0x800EF8C8)

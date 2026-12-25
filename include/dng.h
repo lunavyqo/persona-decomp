@@ -406,6 +406,7 @@ void func_800821BC(void);
 void func_80082254(void);
 void func_800823D8(void);
 void func_80082CD0(void);
+void func_8008C9A0(void);
 void func_8008CAA0(void);
 int func_800940E8(u_char arg0);
 int func_80094164(u_char arg0);
