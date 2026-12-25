@@ -16,7 +16,11 @@ struct AdvEntry44;
 struct AdvEntry60;
 
 typedef struct AdvUnk60 {
-    /* 0x00 */ u_char pad_00[0x20];
+    /* 0x00 */ u_char pad_00[0x10];
+    /* 0x10 */ int unk_10;
+    /* 0x14 */ u_char pad_14[4];
+    /* 0x18 */ int unk_18;
+    /* 0x1C */ u_char pad_1C[4];
     /* 0x20 */ u_short unk_20;
     /* 0x22 */ u_short unk_22;
     /* 0x24 */ u_short unk_24;

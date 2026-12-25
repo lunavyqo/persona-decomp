@@ -693,6 +693,7 @@ extern u_short D_800BD134;
 void func_8008EEB0(void *arg0);
 void func_8008EF0C(struct RamUnk1DAC *arg0, int arg1);
 int func_800A3420(short arg0, short arg1);
+void func_800B1878(u_char arg0, u_char arg1);
 short func_800B198C(u_char id);
 u_char func_800B19D4(u_char arg0, u_char arg1);
 short func_800B1A30(void);

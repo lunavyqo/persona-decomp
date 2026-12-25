@@ -522,5 +522,6 @@ D_800BA8A0 kind:data addr:0x800BA8A0
 D_800BA8AC kind:data(byte[24]) addr:0x800BA8AC
 D_800BA8C4 kind:data addr:0x800BA8C4
 D_800BAAEC kind:data addr:0x800BAAEC
+func_800B1878 kind:function(size=0x114) addr:0x800B1878
 func_800B198C kind:function(size=0x48) addr:0x800B198C
 func_800B1A30 kind:function(size=0x44) addr:0x800B1A30
