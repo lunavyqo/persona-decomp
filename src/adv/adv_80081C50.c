@@ -1,6 +1,14 @@
 #include "types.h"
 #include "adv.h"
 
+u_char func_80081BB0(u_char arg0) {
+    if ((u_char)func_80083708(D_800BD2E8->unk_0C[arg0].unk_04) != 0) {
+        return D_800BD2E8->unk_0C[arg0].unk_06 & 1;
+    } else {
+        return D_800BD2E8->unk_0C[arg0].unk_06 & 2;
+    }
+}
+
 u_char func_80081C50(AdvUnk1C *arg0) {
     AdvCellMap *map;
     u_char count;

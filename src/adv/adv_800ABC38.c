@@ -2,6 +2,17 @@
 #include "ram.h"
 #include "adv.h"
 
+void func_800ABB9C(u_char arg0, u_char arg1) {
+    u_int *entries;
+    u_int *slot;
+
+    entries = D_800EB5D0;
+    slot = &entries[arg0];
+    func_80069310(D_800F0980 + 11 * 40 + 16, 0, 9, 1, 0x28);
+    func_800692D0(D_800BDA78, D_800F0980 + 11 * 40 + 24, 0xC0,
+                  (u_char)func_80067C64((int)*slot * arg1, D_800BDA78, 9));
+}
+
 void func_800ABC38(u_char arg0, u_char arg1, u_char arg2) {
     /* 0x800DC10C is outside ADV.BIN linked sections (see include/ram.h). */
     D_800BD0F0 = &D_800DC10C[arg0];

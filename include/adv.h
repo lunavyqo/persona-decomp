@@ -25,6 +25,15 @@ typedef struct AdvUnk0E {
     /* 0x02 */ u_char pad_02[12];
 } AdvUnk0E;
 
+typedef struct AdvUnk0C {
+    /* 0x00 */ u_char pad_00[2];
+    /* 0x02 */ u_char unk_02;
+    /* 0x03 */ u_char pad_03;
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ u_char unk_06;
+    /* 0x07 */ u_char pad_07[5];
+} AdvUnk0C;
+
 typedef struct AdvCell8 {
     /* 0x00 */ u_char unk_00;
     /* 0x01 */ u_char unk_01;
@@ -35,7 +44,9 @@ typedef struct AdvCell8 {
 typedef struct AdvCellMap {
     /* 0x00 */ u_char *unk_00;
     /* 0x04 */ AdvCell8 *unk_04;
-    /* 0x08 */ u_char pad_08[0x10];
+    /* 0x08 */ u_char pad_08[4];
+    /* 0x0C */ AdvUnk0C *unk_0C;
+    /* 0x10 */ u_char pad_10[8];
     /* 0x18 */ u_char *unk_18;
     /* 0x1C */ AdvUnk0E *unk_1C;
     /* 0x20 */ u_char *unk_20;
@@ -321,6 +332,7 @@ int func_8007E9D0(int *arg0, u_char arg1);
 void func_8007EBD4(short arg0, short arg1, short arg2);
 u_char func_800845F4(u_char arg0, u_char arg1);
 u_char func_800819D0(u_char arg0, u_char arg1);
+u_char func_80081BB0(u_char arg0);
 u_char func_80081C50(AdvUnk1C *arg0);
 void func_80084670(u_char arg0, u_char arg1);
 u_char func_80084748(u_char arg0, u_char arg1);
@@ -412,6 +424,10 @@ int func_800961B4(u_char arg0, u_char arg1);
 void func_80097998(short arg0, short arg1);
 void func_80097A00(u_char *arg0, u_char *arg1, short arg2);
 short func_8009A1B8(short arg0);
+void func_8009D484(void);
+void func_8009D520(void);
+void func_8009D948(void);
+void func_8009E0A8(void);
 void func_8009EBE4(void);
 void func_8009EC70(void);
 void func_8009F120(void);
@@ -430,6 +446,7 @@ void func_800AF19C(int arg0);
 short func_800B2018(void);
 short func_800A19A0(void);
 void func_800A19E0(void);
+void func_800ABB9C(u_char arg0, u_char arg1);
 void func_800ABC38(u_char arg0, u_char arg1, u_char arg2);
 void func_800ABC78(short arg0);
 void func_800ABCF8(short arg0);
