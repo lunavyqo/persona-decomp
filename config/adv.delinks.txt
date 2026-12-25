@@ -221,6 +221,8 @@ src/adv/adv_8009A1B8.c:
 src/adv/adv_8009B49C.c:
     .rodata start:0x80066818 end:0x80066830
     .text start:0x8009B49C end:0x8009B550
+src/adv/adv_8009D434.c:
+    .text start:0x8009D434 end:0x8009D484
 src/adv/adv_8009D484.c:
     .rodata start:0x80066848 end:0x80066860
     .text start:0x8009D484 end:0x8009D520

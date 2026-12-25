@@ -579,6 +579,7 @@ void func_800900FC(u_short *src, u_short *dst, u_short count);
 int func_80096070(u_char arg0);
 u_char func_80095F30(int arg0, short arg1);
 u_char func_80095FBC(short arg0);
+int func_8009D434(short arg0);
 int func_800960F4(u_char arg0, u_char arg1);
 int func_80096130(u_char arg0);
 int func_800961B4(u_char arg0, u_char arg1);
