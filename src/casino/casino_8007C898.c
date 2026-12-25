@@ -1,6 +1,17 @@
 #include "types.h"
 #include "casino.h"
 
+void func_8007C7BC(void) {
+    CasinoGroup *group;
+
+    group = &D_8009FEA8;
+    func_8006CBD0(group, 10, 0, 0, 0, -0x48, 0, 0, 0, 0, 0);
+    func_8006CBD0(group, 2, 0, 0, 0, -2, 0, 0, 0, 0, 0);
+    func_8006CBD0(group - 2, 10, 0, 0, 0, 0x50, 0, 0, 0, 0, 0);
+    D_800A9988 = 46;
+    D_800AAC78 = -1;
+}
+
 void func_8007C898(void) {
     int below;
 
