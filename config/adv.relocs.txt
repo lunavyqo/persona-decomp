@@ -465,6 +465,13 @@ from:0x800B03F0 kind:hi to:0x800BD3BC module:adv
 from:0x800B03F4 kind:lo to:0x800BD3BC module:adv
 from:0x800B03FC kind:jump to:0x80084AE8 module:adv
 from:0x800B0404 kind:jump to:0x800878E4 module:adv
+from:0x800B0A2C kind:hi to:0x800BC4E0 module:adv
+from:0x800B0A34 kind:lo to:0x800BC4E0 module:adv
+from:0x800B0A38 kind:hi to:0x800B3FC0 module:adv
+from:0x800B0A3C kind:lo to:0x800B3FC0 module:adv
+from:0x800B0A48 kind:jump to:0x80067540 module:adv
+from:0x800B0A80 kind:jump to:0x800878E4 module:adv
+from:0x800B0AF4 kind:jump to:0x800878E4 module:adv
 from:0x800B0B5C kind:jump to:0x800878E4 module:adv
 from:0x800B0BC0 kind:jump to:0x800878E4 module:adv
 from:0x800B0BC8 kind:jump to:0x800673B4 module:adv
@@ -1129,6 +1136,17 @@ from:0x80081C18 kind:hi to:0x800BD2E8 module:adv
 from:0x80081C1C kind:lo to:0x800BD2E8 module:adv
 from:0x80081C50 kind:hi to:0x800BD2E8 module:adv
 from:0x80081C54 kind:lo to:0x800BD2E8 module:adv
+from:0x80081CD0 kind:hi to:0x800BD2E8 module:adv
+from:0x80081CD4 kind:lo to:0x800BD2E8 module:adv
+from:0x80081D04 kind:jump to:0x800899B4 module:adv
+from:0x80081D0C kind:hi to:0x800BD2E8 module:adv
+from:0x80081D10 kind:lo to:0x800BD2E8 module:adv
+from:0x80081D2C kind:jump to:0x80084998 module:adv
+from:0x80081D48 kind:hi to:0x800BD2E8 module:adv
+from:0x80081D4C kind:lo to:0x800BD2E8 module:adv
+from:0x80081DB0 kind:hi to:0x800B7970 module:adv
+from:0x80081DB8 kind:lo to:0x800B7970 module:adv
+from:0x80081DBC kind:jump to:0x80067418 module:adv
 from:0x8008E584 kind:hi to:0x80066178 module:adv
 from:0x8008E58C kind:lo to:0x80066178 module:adv
 from:0x8008E59C kind:jump to:0x8008E550 add:0x80 module:adv

@@ -22,7 +22,12 @@ typedef struct AdvActor {
 
 typedef struct AdvUnk0E {
     /* 0x00 */ u_short unk_00;
-    /* 0x02 */ u_char pad_02[12];
+    /* 0x02 */ u_char unk_02;
+    /* 0x03 */ u_char pad_03[7];
+    /* 0x0A */ u_char unk_0A;
+    /* 0x0B */ u_char unk_0B;
+    /* 0x0C */ u_char unk_0C;
+    /* 0x0D */ u_char pad_0D;
 } AdvUnk0E;
 
 typedef struct AdvUnk0C {
@@ -60,6 +65,8 @@ typedef struct AdvCellMap {
     /* 0x1C */ AdvUnk0E *unk_1C;
     /* 0x20 */ u_char *unk_20;
     /* 0x24 */ u_char unk_24;
+    /* 0x25 */ u_char pad_25[11];
+    /* 0x30 */ u_char unk_30;
 } AdvCellMap;
 
 typedef struct AdvUnk1C {
@@ -113,11 +120,13 @@ extern u_char D_800B3504[];
 extern u_char D_800B37D4[];
 extern u_char D_800B397C[];
 extern u_char D_800B3AE8[];
+extern u_char D_800B3FC0[];
 extern AdvPair8 D_800B4628[];
 extern u_char D_800B4678;
 extern u_char D_800B4679;
 extern u_char D_800B4680[];
 extern u_char D_800B48B4[];
+extern void *D_800B7970[];
 extern u_short D_800B7988;
 extern int D_800BD040;
 extern int D_800BD044;
@@ -351,6 +360,7 @@ extern short D_800BD0D2;
 extern u_short D_800BD838[];
 extern short D_800BD852;
 extern int D_800BD9FC;
+extern short D_800BC4E0[];
 extern short D_800BCFAC;
 extern u_char D_800BCFE4;
 extern short D_800BD144;
@@ -398,10 +408,12 @@ u_char func_800819D0(u_char arg0, u_char arg1);
 u_char func_80081AF8(u_char arg0, u_char arg1, int arg2, u_char arg3);
 u_char func_80081BB0(u_char arg0);
 u_char func_80081C50(AdvUnk1C *arg0);
+void func_80081CC4(u_char arg0);
 void func_80084670(u_char arg0, u_char arg1);
 u_char func_80084748(u_char arg0, u_char arg1);
 void func_800847D8(u_short arg0, u_short arg1);
 void func_8008485C(int arg0);
+void func_80084998(u_char arg0, u_char arg1, void *arg2);
 void func_80085448(int arg0);
 void func_800855FC(void);
 void func_80085C20(void);
@@ -509,6 +521,7 @@ void func_80088458(int arg0);
 void func_800885FC(void);
 void func_80088744(void);
 void func_8008888C(void);
+void func_800899B4(u_char arg0);
 void func_80087F00(void);
 void func_80089DA0(void);
 void func_80089DE8(void);
@@ -596,6 +609,7 @@ void func_800A9820(void);
 void func_800AAE78(short arg0);
 u_char func_800AC2B0(u_int arg0);
 void func_800B03AC(u_char arg0, u_char arg1, int arg2);
+void func_800B0A04(u_char arg0);
 void func_800B0B14(void);
 void func_800B0DE8(int arg0);
 void func_800B0E20(int arg0);

@@ -1,4 +1,5 @@
 #include "types.h"
+#include "ram.h"
 #include "adv.h"
 
 u_char func_80081AF8(u_char arg0, u_char arg1, int arg2, u_char arg3) {
@@ -49,4 +50,26 @@ u_char func_80081C50(AdvUnk1C *arg0) {
         } while (index < count);
     }
     return 0xFF;
+}
+
+void func_80081CC4(u_char arg0) {
+    AdvCellMap *map;
+    u_short pos;
+    u_char idx;
+
+    map = D_800BD2E8;
+    if (map->unk_1C[arg0].unk_0A == 0xFF) {
+        return;
+    }
+    func_800899B4(map->unk_30);
+    func_80084998(D_800BD2E8->unk_1C[arg0].unk_0B, D_800BD2E8->unk_1C[arg0].unk_0C, D_801F19F8);
+    D_801F19F8->unk_12 = 0x3BD;
+    pos = D_801F19F8->unk_10 + 8;
+    D_801F19F8->unk_0C = 0;
+    D_801F19F8->unk_10 = pos;
+    idx = D_800BD2E8->unk_1C[arg0].unk_0A << 1;
+    if (D_800BD2E8->unk_1C[arg0].unk_02 == 1) {
+        idx |= 1;
+    }
+    func_80067418(D_800B7970[idx], 0x32, 0x3BD, D_801F19F8->unk_0E, (short)pos);
 }

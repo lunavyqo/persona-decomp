@@ -585,6 +585,18 @@ typedef struct Unk801F15F4 {
 /* Fixed non-linked 0x801F15FA byte. ADV stores 1 here with lui+sb. */
 #define D_801F15FA (*(u_char *)0x801F15FA)
 
+/* Work object at 0x801F19F8. func_80081CC4 passes it to func_80084998 and
+ * updates the halfwords at +0x0C..+0x12. lui+offset, not a linker reloc. */
+typedef struct Unk801F19F8 {
+    /* 0x00 */ u_char pad_00[0x0C];
+    /* 0x0C */ short unk_0C;
+    /* 0x0E */ short unk_0E;
+    /* 0x10 */ u_short unk_10;
+    /* 0x12 */ u_short unk_12;
+} Unk801F19F8;
+
+#define D_801F19F8 ((Unk801F19F8 *)0x801F19F8)
+
 struct AdvUnk60;
 
 /* Fixed non-linked high-RAM byte. ADV.BIN func_8007FE18 loads 0x801F1B88 with
@@ -630,6 +642,8 @@ struct AdvUnk60;
 #define D_800DC004 (*(u_long *)0x800DC004)
 #define D_800DC008 (*(u_long *)0x800DC008)
 #define D_800DC010 (*(u_char *)0x800DC010)
+/* 68-byte records. ADV func_8008E1A4 materializes 0x800DC838 with lui+ori. */
+#define D_800DC838 ((struct RamUnk44 *)(0x800D0000 | 0xC838))
 
 /* Fixed non-linked work RAM. S2D func_80084518 addresses 0x801F267C with lui+ori
  * (compile-time constant, not a linker reloc). Callers index it as u_short[0x17F]. */
