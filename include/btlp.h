@@ -428,7 +428,9 @@ typedef struct {
     /* 0x1C */ u_short unk_1C;
     /* 0x1E */ u_char pad_1E[0x12];
     /* 0x30 */ u_char unk_30;
-    /* 0x31 */ u_char pad_31[0x17];
+    /* 0x31 */ u_char pad_31[0x0D];
+    /* 0x3E */ short unk_3E[4];
+    /* 0x46 */ u_char pad_46[2];
 } BtlpRec48;
 
 typedef struct {
@@ -615,7 +617,9 @@ void func_8007D71C(int arg0, int arg1);
 void func_800807EC(void);
 
 void func_80078FA0(int arg0, int arg1);
+void func_80069014(void);
 void func_800690CC(int arg0);
+void func_80076B48(short arg0, short arg1, short arg2, short arg3);
 void func_8006912C(int arg0, int arg1);
 void func_8006D718(void);
 void func_8006D800(int arg0, int arg1);
