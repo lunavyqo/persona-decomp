@@ -28,6 +28,28 @@ typedef struct POLY_FT4 {
     /* 0x26 */ u_short pad2;
 } POLY_FT4;
 
+typedef struct TILE {
+    /* 0x00 */ u_long tag;
+    /* 0x04 */ u_char r0;
+    /* 0x05 */ u_char g0;
+    /* 0x06 */ u_char b0;
+    /* 0x07 */ u_char code;
+    /* 0x08 */ short x0;
+    /* 0x0A */ short y0;
+    /* 0x0C */ short w;
+    /* 0x0E */ short h;
+} TILE;
+
+typedef struct TILE_1 {
+    /* 0x00 */ u_long tag;
+    /* 0x04 */ u_char r0;
+    /* 0x05 */ u_char g0;
+    /* 0x06 */ u_char b0;
+    /* 0x07 */ u_char code;
+    /* 0x08 */ short x0;
+    /* 0x0A */ short y0;
+} TILE_1;
+
 typedef struct TIM_IMAGE {
     /* 0x00 */ u_long mode;
     /* 0x04 */ RECT *crect;
@@ -83,8 +105,11 @@ typedef struct S2dHalfwords {
     /* 0x04 */ u_short unk_04;
 } S2dHalfwords;
 
+extern void *D_800A005C[5];
 extern u_short D_800A0070[2][15];
 extern int D_800A618C;
+extern TILE D_800B72F0[2];
+extern TILE_1 D_800B7310[2];
 extern CVECTOR D_800B732C[2];
 extern int D_800BA278;
 extern short D_800ABB0E;
@@ -471,13 +496,20 @@ extern u_char D_800BA178;
 extern short D_800BACAC;
 extern short D_800BA1DC;
 extern short D_800BA1E0;
+extern struct RamUnk44 *D_800BA1E4;
 extern u_char D_800BA1E8;
 extern S2dUnk10 *D_800BA1F4;
 extern u_char *D_800BA1F8;
 extern u_char D_800BA228;
+extern u_short D_800BA260;
+extern u_short D_800BA264;
+extern u_short D_800BA268;
+extern u_short D_800BA270;
+extern u_short D_800BA274;
 extern u_char D_800BA6B0[256];
 extern short D_800BA7B0;
 extern short D_800BA7B4;
+extern u_short D_800BA7BC;
 
 void func_80072580(void);
 void func_80072618(void);
@@ -621,8 +653,10 @@ void func_8009D84C(void *arg0);
 void func_8009DA50(int arg0);
 void func_8009506C(void);
 void func_8002C704(POLY_FT4 *arg0);
-void func_8002C650(POLY_FT4 *arg0, int arg1);
-void func_8002C678(POLY_FT4 *arg0, int arg1);
+void func_8002C650(void *arg0, int arg1);
+void func_8002C678(void *arg0, int arg1);
+void func_8002C77C(TILE_1 *arg0);
+void func_8002C7B8(TILE *arg0);
 int func_8002C43C(int arg0, int arg1);
 int func_8002C374(int arg0, int arg1, int arg2, int arg3);
 void func_8002A428(int *arg0, int *arg1);
@@ -682,6 +716,7 @@ void func_8009B524(void);
 void func_80081F78(void);
 void func_80081FB8(int arg0);
 void func_80082290(u_char arg0);
+void func_800946B0(void);
 void func_800949A4(int *arg0, int *arg1, int arg2);
 void func_800949E4(void);
 void func_80094A9C(void);

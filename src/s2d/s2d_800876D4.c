@@ -26,3 +26,28 @@ void func_800876D4(void) {
         } while (D_800BACAC != 0xFF);
     }
 }
+
+void func_800877C0(void) {
+    switch (D_80057050) {
+    case 0:
+        D_800BA260 = D_801F15BE;
+        D_800BA268 = D_801F15BE;
+        D_800BA7BC = D_801F15C0;
+        D_800BA270 = D_801F15A4;
+        D_800BA274 = D_801F15A6;
+        D_800BA264 = D_801F15A7;
+        break;
+    case 3:
+        D_800BA260 = D_80100066;
+        D_800BA268 = D_80100068 >> 8;
+        D_800BA7BC = D_80100068 & 0xFF;
+        D_800BA270 = D_8010006A;
+        D_800BA274 = D_8010006B;
+        if (D_80057048 == 0) {
+            D_800BA264 = D_801F15A7;
+        } else {
+            D_800BA264 = 0;
+        }
+        break;
+    }
+}

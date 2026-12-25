@@ -797,6 +797,7 @@ typedef struct AdvDcd00 {
 #define D_80100068 (*(u_short *)0x80100068)
 #define D_8010006A (*(u_char *)0x8010006A)
 #define D_8010006B (*(u_char *)0x8010006B)
+/* Fixed non-linked high-RAM. S2D func_800877C0 reads these with lui+lbu/lhu. */
 /* Fixed non-linked word table. ADV func_800AF8D4 indexes 0x801000F0 via lui+lw. */
 #define D_801000F0 ((int *)0x801000F0)
 #define D_80101E4C (*(int *)0x80101E4C)
@@ -846,6 +847,7 @@ typedef struct AdvDcd00 {
 #define D_801F15BE (*(u_short *)0x801F15BE)
 #define D_801F15C0 (*(u_short *)0x801F15C0)
 /* DNG func_8009719C reads these with lui+lbu/lhu. Not linker relocs. */
+/* Fixed non-linked high-RAM. S2D func_800877C0 reads these with lui+lbu/lhu. */
 #define D_801F15C2 (*(u_short *)0x801F15C2)
 #define D_801F15C4 (*(int *)0x801F15C4)
 /* DNG func_8009719C reads 0x80100066..0x8010006B with lui+lbu/lhu. Not linker relocs. */
