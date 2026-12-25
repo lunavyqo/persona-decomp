@@ -358,6 +358,34 @@ from:0x80074DCC kind:lo to:0x800A1EE4 module:dng
 from:0x800750F0 kind:hi to:0x800A1B7C module:dng
 from:0x800750F4 kind:lo to:0x800A1B7C module:dng
 from:0x80075108 kind:jump to:0x8006706C module:dng
+from:0x80076108 kind:hi to:0x800A1164 module:dng
+from:0x8007610C kind:lo to:0x800A1164 module:dng
+from:0x80076128 kind:jump to:0x8007628C module:dng
+from:0x80076130 kind:jump to:0x80071680 module:dng
+from:0x8007613C kind:hi to:0x800A1BE8 module:dng
+from:0x80076140 kind:lo to:0x800A1BE8 module:dng
+from:0x80076144 kind:hi to:0x800A1B88 module:dng
+from:0x80076148 kind:lo to:0x800A1B88 module:dng
+from:0x8007614C kind:hi to:0x800A1164 module:dng
+from:0x80076150 kind:lo to:0x800A1164 module:dng
+from:0x80076154 kind:hi to:0x800A13E8 module:dng
+from:0x80076158 kind:lo to:0x800A13E8 module:dng
+from:0x80076168 kind:jump to:0x80076504 module:dng
+from:0x80076174 kind:hi to:0x800A13E8 module:dng
+from:0x80076178 kind:lo to:0x800A13E8 module:dng
+from:0x8007618C kind:hi to:0x800A1EE4 module:dng
+from:0x80076190 kind:lo to:0x800A1EE4 module:dng
+from:0x80076194 kind:hi to:0x800A10D8 module:dng
+from:0x80076198 kind:lo to:0x800A10D8 module:dng
+from:0x800761A0 kind:hi to:0x800A1164 module:dng
+from:0x800761A4 kind:lo to:0x800A1164 module:dng
+from:0x800761D4 kind:hi to:0x800A10DA module:dng
+from:0x800761D8 kind:lo to:0x800A10DA module:dng
+from:0x800761DC kind:jump to:0x8002D2E4 module:slus
+from:0x800761E4 kind:hi to:0x800A1164 module:dng
+from:0x800761E8 kind:lo to:0x800A1164 module:dng
+from:0x800761F4 kind:hi to:0x800A1164 module:dng
+from:0x800761F8 kind:lo to:0x800A1164 module:dng
 from:0x80076244 kind:jump to:0x8002D250 module:slus
 from:0x80076258 kind:hi to:0x800A1B88 module:dng
 from:0x8007625C kind:lo to:0x800A1B88 module:dng
@@ -1006,6 +1034,11 @@ from:0x8008D330 kind:jump to:0x8008D1A8 add:0x1AC module:dng
 from:0x8008D398 kind:jump to:0x8008D1A8 add:0x220 module:dng
 from:0x8008A9E8 kind:hi to:0x800A1128 module:dng
 from:0x8008A9EC kind:lo to:0x800A1128 module:dng
+from:0x8008AB8C kind:jump to:0x8008AC28 module:dng
+from:0x8008AB94 kind:jump to:0x8008AB20 add:0xA0 module:dng
+from:0x8008ABA4 kind:jump to:0x8008AD3C module:dng
+from:0x8008ABAC kind:jump to:0x8008AB20 add:0xA0 module:dng
+from:0x8008ABB4 kind:jump to:0x8008ACCC module:dng
 from:0x8008AC5C kind:jump to:0x8008AC28 add:0x88 module:dng
 from:0x8008AC6C kind:jump to:0x8008AC28 add:0x88 module:dng
 from:0x8008AC84 kind:jump to:0x8008AC28 add:0x88 module:dng

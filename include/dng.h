@@ -210,6 +210,10 @@ typedef struct DngMemory {
 
 extern DngMemory *D_800A1EE4;
 extern u_char D_800A10D4;
+extern RECT D_800A10D8;
+extern short D_800A10DA;
+extern int D_800A1164;
+extern int D_800A13E8;
 extern DngUnk0C *D_800A1138;
 extern u_char (*D_800A1140)[24];
 extern u_short *D_800A142C;
@@ -289,6 +293,7 @@ extern DngSeqEntry D_800A1994[16];
 void func_8006706C(void);
 void func_80068E94(u_char *arg0);
 void func_80076108(u_short arg0);
+void func_8007628C(void);
 void func_800763B4(int arg0);
 void func_80076428(int arg0);
 void func_80076584(u_char *arg0, u_char arg1);

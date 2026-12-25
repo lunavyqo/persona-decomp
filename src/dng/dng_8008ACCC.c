@@ -1,6 +1,24 @@
 #include "types.h"
 #include "dng.h"
 
+void func_8008AB20(u_short *arg0, u_char arg1, u_char arg2, u_char arg3) {
+    u_char x;
+    u_char y;
+
+    for (y = 0; y < arg2; y++) {
+        for (x = 0; x < arg1; x++) {
+            if (y == 0) {
+                func_8008AC28(arg0, arg1);
+            } else if (y == arg2 - 1) {
+                func_8008AD3C(arg0, arg1);
+            } else {
+                func_8008ACCC(arg0, arg1);
+            }
+        }
+        arg0 += arg3;
+    }
+}
+
 void func_8008AC28(u_short *arg0, u_char arg1) {
     u_char i;
 
