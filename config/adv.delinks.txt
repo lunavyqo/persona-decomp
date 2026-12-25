@@ -111,7 +111,7 @@ src/adv/adv_8007FDB0.c:
 src/adv/adv_800808B4.c:
     .text start:0x800808B4 end:0x8008091C
 src/adv/adv_800810D4.c:
-    .text start:0x800810D4 end:0x80081130
+    .text start:0x800810D4 end:0x80081248
 src/adv/adv_80081248.c:
     .text start:0x80081248 end:0x80081340
 src/adv/adv_800819D0.c:

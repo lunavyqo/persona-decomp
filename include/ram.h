@@ -337,6 +337,9 @@ typedef struct DngDd44 {
 /* Fixed non-linked high-RAM. BTLP.BIN func_8009ACFC writes 0x801F5350 and 0x801F5355
  * via lui+sh/sb (compile-time constants, not linker relocs). */
 #define D_801F5350_U16 (*(u_short *)0x801F5350)
+#define D_801F5352 (*(u_char *)0x801F5352)
+#define D_801F5353 (*(u_char *)0x801F5353)
+#define D_801F5354 (*(u_char *)0x801F5354)
 #define D_801F5355 (*(u_char *)0x801F5355)
 
 /* Fixed non-linked high-RAM address outside ADV.BIN; 0x800A19A0 loads bytes at

@@ -1945,3 +1945,17 @@ from:0x8006E684 kind:jump to:0x80072104 module:adv
 from:0x8006E68C kind:jump to:0x8006E5BC add:0x24 module:adv
 from:0x8006E694 kind:jump to:0x800722F4 module:adv
 from:0x8006E69C kind:jump to:0x8006E5BC add:0x24 module:adv
+from:0x8008113C kind:hi to:0x800BD2E8 module:adv
+from:0x80081140 kind:lo to:0x800BD2E8 module:adv
+from:0x80081174 kind:jump to:0x80081130 add:0x8C module:adv
+from:0x80081188 kind:jump to:0x80081130 add:0x8C module:adv
+from:0x80081190 kind:hi to:0x800BD144 module:adv
+from:0x80081194 kind:lo to:0x800BD144 module:adv
+from:0x80081198 kind:jump to:0x80081130 add:0x8C module:adv
+from:0x800811A4 kind:hi to:0x800BD144 module:adv
+from:0x800811A8 kind:lo to:0x800BD144 module:adv
+from:0x800811AC kind:jump to:0x80081130 add:0x8C module:adv
+from:0x800811B4 kind:hi to:0x800BD144 module:adv
+from:0x800811B8 kind:lo to:0x800BD144 module:adv
+from:0x800811C0 kind:hi to:0x800BD2E8 module:adv
+from:0x800811C4 kind:lo to:0x800BD2E8 module:adv

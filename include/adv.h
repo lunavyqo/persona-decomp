@@ -31,6 +31,12 @@ typedef struct AdvUnk0E {
     /* 0x02 */ u_char pad_02[3];
     /* 0x05 */ u_char unk_05;
     /* 0x06 */ u_char pad_06[8];
+    /* 0x03 */ u_char unk_03;
+    /* 0x04 */ u_char unk_04;
+    /* 0x06 */ u_short unk_06;
+    /* 0x08 */ u_char unk_08;
+    /* 0x09 */ u_char unk_09;
+    /* 0x0A */ u_char pad_0A[4];
 } AdvUnk0E;
 
 typedef struct AdvUnk0C {
@@ -515,6 +521,7 @@ void func_8007C5E4(u_short *arg0, u_char arg1);
 void func_8007ECA4(int arg0, int arg1, int arg2);
 void func_800810D4(void);
 void func_80081248(void);
+void func_80081130(int arg0);
 void func_80083954(int arg0);
 extern short D_800B2DD0;
 extern short D_800B2DD2;

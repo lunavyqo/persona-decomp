@@ -585,3 +585,4 @@ D_800B45AC kind:data addr:0x800B45AC
 D_800B45EC kind:data addr:0x800B45EC
 D_800B45FC kind:data addr:0x800B45FC
 D_800B7A01 kind:data addr:0x800B7A01
+func_80081130 kind:function(size=0x118) addr:0x80081130
