@@ -716,7 +716,10 @@ extern u_char D_800A9BE0[];
 extern u_char D_800A9BED[];
 extern u_char D_800A9C07;
 extern u_int D_800AA82C;
+extern u_char D_800B0ED0[];
 extern u_short D_800B0EFA;
+extern u_char D_800B0F24[];
+extern u_char D_800B0F39[];
 extern u_char D_800B0FB7[];
 extern u_char D_800B0FD0;
 extern u_char D_800B0FD1;
@@ -727,6 +730,15 @@ extern u_char D_800B0FD5;
 extern u_char D_800B0FD8;
 extern u_int D_800B2088;
 
+typedef struct CasinoGroupMove {
+    /* 0x00 */ SVECTOR rot;
+    /* 0x08 */ VECTOR trans;
+    /* 0x18 */ VECTOR scale;
+    /* 0x28 */ CasinoGroup *group;
+    /* 0x2C */ short unk_2C;
+} CasinoGroupMove;
+
+void func_8006CC94(CasinoGroupMove arg0);
 void func_8006CBD0(CasinoGroup *arg0, short arg1, short arg2, short arg3, short arg4, int arg5,
                    int arg6, int arg7, int arg8, int arg9, int arg10);
 void func_80077014(void);
@@ -742,6 +754,7 @@ void func_80085C6C(void);
 void func_80086438(signed char arg0, u_char arg1);
 void func_80086774(signed char arg0, u_char arg1);
 void func_80086F58(void);
+void func_800881B0(int arg0);
 void func_800804FC(u_char **arg0, short arg1, short arg2);
 void func_800807E4(u_char arg0, u_char arg1, int arg2);
 void func_80080854(u_char arg0, int arg1);
