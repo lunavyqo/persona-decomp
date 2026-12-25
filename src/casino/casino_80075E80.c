@@ -19,3 +19,27 @@ void func_80075E80(void) {
     D_800AAC78 = -1;
     D_800A9CF4 = 0x12;
 }
+
+void func_80075F70(void) {
+    if (D_800A998C == 0) {
+        func_80077188();
+    } else {
+        func_80077394();
+    }
+    D_800978C8.unk_0C->rot.vy = -0x800;
+    D_800978C8.unk_0C->trans.vx = 0x31;
+    D_800978C8.unk_0C->trans.vy = 0x50;
+    D_80097824.unk_0C->rot.vy = -0x800;
+    D_80097824.unk_0C->trans.vx = 0x31;
+    D_80097824.unk_0C->trans.vy = 0x50;
+    D_80096D54.unk_0C->rot.vy = 0;
+    D_80096D54.unk_0C->rot.vx = 0x800;
+    D_80096D54.unk_0C->trans.vx = 0;
+    D_80096D54.unk_0C->trans.vy = 0x60;
+    D_800B2208 = 0xFF;
+    D_80097A68.unk_0C->rot.vy = -0x800;
+    D_800A9CF4 = 0x34;
+    D_80097A68.unk_0C->trans.vx = 0x31;
+    D_800AAC78 = -1;
+    D_80097A68.unk_0C->trans.vy = 0x50;
+}
