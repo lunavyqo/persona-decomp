@@ -744,6 +744,21 @@ typedef struct DngPartySlot {
 #define D_800C0000 ((u_char *)0x800C0000)
 #define D_800D6000 0x800D6000
 #define D_800D9000 0x800D9000
+
+/* Work object. The base is lui 0x800D / ori 0xCD00. The halfwords at +0x24..+0x2A
+ * are stored through their own %hi/%lo constants. */
+typedef struct AdvDcd00 {
+    /* 0x00 */ u_char unk_00[0x24];
+    /* 0x24 */ u_short unk_24;
+    /* 0x26 */ u_short unk_26;
+    /* 0x28 */ u_short unk_28;
+    /* 0x2A */ u_short unk_2A;
+} AdvDcd00;
+#define D_800DCD00 ((AdvDcd00 *)(0x800D0000 | 0xCD00))
+#define D_800DCD24 (*(u_short *)0x800DCD24)
+#define D_800DCD26 (*(u_short *)0x800DCD26)
+#define D_800DCD28 (*(u_short *)0x800DCD28)
+#define D_800DCD2A (*(u_short *)0x800DCD2A)
 #define D_80118020 ((int *)0x80118020)
 #define D_80130000 ((u_char *)0x80130000)
 /* Fixed non-linked words. CASINO.BIN func_80067588 stores them with lui+sw. */

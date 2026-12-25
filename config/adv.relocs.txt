@@ -335,6 +335,9 @@ from:0x800B03F0 kind:hi to:0x800BD3BC module:adv
 from:0x800B03F4 kind:lo to:0x800BD3BC module:adv
 from:0x800B03FC kind:jump to:0x80084AE8 module:adv
 from:0x800B0404 kind:jump to:0x800878E4 module:adv
+from:0x800B0B5C kind:jump to:0x800878E4 module:adv
+from:0x800B0BC0 kind:jump to:0x800878E4 module:adv
+from:0x800B0BC8 kind:jump to:0x800673B4 module:adv
 from:0x800B0D4C kind:jump to:0x800B0D28 add:0x4C module:adv
 from:0x800B0D68 kind:jump to:0x800B0D28 add:0x5C module:adv
 from:0x800B0DF4 kind:jump to:0x800B0EA8 module:adv

@@ -514,6 +514,7 @@ int func_800A3CA8(short arg0);
 void func_800A9820(void);
 u_char func_800AC2B0(u_int arg0);
 void func_800B03AC(u_char arg0, u_char arg1, int arg2);
+void func_800B0B14(void);
 void func_800B0DE8(int arg0);
 void func_800B0E20(int arg0);
 void func_8008D82C(void);

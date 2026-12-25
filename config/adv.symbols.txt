@@ -353,6 +353,7 @@ D_800B97CC kind:data(word[38]) addr:0x800B97CC
 func_800AC588 kind:function(size=0x48) addr:0x800AC588
 func_800AC5D0 kind:function(size=0x1C) addr:0x800AC5D0
 func_800B03AC kind:function(size=0xA4) addr:0x800B03AC
+func_800B0B14 kind:function(size=0xD4) addr:0x800B0B14
 func_800B0D28 kind:function(size=0x78) addr:0x800B0D28
 func_800B0DA0 kind:function(size=0x48) addr:0x800B0DA0
 D_800BD018 kind:data(word[2]) addr:0x800BD018
