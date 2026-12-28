@@ -187,12 +187,12 @@
   "func_8008394C": {
     "source": "int func_8008394C(u_char *arg0) {\n    if (arg0[0] >= 22 && arg0[1] >= 22) {\n        return 2;\n    }\n    return 1;\n}",
     "srcPath": "src/casino/casino_8008394C.c",
-    "srcLine": 4
+    "srcLine": 5
   },
   "func_80083A44": {
     "source": "int func_80083A44(u_char arg0, u_char arg1, u_char arg2, u_char arg3) {\n    if (arg0 == 2) {\n        return 0xC;\n    }\n    if (arg1 == 2) {\n        return 0xB;\n    }\n    if (arg2 > arg3) {\n        return 0xB;\n    }\n    if (arg2 < arg3) {\n        return 0xC;\n    }\n    if (arg2 == arg3) {\n        return 0xD;\n    }\n}",
-    "srcPath": "src/casino/casino_80083A44.c",
-    "srcLine": 4
+    "srcPath": "src/casino/casino_8008394C.c",
+    "srcLine": 48
   },
   "func_80085134": {
     "source": "void func_80085134(void) {\n}",
@@ -301,18 +301,18 @@
   },
   "func_80083B10": {
     "source": "void func_80083B10(int arg0, u_char arg1, short arg2, int arg3) {\n    CasinoCardSet set;\n    u_char groupIndex;\n    CasinoGroup *group;\n    CasinoGroup *groups;\n    CasinoEntry *entry;\n    short index;\n    int i;\n\n    groupIndex = arg0;\n    groups = D_8009FEB8.unk_10;\n    group = &groups[groupIndex];\n    entry = group->unk_08;\n    group->unk_04 = arg3;\n    set.unk_00 = D_8009FEB8.unk_00;\n    set.unk_04 = 0;\n    set.unk_08 = D_8009FEB8.unk_08[arg2];\n    set.unk_0C = 0;\n    set.unk_10 = group;\n    for (i = 0; i < 20; i++) {\n        index = set.unk_08[i];\n        entry[i].unk_20 = D_8009FEB8.unk_00[index].unk_0C;\n        entry[i].unk_22 = D_8009FEB8.unk_00[index].unk_0E;\n    }\n    func_8006BE80(&set);\n}",
-    "srcPath": "src/casino/casino_80083B10.c",
-    "srcLine": 4
+    "srcPath": "src/casino/casino_8008394C.c",
+    "srcLine": 90
   },
   "func_80083BE4": {
     "source": "void func_80083BE4(u_char arg0, int arg1) {\n    short *list;\n    int index;\n    int i;\n    u_short value;\n    short offset;\n\n    offset = arg1;\n    list = D_8009FEB8.unk_0C[arg0];\n    for (i = 0; i < 20; i++) {\n        index = *list++;\n        value = D_8009FEB8.unk_04[index].unk_0A;\n        func_8006B130(D_8009FEB8.unk_04[index].unk_00, D_8009FEB8.unk_04[index].unk_02,\n                      D_8009FEB8.unk_04[index].unk_04, D_8009FEB8.unk_04[index].unk_06,\n                      D_8009FEB8.unk_04[index].unk_08, value, i + offset);\n    }\n}",
-    "srcPath": "src/casino/casino_80083B10.c",
-    "srcLine": 31
+    "srcPath": "src/casino/casino_8008394C.c",
+    "srcLine": 117
   },
   "func_80083C98": {
     "source": "void func_80083C98(u_char *arg0, int arg1, int arg2, int arg3) {\n    int i;\n    short val;\n\n    for (i = 0; i < arg1; i++) {\n        arg0[i] = 0xFF;\n    }\n    for (i = 0; i < arg1; i++) {\n        do {\n            val = func_8004184C() % arg2;\n        } while (func_80083D90(arg0, val, arg1, arg3) == 0);\n        arg0[i] = val;\n    }\n}",
-    "srcPath": "src/casino/casino_80083C98.c",
-    "srcLine": 5
+    "srcPath": "src/casino/casino_8008394C.c",
+    "srcLine": 135
   },
   "func_80095160": {
     "source": "void func_80095160(CasinoUnk28 *arg0) {\n    int rem;\n\n    rem = func_8004184C() % 4;\n    switch (rem) {\n    case 0:\n        arg0[1].unk_02 = 0;\n        arg0[0].unk_02 = 0;\n        break;\n    case 1:\n        arg0[1].unk_02 = 0x400;\n        arg0[0].unk_02 = 0x400;\n        break;\n    case 2:\n        arg0[1].unk_02 = 0x800;\n        arg0[0].unk_02 = 0x800;\n        break;\n    case 3:\n        arg0[1].unk_02 = 0xC00;\n        arg0[0].unk_02 = 0xC00;\n        break;\n    default:\n        arg0[1].unk_02 = 0;\n        arg0[0].unk_02 = 0;\n        break;\n    }\n}",
@@ -982,17 +982,17 @@
   "func_80083980": {
     "source": "u_char func_80083980(u_char *arg0) {\n    u_char count;\n    int i;\n\n    count = 0;\n    for (i = 0; i < 2; i++) {\n        if ((arg0[i] % 13) == 0) {\n            count++;\n        }\n    }\n    return count;\n}",
     "srcPath": "src/casino/casino_8008394C.c",
-    "srcLine": 11
+    "srcLine": 12
   },
   "func_80083A98": {
     "source": "int func_80083A98(u_char arg0) {\n    switch (arg0) {\n    case 0:\n        return 0xB;\n    case 10:\n    case 11:\n    case 12:\n    case 23:\n    case 24:\n    case 25:\n    case 36:\n    case 37:\n    case 38:\n    case 49:\n    case 50:\n    case 51:\n        return 0xA;\n    case 52:\n        return 0xC;\n    default:\n        return arg0 % 13;\n    }\n}",
-    "srcPath": "src/casino/casino_80083A44.c",
-    "srcLine": 22
+    "srcPath": "src/casino/casino_8008394C.c",
+    "srcLine": 66
   },
   "func_80083D90": {
     "source": "int func_80083D90(u_char *arg0, u_char arg1, int arg2, int arg3) {\n    int count;\n    int i;\n\n    count = 0;\n    for (i = 0; i < arg2; i++) {\n        if (arg0[i] == arg1) {\n            count++;\n        }\n    }\n    return count < arg3;\n}",
-    "srcPath": "src/casino/casino_80083C98.c",
-    "srcLine": 20
+    "srcPath": "src/casino/casino_8008394C.c",
+    "srcLine": 150
   },
   "func_80083E30": {
     "source": "int func_80083E30(u_char arg0, u_char arg1) {\n    int vals[2];\n    int i;\n\n    vals[0] = arg0;\n    vals[1] = arg1;\n    for (i = 0; i < 2; i++) {\n        if (vals[i] == 52) {\n            vals[i] = 14;\n        } else if ((vals[i] == 0) || (vals[i] == 13) || (vals[i] == 26) || (vals[i] == 39)) {\n            vals[i] = 13;\n        } else {\n            vals[i] %= 13;\n        }\n    }\n    vals[0] = vals[1] - vals[0];\n    if (vals[0] > 0) {\n        return 0x16;\n    }\n    if (vals[0] < 0) {\n        return 0x17;\n    }\n    if (vals[0] == 0) {\n        return 0x19;\n    }\n}",
@@ -1218,5 +1218,15 @@
     "source": "void func_800950B4(u_int arg0) {\n    if (arg0 < 100) {\n        func_8006E668(&D_800A9C66, 0x13B9B8, D_800B1248);\n    } else if (arg0 < 1000) {\n        func_8006E668(&D_800A9C66, 0x13B8D8, D_800B1248);\n    } else if (arg0 < 10000) {\n        func_8006E668(&D_800A9C66, 0x13B7A8, D_800B1248);\n    } else {\n        func_8006E668(&D_800A9C66, 0x13B558, D_800B1248);\n    }\n}",
     "srcPath": "src/casino/casino_80095158.c",
     "srcLine": 5
+  },
+  "func_800839E4": {
+    "source": "u_char func_800839E4(u_char card) {\n    card %= 13;\n    switch (card) {\n    case 0:\n    case 1:\n    case 2:\n    case 3:\n    case 4:\n    case 5:\n    case 6:\n    case 7:\n    case 8:\n    case 9:\n        return card + 1;\n    case 10:\n    case 11:\n    case 12:\n        return 10;\n    default:\n        return 0xFF;\n    }\n}",
+    "srcPath": "src/casino/casino_8008394C.c",
+    "srcLine": 25
+  },
+  "func_80083DD8": {
+    "source": "int func_80083DD8(u_char card) {\n    if (card < 13 || (u_char)(card - 26) < 13) {\n        return 1;\n    }\n    if ((u_char)(card - 13) < 13 || (u_char)(card - 39) < 13) {\n        return 0;\n    }\n}",
+    "srcPath": "src/casino/casino_8008394C.c",
+    "srcLine": 164
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25 12:37",
+  "generatedAt": "2026-12-28 14:58",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/lunavyqo/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1701,
+    "matchedFunctions": 1743,
     "totalBytes": 1950320,
-    "matchedBytes": 255388,
+    "matchedBytes": 260192,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -1280,7 +1280,15 @@
       "name": "func_80075F94",
       "addr": 2147966868,
       "size": 220,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80075EB0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x80076070",
@@ -1400,7 +1408,15 @@
       "name": "func_80077704",
       "addr": 2147972868,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800777A0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x800777A0",
@@ -1784,7 +1800,15 @@
       "name": "func_8007BF8C",
       "addr": 2147991436,
       "size": 168,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007BEF0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x8007C034",
@@ -1793,7 +1817,7 @@
       "addr": 2147991604,
       "size": 264,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -1809,7 +1833,7 @@
       "addr": 2147991868,
       "size": 164,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -1825,7 +1849,7 @@
       "addr": 2147992032,
       "size": 112,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -1841,7 +1865,7 @@
       "addr": 2147992144,
       "size": 164,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -1857,7 +1881,7 @@
       "addr": 2147992308,
       "size": 56,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -1873,7 +1897,7 @@
       "addr": 2147992364,
       "size": 276,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -1889,7 +1913,7 @@
       "addr": 2147992640,
       "size": 112,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -1905,7 +1929,7 @@
       "addr": 2147992752,
       "size": 112,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -1921,7 +1945,7 @@
       "addr": 2147992864,
       "size": 112,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -1937,7 +1961,7 @@
       "addr": 2147992976,
       "size": 84,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -1953,7 +1977,7 @@
       "addr": 2147993060,
       "size": 84,
       "matched": true,
-      "srcPath": "src/adv/adv_8007C1E0.c",
+      "srcPath": "src/adv/adv_8007BEF0.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -2264,7 +2288,15 @@
       "name": "func_8007F088",
       "addr": 2148003976,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007EEE8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x8007F0C0",
@@ -2616,7 +2648,15 @@
       "name": "func_80083690",
       "addr": 2148021904,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800837C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x800836C8",
@@ -2624,7 +2664,15 @@
       "name": "func_800836C8",
       "addr": 2148021960,
       "size": 64,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800837C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x80083708",
@@ -2632,7 +2680,15 @@
       "name": "func_80083708",
       "addr": 2148022024,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800837C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x80083740",
@@ -2640,7 +2696,15 @@
       "name": "func_80083740",
       "addr": 2148022080,
       "size": 64,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800837C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x80083780",
@@ -4752,7 +4816,15 @@
       "name": "func_800961B4",
       "addr": 2148098484,
       "size": 228,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800960F4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x80096298",
@@ -4848,7 +4920,15 @@
       "name": "func_80097230",
       "addr": 2148102704,
       "size": 252,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80097188.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x8009732C",
@@ -4904,7 +4984,15 @@
       "name": "func_800980D8",
       "addr": 2148106456,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80098150.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x80098150",
@@ -5000,7 +5088,15 @@
       "name": "func_8009A0B4",
       "addr": 2148114612,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8009A1B8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x8009A0EC",
@@ -5712,7 +5808,15 @@
       "name": "func_800A63A4",
       "addr": 2148164516,
       "size": 140,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800A61D4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x800A6430",
@@ -5721,7 +5825,7 @@
       "addr": 2148164656,
       "size": 80,
       "matched": true,
-      "srcPath": "src/adv/adv_800A6430.c",
+      "srcPath": "src/adv/adv_800A61D4.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -6424,7 +6528,15 @@
       "name": "func_800AC658",
       "addr": 2148189784,
       "size": 140,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800AC588.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "ADV.BIN:0x800AC6E4",
@@ -6433,7 +6545,7 @@
       "addr": 2148189924,
       "size": 268,
       "matched": true,
-      "srcPath": "src/adv/adv_800AC7F0.c",
+      "srcPath": "src/adv/adv_800AC588.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -6449,7 +6561,7 @@
       "addr": 2148190192,
       "size": 80,
       "matched": true,
-      "srcPath": "src/adv/adv_800AC7F0.c",
+      "srcPath": "src/adv/adv_800AC588.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -10966,7 +11078,15 @@
       "name": "func_800684E8",
       "addr": 2147910888,
       "size": 76,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800684E8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x80068534",
@@ -11962,7 +12082,15 @@
       "name": "func_800753D8",
       "addr": 2147963864,
       "size": 92,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80075490.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x80075434",
@@ -14342,7 +14470,15 @@
       "name": "func_80086734",
       "addr": 2148034356,
       "size": 76,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80086734.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x80086780",
@@ -15110,7 +15246,15 @@
       "name": "func_800946C8",
       "addr": 2148091592,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80094718.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x80094718",
@@ -15796,7 +15940,15 @@
       "name": "func_80098FF4",
       "addr": 2148110324,
       "size": 60,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80098F98.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x80099030",
@@ -15804,7 +15956,15 @@
       "name": "func_80099030",
       "addr": 2148110384,
       "size": 64,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80098F98.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x80099070",
@@ -15812,7 +15972,15 @@
       "name": "func_80099070",
       "addr": 2148110448,
       "size": 72,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80098F98.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x800990B8",
@@ -17076,7 +17244,15 @@
       "name": "func_800ABE34",
       "addr": 2148187700,
       "size": 164,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800ABBC4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x800ABED8",
@@ -17084,7 +17260,15 @@
       "name": "func_800ABED8",
       "addr": 2148187864,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800ABBC4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x800ABF44",
@@ -17092,7 +17276,15 @@
       "name": "func_800ABF44",
       "addr": 2148187972,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800ABBC4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x800ABFB0",
@@ -20170,7 +20362,15 @@
       "name": "func_800BFBF4",
       "addr": 2148269044,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800BFBF4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x800BFC2C",
@@ -20186,7 +20386,15 @@
       "name": "func_800BFE98",
       "addr": 2148269720,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800BFE98.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "BTLP.BIN:0x800BFED0",
@@ -25304,7 +25512,15 @@
       "name": "func_800839E4",
       "addr": 2148022756,
       "size": 96,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8008394C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "CASINO.BIN:0x80083A44",
@@ -25313,7 +25529,7 @@
       "addr": 2148022852,
       "size": 84,
       "matched": true,
-      "srcPath": "src/casino/casino_80083A44.c",
+      "srcPath": "src/casino/casino_8008394C.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -25329,7 +25545,7 @@
       "addr": 2148022936,
       "size": 120,
       "matched": true,
-      "srcPath": "src/casino/casino_80083A44.c",
+      "srcPath": "src/casino/casino_8008394C.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -25345,7 +25561,7 @@
       "addr": 2148023056,
       "size": 212,
       "matched": true,
-      "srcPath": "src/casino/casino_80083B10.c",
+      "srcPath": "src/casino/casino_8008394C.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -25361,7 +25577,7 @@
       "addr": 2148023268,
       "size": 180,
       "matched": true,
-      "srcPath": "src/casino/casino_80083B10.c",
+      "srcPath": "src/casino/casino_8008394C.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -25377,7 +25593,7 @@
       "addr": 2148023448,
       "size": 248,
       "matched": true,
-      "srcPath": "src/casino/casino_80083C98.c",
+      "srcPath": "src/casino/casino_8008394C.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -25393,7 +25609,7 @@
       "addr": 2148023696,
       "size": 72,
       "matched": true,
-      "srcPath": "src/casino/casino_80083C98.c",
+      "srcPath": "src/casino/casino_8008394C.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -25408,7 +25624,15 @@
       "name": "func_80083DD8",
       "addr": 2148023768,
       "size": 88,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8008394C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "CASINO.BIN:0x80083E30",
@@ -28485,7 +28709,7 @@
       "addr": 2147967924,
       "size": 116,
       "matched": true,
-      "srcPath": "src/dng/dng_80076428.c",
+      "srcPath": "src/dng/dng_80076210.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -28501,7 +28725,7 @@
       "addr": 2147968040,
       "size": 220,
       "matched": true,
-      "srcPath": "src/dng/dng_80076428.c",
+      "srcPath": "src/dng/dng_80076210.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -28516,7 +28740,15 @@
       "name": "func_80076504",
       "addr": 2147968260,
       "size": 128,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80076210.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "DNG.BIN:0x80076584",
@@ -28525,7 +28757,7 @@
       "addr": 2147968388,
       "size": 124,
       "matched": true,
-      "srcPath": "src/dng/dng_80076584.c",
+      "srcPath": "src/dng/dng_80076210.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -29846,7 +30078,15 @@
       "name": "func_80084B44",
       "addr": 2148027204,
       "size": 220,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80084A60.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "DNG.BIN:0x80084C20",
@@ -29966,7 +30206,15 @@
       "name": "func_80086200",
       "addr": 2148033024,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008629C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "DNG.BIN:0x8008629C",
@@ -30366,7 +30614,15 @@
       "name": "func_8008AA78",
       "addr": 2148051576,
       "size": 168,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008A9DC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "DNG.BIN:0x8008AB20",
@@ -30375,7 +30631,7 @@
       "addr": 2148051744,
       "size": 264,
       "matched": true,
-      "srcPath": "src/dng/dng_8008ACCC.c",
+      "srcPath": "src/dng/dng_8008A9DC.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -30391,7 +30647,7 @@
       "addr": 2148052008,
       "size": 164,
       "matched": true,
-      "srcPath": "src/dng/dng_8008ACCC.c",
+      "srcPath": "src/dng/dng_8008A9DC.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -30407,7 +30663,7 @@
       "addr": 2148052172,
       "size": 112,
       "matched": true,
-      "srcPath": "src/dng/dng_8008ACCC.c",
+      "srcPath": "src/dng/dng_8008A9DC.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -30854,7 +31110,15 @@
       "name": "func_8008D588",
       "addr": 2148062600,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008D42C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "DNG.BIN:0x8008D5C0",
@@ -31055,7 +31319,7 @@
       "addr": 2148075588,
       "size": 132,
       "matched": true,
-      "srcPath": "src/dng/dng_800908C8.c",
+      "srcPath": "src/dng/dng_80090704.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -31071,7 +31335,7 @@
       "addr": 2148075720,
       "size": 60,
       "matched": true,
-      "srcPath": "src/dng/dng_800908C8.c",
+      "srcPath": "src/dng/dng_80090704.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -31087,7 +31351,7 @@
       "addr": 2148075780,
       "size": 132,
       "matched": true,
-      "srcPath": "src/dng/dng_800908C8.c",
+      "srcPath": "src/dng/dng_80090704.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -31102,7 +31366,15 @@
       "name": "func_80090988",
       "addr": 2148075912,
       "size": 228,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80090704.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "DNG.BIN:0x80090A6C",
@@ -31111,7 +31383,7 @@
       "addr": 2148076140,
       "size": 8,
       "matched": true,
-      "srcPath": "src/dng/dng_80090A6C.c",
+      "srcPath": "src/dng/dng_80090704.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -31126,7 +31398,15 @@
       "name": "func_80090A74",
       "addr": 2148076148,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80090704.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "DNG.BIN:0x80090AD8",
@@ -31159,7 +31439,7 @@
       "addr": 2148077196,
       "size": 96,
       "matched": true,
-      "srcPath": "src/dng/dng_80090E8C.c",
+      "srcPath": "src/dng/dng_80090E44.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -31175,7 +31455,7 @@
       "addr": 2148077292,
       "size": 136,
       "matched": true,
-      "srcPath": "src/dng/dng_80090E8C.c",
+      "srcPath": "src/dng/dng_80090E44.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -31190,7 +31470,15 @@
       "name": "func_80090F74",
       "addr": 2148077428,
       "size": 136,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80090E44.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "DNG.BIN:0x80090FFC",
@@ -31199,7 +31487,7 @@
       "addr": 2148077564,
       "size": 116,
       "matched": true,
-      "srcPath": "src/dng/dng_80090FFC.c",
+      "srcPath": "src/dng/dng_80090E44.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -31215,7 +31503,7 @@
       "addr": 2148077680,
       "size": 116,
       "matched": true,
-      "srcPath": "src/dng/dng_80090FFC.c",
+      "srcPath": "src/dng/dng_80090E44.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -32310,7 +32598,15 @@
       "name": "func_80097A30",
       "addr": 2148104752,
       "size": 252,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80097988.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "DNG.BIN:0x80097B2C",
@@ -32470,7 +32766,15 @@
       "name": "func_8009A6FC",
       "addr": 2148116220,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8009A734.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "DNG.BIN:0x8009A734",
@@ -46720,7 +47024,15 @@
       "name": "func_8007DB40",
       "addr": 2147998528,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007D9A0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "S2D.BIN:0x8007DB78",
@@ -46998,7 +47310,15 @@
       "name": "func_800810D4",
       "addr": 2148012244,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_800810CC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "S2D.BIN:0x80081138",
@@ -48244,7 +48564,15 @@
       "name": "func_80088DE0",
       "addr": 2148044256,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80088E58.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "S2D.BIN:0x80088E58",
@@ -48340,7 +48668,15 @@
       "name": "func_8008AD3C",
       "addr": 2148052284,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8008AEC0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Grok",
+        "reasoning": "4.7",
+        "harness": "xAI Grok Build"
+      }
     },
     {
       "id": "S2D.BIN:0x8008AD74",
@@ -57945,7 +58281,7 @@
     {
       "id": "ADV.BIN:0x80066708",
       "module": "ADV.BIN",
-      "name": "data_80066708",
+      "name": "D_80066708",
       "addr": 2147903240,
       "size": 224,
       "floor": "data"
@@ -78713,7 +79049,7 @@
     {
       "id": "ADV.BIN:0x800B99A4",
       "module": "ADV.BIN",
-      "name": "data_800B99A4",
+      "name": "D_800B99A4",
       "addr": 2148243876,
       "size": 1,
       "floor": "data"
@@ -81873,7 +82209,7 @@
     {
       "id": "ADV.BIN:0x800BD0CC",
       "module": "ADV.BIN",
-      "name": "data_800BD0CC",
+      "name": "D_800BD0CC",
       "addr": 2148257996,
       "size": 2,
       "floor": "data"
@@ -82729,7 +83065,7 @@
     {
       "id": "ADV.BIN:0x800BD3DC",
       "module": "ADV.BIN",
-      "name": "data_800BD3DC",
+      "name": "D_800BD3DC",
       "addr": 2148258780,
       "size": 40,
       "floor": "data"
@@ -99353,7 +99689,7 @@
     {
       "id": "BTLP.BIN:0x800CEFB8",
       "module": "BTLP.BIN",
-      "name": "data_800CEFB8",
+      "name": "D_800CEFB8",
       "addr": 2148331448,
       "size": 4,
       "floor": "data"
@@ -105513,7 +105849,7 @@
     {
       "id": "BTLP.BIN:0x800D1EF0",
       "module": "BTLP.BIN",
-      "name": "data_800D1EF0",
+      "name": "D_800D1EF0",
       "addr": 2148343536,
       "size": 2,
       "floor": "data"
@@ -128257,7 +128593,7 @@
     {
       "id": "BTLP.BIN:0x800F6F58",
       "module": "BTLP.BIN",
-      "name": "data_800F6F58",
+      "name": "D_800F6F58",
       "addr": 2148495192,
       "size": 4,
       "floor": "data"
@@ -130089,7 +130425,7 @@
     {
       "id": "BTLP.BIN:0x800F8494",
       "module": "BTLP.BIN",
-      "name": "data_800F8494",
+      "name": "D_800F8494",
       "addr": 2148500628,
       "size": 8,
       "floor": "data"
@@ -147969,7 +148305,7 @@
     {
       "id": "DNG.BIN:0x80066250",
       "module": "DNG.BIN",
-      "name": "data_80066250",
+      "name": "D_80066250",
       "addr": 2147902032,
       "size": 96,
       "floor": "data"
@@ -148425,7 +148761,7 @@
     {
       "id": "DNG.BIN:0x8009AF48",
       "module": "DNG.BIN",
-      "name": "data_8009AF48",
+      "name": "D_8009AF48",
       "addr": 2148118344,
       "size": 72,
       "floor": "data"
@@ -152425,7 +152761,7 @@
     {
       "id": "DNG.BIN:0x8009CE54",
       "module": "DNG.BIN",
-      "name": "data_8009CE54",
+      "name": "D_8009CE54",
       "addr": 2148126292,
       "size": 1,
       "floor": "data"
@@ -154009,7 +154345,7 @@
     {
       "id": "DNG.BIN:0x800A10FC",
       "module": "DNG.BIN",
-      "name": "data_800A10FC",
+      "name": "D_800A10FC",
       "addr": 2148143356,
       "size": 2,
       "floor": "data"
