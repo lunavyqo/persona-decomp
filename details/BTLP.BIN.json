@@ -87,12 +87,12 @@
   "func_800688C4": {
     "source": "int func_800688C4(int arg0) {\n    int i;\n\n    for (i = 0; i < 4; i++) {\n        if (D_800CD120[i] != -1 && D_800CD120[i] != arg0) {\n            break;\n        }\n    }\n    if (i == 4) {\n        return -1;\n    }\n    return D_800CD120[i];\n}",
     "srcPath": "src/btlp/btlp_800688C4.c",
-    "srcLine": 26
+    "srcLine": 68
   },
   "func_80068928": {
     "source": "int func_80068928(void) {\n    if (D_800EB280 == 0) {\n        return 1;\n    }\n    return (D_800EB284 == 0) << 1;\n}",
     "srcPath": "src/btlp/btlp_800688C4.c",
-    "srcLine": 40
+    "srcLine": 82
   },
   "func_80068BB0": {
     "source": "void func_80068BB0(short arg0) {\n    u_char *byte;\n\n    /* Fixed non-linked bitset at 0x801F2A68 (see include/ram.h). */\n    byte = D_801F2A68 + (arg0 >> 3);\n    *byte |= 1 << (arg0 & 7);\n}",
@@ -192,12 +192,12 @@
   "func_80071854": {
     "source": "void func_80071854(int arg0) {\n    u_char *slot;\n    int i;\n\n    /* Fixed non-linked 0x801F297C shared RAM (see include/ram.h). */\n    slot = D_801F297C;\n    for (i = 0; i < 12; i++, slot++) {\n        if (*slot == 0) {\n            *slot = arg0;\n            return;\n        }\n    }\n}",
     "srcPath": "src/btlp/btlp_80071854.c",
-    "srcLine": 5
+    "srcLine": 6
   },
   "func_80071890": {
     "source": "void func_80071890(u_char arg0) {\n    u_char *entry;\n    int i;\n\n    /* Fixed non-linked 0x801F297C work RAM (see include/ram.h). */\n    entry = D_801F297C;\n    i = 0;\n    do {\n        if (*entry == arg0) {\n            *entry = 0;\n            return;\n        }\n        entry++;\n        i++;\n    } while (i < 12);\n}",
     "srcPath": "src/btlp/btlp_80071854.c",
-    "srcLine": 19
+    "srcLine": 20
   },
   "func_8007472C": {
     "source": "void func_8007472C(void) {\n    func_8004185C(func_80025650(-1));\n    func_800745F8(3);\n}",
@@ -622,12 +622,12 @@
   "func_80093990": {
     "source": "void func_80093990(void) {\n    BtlUnk10 slot;\n\n    /* D_801A1200/04/08 are fixed work RAM above BTLP .data; see include/ram.h. */\n    slot.unk_04 = D_801A1200;\n    slot.unk_00 = D_801A1204;\n    slot.unk_08 = D_801A1208;\n    slot.unk_0C = 1;\n    func_80082E5C(&slot, 4, 0);\n}",
     "srcPath": "src/btlp/btlp_80093990.c",
-    "srcLine": 16
+    "srcLine": 30
   },
   "func_800939E4": {
     "source": "void func_800939E4(void) {\n    while (func_8001EF18(0) == 0) {\n        func_80081CFC();\n    }\n}",
     "srcPath": "src/btlp/btlp_80093990.c",
-    "srcLine": 27
+    "srcLine": 41
   },
   "func_80094718": {
     "source": "void func_80094718(void) {\n    BtlUnk10 slot;\n\n    /* D_80152400/04/08 are fixed work RAM above BTLP .data; see include/ram.h. */\n    slot.unk_04 = D_80152400;\n    slot.unk_00 = D_80152404;\n    slot.unk_08 = D_80152408;\n    slot.unk_0C = 4;\n    func_80082E5C(&slot, 4, 0);\n}",
@@ -967,22 +967,22 @@
   "func_800AE368": {
     "source": "void func_800AE368(int arg0, int arg1, int arg2) {\n    int sum;\n    u_char digit;\n\n    arg2--;\n    if (arg2 < 0) {\n        return;\n    }\n    sum = arg2 + arg0;\n    do {\n        digit = (arg1 % 16) + '0';\n        arg1 /= 16;\n        if (digit >= ':') {\n            digit += 'A' - ':';\n        }\n        *(u_char *)sum = digit;\n        sum--;\n        arg2--;\n    } while (arg2 >= 0);\n}",
     "srcPath": "src/btlp/btlp_800AE368.c",
-    "srcLine": 37
+    "srcLine": 138
   },
   "func_800AE3C0": {
     "source": "int func_800AE3C0(int arg0) {\n    u_char index;\n\n    index = D_8005ED8F[arg0].unk_00;\n    if (index == 0xFF) {\n        return -1;\n    }\n    return D_8005ED90[arg0].unk_00[index];\n}",
     "srcPath": "src/btlp/btlp_800AE368.c",
-    "srcLine": 58
+    "srcLine": 159
   },
   "func_800AE408": {
     "source": "int func_800AE408(void) {\n    int i;\n\n    for (i = 0; i < 6; i++) {\n        if (func_80082828(D_800F6F1C[i], 0) == 0) {\n            return 0;\n        }\n    }\n    return 1;\n}",
     "srcPath": "src/btlp/btlp_800AE368.c",
-    "srcLine": 68
+    "srcLine": 169
   },
   "func_800AE468": {
     "source": "int func_800AE468(void) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        if (D_800F6E8C[i] != 0) {\n            return 0;\n        }\n    }\n    return 1;\n}",
     "srcPath": "src/btlp/btlp_800AE368.c",
-    "srcLine": 79
+    "srcLine": 180
   },
   "func_800AF1B4": {
     "source": "void func_800AF1B4(BtlActor *arg0) {\n    if (arg0->unk_BE != 0) {\n        arg0->unk_00 &= 0xBFFFFFFF;\n    } else {\n        arg0->unk_00 |= 0x40000000;\n        arg0->unk_D1 = 0;\n        arg0->unk_D4 = 0;\n    }\n}",
@@ -1027,12 +1027,12 @@
   "func_800B9684": {
     "source": "void func_800B9684(void) {\n    func_800C1C0C(0);\n}",
     "srcPath": "src/btlp/btlp_800B9684.c",
-    "srcLine": 19
+    "srcLine": 34
   },
   "func_800B96A4": {
     "source": "void func_800B96A4(void) {\n    func_800C1C0C(0);\n}",
     "srcPath": "src/btlp/btlp_800B9684.c",
-    "srcLine": 23
+    "srcLine": 38
   },
   "func_800B99E0": {
     "source": "void func_800B99E0(void) {\n    func_800B9820();\n}",
@@ -1642,12 +1642,12 @@
   "func_800C756C": {
     "source": "int func_800C756C(int arg0) {\n    u_char *base;\n    u_char *entry;\n    int i;\n\n    /* extra base temp. Direct D_8004F4F0[arg0] schedules *25 before the address load. */\n    base = &D_8004F4F0[0][0];\n    entry = base + arg0 * 25;\n    for (i = 0; i < 25; i++) {\n        if (entry[i] != 0xFF) {\n            return 0;\n        }\n    }\n    return 1;\n}",
     "srcPath": "src/btlp/btlp_800C756C.c",
-    "srcLine": 23
+    "srcLine": 73
   },
   "func_800C780C": {
     "source": "int func_800C780C(int arg0) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 == arg0) {\n            return i;\n        }\n    }\n    return 0;\n}",
     "srcPath": "src/btlp/btlp_800C780C.c",
-    "srcLine": 4
+    "srcLine": 16
   },
   "func_80067480": {
     "source": "int func_80067480(int arg0) {\n    u_short flags;\n    int i;\n    int value;\n\n    flags = D_8017801E;\n    if ((flags & 0x400) == 0) {\n        D_8017801E = 0;\n        for (i = 0; i < 15; i++) {\n            value = D_800C7954[i];\n            if (value == -1) {\n                if (i == 0) {\n                    func_80067D18(D_800C7848, 0x300, 0x1E8, 0x10, 8);\n                    D_800C794C = 1;\n                    D_800C794E = 15;\n                }\n                D_800C7954[i] = arg0;\n                D_800C7954[i + 1] = value;\n                break;\n            }\n        }\n        D_800F71D0 = 0;\n        return 0;\n    }\n\n    D_80178020 = 0;\n    D_8017801E = (flags & 0xFBEF) | 0xE4;\n    D_80178028 = arg0;\n    return 1;\n}",
@@ -1947,7 +1947,7 @@
   "func_80068818": {
     "source": "void func_80068818(int arg0) {\n    int i;\n    int j;\n\n    for (i = 0; i < 4; i++) {\n        if (D_800CD120[i] == arg0) {\n            D_800CD120[i] = -1;\n            break;\n        }\n    }\n    for (i = 0; i < 4; i++) {\n        if (D_800CD120[i] == -1) {\n            for (j = i; j < 4; j++) {\n                if (D_800CD120[j] != -1) {\n                    D_800CD120[i] = D_800CD120[j];\n                    D_800CD120[j] = -1;\n                }\n            }\n        }\n    }\n}",
     "srcPath": "src/btlp/btlp_800688C4.c",
-    "srcLine": 4
+    "srcLine": 46
   },
   "func_80069014": {
     "source": "void func_80069014(void) {\n    short *field;\n    int i;\n\n    field = D_800EB358[D_800EB278].unk_3E;\n    for (i = 0; i < 4; i++, field++) {\n        if (*field >= 0x60) {\n            *field = 0x5F;\n        }\n    }\n    func_80076B48(D_800EB358[D_800EB278].unk_3E[0], D_800EB358[D_800EB278].unk_3E[1],\n                  D_800EB358[D_800EB278].unk_3E[2], D_800EB358[D_800EB278].unk_3E[3]);\n}",
@@ -1977,7 +1977,7 @@
   "func_800718D0": {
     "source": "void func_800718D0(int arg0, int arg1) {\n    BtlpSlot *slot;\n    BtlpRec48 *rec;\n    int index;\n    int i;\n\n    index = D_800EB278;\n    slot = D_8005F1D4;\n    rec = &D_800EB358[index];\n    for (i = 0; i < 9; i++, slot++) {\n        if ((rec->unk_1C >> i) & 1) {\n            slot->unk_49 = arg0;\n            slot->unk_4A = arg1;\n        }\n    }\n}",
     "srcPath": "src/btlp/btlp_80071854.c",
-    "srcLine": 36
+    "srcLine": 37
   },
   "func_80075434": {
     "source": "void func_80075434(void) {\n    int i;\n\n    D_800EB284 = 0;\n    for (i = 0; i < 3; i++) {\n        if (D_800EB358[i].unk_1A != 0) {\n            D_800EB284 |= 1 << i;\n        }\n    }\n}",
@@ -2087,12 +2087,12 @@
   "func_8009393C": {
     "source": "void func_8009393C(int arg0) {\n    int index;\n    /* Retail keeps a 16-byte stack slot with no accesses to it. */\n    u_char unused[16];\n\n    /* 0x801A1200 is fixed work RAM above BTLP .data; see include/ram.h. */\n    index = arg0 + 0x100;\n    func_800936E0(&D_801A1200, D_800F6F18 + D_800DC1D0[index],\n                  D_800DC1D0[index + 1] - D_800DC1D0[index]);\n}",
     "srcPath": "src/btlp/btlp_80093990.c",
-    "srcLine": 5
+    "srcLine": 19
   },
   "func_80093A20": {
     "source": "void func_80093A20(int arg0) {\n    /* Retail keeps a 16-byte stack slot with no accesses to it. */\n    u_char unused[16];\n\n    /* 0x80152400 is fixed work RAM above BTLP .data; see include/ram.h. */\n    func_80093664(&D_80152400, D_800F6ECC + D_800DBEAC[arg0],\n                  D_800DBEAC[arg0 + 1] - D_800DBEAC[arg0]);\n    func_80093AEC();\n}",
     "srcPath": "src/btlp/btlp_80093990.c",
-    "srcLine": 33
+    "srcLine": 47
   },
   "func_8009476C": {
     "source": "int func_8009476C(int arg0, int arg1, int arg2, int arg3, int arg4, int arg5) {\n    int i;\n    int value;\n    int other;\n    int scaled;\n    int roll;\n\n    if (arg2 == 3) {\n        return 1;\n    }\n    if (arg2 == 2) {\n        return func_8004184C() & 1;\n    }\n    for (i = 0; i < 32; i++) {\n        int bits;\n\n        bits = (1 << arg5) & 0xC0F0;\n        if (bits != 0) {\n            return 1;\n        }\n    }\n    value = ((arg1 - arg4) << 1) + 0xE5;\n    value = value < 0 ? 0 : value >= 0x100 ? 0xFF : value;\n    other = arg0 - arg3;\n    other = other < 0 ? 0 : other >= 0x100 ? 0xFF : other;\n    scaled = ((0xFF - value) / arg0) * other;\n    roll = func_8004184C() & 0xFF;\n    return (value + scaled) >= roll;\n}",
@@ -2177,7 +2177,7 @@
   "func_800AE28C": {
     "source": "void func_800AE28C(signed char *buf, int value, int width) {\n    int neg;\n    int i;\n\n    neg = 0;\n    if (width <= 0) {\n        width = 1;\n    }\n    if (value < 0) {\n        value = -value;\n        neg = 1;\n    }\n    i = width;\n    buf[i - 1] = value % 10;\n    value /= 10;\n    if (width < 2) {\n        return;\n    }\n    i = width - 2;\n    while (i >= 0) {\n        if (value != 0) {\n            buf[i] = value % 10;\n            value /= 10;\n        } else if (neg != 0) {\n            buf[i] = -2;\n            neg = 0;\n        } else {\n            buf[i] = -1;\n        }\n        i--;\n    }\n}",
     "srcPath": "src/btlp/btlp_800AE368.c",
-    "srcLine": 4
+    "srcLine": 105
   },
   "func_800B724C": {
     "source": "void func_800B724C(BtlpNode *arg0) {\n    BtlUnk8 **table;\n\n    switch (arg0->unk_D4) {\n    case 0:\n        table = (BtlUnk8 **)arg0->unk_04;\n        func_80082798(arg0, table[arg0->unk_6C->unk_C1]);\n        if (arg0->unk_6C->unk_C1 == 0x25) {\n            arg0->unk_B2 = 0xAB;\n            arg0->unk_6C->unk_3E = 0xAB;\n            func_800B7470(arg0->unk_6C, 0xAB);\n        } else {\n            arg0->unk_B2 = 0xAA;\n            arg0->unk_6C->unk_3E = 0xAA;\n            func_800B7470(arg0->unk_6C, 0xAA);\n        }\n        func_80093FC4();\n        arg0->unk_D4++;\n        break;\n    case 1:\n        if ((arg0->unk_00 & 0x18000000) != 0x10000000) {\n            arg0->unk_D1 = 0;\n            arg0->unk_D4 = 0;\n        }\n        break;\n    }\n}",
@@ -2192,12 +2192,12 @@
   "func_800B9610": {
     "source": "BtlpNode *func_800B9610(void) {\n    BtlpNode *node;\n\n    node = func_800C19BC(D_800F6E68, 0);\n    if (D_800D1F04 < 5) {\n        node->unk_2C = -0x20000;\n        node->unk_0C += 0x280000;\n    } else {\n        node->unk_2C = 0x20000;\n        node->unk_0C += -0x280000;\n    }\n    node->unk_BC = 0x14;\n    return node;\n}",
     "srcPath": "src/btlp/btlp_800B9684.c",
-    "srcLine": 4
+    "srcLine": 19
   },
   "func_800B96C4": {
     "source": "void func_800B96C4(BtlpNode *arg0) {\n    switch (arg0->unk_D4) {\n    case 0:\n        if (arg0->unk_BE == 0) {\n            arg0->unk_00 &= 0x9FFFFFFF;\n            arg0->unk_D4++;\n        }\n        break;\n    case 1:\n        if ((arg0->unk_00 & 0x10000000) == 0) {\n            arg0->unk_BE = 0x20;\n            arg0->unk_D4++;\n        }\n        break;\n    case 2:\n        arg0->unk_0C += arg0->unk_2C;\n        arg0->unk_2C += D_800D1F04 < 5 ? -0x20000 : 0x20000;\n        if (arg0->unk_BE == 0) {\n            arg0->unk_D4++;\n        }\n        break;\n    case 3:\n        if (arg0->unk_D2 == 0x10) {\n            arg0->unk_D4 = 0x80;\n            arg0->unk_00 |= 0x40000000;\n            func_800C178C();\n            arg0->unk_B4 = 4;\n        } else {\n            func_80082670(arg0);\n        }\n        break;\n    default:\n        func_800C1894(arg0);\n        break;\n    }\n}",
     "srcPath": "src/btlp/btlp_800B9684.c",
-    "srcLine": 27
+    "srcLine": 42
   },
   "func_800BAAAC": {
     "source": "BtlpNode *func_800BAAAC(void) {\n    int index;\n\n    index = D_8005ED98[D_800D1F04].unk_62;\n    D_800CEE12 = 0xFF;\n    D_800CEE14 = 0xFF;\n    D_800CEE16 = 0xFF;\n    D_800CEE10 = 0x60;\n    return func_800C19BC(index, 4);\n}",
@@ -2302,17 +2302,17 @@
   "func_800C7494": {
     "source": "void func_800C7494(int arg0) {\n    int i;\n    int marker;\n    u_int mask;\n\n    i = 0;\n    marker = 0x11;\n    mask = ~arg0;\n    for (; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != marker &&\n            !(D_8005ED9C[i].unk_00 & 0x4000)) {\n            D_8005ED98[i].actor->unk_00 &= mask;\n            *D_8005ED98[i].actor->unk_50 &= mask;\n            *D_8005ED98[i].actor->unk_5C &= mask;\n        }\n    }\n}",
     "srcPath": "src/btlp/btlp_800C756C.c",
-    "srcLine": 5
+    "srcLine": 55
   },
   "func_800C75B8": {
     "source": "int func_800C75B8(int arg0) {\n    u_char *base;\n    u_char *entry;\n    int i;\n    int ref_count;\n    int row_count;\n\n    i = 0;\n    ref_count = 0;\n    row_count = 0;\n    base = &D_8004F4F0[0][0];\n    entry = base + arg0 * 25;\n    for (; i < 25; i++) {\n        if (entry[i] != 0xFF) {\n            row_count++;\n        }\n        if (D_8004F4F0[8][i] != 0xFF) {\n            ref_count++;\n        }\n    }\n    return ref_count == row_count;\n}",
     "srcPath": "src/btlp/btlp_800C756C.c",
-    "srcLine": 39
+    "srcLine": 89
   },
   "func_800684E8": {
     "source": "void func_800684E8(int index) {\n    u_char loc[4];\n\n    func_80026A34(D_800F6F58 + D_800DC404[index], loc);\n    func_80026600(0x15, loc, 0);\n}",
     "srcPath": "src/btlp/btlp_800684E8.c",
-    "srcLine": 5
+    "srcLine": 27
   },
   "func_800753D8": {
     "source": "void func_800753D8(void) {\n    int i;\n\n    D_800EB280 = 0;\n    for (i = 0; i < 5; i++) {\n        if (D_800EB298[i].unk_04 == 1) {\n            D_800EB280 |= 1 << i;\n        }\n    }\n}",
@@ -2367,6 +2367,151 @@
   "func_800BFE98": {
     "source": "void func_800BFE98(void) {\n    BtlpNode *node;\n\n    node = func_800C19BC(D_800F6E68, 0);\n    node->unk_00 &= 0x9FFFFFFF;\n}",
     "srcPath": "src/btlp/btlp_800BFE98.c",
+    "srcLine": 4
+  },
+  "func_800683D0": {
+    "source": "int func_800683D0(int value) {\n    if (!(D_800EB358[D_800EB278].unk_3C & 0x2) && value > 100) {\n        value = value / 100 * 100;\n    }\n    return value;\n}",
+    "srcPath": "src/btlp/btlp_800684E8.c",
+    "srcLine": 5
+  },
+  "func_80068448": {
+    "source": "int func_80068448(int index) {\n    if (D_8005ED81[index].unk_00 == 17 || (D_8005ED9C[index].unk_00 & 0x4000)) {\n        return 1;\n    }\n    return 0;\n}",
+    "srcPath": "src/btlp/btlp_800684E8.c",
+    "srcLine": 12
+  },
+  "func_8006849C": {
+    "source": "short func_8006849C(void) {\n    short left;\n    short right;\n\n    func_8001D7C4(D_800F7F10[0], 0, &left, &right);\n    return (left + right) / 2;\n}",
+    "srcPath": "src/btlp/btlp_800684E8.c",
+    "srcLine": 19
+  },
+  "func_8006867C": {
+    "source": "void func_8006867C(void) {\n    if (D_800EB468 == 1 && D_800EB46C < 0) {\n        while (func_8007DD88()) {\n            if (func_8001BC6C(D_800F7F10[4], D_800EB46C) == 0) {\n                func_8007D71C(0, 4);\n                func_800807EC();\n                func_8007B7B4(30);\n            }\n            func_8006D860();\n            func_80081CFC();\n        }\n    } else {\n        func_8007D640();\n    }\n}",
+    "srcPath": "src/btlp/btlp_800688C4.c",
+    "srcLine": 5
+  },
+  "func_80068724": {
+    "source": "void func_80068724(void) {\n    if (D_800EB468 != 0) {\n        func_80082F90(4);\n        func_8007B7B4(30);\n        func_8001D33C(D_800F7F10[0], 0, 1, 1);\n        func_8001DDD8(D_800F7F10[0], 0, 60, 15);\n    }\n}",
+    "srcPath": "src/btlp/btlp_800688C4.c",
+    "srcLine": 21
+  },
+  "func_80068790": {
+    "source": "void func_80068790(int value) {\n    int i;\n    int j;\n\n    for (i = 0; i < 4; i++) {\n        if (D_800CD120[i] == -1) {\n            break;\n        }\n    }\n    for (j = i; j > 0; j--) {\n        D_800CD120[j] = D_800CD120[j - 1];\n    }\n    D_800CD120[0] = value;\n    D_800CD120[4] = -1;\n}",
+    "srcPath": "src/btlp/btlp_800688C4.c",
+    "srcLine": 30
+  },
+  "func_80071934": {
+    "source": "void func_80071934(void) {\n    BtlpSlot *slot;\n    BtlpRec48 *rec;\n    int i;\n\n    slot = D_8005F1D4;\n    rec = &D_800EB358[D_800EB278];\n    for (i = 0; i < 9; i++, slot++) {\n        if ((rec->unk_1C >> i) & 1) {\n            slot->unk_E0 = 1;\n        }\n    }\n    func_800946C8(16);\n    while (D_80057028 != -1) {\n        func_80081CFC();\n    }\n    func_80094718();\n    func_8001EF18(1);\n    func_80083090(4, 0);\n}",
+    "srcPath": "src/btlp/btlp_80071854.c",
+    "srcLine": 54
+  },
+  "func_80078314": {
+    "source": "void func_80078314(void) {\n    while (1) {\n        func_8006D860();\n        if (func_8007DD88() == 0) {\n            func_8006DBD8();\n            break;\n        }\n        if (func_8007DD88() == 10) {\n            D_800EB934 = func_8007D734();\n            func_8007D71C(8, 4);\n            func_800807D8();\n        }\n        if (func_8007DD88() == 11) {\n            D_800EB938 = 1;\n            func_8007D71C(8, 4);\n            func_800807D8();\n        }\n        func_80081CFC();\n    }\n}",
+    "srcPath": "src/btlp/btlp_80078218.c",
+    "srcLine": 36
+  },
+  "func_80086780": {
+    "source": "BtlpNode *func_80086780(int flag, int *pos) {\n    BtlpNode *node;\n    BtlUnk8 **entry;\n\n    entry = &D_800CF030.unk_04;\n    if (flag) {\n        *entry = D_800CF018;\n    } else {\n        *entry = D_800CF000;\n    }\n    node = func_80082440(&D_800CF030, 0, NULL, 5, 0, pos, 31, 41);\n    node->unk_B2 = 21;\n    node->unk_BE = 60;\n    return node;\n}",
+    "srcPath": "src/btlp/btlp_80086734.c",
+    "srcLine": 12
+  },
+  "func_800867FC": {
+    "source": "BtlpNode *func_800867FC(int index, int *pos) {\n    BtlpNode *node;\n\n    D_800CF038.unk_04 = D_800F8398[index + 0x1D];\n    node = func_80082440(&D_800CF038, 1, NULL, 5, 0, pos, 24, index + 64);\n    node->unk_4C = func_80082440(&D_800E1B20, 1, NULL, 5, 19, pos, 31, 32);\n    return node;\n}",
+    "srcPath": "src/btlp/btlp_80086734.c",
+    "srcLine": 28
+  },
+  "func_800938AC": {
+    "source": "void func_800938AC(int arg0) {\n    BtlUnk10 slot;\n    int index;\n\n    index = arg0 + 0x100;\n    func_80093664(&D_801A1200, D_800F6F18 + D_800DC1D0[index],\n                  D_800DC1D0[index + 1] - D_800DC1D0[index]);\n    slot.unk_04 = D_801A1200;\n    slot.unk_00 = D_801A1204;\n    slot.unk_08 = D_801A1208;\n    slot.unk_0C = 1;\n    func_80082E5C(&slot, 4, 0);\n}",
+    "srcPath": "src/btlp/btlp_80093990.c",
+    "srcLine": 5
+  },
+  "func_80093A78": {
+    "source": "void func_80093A78(int wait, int index) {\n    int start;\n    int size;\n\n    start = D_800F6ECC + D_800DBEAC[index];\n    size = D_800DBEAC[index + 1] - D_800DBEAC[index];\n    if (wait) {\n        func_80093664(&D_80152400, start, size);\n        D_800F6CEC = 1;\n    } else {\n        func_800936E0(&D_80152400, start, size);\n    }\n}",
+    "srcPath": "src/btlp/btlp_80093990.c",
+    "srcLine": 57
+  },
+  "func_8009ADF8": {
+    "source": "void func_8009ADF8(void) {\n    BtlpNode *node;\n    int i;\n\n    node = D_8005F1D4[0].unk_60;\n    if (D_800D1EE8 == 17 || D_800D1EE8 == 18) {\n        func_80093A20(180);\n        func_80082798(node, node->unk_04->unk_04);\n        while (node->unk_00 & 0x10000000) {\n            func_80081CFC();\n        }\n        func_80082F90(3);\n        for (i = 0; i < 60; i++) {\n            func_80081CFC();\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_8009ACFC.c",
+    "srcLine": 73
+  },
+  "func_8009AEAC": {
+    "source": "void func_8009AEAC(void) {\n    BtlpNode *node;\n    int i;\n\n    node = D_8005F1D4[0].unk_60;\n    if (D_800D1EE8 == 10 || D_800D1EE8 == 11) {\n        for (i = 0; i < 120; i++) {\n            func_80081CFC();\n        }\n        func_80082798(node, node->unk_04->unk_44);\n        while ((node->unk_00 & 0x18000000) != 0x08000000) {\n            func_80081CFC();\n        }\n        for (i = 0; i < 60; i++) {\n            func_80081CFC();\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_8009ACFC.c",
+    "srcLine": 91
+  },
+  "func_800ADEB0": {
+    "source": "void func_800ADEB0(void) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED38[i].unk_B8 != 0) {\n            D_8005ED38[i].unk_B8 = 0;\n            func_800ADD08(i, 0, D_800D1F08 ? D_8005ED38[i].unk_C7 : D_8005ED38[i].unk_5D & 0xF);\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_800AE368.c",
+    "srcLine": 4
+  },
+  "func_800ADFA8": {
+    "source": "void func_800ADFA8(void) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED38[i].unk_64 & 0x4000) && D_8005ED38[i].unk_B8 == 4) {\n            D_8005ED38[i].unk_64 &= ~0x2000;\n            D_8005ED38[i].unk_B8 = 0;\n            func_800ADD08(i, 0, D_8005ED38[i].unk_C8 == 0 ? 3 : 0);\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_800AE368.c",
+    "srcLine": 16
+  },
+  "func_800AE090": {
+    "source": "int func_800AE090(u_char *buf, int value, int width) {\n    int i;\n    int count;\n    signed char digit;\n\n    count = 0;\n    func_800AE28C(D_800F6E38, value, width);\n    for (i = 0; i < width; i++) {\n        digit = D_800F6E38[i];\n        switch (digit) {\n        case -1:\n            *buf = 0;\n            break;\n        case -2:\n            *buf = 0xCC;\n            count++;\n            break;\n        default:\n            *buf = digit - 0x1B;\n            count++;\n            break;\n        }\n        buf++;\n    }\n    *buf = 0xFF;\n    return count;\n}",
+    "srcPath": "src/btlp/btlp_800AE368.c",
+    "srcLine": 29
+  },
+  "func_800AE140": {
+    "source": "int func_800AE140(u_char *buf, int value, int width) {\n    int i;\n    int count;\n    signed char digit;\n\n    count = 0;\n    func_800AE28C(D_800F6E38, value, width);\n    for (i = 0; i < width; i++) {\n        digit = D_800F6E38[i];\n        switch (digit) {\n        case -1:\n            *buf = 0;\n            break;\n        case -2:\n            *buf = 0xCC;\n            count++;\n            break;\n        default:\n            *buf = digit - 0x40;\n            count++;\n            break;\n        }\n        buf++;\n    }\n    *buf = 0xFF;\n    return count;\n}",
+    "srcPath": "src/btlp/btlp_800AE368.c",
+    "srcLine": 57
+  },
+  "func_800AE1F0": {
+    "source": "void func_800AE1F0(u_char *buf, int value, int width) {\n    int i;\n    signed char digit;\n\n    /* func_800AE368 takes an integer buffer address; a pointer parameter reverses the addu operands. */\n    func_800AE368((int)D_800F6E38, value, width);\n    for (i = 0; i < width; i++) {\n        digit = D_800F6E38[i];\n        if (digit == -1) {\n            *buf = 0;\n        } else if (digit >= 'A' && digit <= 'F') {\n            *buf = digit + 0x65;\n        } else {\n            *buf = digit - 0x70;\n        }\n        buf++;\n    }\n    *buf = 0xFF;\n}",
+    "srcPath": "src/btlp/btlp_800AE368.c",
+    "srcLine": 85
+  },
+  "func_800AF1F0": {
+    "source": "void func_800AF1F0(BtlRoster *member, u_char *hp, u_char *sp) {\n    if (hp != NULL) {\n        if (member->unk_00 <= member->unk_04 / 4) {\n            hp[9] = 0x22;\n        } else if (member->unk_00 == member->unk_04) {\n            hp[9] = 0x24;\n        } else {\n            hp[9] = 0x20;\n        }\n    }\n    if (sp != NULL) {\n        if (member->unk_08 <= member->unk_0C / 4) {\n            sp[9] = 0x22;\n        } else if (member->unk_08 == member->unk_0C) {\n            sp[9] = 0x24;\n        } else {\n            sp[9] = 0x20;\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_800AF1B4.c",
+    "srcLine": 14
+  },
+  "func_800B959C": {
+    "source": "BtlpNode *func_800B959C(void) {\n    BtlpNode *node;\n\n    node = func_800C19BC(D_800F6E68, 0);\n    if (D_800D1F04 < 5) {\n        node->unk_2C = -0x20000;\n        node->unk_0C += 0x140000;\n    } else {\n        node->unk_2C = 0x20000;\n        node->unk_0C += -0x140000;\n    }\n    node->unk_BC = 10;\n    return node;\n}",
+    "srcPath": "src/btlp/btlp_800B9684.c",
+    "srcLine": 4
+  },
+  "func_800BA408": {
+    "source": "BtlpNode *func_800BA408(void) {\n    int pos[3];\n    BtlpNode *node;\n    u_short *flags;\n\n    if (D_800D1F04 < 5) {\n        pos[0] = 0;\n        pos[1] = -0x640000;\n        pos[2] = 0;\n    } else {\n        pos[0] = 0;\n        pos[1] = 0x640000;\n        pos[2] = 0;\n    }\n    D_800D272C.unk_04 = D_800F83B0[0];\n    node = func_80082440(&D_800D272C, 2, NULL, 5, 0, pos, 29, 14);\n    node->unk_D2 = 16;\n    node->unk_BE = 60;\n    node->unk_00 |= 3;\n    /* Keep the address in a pointer so the flag update uses the retail register order. */\n    flags = &D_800F732E;\n    *flags = (*flags & ~0x60) | 0x40;\n    return node;\n}",
+    "srcPath": "src/btlp/btlp_800BA2F0.c",
+    "srcLine": 36
+  },
+  "func_800BB5EC": {
+    "source": "BtlpNode *func_800BB5EC(int arg0) {\n    int i;\n    BtlpNode *prev;\n    BtlpNode *node;\n\n    i = 4;\n    prev = NULL;\n    for (; i >= 0; i--) {\n        node = func_800C19BC(arg0, i * 2);\n        node->unk_4C = prev;\n        node->unk_D2 = i;\n        if (i != 0) {\n            D_800F72F6.unk_00 = D_800F72F6.unk_38 | 0x60;\n            node->unk_CD = 1;\n        }\n        prev = node;\n    }\n    return node;\n}",
+    "srcPath": "src/btlp/btlp_800BB49C.c",
+    "srcLine": 34
+  },
+  "func_800C19BC": {
+    "source": "BtlpNode *func_800C19BC(int index, int value) {\n    int pos[3];\n    BtlpNode *node;\n\n    pos[0] = D_8005ED98[index].actor->unk_08;\n    pos[1] = D_8005ED98[index].actor->unk_0C;\n    pos[2] = 0;\n    D_800D272C.unk_04 = D_800F83B0[0];\n    node = func_80082440(&D_800D272C, 2, NULL, 5, 0, pos, 29, 14);\n    node->unk_00 = 0x60000001;\n    node->unk_BE = value;\n    return node;\n}",
+    "srcPath": "src/btlp/btlp_800C1894.c",
+    "srcLine": 33
+  },
+  "func_800C7228": {
+    "source": "void func_800C7228(void) {\n    int i;\n\n    for (i = 0; i < 9; i++) {\n        D_800CEDC8[i].unk_B7 = 0;\n        if (D_800CEDC8[i].unk_3E != 0 && D_800CEDC8[i].unk_49 != 19) {\n            D_800CEDC8[i].unk_B7 = 1;\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_800C756C.c",
+    "srcLine": 5
+  },
+  "func_800C7298": {
+    "source": "void func_800C7298(void) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        D_8005ED38[i].unk_B7 = 0;\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED81[i].unk_00 != 19) {\n            D_8005ED38[i].unk_B7 = 1;\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_800C756C.c",
+    "srcLine": 16
+  },
+  "func_800C732C": {
+    "source": "int func_800C732C(void) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000)) {\n            if (D_8005ED81[i].unk_00 != 18 && D_8005ED81[i].unk_00 != 19) {\n                return 1;\n            }\n        }\n    }\n    return 0;\n}",
+    "srcPath": "src/btlp/btlp_800C756C.c",
+    "srcLine": 28
+  },
+  "func_800C73C0": {
+    "source": "void func_800C73C0(u_int mask) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000)) {\n            D_8005ED98[i].actor->unk_00 |= mask;\n            *D_8005ED98[i].actor->unk_50 |= mask;\n            *D_8005ED98[i].actor->unk_5C |= mask;\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_800C756C.c",
+    "srcLine": 42
+  },
+  "func_800C7778": {
+    "source": "int func_800C7778(void) {\n    int i;\n\n    for (i = 0; i < 14; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED98[i].actor->unk_D1 != 0) {\n            return 0;\n        }\n    }\n    return 1;\n}",
+    "srcPath": "src/btlp/btlp_800C780C.c",
     "srcLine": 4
   }
 }
