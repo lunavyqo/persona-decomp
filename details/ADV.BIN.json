@@ -342,7 +342,7 @@
   "func_800A3CA8": {
     "source": "int func_800A3CA8(short arg0) {\n    int i;\n\n    for (i = 0; i < 40; i++) {\n        if (D_800BB96C[i] == arg0) {\n            return 1;\n        }\n    }\n    return 0;\n}",
     "srcPath": "src/adv/adv_800A3CA8.c",
-    "srcLine": 4
+    "srcLine": 5
   },
   "func_800A5D58": {
     "source": "int func_800A5D58(short arg0) {\n    /* Fixed non-linked 0x801F1DD8 work RAM (see include/ram.h). */\n    return D_801F1DD8[arg0 * 64] >= 8;\n}",
@@ -1548,5 +1548,15 @@
     "source": "int func_800AC658(void) {\n    u_short *src;\n    u_short *dst;\n    int i;\n    int count;\n    u_short value;\n    int id;\n\n    func_80090158();\n    func_80090134();\n    i = 0;\n    count = 0;\n    /* Fixed buffers at 0x801F267C and 0x800EAE4C (see include/ram.h). */\n    src = D_801F267C;\n    dst = D_800EAE4C;\n    while (i < 383) {\n        value = *src;\n        id = value & 0x1FF;\n        if (id != 0 && (D_800448CA[id].flags & 0x2000) != 0) {\n            *dst = value;\n            dst++;\n            count++;\n        }\n        i++;\n        src++;\n    }\n    return count;\n}",
     "srcPath": "src/adv/adv_800AC588.c",
     "srcLine": 37
+  },
+  "func_800A3CE4": {
+    "source": "int func_800A3CE4(int arg0, short index) {\n    int phase;\n    int type;\n    int col;\n    int row;\n\n    phase = D_800BB994[D_801F2B30 & 0xF];\n    type = D_80041C44[index * 0x38 + 0x27];\n    col = D_800BB9A7[type][phase];\n    row = D_800BB9A4[phase];\n    return D_800BBA5C[row * 7 + col];\n}",
+    "srcPath": "src/adv/adv_800A3CA8.c",
+    "srcLine": 16
+  },
+  "func_800A84D4": {
+    "source": "void func_800A84D4(void) {\n    int i;\n    int flag;\n    short result;\n\n    func_80069310(D_800EF580, 0, 10, 5, 40);\n    for (i = 0; i < 7; i++) {\n        result = func_800A85A4(i + 32);\n        flag = result == 0;\n        func_800911CC(D_800BB2FC[i + 32], D_800EF580 + i * 40, (u_short)(flag * 0xD7), 0);\n    }\n}",
+    "srcPath": "src/adv/adv_800A83F8.c",
+    "srcLine": 23
   }
 }

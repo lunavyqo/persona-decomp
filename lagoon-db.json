@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 12:46",
+  "generatedAt": "2026-12-29 12:47",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/lunavyqo/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1774,
+    "matchedFunctions": 1776,
     "totalBytes": 1950320,
-    "matchedBytes": 265060,
+    "matchedBytes": 265396,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -5608,7 +5608,15 @@
       "name": "func_800A3CE4",
       "addr": 2148154596,
       "size": 128,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800A3CA8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6.3",
+        "reasoning": "medium",
+        "harness": "Codex"
+      }
     },
     {
       "id": "ADV.BIN:0x800A3D64",
@@ -5984,7 +5992,15 @@
       "name": "func_800A84D4",
       "addr": 2148173012,
       "size": 208,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800A83F8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6.3",
+        "reasoning": "medium",
+        "harness": "Codex"
+      }
     },
     {
       "id": "ADV.BIN:0x800A85A4",
@@ -80817,7 +80833,7 @@
     {
       "id": "ADV.BIN:0x800BB9A7",
       "module": "ADV.BIN",
-      "name": "data_800BB9A7",
+      "name": "D_800BB9A7",
       "addr": 2148252071,
       "size": 729,
       "floor": "data"
