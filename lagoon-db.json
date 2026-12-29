@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 12:47",
+  "generatedAt": "2026-12-29 12:48",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/lunavyqo/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1776,
+    "matchedFunctions": 1778,
     "totalBytes": 1950320,
-    "matchedBytes": 265396,
+    "matchedBytes": 265720,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -46416,7 +46416,15 @@
       "name": "func_80076770",
       "addr": 2147968880,
       "size": 156,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007680C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6.3",
+        "reasoning": "medium",
+        "harness": "Codex"
+      }
     },
     {
       "id": "S2D.BIN:0x8007680C",
@@ -46808,7 +46816,15 @@
       "name": "func_8007AFF8",
       "addr": 2147987448,
       "size": 168,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8007B24C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6.3",
+        "reasoning": "medium",
+        "harness": "Codex"
+      }
     },
     {
       "id": "S2D.BIN:0x8007B0A0",
