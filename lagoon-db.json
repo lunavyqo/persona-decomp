@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 12:48",
+  "generatedAt": "2026-12-29 13:02",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/lunavyqo/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1778,
+    "matchedFunctions": 1780,
     "totalBytes": 1950320,
-    "matchedBytes": 265720,
+    "matchedBytes": 266036,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -23650,7 +23650,15 @@
       "name": "func_800724F8",
       "addr": 2147951864,
       "size": 188,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_800725B4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6.3",
+        "reasoning": "medium",
+        "harness": "Codex"
+      }
     },
     {
       "id": "CASINO.BIN:0x800725B4",
@@ -24592,7 +24600,15 @@
       "name": "func_800796F4",
       "addr": 2147981044,
       "size": 128,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80079618.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6.3",
+        "reasoning": "medium",
+        "harness": "Codex"
+      }
     },
     {
       "id": "CASINO.BIN:0x80079774",
