@@ -1228,5 +1228,15 @@
     "source": "int func_80083DD8(u_char card) {\n    if (card < 13 || (u_char)(card - 26) < 13) {\n        return 1;\n    }\n    if ((u_char)(card - 13) < 13 || (u_char)(card - 39) < 13) {\n        return 0;\n    }\n}",
     "srcPath": "src/casino/casino_8008394C.c",
     "srcLine": 164
+  },
+  "func_8006C1C0": {
+    "source": "void func_8006C1C0(arg0, arg1, arg2, arg3, arg4, arg5) u_char *arg0;\nint arg1, arg2, arg3;\nu_short arg4, arg5;\n{\n    D_800A9924.unk_00 = arg1;\n    D_800A9924.unk_02 = arg2;\n    D_800A9924.unk_04 = arg3;\n    D_800A9924.unk_08 = arg0;\n    D_800A9924.unk_06 = arg4;\n    D_800A9924.unk_0C = arg5;\n    func_8006C234(D_800A9924);\n}",
+    "srcPath": "src/casino/casino_8006C16C.c",
+    "srcLine": 16
+  },
+  "func_80085BBC": {
+    "source": "void func_80085BBC(u_char flag) {\n    int index;\n\n    index = D_800A9C08;\n    func_8006B51C(\n        index + 153, 1,\n        func_8002C43C(D_8009B0F4[flag == 0][index].unk_08, D_8009B0F4[flag == 0][index].unk_0A));\n    func_8006D9D8(&D_8009B0F4[flag == 0][index]);\n}",
+    "srcPath": "src/casino/casino_80085B2C.c",
+    "srcLine": 19
   }
 }

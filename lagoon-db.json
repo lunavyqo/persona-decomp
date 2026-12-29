@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1772,
+    "matchedFunctions": 1774,
     "totalBytes": 1950320,
-    "matchedBytes": 264768,
+    "matchedBytes": 265060,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -22946,7 +22946,15 @@
       "name": "func_8006C1C0",
       "addr": 2147926464,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_8006C16C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6.3",
+        "reasoning": "medium",
+        "harness": "Codex"
+      }
     },
     {
       "id": "CASINO.BIN:0x8006C234",
@@ -26054,7 +26062,15 @@
       "name": "func_80085BBC",
       "addr": 2148031420,
       "size": 176,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80085B2C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6.3",
+        "reasoning": "medium",
+        "harness": "Codex"
+      }
     },
     {
       "id": "CASINO.BIN:0x80085C6C",
@@ -144361,7 +144377,7 @@
     {
       "id": "CASINO.BIN:0x800A9924",
       "module": "CASINO.BIN",
-      "name": "data_800A9924",
+      "name": "D_800A9924",
       "addr": 2148178212,
       "size": 2,
       "floor": "data"
@@ -144633,7 +144649,7 @@
     {
       "id": "CASINO.BIN:0x800A9C08",
       "module": "CASINO.BIN",
-      "name": "data_800A9C08",
+      "name": "D_800A9C08",
       "addr": 2148178952,
       "size": 1,
       "floor": "data"
