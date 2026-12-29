@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 13:02",
+  "generatedAt": "2026-12-29 13:05",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/lunavyqo/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1780,
+    "matchedFunctions": 1782,
     "totalBytes": 1950320,
-    "matchedBytes": 266036,
+    "matchedBytes": 266436,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -27844,7 +27844,15 @@
       "name": "func_80068DDC",
       "addr": 2147913180,
       "size": 184,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80068E94.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6.3",
+        "reasoning": "medium",
+        "harness": "Codex"
+      }
     },
     {
       "id": "DNG.BIN:0x80068E94",
@@ -28028,7 +28036,15 @@
       "name": "func_8006ABE4",
       "addr": 2147920868,
       "size": 216,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8006ABE4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "GPT-6.3",
+        "reasoning": "medium",
+        "harness": "Codex"
+      }
     },
     {
       "id": "DNG.BIN:0x8006ACBC",
@@ -148833,7 +148849,7 @@
     {
       "id": "DNG.BIN:0x8009A980",
       "module": "DNG.BIN",
-      "name": "data_8009A980",
+      "name": "D_8009A980",
       "addr": 2148116864,
       "size": 16,
       "floor": "data"
@@ -148841,7 +148857,7 @@
     {
       "id": "DNG.BIN:0x8009A990",
       "module": "DNG.BIN",
-      "name": "data_8009A990",
+      "name": "D_8009A990",
       "addr": 2148116880,
       "size": 16,
       "floor": "data"
@@ -155105,7 +155121,7 @@
     {
       "id": "DNG.BIN:0x800A1490",
       "module": "DNG.BIN",
-      "name": "data_800A1490",
+      "name": "D_800A1490",
       "addr": 2148144272,
       "size": 4,
       "floor": "data"
@@ -155113,7 +155129,7 @@
     {
       "id": "DNG.BIN:0x800A1494",
       "module": "DNG.BIN",
-      "name": "data_800A1494",
+      "name": "D_800A1494",
       "addr": 2148144276,
       "size": 4,
       "floor": "data"

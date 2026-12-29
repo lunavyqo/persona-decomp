@@ -637,7 +637,7 @@
   "func_80068E94": {
     "source": "void func_80068E94(u_char *arg0) {\n    int i;\n    u_char byte4;\n    u_char byte8;\n    u_char byte12;\n\n    for (i = 0; i < 9; i++) {\n        if (arg0[0] == 0) {\n            arg0[0] += 0x4F;\n            arg0[4] += 0x4F;\n            arg0[8] += 0x4F;\n            arg0[0xC] += 0x4F;\n        } else {\n            arg0[0] -= 1;\n            byte4 = arg0[4] - 1;\n            byte8 = arg0[8] - 1;\n            byte12 = arg0[0xC] - 1;\n            arg0[4] = byte4;\n            arg0[8] = byte8;\n            arg0[0xC] = byte12;\n        }\n        arg0 += 0x20;\n    }\n}",
     "srcPath": "src/dng/dng_80068E94.c",
-    "srcLine": 4
+    "srcLine": 21
   },
   "func_80069D7C": {
     "source": "void func_80069D7C(void) {\n    u_char *base;\n\n    base = D_80130000;\n    func_800712A0((u_long *)(base + *D_800A1BD4), 0, 0x1E1, D_801DD000[*(int *)D_801DD000]);\n    func_8002D0BC(0);\n    func_80071198((u_long *)(base + D_800A1EC8[2]), 0);\n    func_80071198((u_long *)(base + D_800A1EC8[3]), 0);\n    func_8002D0BC(0);\n    func_8006E9CC(1);\n    D_8009A8FD = 0;\n    func_80069E38();\n    func_8006BA9C();\n}",
@@ -1167,6 +1167,16 @@
   "func_8009A6FC": {
     "source": "u_char func_8009A6FC(short arg0) {\n    u_char *base;\n    u_char value;\n\n    base = D_801F2A48;\n    value = base[arg0 / 8];\n    value &= 1 << (arg0 & 7);\n    return value;\n}",
     "srcPath": "src/dng/dng_8009A734.c",
+    "srcLine": 5
+  },
+  "func_80068DDC": {
+    "source": "void func_80068DDC(int index, int row, int period) {\n    DngShortRow *a;\n    DngShortRow *b;\n\n    if (D_8009A980[index]++ == period) {\n        /* Bit 1 toggle alternates the halfword offset between 0 and -2. */\n        D_8009A990[index] ^= -2;\n        D_8009A980[index] = 0;\n    }\n    a = D_800A1490;\n    b = D_800A1494;\n    a[row][0] += D_8009A990[index];\n    a[row][1] += D_8009A990[index];\n    b[row][1] += D_8009A990[index];\n    b[row][2] += D_8009A990[index];\n}",
+    "srcPath": "src/dng/dng_80068E94.c",
+    "srcLine": 4
+  },
+  "func_8006ABE4": {
+    "source": "void func_8006ABE4(int direction) {\n    int delta;\n    int i;\n\n    func_8001BAD8(D_800A1978, 0, 240);\n    delta = -10;\n    for (i = 0; i < 4; i++) {\n        /* Bit 2 toggle flips the -10/+10 offset with the retail xor. */\n        delta ^= -4;\n        func_8006A0C8();\n        D_800A1B7C->unk_1584 -= direction * (delta + 15);\n        D_800A1B7C->unk_1590 = D_800A1B7C->unk_1584;\n        func_8006706C();\n    }\n    D_800A1B7C->unk_1584 = D_800A1ADC[1] - direction * 75;\n    D_800A1B7C->unk_1590 = D_800A1B7C->unk_1584;\n    func_8001BAD8(D_800A1978, 0, 112);\n}",
+    "srcPath": "src/dng/dng_8006ABE4.c",
     "srcLine": 5
   }
 }
