@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 13:05",
+  "generatedAt": "2026-12-30 16:45",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/lunavyqo/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 1782,
+    "matchedFunctions": 2012,
     "totalBytes": 1950320,
-    "matchedBytes": 266436,
+    "matchedBytes": 278024,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -12610,7 +12610,15 @@
       "name": "func_80077F38",
       "addr": 2147974968,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80077F38.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "BTLP.BIN:0x80077FA0",
@@ -13400,7 +13408,15 @@
       "name": "func_8007CC30",
       "addr": 2147994672,
       "size": 64,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8007CC30.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "BTLP.BIN:0x8007CC70",
@@ -15062,7 +15078,15 @@
       "name": "func_8008F490",
       "addr": 2148070544,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8008F490.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "BTLP.BIN:0x8008F4F4",
@@ -15318,7 +15342,15 @@
       "name": "func_80093CD8",
       "addr": 2148089048,
       "size": 88,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80093CD8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "BTLP.BIN:0x80093D30",
@@ -15326,7 +15358,15 @@
       "name": "func_80093D30",
       "addr": 2148089136,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80093D30.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "BTLP.BIN:0x80093DA4",
@@ -15414,7 +15454,15 @@
       "name": "func_8009498C",
       "addr": 2148092300,
       "size": 92,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8009498C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "BTLP.BIN:0x800949E8",
@@ -18068,7 +18116,15 @@
       "name": "func_800AEBB8",
       "addr": 2148199352,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800AEBB8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "BTLP.BIN:0x800AEC20",
@@ -18076,7 +18132,15 @@
       "name": "func_800AEC20",
       "addr": 2148199456,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800AEC20.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "BTLP.BIN:0x800AEC94",
@@ -33546,7 +33610,15 @@
       "name": "func_80083390",
       "addr": 2148021136,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80083390.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800833B4",
@@ -33610,7 +33682,15 @@
       "name": "func_80083858",
       "addr": 2148022360,
       "size": 60,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80083858.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80083894",
@@ -33634,7 +33714,15 @@
       "name": "func_80083F50",
       "addr": 2148024144,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80083F50.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80083F80",
@@ -33666,7 +33754,15 @@
       "name": "func_80084094",
       "addr": 2148024468,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80084094.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800840C8",
@@ -33706,7 +33802,15 @@
       "name": "func_800846C8",
       "addr": 2148026056,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800846C8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80084734",
@@ -33730,7 +33834,15 @@
       "name": "func_800847F0",
       "addr": 2148026352,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800847F0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80084800",
@@ -33738,7 +33850,15 @@
       "name": "func_80084800",
       "addr": 2148026368,
       "size": 92,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80084800.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008485C",
@@ -33786,7 +33906,15 @@
       "name": "func_80084B84",
       "addr": 2148027268,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80084B84.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80084BE8",
@@ -33898,7 +34026,15 @@
       "name": "func_80085684",
       "addr": 2148030084,
       "size": 68,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80085684.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800856C8",
@@ -33914,7 +34050,15 @@
       "name": "func_800856F0",
       "addr": 2148030192,
       "size": 88,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800856F0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80085748",
@@ -33978,7 +34122,15 @@
       "name": "func_80085D68",
       "addr": 2148031848,
       "size": 24,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80085D68.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80085D80",
@@ -34018,7 +34170,15 @@
       "name": "func_80086570",
       "addr": 2148033904,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80086570.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80086598",
@@ -34026,7 +34186,15 @@
       "name": "func_80086598",
       "addr": 2148033944,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80086598.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800865AC",
@@ -34034,7 +34202,15 @@
       "name": "func_800865AC",
       "addr": 2148033964,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800865AC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800865FC",
@@ -34042,7 +34218,15 @@
       "name": "func_800865FC",
       "addr": 2148034044,
       "size": 76,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800865FC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80086648",
@@ -34050,7 +34234,15 @@
       "name": "func_80086648",
       "addr": 2148034120,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80086648.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80086678",
@@ -34058,7 +34250,15 @@
       "name": "func_80086678",
       "addr": 2148034168,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80086678.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008669C",
@@ -34098,7 +34298,15 @@
       "name": "func_80086F00",
       "addr": 2148036352,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80086F00.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80086F34",
@@ -34122,7 +34330,15 @@
       "name": "func_8008717C",
       "addr": 2148036988,
       "size": 44,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008717C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800871A8",
@@ -34138,7 +34354,15 @@
       "name": "func_800871B8",
       "addr": 2148037048,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800871B8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800871EC",
@@ -34218,7 +34442,15 @@
       "name": "func_80087B18",
       "addr": 2148039448,
       "size": 64,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087B18.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087B58",
@@ -34226,7 +34458,15 @@
       "name": "func_80087B58",
       "addr": 2148039512,
       "size": 28,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087B58.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087B74",
@@ -34250,7 +34490,15 @@
       "name": "func_80087BCC",
       "addr": 2148039628,
       "size": 60,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087BCC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087C08",
@@ -34258,7 +34506,15 @@
       "name": "func_80087C08",
       "addr": 2148039688,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087C08.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087C2C",
@@ -34266,7 +34522,15 @@
       "name": "func_80087C2C",
       "addr": 2148039724,
       "size": 24,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087C2C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087C44",
@@ -34282,7 +34546,15 @@
       "name": "func_80087C6C",
       "addr": 2148039788,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087C6C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087C94",
@@ -34290,7 +34562,15 @@
       "name": "func_80087C94",
       "addr": 2148039828,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087C94.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087CA8",
@@ -34298,7 +34578,15 @@
       "name": "func_80087CA8",
       "addr": 2148039848,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087CA8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087CBC",
@@ -34306,7 +34594,15 @@
       "name": "func_80087CBC",
       "addr": 2148039868,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087CBC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087CD0",
@@ -34314,7 +34610,15 @@
       "name": "func_80087CD0",
       "addr": 2148039888,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087CD0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087CE4",
@@ -34330,7 +34634,15 @@
       "name": "func_80087CF8",
       "addr": 2148039928,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087CF8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087D0C",
@@ -34362,7 +34674,15 @@
       "name": "func_80087D48",
       "addr": 2148040008,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087D48.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087D5C",
@@ -34370,7 +34690,15 @@
       "name": "func_80087D5C",
       "addr": 2148040028,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087D5C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087D70",
@@ -34378,7 +34706,15 @@
       "name": "func_80087D70",
       "addr": 2148040048,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087D70.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087D84",
@@ -34394,7 +34730,15 @@
       "name": "func_80087D98",
       "addr": 2148040088,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087D98.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087DAC",
@@ -34402,7 +34746,15 @@
       "name": "func_80087DAC",
       "addr": 2148040108,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087DAC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087DC0",
@@ -34418,7 +34770,15 @@
       "name": "func_80087DD4",
       "addr": 2148040148,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087DD4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087DE8",
@@ -34426,7 +34786,15 @@
       "name": "func_80087DE8",
       "addr": 2148040168,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087DE8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087E08",
@@ -34442,7 +34810,15 @@
       "name": "func_80087E28",
       "addr": 2148040232,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087E28.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087E48",
@@ -34450,7 +34826,15 @@
       "name": "func_80087E48",
       "addr": 2148040264,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087E48.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087E68",
@@ -34458,7 +34842,15 @@
       "name": "func_80087E68",
       "addr": 2148040296,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087E68.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087E7C",
@@ -34466,7 +34858,15 @@
       "name": "func_80087E7C",
       "addr": 2148040316,
       "size": 28,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087E7C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087E98",
@@ -34482,7 +34882,15 @@
       "name": "func_80087F4C",
       "addr": 2148040524,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087F4C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087FB0",
@@ -34490,7 +34898,15 @@
       "name": "func_80087FB0",
       "addr": 2148040624,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80087FB0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80087FE8",
@@ -34546,7 +34962,15 @@
       "name": "func_80088478",
       "addr": 2148041848,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80088478.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80088488",
@@ -34578,7 +35002,15 @@
       "name": "func_800885A4",
       "addr": 2148042148,
       "size": 76,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800885A4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800885F0",
@@ -34610,7 +35042,15 @@
       "name": "func_80088764",
       "addr": 2148042596,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80088764.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80088784",
@@ -34618,7 +35058,15 @@
       "name": "func_80088784",
       "addr": 2148042628,
       "size": 24,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80088784.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800887A4",
@@ -34658,7 +35106,15 @@
       "name": "func_80088874",
       "addr": 2148042868,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80088874.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800888A4",
@@ -34674,7 +35130,15 @@
       "name": "func_80088934",
       "addr": 2148043060,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80088934.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008895C",
@@ -34682,7 +35146,15 @@
       "name": "func_8008895C",
       "addr": 2148043100,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008895C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80088984",
@@ -34690,7 +35162,15 @@
       "name": "func_80088984",
       "addr": 2148043140,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80088984.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800889AC",
@@ -34714,7 +35194,15 @@
       "name": "func_800889CC",
       "addr": 2148043212,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800889CC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800889DC",
@@ -34722,7 +35210,15 @@
       "name": "func_800889DC",
       "addr": 2148043228,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800889DC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800889EC",
@@ -34730,7 +35226,15 @@
       "name": "func_800889EC",
       "addr": 2148043244,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800889EC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800889FC",
@@ -34746,7 +35250,15 @@
       "name": "func_80088A68",
       "addr": 2148043368,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80088A68.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80088A88",
@@ -34778,7 +35290,15 @@
       "name": "func_80088B08",
       "addr": 2148043528,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80088B08.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80088B28",
@@ -34834,7 +35354,15 @@
       "name": "func_80088F20",
       "addr": 2148044576,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80088F20.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80088F44",
@@ -34858,7 +35386,15 @@
       "name": "func_80088F8C",
       "addr": 2148044684,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80088F8C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80088FAC",
@@ -34938,7 +35474,15 @@
       "name": "func_8008A298",
       "addr": 2148049560,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008A298.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008A2E8",
@@ -34986,7 +35530,15 @@
       "name": "func_8008A830",
       "addr": 2148050992,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008A830.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008A880",
@@ -35002,7 +35554,15 @@
       "name": "func_8008AB60",
       "addr": 2148051808,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008AB60.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008AB84",
@@ -35034,7 +35594,15 @@
       "name": "func_8008B1AC",
       "addr": 2148053420,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008B1AC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008B218",
@@ -35114,7 +35682,15 @@
       "name": "func_8008B9AC",
       "addr": 2148055468,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008B9AC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008B9CC",
@@ -35138,7 +35714,15 @@
       "name": "func_8008BABC",
       "addr": 2148055740,
       "size": 96,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008BABC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008BB1C",
@@ -35178,7 +35762,15 @@
       "name": "func_8008BD64",
       "addr": 2148056420,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008BD64.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008BD84",
@@ -35194,7 +35786,15 @@
       "name": "func_8008C6F4",
       "addr": 2148058868,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008C6F4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008C728",
@@ -35306,7 +35906,15 @@
       "name": "func_8008CC18",
       "addr": 2148060184,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008CC18.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008CC48",
@@ -35322,7 +35930,15 @@
       "name": "func_8008CC7C",
       "addr": 2148060284,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008CC7C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008CCAC",
@@ -35346,7 +35962,15 @@
       "name": "func_8008CD0C",
       "addr": 2148060428,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008CD0C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008CD1C",
@@ -35354,7 +35978,15 @@
       "name": "func_8008CD1C",
       "addr": 2148060444,
       "size": 24,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008CD1C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008CD34",
@@ -35410,7 +36042,15 @@
       "name": "func_8008D29C",
       "addr": 2148061852,
       "size": 44,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008D29C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008D2C8",
@@ -35474,7 +36114,15 @@
       "name": "func_8008D3E0",
       "addr": 2148062176,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008D3E0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008D458",
@@ -35482,7 +36130,15 @@
       "name": "func_8008D458",
       "addr": 2148062296,
       "size": 44,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008D458.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008D484",
@@ -35490,7 +36146,15 @@
       "name": "func_8008D484",
       "addr": 2148062340,
       "size": 44,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008D484.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008D4B0",
@@ -35530,7 +36194,15 @@
       "name": "func_8008D758",
       "addr": 2148063064,
       "size": 24,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008D758.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008D770",
@@ -35538,7 +36210,15 @@
       "name": "func_8008D770",
       "addr": 2148063088,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008D770.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008D780",
@@ -35618,7 +36298,15 @@
       "name": "func_8008E240",
       "addr": 2148065856,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008E240.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008E2B8",
@@ -35682,7 +36370,15 @@
       "name": "func_8008ECE0",
       "addr": 2148068576,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008ECE0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008ED58",
@@ -35690,7 +36386,15 @@
       "name": "func_8008ED58",
       "addr": 2148068696,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008ED58.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008EDD0",
@@ -35738,7 +36442,15 @@
       "name": "func_8008FAEC",
       "addr": 2148072172,
       "size": 92,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8008FAEC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8008FB48",
@@ -35834,7 +36546,15 @@
       "name": "func_80090280",
       "addr": 2148074112,
       "size": 64,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80090280.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800902C0",
@@ -35858,7 +36578,15 @@
       "name": "func_800903B0",
       "addr": 2148074416,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800903B0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800903E8",
@@ -35874,7 +36602,15 @@
       "name": "func_8009041C",
       "addr": 2148074524,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8009041C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80090450",
@@ -36002,7 +36738,15 @@
       "name": "func_8009138C",
       "addr": 2148078476,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8009138C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800913C4",
@@ -36010,7 +36754,15 @@
       "name": "func_800913C4",
       "addr": 2148078532,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800913C4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800913F8",
@@ -36026,7 +36778,15 @@
       "name": "func_80091564",
       "addr": 2148078948,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80091564.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8009158C",
@@ -36074,7 +36834,15 @@
       "name": "func_8009183C",
       "addr": 2148079676,
       "size": 88,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8009183C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80091894",
@@ -36090,7 +36858,15 @@
       "name": "func_800918C8",
       "addr": 2148079816,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800918C8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800918FC",
@@ -36098,7 +36874,15 @@
       "name": "func_800918FC",
       "addr": 2148079868,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800918FC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80091930",
@@ -36130,7 +36914,15 @@
       "name": "func_80091E24",
       "addr": 2148081188,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80091E24.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80091E34",
@@ -36138,7 +36930,15 @@
       "name": "func_80091E34",
       "addr": 2148081204,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80091E34.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80091E48",
@@ -36178,7 +36978,15 @@
       "name": "func_800922F4",
       "addr": 2148082420,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800922F4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80092304",
@@ -36194,7 +37002,15 @@
       "name": "func_80092324",
       "addr": 2148082468,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80092324.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80092344",
@@ -36218,7 +37034,15 @@
       "name": "func_8009241C",
       "addr": 2148082716,
       "size": 64,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8009241C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8009245C",
@@ -36298,7 +37122,15 @@
       "name": "func_80093948",
       "addr": 2148088136,
       "size": 8,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80093948.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80093950",
@@ -36306,7 +37138,15 @@
       "name": "func_80093950",
       "addr": 2148088144,
       "size": 8,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80093950.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80093958",
@@ -36456,7 +37296,15 @@
       "name": "func_80095A08",
       "addr": 2148096520,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80095A08.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80095A74",
@@ -36464,7 +37312,15 @@
       "name": "func_80095A74",
       "addr": 2148096628,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80095A74.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80095AC4",
@@ -36472,7 +37328,15 @@
       "name": "func_80095AC4",
       "addr": 2148096708,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80095AC4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80095B14",
@@ -36496,7 +37360,15 @@
       "name": "func_80095CCC",
       "addr": 2148097228,
       "size": 84,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80095CCC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80095D20",
@@ -36592,7 +37464,15 @@
       "name": "func_8009706C",
       "addr": 2148102252,
       "size": 108,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8009706C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x800970D8",
@@ -36624,7 +37504,15 @@
       "name": "func_80097244",
       "addr": 2148102724,
       "size": 84,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80097244.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80097298",
@@ -36640,7 +37528,15 @@
       "name": "func_80097474",
       "addr": 2148103284,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80097474.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80097494",
@@ -36752,7 +37648,15 @@
       "name": "func_800986E0",
       "addr": 2148108000,
       "size": 60,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800986E0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8009871C",
@@ -36760,7 +37664,15 @@
       "name": "func_8009871C",
       "addr": 2148108060,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_8009871C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80098740",
@@ -36792,7 +37704,15 @@
       "name": "func_800987DC",
       "addr": 2148108252,
       "size": 88,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800987DC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80098834",
@@ -36800,7 +37720,15 @@
       "name": "func_80098834",
       "addr": 2148108340,
       "size": 84,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80098834.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80098888",
@@ -36864,7 +37792,15 @@
       "name": "func_800990E4",
       "addr": 2148110564,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_800990E4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x8009915C",
@@ -36904,7 +37840,15 @@
       "name": "func_80099CE8",
       "addr": 2148113640,
       "size": 96,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80099CE8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80099D48",
@@ -36920,7 +37864,15 @@
       "name": "func_80099D84",
       "addr": 2148113796,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80099D84.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80099DB8",
@@ -36952,7 +37904,15 @@
       "name": "func_80099E9C",
       "addr": 2148114076,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/end/end_80099E9C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "END.EXE:0x80099EAC",
@@ -37212,7 +38172,15 @@
       "name": "func_800819A4",
       "addr": 2148014500,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800819A4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800819C4",
@@ -37284,7 +38252,15 @@
       "name": "func_80081E8C",
       "addr": 2148015756,
       "size": 60,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80081E8C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80081EC8",
@@ -37300,7 +38276,15 @@
       "name": "func_80082554",
       "addr": 2148017492,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80082554.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80082584",
@@ -37308,7 +38292,15 @@
       "name": "func_80082584",
       "addr": 2148017540,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80082584.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800825B4",
@@ -37316,7 +38308,15 @@
       "name": "func_800825B4",
       "addr": 2148017588,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800825B4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80082604",
@@ -37396,7 +38396,15 @@
       "name": "func_80082E14",
       "addr": 2148019732,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80082E14.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80082E24",
@@ -37404,7 +38412,15 @@
       "name": "func_80082E24",
       "addr": 2148019748,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80082E24.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80082E34",
@@ -37412,7 +38428,15 @@
       "name": "func_80082E34",
       "addr": 2148019764,
       "size": 92,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80082E34.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80082E90",
@@ -37460,7 +38484,15 @@
       "name": "func_800831B8",
       "addr": 2148020664,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800831B8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008321C",
@@ -37492,7 +38524,15 @@
       "name": "func_80083430",
       "addr": 2148021296,
       "size": 96,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80083430.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80083490",
@@ -37500,7 +38540,15 @@
       "name": "func_80083490",
       "addr": 2148021392,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80083490.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80083504",
@@ -37524,7 +38572,15 @@
       "name": "func_800836A4",
       "addr": 2148021924,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800836A4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800836DC",
@@ -37540,7 +38596,15 @@
       "name": "func_80083B8C",
       "addr": 2148023180,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80083B8C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80083BC4",
@@ -37548,7 +38612,15 @@
       "name": "func_80083BC4",
       "addr": 2148023236,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80083BC4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80083BF8",
@@ -37572,7 +38644,15 @@
       "name": "func_80083CB8",
       "addr": 2148023480,
       "size": 68,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80083CB8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80083CFC",
@@ -37588,7 +38668,15 @@
       "name": "func_80083D24",
       "addr": 2148023588,
       "size": 88,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80083D24.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80083D7C",
@@ -37652,7 +38740,15 @@
       "name": "func_8008439C",
       "addr": 2148025244,
       "size": 24,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008439C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800843B4",
@@ -37692,7 +38788,15 @@
       "name": "func_80084BA4",
       "addr": 2148027300,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80084BA4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80084BCC",
@@ -37700,7 +38804,15 @@
       "name": "func_80084BCC",
       "addr": 2148027340,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80084BCC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80084BE0",
@@ -37708,7 +38820,15 @@
       "name": "func_80084BE0",
       "addr": 2148027360,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80084BE0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80084C30",
@@ -37716,7 +38836,15 @@
       "name": "func_80084C30",
       "addr": 2148027440,
       "size": 76,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80084C30.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80084C7C",
@@ -37724,7 +38852,15 @@
       "name": "func_80084C7C",
       "addr": 2148027516,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80084C7C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80084CAC",
@@ -37772,7 +38908,15 @@
       "name": "func_80085534",
       "addr": 2148029748,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80085534.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80085568",
@@ -37812,7 +38956,15 @@
       "name": "func_800857EC",
       "addr": 2148030444,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800857EC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80085820",
@@ -37836,7 +38988,15 @@
       "name": "func_800859F0",
       "addr": 2148030960,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800859F0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80085A68",
@@ -37884,7 +39044,15 @@
       "name": "func_80085FD0",
       "addr": 2148032464,
       "size": 64,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80085FD0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086010",
@@ -37900,7 +39068,15 @@
       "name": "func_8008602C",
       "addr": 2148032556,
       "size": 28,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008602C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086048",
@@ -37924,7 +39100,15 @@
       "name": "func_800860C0",
       "addr": 2148032704,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800860C0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800860E4",
@@ -37932,7 +39116,15 @@
       "name": "func_800860E4",
       "addr": 2148032740,
       "size": 24,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800860E4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800860FC",
@@ -37940,7 +39132,15 @@
       "name": "func_800860FC",
       "addr": 2148032764,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800860FC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086124",
@@ -37948,7 +39148,15 @@
       "name": "func_80086124",
       "addr": 2148032804,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086124.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008614C",
@@ -37956,7 +39164,15 @@
       "name": "func_8008614C",
       "addr": 2148032844,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008614C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086160",
@@ -37964,7 +39180,15 @@
       "name": "func_80086160",
       "addr": 2148032864,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086160.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086174",
@@ -37972,7 +39196,15 @@
       "name": "func_80086174",
       "addr": 2148032884,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086174.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086188",
@@ -37980,7 +39212,15 @@
       "name": "func_80086188",
       "addr": 2148032904,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086188.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008619C",
@@ -37988,7 +39228,15 @@
       "name": "func_8008619C",
       "addr": 2148032924,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008619C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800861B0",
@@ -37996,7 +39244,15 @@
       "name": "func_800861B0",
       "addr": 2148032944,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800861B0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800861C4",
@@ -38004,7 +39260,15 @@
       "name": "func_800861C4",
       "addr": 2148032964,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800861C4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800861D8",
@@ -38036,7 +39300,15 @@
       "name": "func_80086214",
       "addr": 2148033044,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086214.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086228",
@@ -38044,7 +39316,15 @@
       "name": "func_80086228",
       "addr": 2148033064,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086228.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008623C",
@@ -38052,7 +39332,15 @@
       "name": "func_8008623C",
       "addr": 2148033084,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008623C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086250",
@@ -38060,7 +39348,15 @@
       "name": "func_80086250",
       "addr": 2148033104,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086250.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086264",
@@ -38068,7 +39364,15 @@
       "name": "func_80086264",
       "addr": 2148033124,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086264.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086278",
@@ -38076,7 +39380,15 @@
       "name": "func_80086278",
       "addr": 2148033144,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086278.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008628C",
@@ -38084,7 +39396,15 @@
       "name": "func_8008628C",
       "addr": 2148033164,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008628C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800862A0",
@@ -38092,7 +39412,15 @@
       "name": "func_800862A0",
       "addr": 2148033184,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800862A0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800862C0",
@@ -38108,7 +39436,15 @@
       "name": "func_800862E0",
       "addr": 2148033248,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800862E0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086300",
@@ -38116,7 +39452,15 @@
       "name": "func_80086300",
       "addr": 2148033280,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086300.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086320",
@@ -38124,7 +39468,15 @@
       "name": "func_80086320",
       "addr": 2148033312,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086320.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086334",
@@ -38148,7 +39500,15 @@
       "name": "func_80086404",
       "addr": 2148033540,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086404.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086468",
@@ -38180,7 +39540,15 @@
       "name": "func_800866CC",
       "addr": 2148034252,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800866CC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800866DC",
@@ -38212,7 +39580,15 @@
       "name": "func_80086930",
       "addr": 2148034864,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086930.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086940",
@@ -38228,7 +39604,15 @@
       "name": "func_800869E0",
       "addr": 2148035040,
       "size": 76,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800869E0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086A2C",
@@ -38244,7 +39628,15 @@
       "name": "func_80086AAC",
       "addr": 2148035244,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086AAC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086ACC",
@@ -38316,7 +39708,15 @@
       "name": "func_80086CA4",
       "addr": 2148035748,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086CA4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086CCC",
@@ -38340,7 +39740,15 @@
       "name": "func_80086D04",
       "addr": 2148035844,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086D04.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086D14",
@@ -38348,7 +39756,15 @@
       "name": "func_80086D14",
       "addr": 2148035860,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086D14.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086D24",
@@ -38356,7 +39772,15 @@
       "name": "func_80086D24",
       "addr": 2148035876,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086D24.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086D34",
@@ -38364,7 +39788,15 @@
       "name": "func_80086D34",
       "addr": 2148035892,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086D34.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086D44",
@@ -38388,7 +39820,15 @@
       "name": "func_80086DD0",
       "addr": 2148036048,
       "size": 24,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086DD0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086DE8",
@@ -38404,7 +39844,15 @@
       "name": "func_80086E1C",
       "addr": 2148036124,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086E1C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086E50",
@@ -38412,7 +39860,15 @@
       "name": "func_80086E50",
       "addr": 2148036176,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086E50.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086E70",
@@ -38420,7 +39876,15 @@
       "name": "func_80086E70",
       "addr": 2148036208,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086E70.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086E90",
@@ -38428,7 +39892,15 @@
       "name": "func_80086E90",
       "addr": 2148036240,
       "size": 24,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80086E90.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80086EA8",
@@ -38468,7 +39940,15 @@
       "name": "func_80087268",
       "addr": 2148037224,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80087268.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008728C",
@@ -38476,7 +39956,15 @@
       "name": "func_8008728C",
       "addr": 2148037260,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008728C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800872B0",
@@ -38492,7 +39980,15 @@
       "name": "func_800872D4",
       "addr": 2148037332,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800872D4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800872F4",
@@ -38572,7 +40068,15 @@
       "name": "func_800885E0",
       "addr": 2148042208,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800885E0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80088630",
@@ -38620,7 +40124,15 @@
       "name": "func_80088B78",
       "addr": 2148043640,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80088B78.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80088BC8",
@@ -38636,7 +40148,15 @@
       "name": "func_80088EA8",
       "addr": 2148044456,
       "size": 36,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80088EA8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80088ECC",
@@ -38676,7 +40196,15 @@
       "name": "func_80089560",
       "addr": 2148046176,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80089560.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80089594",
@@ -38684,7 +40212,15 @@
       "name": "func_80089594",
       "addr": 2148046228,
       "size": 100,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80089594.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800895F8",
@@ -38732,7 +40268,15 @@
       "name": "func_80089C48",
       "addr": 2148047944,
       "size": 24,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80089C48.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80089C60",
@@ -38756,7 +40300,15 @@
       "name": "func_80089D14",
       "addr": 2148048148,
       "size": 96,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80089D14.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80089D74",
@@ -38796,7 +40348,15 @@
       "name": "func_80089FA8",
       "addr": 2148048808,
       "size": 64,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80089FA8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80089FE8",
@@ -38828,7 +40388,15 @@
       "name": "func_8008AA3C",
       "addr": 2148051516,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008AA3C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008AA70",
@@ -38852,7 +40420,15 @@
       "name": "func_8008AC7C",
       "addr": 2148052092,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008AC7C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008ACAC",
@@ -38940,7 +40516,15 @@
       "name": "func_8008AF60",
       "addr": 2148052832,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008AF60.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008AF90",
@@ -38980,7 +40564,15 @@
       "name": "func_8008B054",
       "addr": 2148053076,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008B054.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008B064",
@@ -39108,7 +40700,15 @@
       "name": "func_8008B728",
       "addr": 2148054824,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008B728.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008B7A0",
@@ -39116,7 +40716,15 @@
       "name": "func_8008B7A0",
       "addr": 2148054944,
       "size": 44,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008B7A0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008B7CC",
@@ -39124,7 +40732,15 @@
       "name": "func_8008B7CC",
       "addr": 2148054988,
       "size": 44,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008B7CC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008B7F8",
@@ -39132,7 +40748,15 @@
       "name": "func_8008B7F8",
       "addr": 2148055032,
       "size": 80,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008B7F8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008B848",
@@ -39156,7 +40780,15 @@
       "name": "func_8008BA74",
       "addr": 2148055668,
       "size": 44,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008BA74.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008BAA0",
@@ -39172,7 +40804,15 @@
       "name": "func_8008BAB8",
       "addr": 2148055736,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008BAB8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008BAC8",
@@ -39196,7 +40836,15 @@
       "name": "func_8008BC58",
       "addr": 2148056152,
       "size": 48,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008BC58.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008BC88",
@@ -39276,7 +40924,15 @@
       "name": "func_8008C230",
       "addr": 2148057648,
       "size": 52,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008C230.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008C264",
@@ -39292,7 +40948,15 @@
       "name": "func_8008C298",
       "addr": 2148057752,
       "size": 56,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008C298.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008C2D0",
@@ -39332,7 +40996,15 @@
       "name": "func_8008CB6C",
       "addr": 2148060012,
       "size": 44,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008CB6C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008CB98",
@@ -39372,7 +41044,15 @@
       "name": "func_8008D0AC",
       "addr": 2148061356,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008D0AC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008D124",
@@ -39492,7 +41172,15 @@
       "name": "func_8008E958",
       "addr": 2148067672,
       "size": 92,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008E958.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008E9B4",
@@ -39524,7 +41212,15 @@
       "name": "func_8008ECB4",
       "addr": 2148068532,
       "size": 40,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008ECB4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008ECDC",
@@ -39532,7 +41228,15 @@
       "name": "func_8008ECDC",
       "addr": 2148068572,
       "size": 44,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008ECDC.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008ED08",
@@ -39548,7 +41252,15 @@
       "name": "func_8008EEE4",
       "addr": 2148069092,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008EEE4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008EEF8",
@@ -39556,7 +41268,15 @@
       "name": "func_8008EEF8",
       "addr": 2148069112,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008EEF8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008EF08",
@@ -39572,7 +41292,15 @@
       "name": "func_8008EF18",
       "addr": 2148069144,
       "size": 20,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008EF18.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008EF2C",
@@ -39612,7 +41340,15 @@
       "name": "func_8008F3D8",
       "addr": 2148070360,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008F3D8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008F3E8",
@@ -39628,7 +41364,15 @@
       "name": "func_8008F408",
       "addr": 2148070408,
       "size": 32,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_8008F408.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x8008F428",
@@ -39732,7 +41476,15 @@
       "name": "func_80090A2C",
       "addr": 2148076076,
       "size": 8,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80090A2C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80090A34",
@@ -39740,7 +41492,15 @@
       "name": "func_80090A34",
       "addr": 2148076084,
       "size": 8,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80090A34.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80090A3C",
@@ -39868,7 +41628,15 @@
       "name": "func_80092970",
       "addr": 2148084080,
       "size": 8,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80092970.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80092978",
@@ -39916,7 +41684,15 @@
       "name": "func_80092D3C",
       "addr": 2148085052,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80092D3C.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80092DB0",
@@ -39940,7 +41716,15 @@
       "name": "func_80092E78",
       "addr": 2148085368,
       "size": 84,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80092E78.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80092ECC",
@@ -40012,7 +41796,15 @@
       "name": "func_800940F8",
       "addr": 2148090104,
       "size": 88,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800940F8.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80094150",
@@ -40044,7 +41836,15 @@
       "name": "func_800942D4",
       "addr": 2148090580,
       "size": 84,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800942D4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80094328",
@@ -40156,7 +41956,15 @@
       "name": "func_80095670",
       "addr": 2148095600,
       "size": 104,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80095670.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800956D8",
@@ -40180,7 +41988,15 @@
       "name": "func_800957C4",
       "addr": 2148095940,
       "size": 60,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800957C4.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80095800",
@@ -40196,7 +42012,15 @@
       "name": "func_80095824",
       "addr": 2148096036,
       "size": 84,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80095824.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80095878",
@@ -40236,7 +42060,15 @@
       "name": "func_80095A90",
       "addr": 2148096656,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_80095A90.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x80095B08",
@@ -40284,7 +42116,15 @@
       "name": "func_800966C0",
       "addr": 2148099776,
       "size": 16,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/exe/movie/movie_800966C0.c",
+      "author": "lunavyqo",
+      "matchProvenance": {
+        "kind": "ai",
+        "model": "Hy4.1 flash (high",
+        "reasoning": "reasoning)",
+        "harness": "OpenCode"
+      }
     },
     {
       "id": "MOVIE.EXE:0x800966D0",
@@ -96497,7 +98337,7 @@
     {
       "id": "BTLP.BIN:0x800CD910",
       "module": "BTLP.BIN",
-      "name": "data_800CD910",
+      "name": "D_800CD910",
       "addr": 2148325648,
       "size": 4,
       "floor": "data"
@@ -96505,7 +98345,7 @@
     {
       "id": "BTLP.BIN:0x800CD914",
       "module": "BTLP.BIN",
-      "name": "data_800CD914",
+      "name": "D_800CD914",
       "addr": 2148325652,
       "size": 4,
       "floor": "data"
@@ -96513,7 +98353,7 @@
     {
       "id": "BTLP.BIN:0x800CD918",
       "module": "BTLP.BIN",
-      "name": "data_800CD918",
+      "name": "D_800CD918",
       "addr": 2148325656,
       "size": 8,
       "floor": "data"
@@ -131041,7 +132881,7 @@
     {
       "id": "BTLP.BIN:0x800F85C4",
       "module": "BTLP.BIN",
-      "name": "data_800F85C4",
+      "name": "D_800F85C4",
       "addr": 2148500932,
       "size": 4,
       "floor": "data"
@@ -131057,7 +132897,7 @@
     {
       "id": "BTLP.BIN:0x800F85CC",
       "module": "BTLP.BIN",
-      "name": "data_800F85CC",
+      "name": "D_800F85CC",
       "addr": 2148500940,
       "size": 4,
       "floor": "data"
@@ -155969,7 +157809,7 @@
     {
       "id": "END.EXE:0x80080398",
       "module": "END.EXE",
-      "name": "str_80080398",
+      "name": "D_80080398",
       "addr": 2148008856,
       "size": 44,
       "floor": "data"
@@ -155985,7 +157825,7 @@
     {
       "id": "END.EXE:0x800803D8",
       "module": "END.EXE",
-      "name": "str_800803D8",
+      "name": "D_800803D8",
       "addr": 2148008920,
       "size": 28,
       "floor": "data"
@@ -156049,7 +157889,7 @@
     {
       "id": "END.EXE:0x80080458",
       "module": "END.EXE",
-      "name": "str_80080458",
+      "name": "D_80080458",
       "addr": 2148009048,
       "size": 12,
       "floor": "data"
@@ -156137,7 +157977,7 @@
     {
       "id": "END.EXE:0x80080564",
       "module": "END.EXE",
-      "name": "str_80080564",
+      "name": "D_80080564",
       "addr": 2148009316,
       "size": 16,
       "floor": "data"
@@ -156601,7 +158441,7 @@
     {
       "id": "END.EXE:0x8008088C",
       "module": "END.EXE",
-      "name": "str_8008088C",
+      "name": "D_8008088C",
       "addr": 2148010124,
       "size": 8,
       "floor": "data"
@@ -157217,7 +159057,7 @@
     {
       "id": "END.EXE:0x800ABE5C",
       "module": "END.EXE",
-      "name": "data_800ABE5C",
+      "name": "D_800ABE5C",
       "addr": 2148187740,
       "size": 4,
       "floor": "data"
@@ -157225,7 +159065,7 @@
     {
       "id": "END.EXE:0x800ABE60",
       "module": "END.EXE",
-      "name": "data_800ABE60",
+      "name": "D_800ABE60",
       "addr": 2148187744,
       "size": 4,
       "floor": "data"
@@ -157233,7 +159073,7 @@
     {
       "id": "END.EXE:0x800ABE64",
       "module": "END.EXE",
-      "name": "data_800ABE64",
+      "name": "D_800ABE64",
       "addr": 2148187748,
       "size": 1,
       "floor": "data"
@@ -157249,7 +159089,7 @@
     {
       "id": "END.EXE:0x800ABE66",
       "module": "END.EXE",
-      "name": "data_800ABE66",
+      "name": "D_800ABE66",
       "addr": 2148187750,
       "size": 1,
       "floor": "data"
@@ -157257,7 +159097,7 @@
     {
       "id": "END.EXE:0x800ABE67",
       "module": "END.EXE",
-      "name": "data_800ABE67",
+      "name": "D_800ABE67",
       "addr": 2148187751,
       "size": 1,
       "floor": "data"
@@ -157289,7 +159129,7 @@
     {
       "id": "END.EXE:0x800ABE70",
       "module": "END.EXE",
-      "name": "data_800ABE70",
+      "name": "D_800ABE70",
       "addr": 2148187760,
       "size": 4,
       "floor": "data"
@@ -157409,7 +159249,7 @@
     {
       "id": "END.EXE:0x800ABF34",
       "module": "END.EXE",
-      "name": "data_800ABF34",
+      "name": "D_800ABF34",
       "addr": 2148187956,
       "size": 4,
       "floor": "data"
@@ -157417,7 +159257,7 @@
     {
       "id": "END.EXE:0x800ABF38",
       "module": "END.EXE",
-      "name": "data_800ABF38",
+      "name": "D_800ABF38",
       "addr": 2148187960,
       "size": 4,
       "floor": "data"
@@ -157425,7 +159265,7 @@
     {
       "id": "END.EXE:0x800ABF3C",
       "module": "END.EXE",
-      "name": "data_800ABF3C",
+      "name": "D_800ABF3C",
       "addr": 2148187964,
       "size": 4,
       "floor": "data"
@@ -157433,7 +159273,7 @@
     {
       "id": "END.EXE:0x800ABF40",
       "module": "END.EXE",
-      "name": "data_800ABF40",
+      "name": "D_800ABF40",
       "addr": 2148187968,
       "size": 4,
       "floor": "data"
@@ -157441,7 +159281,7 @@
     {
       "id": "END.EXE:0x800ABF44",
       "module": "END.EXE",
-      "name": "data_800ABF44",
+      "name": "D_800ABF44",
       "addr": 2148187972,
       "size": 4,
       "floor": "data"
@@ -157545,7 +159385,7 @@
     {
       "id": "END.EXE:0x800ABF7C",
       "module": "END.EXE",
-      "name": "data_800ABF7C",
+      "name": "D_800ABF7C",
       "addr": 2148188028,
       "size": 4,
       "floor": "data"
@@ -157553,7 +159393,7 @@
     {
       "id": "END.EXE:0x800ABF80",
       "module": "END.EXE",
-      "name": "data_800ABF80",
+      "name": "D_800ABF80",
       "addr": 2148188032,
       "size": 12,
       "floor": "data"
@@ -157577,7 +159417,7 @@
     {
       "id": "END.EXE:0x800AC02C",
       "module": "END.EXE",
-      "name": "data_800AC02C",
+      "name": "D_800AC02C",
       "addr": 2148188204,
       "size": 4,
       "floor": "data"
@@ -157585,7 +159425,7 @@
     {
       "id": "END.EXE:0x800AC030",
       "module": "END.EXE",
-      "name": "data_800AC030",
+      "name": "D_800AC030",
       "addr": 2148188208,
       "size": 8,
       "floor": "data"
@@ -157601,7 +159441,7 @@
     {
       "id": "END.EXE:0x800AC03C",
       "module": "END.EXE",
-      "name": "data_800AC03C",
+      "name": "D_800AC03C",
       "addr": 2148188220,
       "size": 4,
       "floor": "data"
@@ -157609,7 +159449,7 @@
     {
       "id": "END.EXE:0x800AC040",
       "module": "END.EXE",
-      "name": "data_800AC040",
+      "name": "D_800AC040",
       "addr": 2148188224,
       "size": 4,
       "floor": "data"
@@ -157625,7 +159465,7 @@
     {
       "id": "END.EXE:0x800AC048",
       "module": "END.EXE",
-      "name": "data_800AC048",
+      "name": "D_800AC048",
       "addr": 2148188232,
       "size": 4,
       "floor": "data"
@@ -157633,7 +159473,7 @@
     {
       "id": "END.EXE:0x800AC04C",
       "module": "END.EXE",
-      "name": "data_800AC04C",
+      "name": "D_800AC04C",
       "addr": 2148188236,
       "size": 1,
       "floor": "data"
@@ -157641,7 +159481,7 @@
     {
       "id": "END.EXE:0x800AC04D",
       "module": "END.EXE",
-      "name": "data_800AC04D",
+      "name": "D_800AC04D",
       "addr": 2148188237,
       "size": 3,
       "floor": "data"
@@ -158057,7 +159897,7 @@
     {
       "id": "END.EXE:0x800AC442",
       "module": "END.EXE",
-      "name": "data_800AC442",
+      "name": "D_800AC442",
       "addr": 2148189250,
       "size": 2,
       "floor": "data"
@@ -158129,7 +159969,7 @@
     {
       "id": "END.EXE:0x800AD4C8",
       "module": "END.EXE",
-      "name": "data_800AD4C8",
+      "name": "D_800AD4C8",
       "addr": 2148193480,
       "size": 4,
       "floor": "data"
@@ -158145,7 +159985,7 @@
     {
       "id": "END.EXE:0x800AD4D0",
       "module": "END.EXE",
-      "name": "data_800AD4D0",
+      "name": "D_800AD4D0",
       "addr": 2148193488,
       "size": 4,
       "floor": "data"
@@ -158169,7 +160009,7 @@
     {
       "id": "END.EXE:0x800AD4DC",
       "module": "END.EXE",
-      "name": "data_800AD4DC",
+      "name": "D_800AD4DC",
       "addr": 2148193500,
       "size": 32,
       "floor": "data"
@@ -158177,7 +160017,7 @@
     {
       "id": "END.EXE:0x800AD4FC",
       "module": "END.EXE",
-      "name": "data_800AD4FC",
+      "name": "D_800AD4FC",
       "addr": 2148193532,
       "size": 4,
       "floor": "data"
@@ -158217,7 +160057,7 @@
     {
       "id": "END.EXE:0x800AD52C",
       "module": "END.EXE",
-      "name": "data_800AD52C",
+      "name": "D_800AD52C",
       "addr": 2148193580,
       "size": 4,
       "floor": "data"
@@ -158257,7 +160097,7 @@
     {
       "id": "END.EXE:0x800AD568",
       "module": "END.EXE",
-      "name": "data_800AD568",
+      "name": "D_800AD568",
       "addr": 2148193640,
       "size": 4,
       "floor": "data"
@@ -158265,7 +160105,7 @@
     {
       "id": "END.EXE:0x800AD56C",
       "module": "END.EXE",
-      "name": "data_800AD56C",
+      "name": "D_800AD56C",
       "addr": 2148193644,
       "size": 4,
       "floor": "data"
@@ -158305,7 +160145,7 @@
     {
       "id": "END.EXE:0x800AD578",
       "module": "END.EXE",
-      "name": "data_800AD578",
+      "name": "D_800AD578",
       "addr": 2148193656,
       "size": 4,
       "floor": "data"
@@ -158313,7 +160153,7 @@
     {
       "id": "END.EXE:0x800AD57C",
       "module": "END.EXE",
-      "name": "data_800AD57C",
+      "name": "D_800AD57C",
       "addr": 2148193660,
       "size": 20,
       "floor": "data"
@@ -158337,7 +160177,7 @@
     {
       "id": "END.EXE:0x800AD71C",
       "module": "END.EXE",
-      "name": "data_800AD71C",
+      "name": "D_800AD71C",
       "addr": 2148194076,
       "size": 4,
       "floor": "data"
@@ -158465,7 +160305,7 @@
     {
       "id": "END.EXE:0x800ADB84",
       "module": "END.EXE",
-      "name": "data_800ADB84",
+      "name": "D_800ADB84",
       "addr": 2148195204,
       "size": 4,
       "floor": "data"
@@ -158513,7 +160353,7 @@
     {
       "id": "END.EXE:0x800ADB9C",
       "module": "END.EXE",
-      "name": "data_800ADB9C",
+      "name": "D_800ADB9C",
       "addr": 2148195228,
       "size": 4,
       "floor": "data"
@@ -158537,7 +160377,7 @@
     {
       "id": "END.EXE:0x800ADBA8",
       "module": "END.EXE",
-      "name": "data_800ADBA8",
+      "name": "D_800ADBA8",
       "addr": 2148195240,
       "size": 4,
       "floor": "data"
@@ -158561,7 +160401,7 @@
     {
       "id": "END.EXE:0x800ADBB4",
       "module": "END.EXE",
-      "name": "data_800ADBB4",
+      "name": "D_800ADBB4",
       "addr": 2148195252,
       "size": 4,
       "floor": "data"
@@ -158569,7 +160409,7 @@
     {
       "id": "END.EXE:0x800ADBB8",
       "module": "END.EXE",
-      "name": "data_800ADBB8",
+      "name": "D_800ADBB8",
       "addr": 2148195256,
       "size": 4,
       "floor": "data"
@@ -158617,7 +160457,7 @@
     {
       "id": "END.EXE:0x800ADBDC",
       "module": "END.EXE",
-      "name": "data_800ADBDC",
+      "name": "D_800ADBDC",
       "addr": 2148195292,
       "size": 4,
       "floor": "data"
@@ -158625,7 +160465,7 @@
     {
       "id": "END.EXE:0x800ADBE0",
       "module": "END.EXE",
-      "name": "data_800ADBE0",
+      "name": "D_800ADBE0",
       "addr": 2148195296,
       "size": 4,
       "floor": "data"
@@ -158633,7 +160473,7 @@
     {
       "id": "END.EXE:0x800ADBE4",
       "module": "END.EXE",
-      "name": "data_800ADBE4",
+      "name": "D_800ADBE4",
       "addr": 2148195300,
       "size": 4,
       "floor": "data"
@@ -158969,7 +160809,7 @@
     {
       "id": "MOVIE.EXE:0x80080394",
       "module": "MOVIE.EXE",
-      "name": "str_80080394",
+      "name": "D_80080394",
       "addr": 2148008852,
       "size": 28,
       "floor": "data"
@@ -159033,7 +160873,7 @@
     {
       "id": "MOVIE.EXE:0x80080414",
       "module": "MOVIE.EXE",
-      "name": "str_80080414",
+      "name": "D_80080414",
       "addr": 2148008980,
       "size": 12,
       "floor": "data"
@@ -159065,7 +160905,7 @@
     {
       "id": "MOVIE.EXE:0x8008045C",
       "module": "MOVIE.EXE",
-      "name": "str_8008045C",
+      "name": "D_8008045C",
       "addr": 2148009052,
       "size": 20,
       "floor": "data"
@@ -159121,7 +160961,7 @@
     {
       "id": "MOVIE.EXE:0x80080520",
       "module": "MOVIE.EXE",
-      "name": "str_80080520",
+      "name": "D_80080520",
       "addr": 2148009248,
       "size": 16,
       "floor": "data"
@@ -159209,7 +161049,7 @@
     {
       "id": "MOVIE.EXE:0x800805F0",
       "module": "MOVIE.EXE",
-      "name": "str_800805F0",
+      "name": "D_800805F0",
       "addr": 2148009456,
       "size": 8,
       "floor": "data"
@@ -159585,7 +161425,7 @@
     {
       "id": "MOVIE.EXE:0x80080848",
       "module": "MOVIE.EXE",
-      "name": "str_80080848",
+      "name": "D_80080848",
       "addr": 2148010056,
       "size": 8,
       "floor": "data"
@@ -160105,7 +161945,7 @@
     {
       "id": "MOVIE.EXE:0x800A7E00",
       "module": "MOVIE.EXE",
-      "name": "data_800A7E00",
+      "name": "D_800A7E00",
       "addr": 2148171264,
       "size": 4,
       "floor": "data"
@@ -160113,7 +161953,7 @@
     {
       "id": "MOVIE.EXE:0x800A7E04",
       "module": "MOVIE.EXE",
-      "name": "data_800A7E04",
+      "name": "D_800A7E04",
       "addr": 2148171268,
       "size": 4,
       "floor": "data"
@@ -160121,7 +161961,7 @@
     {
       "id": "MOVIE.EXE:0x800A7E08",
       "module": "MOVIE.EXE",
-      "name": "data_800A7E08",
+      "name": "D_800A7E08",
       "addr": 2148171272,
       "size": 1,
       "floor": "data"
@@ -160137,7 +161977,7 @@
     {
       "id": "MOVIE.EXE:0x800A7E0A",
       "module": "MOVIE.EXE",
-      "name": "data_800A7E0A",
+      "name": "D_800A7E0A",
       "addr": 2148171274,
       "size": 1,
       "floor": "data"
@@ -160177,7 +162017,7 @@
     {
       "id": "MOVIE.EXE:0x800A7E14",
       "module": "MOVIE.EXE",
-      "name": "data_800A7E14",
+      "name": "D_800A7E14",
       "addr": 2148171284,
       "size": 4,
       "floor": "data"
@@ -160185,7 +162025,7 @@
     {
       "id": "MOVIE.EXE:0x800A7E18",
       "module": "MOVIE.EXE",
-      "name": "data_800A7E18",
+      "name": "D_800A7E18",
       "addr": 2148171288,
       "size": 92,
       "floor": "data"
@@ -160193,7 +162033,7 @@
     {
       "id": "MOVIE.EXE:0x800A7E74",
       "module": "MOVIE.EXE",
-      "name": "data_800A7E74",
+      "name": "D_800A7E74",
       "addr": 2148171380,
       "size": 2,
       "floor": "data"
@@ -160297,7 +162137,7 @@
     {
       "id": "MOVIE.EXE:0x800A7ED8",
       "module": "MOVIE.EXE",
-      "name": "data_800A7ED8",
+      "name": "D_800A7ED8",
       "addr": 2148171480,
       "size": 4,
       "floor": "data"
@@ -160305,7 +162145,7 @@
     {
       "id": "MOVIE.EXE:0x800A7EDC",
       "module": "MOVIE.EXE",
-      "name": "data_800A7EDC",
+      "name": "D_800A7EDC",
       "addr": 2148171484,
       "size": 4,
       "floor": "data"
@@ -160313,7 +162153,7 @@
     {
       "id": "MOVIE.EXE:0x800A7EE0",
       "module": "MOVIE.EXE",
-      "name": "data_800A7EE0",
+      "name": "D_800A7EE0",
       "addr": 2148171488,
       "size": 4,
       "floor": "data"
@@ -160321,7 +162161,7 @@
     {
       "id": "MOVIE.EXE:0x800A7EE4",
       "module": "MOVIE.EXE",
-      "name": "data_800A7EE4",
+      "name": "D_800A7EE4",
       "addr": 2148171492,
       "size": 4,
       "floor": "data"
@@ -160329,7 +162169,7 @@
     {
       "id": "MOVIE.EXE:0x800A7EE8",
       "module": "MOVIE.EXE",
-      "name": "data_800A7EE8",
+      "name": "D_800A7EE8",
       "addr": 2148171496,
       "size": 4,
       "floor": "data"
@@ -160433,7 +162273,7 @@
     {
       "id": "MOVIE.EXE:0x800A7F20",
       "module": "MOVIE.EXE",
-      "name": "data_800A7F20",
+      "name": "D_800A7F20",
       "addr": 2148171552,
       "size": 4,
       "floor": "data"
@@ -160441,7 +162281,7 @@
     {
       "id": "MOVIE.EXE:0x800A7F24",
       "module": "MOVIE.EXE",
-      "name": "data_800A7F24",
+      "name": "D_800A7F24",
       "addr": 2148171556,
       "size": 4,
       "floor": "data"
@@ -160465,7 +162305,7 @@
     {
       "id": "MOVIE.EXE:0x800A7FC8",
       "module": "MOVIE.EXE",
-      "name": "data_800A7FC8",
+      "name": "D_800A7FC8",
       "addr": 2148171720,
       "size": 4,
       "floor": "data"
@@ -160473,7 +162313,7 @@
     {
       "id": "MOVIE.EXE:0x800A7FCC",
       "module": "MOVIE.EXE",
-      "name": "data_800A7FCC",
+      "name": "D_800A7FCC",
       "addr": 2148171724,
       "size": 8,
       "floor": "data"
@@ -160481,7 +162321,7 @@
     {
       "id": "MOVIE.EXE:0x800A7FD4",
       "module": "MOVIE.EXE",
-      "name": "data_800A7FD4",
+      "name": "D_800A7FD4",
       "addr": 2148171732,
       "size": 4,
       "floor": "data"
@@ -160489,7 +162329,7 @@
     {
       "id": "MOVIE.EXE:0x800A7FD8",
       "module": "MOVIE.EXE",
-      "name": "data_800A7FD8",
+      "name": "D_800A7FD8",
       "addr": 2148171736,
       "size": 4,
       "floor": "data"
@@ -160497,7 +162337,7 @@
     {
       "id": "MOVIE.EXE:0x800A7FDC",
       "module": "MOVIE.EXE",
-      "name": "data_800A7FDC",
+      "name": "D_800A7FDC",
       "addr": 2148171740,
       "size": 4,
       "floor": "data"
@@ -160513,7 +162353,7 @@
     {
       "id": "MOVIE.EXE:0x800A7FE4",
       "module": "MOVIE.EXE",
-      "name": "data_800A7FE4",
+      "name": "D_800A7FE4",
       "addr": 2148171748,
       "size": 4,
       "floor": "data"
@@ -160521,7 +162361,7 @@
     {
       "id": "MOVIE.EXE:0x800A7FE8",
       "module": "MOVIE.EXE",
-      "name": "data_800A7FE8",
+      "name": "D_800A7FE8",
       "addr": 2148171752,
       "size": 1,
       "floor": "data"
@@ -160529,7 +162369,7 @@
     {
       "id": "MOVIE.EXE:0x800A7FE9",
       "module": "MOVIE.EXE",
-      "name": "data_800A7FE9",
+      "name": "D_800A7FE9",
       "addr": 2148171753,
       "size": 3,
       "floor": "data"
@@ -160545,7 +162385,7 @@
     {
       "id": "MOVIE.EXE:0x800A806C",
       "module": "MOVIE.EXE",
-      "name": "data_800A806C",
+      "name": "D_800A806C",
       "addr": 2148171884,
       "size": 36,
       "floor": "data"
@@ -160729,7 +162569,7 @@
     {
       "id": "MOVIE.EXE:0x800A82DC",
       "module": "MOVIE.EXE",
-      "name": "data_800A82DC",
+      "name": "D_800A82DC",
       "addr": 2148172508,
       "size": 4,
       "floor": "data"
@@ -160945,7 +162785,7 @@
     {
       "id": "MOVIE.EXE:0x800A83DE",
       "module": "MOVIE.EXE",
-      "name": "data_800A83DE",
+      "name": "D_800A83DE",
       "addr": 2148172766,
       "size": 2,
       "floor": "data"
@@ -161017,7 +162857,7 @@
     {
       "id": "MOVIE.EXE:0x800A9464",
       "module": "MOVIE.EXE",
-      "name": "data_800A9464",
+      "name": "D_800A9464",
       "addr": 2148176996,
       "size": 4,
       "floor": "data"
@@ -161057,7 +162897,7 @@
     {
       "id": "MOVIE.EXE:0x800A9478",
       "module": "MOVIE.EXE",
-      "name": "data_800A9478",
+      "name": "D_800A9478",
       "addr": 2148177016,
       "size": 32,
       "floor": "data"
@@ -161065,7 +162905,7 @@
     {
       "id": "MOVIE.EXE:0x800A9498",
       "module": "MOVIE.EXE",
-      "name": "data_800A9498",
+      "name": "D_800A9498",
       "addr": 2148177048,
       "size": 4,
       "floor": "data"
@@ -161081,7 +162921,7 @@
     {
       "id": "MOVIE.EXE:0x800A94A0",
       "module": "MOVIE.EXE",
-      "name": "data_800A94A0",
+      "name": "D_800A94A0",
       "addr": 2148177056,
       "size": 4,
       "floor": "data"
@@ -161089,7 +162929,7 @@
     {
       "id": "MOVIE.EXE:0x800A94A4",
       "module": "MOVIE.EXE",
-      "name": "data_800A94A4",
+      "name": "D_800A94A4",
       "addr": 2148177060,
       "size": 32,
       "floor": "data"
@@ -161105,7 +162945,7 @@
     {
       "id": "MOVIE.EXE:0x800A94C8",
       "module": "MOVIE.EXE",
-      "name": "data_800A94C8",
+      "name": "D_800A94C8",
       "addr": 2148177096,
       "size": 4,
       "floor": "data"
@@ -161193,7 +163033,7 @@
     {
       "id": "MOVIE.EXE:0x800A9514",
       "module": "MOVIE.EXE",
-      "name": "data_800A9514",
+      "name": "D_800A9514",
       "addr": 2148177172,
       "size": 4,
       "floor": "data"
@@ -161201,7 +163041,7 @@
     {
       "id": "MOVIE.EXE:0x800A9518",
       "module": "MOVIE.EXE",
-      "name": "data_800A9518",
+      "name": "D_800A9518",
       "addr": 2148177176,
       "size": 20,
       "floor": "data"
@@ -161209,7 +163049,7 @@
     {
       "id": "MOVIE.EXE:0x800A952C",
       "module": "MOVIE.EXE",
-      "name": "data_800A952C",
+      "name": "D_800A952C",
       "addr": 2148177196,
       "size": 392,
       "floor": "data"
@@ -161345,7 +163185,7 @@
     {
       "id": "MOVIE.EXE:0x800A9B1C",
       "module": "MOVIE.EXE",
-      "name": "data_800A9B1C",
+      "name": "D_800A9B1C",
       "addr": 2148178716,
       "size": 4,
       "floor": "data"
@@ -161353,7 +163193,7 @@
     {
       "id": "MOVIE.EXE:0x800A9B20",
       "module": "MOVIE.EXE",
-      "name": "data_800A9B20",
+      "name": "D_800A9B20",
       "addr": 2148178720,
       "size": 4,
       "floor": "data"
@@ -161425,7 +163265,7 @@
     {
       "id": "MOVIE.EXE:0x800A9B44",
       "module": "MOVIE.EXE",
-      "name": "data_800A9B44",
+      "name": "D_800A9B44",
       "addr": 2148178756,
       "size": 4,
       "floor": "data"
@@ -161449,7 +163289,7 @@
     {
       "id": "MOVIE.EXE:0x800A9B50",
       "module": "MOVIE.EXE",
-      "name": "data_800A9B50",
+      "name": "D_800A9B50",
       "addr": 2148178768,
       "size": 4,
       "floor": "data"
@@ -161505,7 +163345,7 @@
     {
       "id": "MOVIE.EXE:0x800A9B78",
       "module": "MOVIE.EXE",
-      "name": "data_800A9B78",
+      "name": "D_800A9B78",
       "addr": 2148178808,
       "size": 4,
       "floor": "data"
@@ -161513,7 +163353,7 @@
     {
       "id": "MOVIE.EXE:0x800A9B7C",
       "module": "MOVIE.EXE",
-      "name": "data_800A9B7C",
+      "name": "D_800A9B7C",
       "addr": 2148178812,
       "size": 4,
       "floor": "data"
@@ -161521,7 +163361,7 @@
     {
       "id": "MOVIE.EXE:0x800A9B80",
       "module": "MOVIE.EXE",
-      "name": "data_800A9B80",
+      "name": "D_800A9B80",
       "addr": 2148178816,
       "size": 4,
       "floor": "data"

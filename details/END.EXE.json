@@ -133,5 +133,565 @@
     "source": "void func_80083108(void) {\n    func_8008B900(NULL);\n    D_800ADF18 = -1;\n}",
     "srcPath": "src/exe/end/end_800830B0.c",
     "srcLine": 38
+  },
+  "func_80083390": {
+    "source": "int func_80083390(int arg0) {\n    return func_8008CC18(0, arg0);\n}",
+    "srcPath": "src/exe/end/end_80083390.c",
+    "srcLine": 4
+  },
+  "func_80083858": {
+    "source": "void func_80083858(const char *arg0, int arg1, int arg2, int arg3) {\n    /* Taking every parameter's address emits the O32 varargs save area. */\n    char **a0 = &arg0;\n    char **a2 = &arg2;\n    char **a3 = &arg3;\n\n    func_80083894(1, arg0, (char *)&arg1);\n}",
+    "srcPath": "src/exe/end/end_80083858.c",
+    "srcLine": 4
+  },
+  "func_80083F50": {
+    "source": "u_char func_80083F50(u_char arg0) {\n    u_char result;\n\n    result = arg0;\n    if (D_8009AD99[arg0] & 1) {\n        result = arg0 + 0x20;\n    }\n    return result;\n}",
+    "srcPath": "src/exe/end/end_80083F50.c",
+    "srcLine": 4
+  },
+  "func_80084094": {
+    "source": "int func_80084094(u_char *arg0) {\n    int len;\n\n    len = 0;\n    if (arg0 == NULL) {\n        return 0;\n    }\n    while (*arg0++ != 0) {\n        len++;\n    }\n    return len;\n}",
+    "srcPath": "src/exe/end/end_80084094.c",
+    "srcLine": 4
+  },
+  "func_800846C8": {
+    "source": "u_char func_800846C8(int arg0) {\n    /* The volatile store forces the debug print argument to reload D_800ABE66. */\n    u_char *level;\n    u_char prev;\n\n    level = &D_800ABE66;\n    prev = *level;\n    *(volatile u_char *)level = (u_char)arg0;\n    if ((u_char)arg0 != 0) {\n        D_800ABE60(D_80080398, *level, D_800ABE64, D_800ABE67);\n    }\n    return prev;\n}",
+    "srcPath": "src/exe/end/end_800846C8.c",
+    "srcLine": 4
+  },
+  "func_800847F0": {
+    "source": "u_char func_800847F0(void) {\n    return D_800ABE66;\n}",
+    "srcPath": "src/exe/end/end_800847F0.c",
+    "srcLine": 4
+  },
+  "func_80084800": {
+    "source": "int func_80084800(int arg0) {\n    int prev;\n\n    if (D_800ABE66 >= 2) {\n        D_800ABE60(D_800803D8, arg0);\n    }\n    prev = D_800ABE70;\n    D_800ABE70 = arg0;\n    return prev;\n}",
+    "srcPath": "src/exe/end/end_80084800.c",
+    "srcLine": 4
+  },
+  "func_80084B84": {
+    "source": "int func_80084B84(EndRect *arg0, int arg1) {\n    func_80084964(D_80080458, arg0);\n    return D_800ABE5C->enqueue(D_800ABE5C->callbacks[4], arg0, 8, arg1);\n}",
+    "srcPath": "src/exe/end/end_80084B84.c",
+    "srcLine": 4
+  },
+  "func_80085684": {
+    "source": "int func_80085684(Unk80085684 *arg0, short *arg1) {\n    int result;\n\n    arg0->unk_03 = 2;\n    result = func_80085BE0(arg1[0], arg1[1]);\n    arg0->unk_04 = result;\n    arg0->unk_08 = 0;\n    return result;\n}",
+    "srcPath": "src/exe/end/end_80085684.c",
+    "srcLine": 4
+  },
+  "func_800856F0": {
+    "source": "int func_800856F0(Unk800856F0 *arg0, int arg1, int arg2, u_short arg3, u_char *arg4) {\n    int ret;\n\n    arg0->unk_03 = 2;\n    arg0->unk_04 = func_800859EC(arg1, arg2, arg3);\n    ret = func_80085C28(arg4);\n    arg0->unk_08 = ret;\n    return ret;\n}",
+    "srcPath": "src/exe/end/end_800856F0.c",
+    "srcLine": 4
+  },
+  "func_80085D68": {
+    "source": "int func_80085D68(void) {\n    return *D_800ABF38;\n}",
+    "srcPath": "src/exe/end/end_80085D68.c",
+    "srcLine": 4
+  },
+  "func_80086570": {
+    "source": "u_char func_80086570(u_int arg0) {\n    *D_800ABF38 = arg0;\n    D_80100CB0[arg0 >> 24] = arg0;\n    return arg0 >> 24;\n}",
+    "srcPath": "src/exe/end/end_80086570.c",
+    "srcLine": 4
+  },
+  "func_80086598": {
+    "source": "u_char func_80086598(int arg0) {\n    return D_80100CB0[arg0];\n}",
+    "srcPath": "src/exe/end/end_80086598.c",
+    "srcLine": 4
+  },
+  "func_800865AC": {
+    "source": "int func_800865AC(u_long *arg0, int arg1) {\n    int i;\n\n    *D_800ABF38 = 0x4000000;\n    for (i = arg1 - 1; i != -1; i--) {\n        *D_800ABF34 = *arg0++;\n    }\n    return 0;\n}",
+    "srcPath": "src/exe/end/end_800865AC.c",
+    "srcLine": 4
+  },
+  "func_800865FC": {
+    "source": "void func_800865FC(int arg0) {\n    *D_800ABF38 = 0x04000002;\n    *D_800ABF3C = arg0;\n    *D_800ABF40 = 0;\n    *D_800ABF44 = 0x01000401;\n}",
+    "srcPath": "src/exe/end/end_800865FC.c",
+    "srcLine": 4
+  },
+  "func_80086648": {
+    "source": "int func_80086648(int arg0) {\n    *D_800ABF38 = arg0 | 0x10000000;\n    return *D_800ABF34 & 0xFFFFFF;\n}",
+    "srcPath": "src/exe/end/end_80086648.c",
+    "srcLine": 5
+  },
+  "func_80086678": {
+    "source": "int func_80086678(void (*arg0)(int, int), int arg1, int arg2) {\n    return func_8008669C(arg0, arg1, 0, arg2);\n}",
+    "srcPath": "src/exe/end/end_80086678.c",
+    "srcLine": 4
+  },
+  "func_80086F00": {
+    "source": "int func_80086F00(void) {\n    int timeout;\n\n    timeout = func_8008C9C4(-1) + 240;\n    D_800ABF7C = timeout;\n    D_800ABF80 = 0;\n    return timeout;\n}",
+    "srcPath": "src/exe/end/end_80086F00.c",
+    "srcLine": 4
+  },
+  "func_8008717C": {
+    "source": "void func_8008717C(u_char *arg0, int arg1, int arg2) {\n    int i;\n\n    for (i = arg2 - 1; i != -1; i--) {\n        *arg0++ = (char)arg1;\n    }\n}",
+    "srcPath": "src/exe/end/end_8008717C.c",
+    "srcLine": 4
+  },
+  "func_800871B8": {
+    "source": "u_char *func_800871B8(u_char *arg0, u_char *arg1, int arg2) {\n    u_char *dst;\n\n    if (arg0 == NULL) {\n        return NULL;\n    }\n    dst = arg0;\n    while (arg2 > 0) {\n        *arg0++ = *arg1++;\n        arg2--;\n    }\n    return dst;\n}",
+    "srcPath": "src/exe/end/end_800871B8.c",
+    "srcLine": 4
+  },
+  "func_80087B18": {
+    "source": "void func_80087B18(u_short arg0) {\n    D_800ABE60(D_80080564, (arg0 & 0x3F) << 4, arg0 >> 6);\n}",
+    "srcPath": "src/exe/end/end_80087B18.c",
+    "srcLine": 4
+  },
+  "func_80087B58": {
+    "source": "u_int func_80087B58(u_int *arg0) {\n    return (*arg0 & 0xFFFFFF) | 0x80000000;\n}",
+    "srcPath": "src/exe/end/end_80087B58.c",
+    "srcLine": 4
+  },
+  "func_80087BCC": {
+    "source": "void func_80087BCC(EndPackedWord *arg0, int arg1, EndPackedWord *arg2) {\n    arg2->low_24 = arg0->low_24;\n    arg0->low_24 = arg1;\n}",
+    "srcPath": "src/exe/end/end_80087BCC.c",
+    "srcLine": 4
+  },
+  "func_80087C08": {
+    "source": "u_int func_80087C08(u_int *arg0, u_int arg1) {\n    u_int result;\n\n    result = (*arg0 & 0xFF000000) | (arg1 & 0xFFFFFF);\n    *arg0 = result;\n    return result;\n}",
+    "srcPath": "src/exe/end/end_80087C08.c",
+    "srcLine": 4
+  },
+  "func_80087C2C": {
+    "source": "u_long func_80087C2C(u_long *arg0) {\n    return *arg0 |= 0xFFFFFF;\n}",
+    "srcPath": "src/exe/end/end_80087C2C.c",
+    "srcLine": 4
+  },
+  "func_80087C6C": {
+    "source": "u_char func_80087C6C(u_char *arg0, int arg1) {\n    u_char code;\n\n    if (arg1 != 0) {\n        code = arg0[7] | 0x1;\n    } else {\n        code = arg0[7] & 0xFE;\n    }\n    arg0[7] = code;\n    return code;\n}",
+    "srcPath": "src/exe/end/end_80087C6C.c",
+    "srcLine": 4
+  },
+  "func_80087C94": {
+    "source": "void func_80087C94(u_char *arg0) {\n    arg0[3] = 4;\n    arg0[7] = 0x20;\n}",
+    "srcPath": "src/exe/end/end_80087C94.c",
+    "srcLine": 4
+  },
+  "func_80087CA8": {
+    "source": "void func_80087CA8(EndGpuPrimSmall *arg0) {\n    arg0->unk_03 = 7;\n    arg0->unk_07 = 0x24;\n}",
+    "srcPath": "src/exe/end/end_80087CA8.c",
+    "srcLine": 4
+  },
+  "func_80087CBC": {
+    "source": "void func_80087CBC(u_char *arg0) {\n    arg0[3] = 6;\n    arg0[7] = 0x30;\n}",
+    "srcPath": "src/exe/end/end_80087CBC.c",
+    "srcLine": 4
+  },
+  "func_80087CD0": {
+    "source": "int func_80087CD0(u_char *arg0) {\n    int ret = 52;\n\n    arg0[3] = 9;\n    arg0[7] = ret;\n    return ret;\n}",
+    "srcPath": "src/exe/end/end_80087CD0.c",
+    "srcLine": 4
+  },
+  "func_80087CF8": {
+    "source": "int func_80087CF8(u_char *arg0) {\n    int ret = 0x2C;\n\n    arg0[3] = 9;\n    arg0[7] = ret;\n    return ret;\n}",
+    "srcPath": "src/exe/end/end_80087CF8.c",
+    "srcLine": 4
+  },
+  "func_80087D48": {
+    "source": "void func_80087D48(u_char *arg0) {\n    arg0[3] = 3;\n    arg0[7] = 0x7C;\n}",
+    "srcPath": "src/exe/end/end_80087D48.c",
+    "srcLine": 4
+  },
+  "func_80087D5C": {
+    "source": "void func_80087D5C(u_char *arg0) {\n    arg0[3] = 4;\n    arg0[7] = 100;\n}",
+    "srcPath": "src/exe/end/end_80087D5C.c",
+    "srcLine": 4
+  },
+  "func_80087D70": {
+    "source": "int func_80087D70(u_char *arg0) {\n    int val = 104;\n    arg0[3] = 2;\n    arg0[7] = val;\n    return val;\n}",
+    "srcPath": "src/exe/end/end_80087D70.c",
+    "srcLine": 4
+  },
+  "func_80087D98": {
+    "source": "void func_80087D98(u_char *arg0) {\n    arg0[3] = 2;\n    arg0[7] = 0x78;\n}",
+    "srcPath": "src/exe/end/end_80087D98.c",
+    "srcLine": 4
+  },
+  "func_80087DAC": {
+    "source": "void func_80087DAC(u_char *arg0) {\n    arg0[3] = 3;\n    arg0[7] = 0x60;\n}",
+    "srcPath": "src/exe/end/end_80087DAC.c",
+    "srcLine": 4
+  },
+  "func_80087DD4": {
+    "source": "void func_80087DD4(u_char *arg0) {\n    arg0[3] = 4;\n    arg0[7] = 0x50;\n}",
+    "srcPath": "src/exe/end/end_80087DD4.c",
+    "srcLine": 4
+  },
+  "func_80087DE8": {
+    "source": "void func_80087DE8(EndGpuPacket *arg0) {\n    arg0->tag_len = 5;\n    arg0->code = 0x48;\n    arg0->unk_14 = 0x55555555;\n}",
+    "srcPath": "src/exe/end/end_80087DE8.c",
+    "srcLine": 4
+  },
+  "func_80087E28": {
+    "source": "void func_80087E28(Unk80087E28 *arg0) {\n    arg0->unk_03 = 6;\n    arg0->unk_07 = 0x4C;\n    arg0->unk_18 = 0x55555555;\n}",
+    "srcPath": "src/exe/end/end_80087E28.c",
+    "srcLine": 4
+  },
+  "func_80087E48": {
+    "source": "int func_80087E48(EndGpuPacket *arg0) {\n    int code;\n\n    code = 0x5C;\n    arg0->tag_len = 9;\n    arg0->code = code;\n    arg0->unk_24 = 0x55555555;\n    return code;\n}",
+    "srcPath": "src/exe/end/end_80087E48.c",
+    "srcLine": 4
+  },
+  "func_80087E68": {
+    "source": "void func_80087E68(Unk80100DB0 *arg0) {\n    arg0->unk_03 = 3;\n    arg0->unk_07 = 2;\n}",
+    "srcPath": "src/exe/end/end_80087E68.c",
+    "srcLine": 4
+  },
+  "func_80087E7C": {
+    "source": "u_int func_80087E7C(EndUnk10 *arg0) {\n    arg0->unk_03 = 5;\n    arg0->unk_07 = 1;\n    arg0->unk_08 = 0x80000000;\n    return 0x80000000;\n}",
+    "srcPath": "src/exe/end/end_80087E7C.c",
+    "srcLine": 4
+  },
+  "func_80087F4C": {
+    "source": "u_int func_80087F4C(EndGpuPrim *arg0, EndGpuPrimSource *arg1) {\n    int a;\n    int b;\n    int size;\n    int value;\n    u_int word;\n\n    a = arg1->unk_04.pair.first;\n    b = arg1->unk_04.pair.second;\n    size = a * b;\n    size = (size + 1) / 2;\n    value = size + 4;\n    if ((u_int)(size - 1) >= 0xB) {\n        value = 0;\n    }\n    arg0->words[0] = 0x1000000;\n    arg0->count = value;\n    arg0->words[1] = 0xA0000000;\n    arg0->words[2] = arg1->unk_00;\n    word = arg1->unk_04.word;\n    arg0->words[3] = word;\n    return word;\n}",
+    "srcPath": "src/exe/end/end_80087F4C.c",
+    "srcLine": 4
+  },
+  "func_80087FB0": {
+    "source": "int func_80087FB0(EndOTag *arg0, EndOTag *arg1) {\n    int sum;\n\n    sum = arg0->u.bytes.len + arg1->u.bytes.len + 1;\n    if (sum >= 0x21) {\n        return -1;\n    }\n    arg0->u.bytes.len = sum;\n    arg1->u.tag = 0;\n    return 0;\n}",
+    "srcPath": "src/exe/end/end_80087FB0.c",
+    "srcLine": 4
+  },
+  "func_80088478": {
+    "source": "void func_80088478(int arg0) {\n    D_8011427C = arg0;\n}",
+    "srcPath": "src/exe/end/end_80088478.c",
+    "srcLine": 4
+  },
+  "func_800885A4": {
+    "source": "void func_800885A4(void) {\n    func_800886E4();\n    func_80088764(0, 0, 0);\n    func_80088784(0, 0);\n    D_80105E0C = 0;\n    D_80105E08 = 0;\n}",
+    "srcPath": "src/exe/end/end_800885A4.c",
+    "srcLine": 4
+  },
+  "func_80088764": {
+    "source": "void func_80088764(int arg0, int arg1, int arg2) {\n    gte_SetFarColor(arg0, arg1, arg2);\n}",
+    "srcPath": "src/exe/end/end_80088764.c",
+    "srcLine": 5
+  },
+  "func_80088784": {
+    "source": "void func_80088784(int arg0, int arg1) {\n    gte_SetGeomOffset(arg0, arg1);\n}",
+    "srcPath": "src/exe/end/end_80088784.c",
+    "srcLine": 5
+  },
+  "func_80088874": {
+    "source": "int func_80088874(u_char *arg0, int arg1) {\n    D_8011522C = arg0;\n    D_801152F8 = arg1;\n    return func_8008B9CC();\n}",
+    "srcPath": "src/exe/end/end_80088874.c",
+    "srcLine": 4
+  },
+  "func_80088934": {
+    "source": "void func_80088934(void) {\n    func_800889AC(0xF0000003, 0x20);\n}",
+    "srcPath": "src/exe/end/end_80088934.c",
+    "srcLine": 4
+  },
+  "func_8008895C": {
+    "source": "void func_8008895C(void) {\n    func_800889AC(0xF0000003, 0x40);\n}",
+    "srcPath": "src/exe/end/end_8008895C.c",
+    "srcLine": 4
+  },
+  "func_80088984": {
+    "source": "void func_80088984(void) {\n    func_800889AC(0xF0000003, 0x40);\n}",
+    "srcPath": "src/exe/end/end_80088984.c",
+    "srcLine": 4
+  },
+  "func_800889CC": {
+    "source": "u_char func_800889CC(void) {\n    return D_800AC04C;\n}",
+    "srcPath": "src/exe/end/end_800889CC.c",
+    "srcLine": 4
+  },
+  "func_800889DC": {
+    "source": "u_char func_800889DC(void) {\n    return D_800AC04D;\n}",
+    "srcPath": "src/exe/end/end_800889DC.c",
+    "srcLine": 4
+  },
+  "func_800889EC": {
+    "source": "char *func_800889EC(void) {\n    return D_800AC048;\n}",
+    "srcPath": "src/exe/end/end_800889EC.c",
+    "srcLine": 4
+  },
+  "func_80088A68": {
+    "source": "int func_80088A68(void) {\n    return func_8008A0C4();\n}",
+    "srcPath": "src/exe/end/end_80088A68.c",
+    "srcLine": 4
+  },
+  "func_80088B08": {
+    "source": "int func_80088B08(void) {\n    return func_800896A8();\n}",
+    "srcPath": "src/exe/end/end_80088B08.c",
+    "srcLine": 4
+  },
+  "func_80088F20": {
+    "source": "int func_80088F20(void) {\n    func_8008A03C();\n    return 1;\n}",
+    "srcPath": "src/exe/end/end_80088F20.c",
+    "srcLine": 4
+  },
+  "func_80088F8C": {
+    "source": "int func_80088F8C(void) {\n    return func_8008A4D4();\n}",
+    "srcPath": "src/exe/end/end_80088F8C.c",
+    "srcLine": 4
+  },
+  "func_8008A298": {
+    "source": "void func_8008A298(void) {\n    D_800AC030 = NULL;\n    D_800AC02C = NULL;\n    D_800AC040 = 0;\n    D_800AC03C = 0;\n    func_8008CBB8();\n    func_8008CBE8(2, func_8008A750);\n}",
+    "srcPath": "src/exe/end/end_8008A298.c",
+    "srcLine": 4
+  },
+  "func_8008A830": {
+    "source": "void func_8008A830(u_char *arg0) {\n    u_char *p;\n    u_char c;\n\n    p = arg0;\n    if (p == NULL) {\n        p = D_8008088C;\n    }\n    while ((c = *p++) != 0) {\n        func_80083FD0(c);\n    }\n}",
+    "srcPath": "src/exe/end/end_8008A830.c",
+    "srcLine": 4
+  },
+  "func_8008AB60": {
+    "source": "int func_8008AB60(u_char *arg0, u_char *arg1) {\n    return func_8008B2B0(arg0, arg1, 12) == 0;\n}",
+    "srcPath": "src/exe/end/end_8008AB60.c",
+    "srcLine": 4
+  },
+  "func_8008B1AC": {
+    "source": "int func_8008B1AC(int arg0, int arg1, u_char *arg2) {\n    u_char data[8];\n\n    func_80088FAC(arg1, data);\n    func_80088B78(2, data, 0);\n    func_8008B72C(arg0, arg2, 0x80);\n    return func_8008B834(0, 0) == 0;\n}",
+    "srcPath": "src/exe/end/end_8008B1AC.c",
+    "srcLine": 4
+  },
+  "func_8008B9AC": {
+    "source": "void func_8008B9AC(void) {\n    func_8008BD84();\n}",
+    "srcPath": "src/exe/end/end_8008B9AC.c",
+    "srcLine": 4
+  },
+  "func_8008BABC": {
+    "source": "int func_8008BABC(u_char *arg0) {\n    int time;\n\n    if (D_80105A44 != 0) {\n        return -1;\n    }\n    time = func_800890B0(D_801031F4);\n    func_80088FAC(time + 1, arg0);\n    return D_801031F8;\n}",
+    "srcPath": "src/exe/end/end_8008BABC.c",
+    "srcLine": 4
+  },
+  "func_8008BD64": {
+    "source": "void func_8008BD64(int arg0, int arg1, int arg2) {\n    D_80115224 = arg0;\n    D_80105D70 = arg1;\n    D_8011521C = arg2;\n}",
+    "srcPath": "src/exe/end/end_8008BD64.c",
+    "srcLine": 5
+  },
+  "func_8008C6F4": {
+    "source": "void func_8008C6F4(u_long *arg0, u_long *arg1, u_int arg2) {\n    u_int i;\n\n    for (i = 0; i < arg2; i++) {\n        *arg0++ = *arg1++;\n    }\n}",
+    "srcPath": "src/exe/end/end_8008C6F4.c",
+    "srcLine": 4
+  },
+  "func_8008CC18": {
+    "source": "int func_8008CC18(int arg0, int arg1) {\n    return D_800AD4C8[1]();\n}",
+    "srcPath": "src/exe/end/end_8008CC18.c",
+    "srcLine": 4
+  },
+  "func_8008CC7C": {
+    "source": "void func_8008CC7C(void) {\n    D_800AD4C8[5]();\n}",
+    "srcPath": "src/exe/end/end_8008CC7C.c",
+    "srcLine": 4
+  },
+  "func_8008CD0C": {
+    "source": "u_short func_8008CD0C(void) {\n    return D_800AC442;\n}",
+    "srcPath": "src/exe/end/end_8008CD0C.c",
+    "srcLine": 4
+  },
+  "func_8008CD1C": {
+    "source": "u_short func_8008CD1C(void) {\n    return *D_800AD4D0;\n}",
+    "srcPath": "src/exe/end/end_8008CD1C.c",
+    "srcLine": 4
+  },
+  "func_8008D29C": {
+    "source": "void func_8008D29C(u_long *arg0, int arg1) {\n    int i;\n    /* Unused 8-byte frame is required to match the emitted prologue. */\n    u_char unused[8];\n\n    i = arg1 - 1;\n    if (arg1 != 0) {\n        do {\n            *arg0++ = 0;\n        } while (--i != -1);\n    }\n}",
+    "srcPath": "src/exe/end/end_8008D29C.c",
+    "srcLine": 4
+  },
+  "func_8008D3E0": {
+    "source": "void func_8008D3E0(void) {\n    int i;\n    void (**p)(void);\n    void (*cb)(void);\n\n    ++D_800AD4FC;\n    i = 0;\n    for (p = D_800AD4DC; i < 8; i++) {\n        cb = *p++;\n        if (cb != 0) {\n            cb();\n        }\n    }\n}",
+    "srcPath": "src/exe/end/end_8008D3E0.c",
+    "srcLine": 4
+  },
+  "func_8008D458": {
+    "source": "void func_8008D458(int arg0, int arg1) {\n    if (arg1 != D_800AD4DC[arg0]) {\n        D_800AD4DC[arg0] = arg1;\n    }\n}",
+    "srcPath": "src/exe/end/end_8008D458.c",
+    "srcLine": 4
+  },
+  "func_8008D484": {
+    "source": "void func_8008D484(int *arg0, int arg1) {\n    int i;\n\n    i = arg1 - 1;\n    while (i != -1) {\n        *arg0++ = 0;\n        i--;\n    }\n}",
+    "srcPath": "src/exe/end/end_8008D484.c",
+    "srcLine": 4
+  },
+  "func_8008D758": {
+    "source": "int func_8008D758(int arg0) {\n    int result = D_800AD52C;\n    D_800AD52C = arg0;\n    return result;\n}",
+    "srcPath": "src/exe/end/end_8008D758.c",
+    "srcLine": 4
+  },
+  "func_8008D770": {
+    "source": "int func_8008D770(void) {\n    return D_800AD52C;\n}",
+    "srcPath": "src/exe/end/end_8008D770.c",
+    "srcLine": 4
+  },
+  "func_8008E240": {
+    "source": "int func_8008E240(short arg0, short arg1, char arg2) {\n    EndSeqSlot *slot;\n    int base;\n    int result;\n\n    base = D_80114280[arg0];\n    slot = (EndSeqSlot *)(172 * arg1 + base);\n    slot->unk_2C[slot->voice] = arg2;\n    result = func_8008FA34(arg0, arg1);\n    slot->unk_88 = result;\n    return result;\n}",
+    "srcPath": "src/exe/end/end_8008E240.c",
+    "srcLine": 4
+  },
+  "func_8008ECE0": {
+    "source": "int func_8008ECE0(short arg0, short arg1, char arg2) {\n    u_int base = D_80114280[arg0];\n    int offset = 172 * arg1;\n    EndScriptSlot *slot = (EndScriptSlot *)(offset + base);\n    int result;\n\n    slot->unk_13 = arg2;\n    slot->unk_29++;\n    result = func_8008FA34(arg0, arg1);\n    slot->unk_88 = result;\n    return result;\n}",
+    "srcPath": "src/exe/end/end_8008ECE0.c",
+    "srcLine": 5
+  },
+  "func_8008ED58": {
+    "source": "int func_8008ED58(short arg0, short arg1, char arg2) {\n    int base = (int)D_80114280[arg0];\n    int addr = 172 * arg1 + base;\n    EndSeqSlot *slot = (EndSeqSlot *)addr;\n    u_char count = slot->unk_29;\n    int result;\n\n    slot->unk_14 = arg2;\n    slot->unk_29 = count + 1;\n    result = func_8008FA34(arg0, arg1);\n    slot->unk_88 = result;\n    return result;\n}",
+    "srcPath": "src/exe/end/end_8008ED58.c",
+    "srcLine": 4
+  },
+  "func_8008FAEC": {
+    "source": "void func_8008FAEC(short arg0, u_int arg1, u_short *arg2) {\n    arg2[5] = arg0 & 0x8000;\n    arg2[6] = arg1 & 0x8000;\n    arg2[8] = arg1 & 0x4000;\n    arg2[7] = arg1 & 0x20;\n    arg2[0] = ((u_short)arg0 >> 8) & 0x7F;\n    arg2[1] = ((u_short)arg0 >> 4) & 0xF;\n    arg2[2] = arg0 & 0xF;\n    arg2[3] = (arg1 >> 6) & 0x7F;\n    arg2[4] = arg1 & 0x1F;\n}",
+    "srcPath": "src/exe/end/end_8008FAEC.c",
+    "srcLine": 4
+  },
+  "func_80090280": {
+    "source": "void func_80090280(void) {\n    if (D_800AD56C != 0) {\n        D_800AD56C();\n    }\n    D_800AD568();\n}",
+    "srcPath": "src/exe/end/end_80090280.c",
+    "srcLine": 4
+  },
+  "func_800903B0": {
+    "source": "u_short func_800903B0(int arg0) {\n    int index = arg0 & 0xFFFF;\n\n    if (index >= 3) {\n        return 0;\n    }\n    /* SPU voice register blocks are 16 bytes apart. */\n    return D_800AD57C[index * 8];\n}",
+    "srcPath": "src/exe/end/end_800903B0.c",
+    "srcLine": 4
+  },
+  "func_8009041C": {
+    "source": "int func_8009041C(u_short arg0) {\n    D_800AD578[1] = ~D_800AD580[arg0] & D_800AD578[1];\n    return 1;\n}",
+    "srcPath": "src/exe/end/end_8009041C.c",
+    "srcLine": 4
+  },
+  "func_8009138C": {
+    "source": "int func_8009138C(short arg0, short arg1, u_short arg2, u_short arg3) {\n    return func_80095894((short)(arg0 | (arg1 << 8)), arg2, arg3, 0);\n}",
+    "srcPath": "src/exe/end/end_8009138C.c",
+    "srcLine": 4
+  },
+  "func_800913C4": {
+    "source": "int func_800913C4(short arg0, short arg1, u_short *arg2, u_short *arg3) {\n    return func_80095A08((short)(arg0 | (arg1 << 8)), arg2, arg3);\n}",
+    "srcPath": "src/exe/end/end_800913C4.c",
+    "srcLine": 4
+  },
+  "func_80091564": {
+    "source": "void func_80091564(short arg0) {\n    func_800913F8(arg0, 0);\n}",
+    "srcPath": "src/exe/end/end_80091564.c",
+    "srcLine": 4
+  },
+  "func_8009183C": {
+    "source": "short func_8009183C(int arg0) {\n    short index;\n\n    index = func_80091894(arg0, -1);\n    if (index != -1) {\n        index = func_80091D38(D_801152B8[index], index);\n    }\n    return index;\n}",
+    "srcPath": "src/exe/end/end_8009183C.c",
+    "srcLine": 4
+  },
+  "func_800918C8": {
+    "source": "short func_800918C8(int arg0, short arg1, int arg2) {\n    return func_80091930(arg0, arg1, 1, arg2);\n}",
+    "srcPath": "src/exe/end/end_800918C8.c",
+    "srcLine": 4
+  },
+  "func_800918FC": {
+    "source": "short func_800918FC(int arg0, short arg1, int arg2) {\n    return (short)func_80091930(arg0, arg1, 1, arg2);\n}",
+    "srcPath": "src/exe/end/end_800918FC.c",
+    "srcLine": 4
+  },
+  "func_80091E24": {
+    "source": "void func_80091E24(void) {\n    D_80105BA0 = 0;\n}",
+    "srcPath": "src/exe/end/end_80091E24.c",
+    "srcLine": 4
+  },
+  "func_80091E34": {
+    "source": "void func_80091E34(void) {\n    D_80105BA0 = 2;\n}",
+    "srcPath": "src/exe/end/end_80091E34.c",
+    "srcLine": 4
+  },
+  "func_800922F4": {
+    "source": "int func_800922F4(void) {\n    return D_80105A2C;\n}",
+    "srcPath": "src/exe/end/end_800922F4.c",
+    "srcLine": 4
+  },
+  "func_80092324": {
+    "source": "int func_80092324(void) {\n    return func_80098FA4(0);\n}",
+    "srcPath": "src/exe/end/end_80092324.c",
+    "srcLine": 4
+  },
+  "func_8009241C": {
+    "source": "int func_8009241C(short arg0) {\n    int *p = D_80105A28;\n\n    *p = 8;\n    D_80105A34 = arg0;\n    return func_8009915C(p);\n}",
+    "srcPath": "src/exe/end/end_8009241C.c",
+    "srcLine": 4
+  },
+  "func_80093948": {
+    "source": "void func_80093948(void) {\n}",
+    "srcPath": "src/exe/end/end_80093948.c",
+    "srcLine": 4
+  },
+  "func_80093950": {
+    "source": "void func_80093950(void) {\n}",
+    "srcPath": "src/exe/end/end_80093950.c",
+    "srcLine": 4
+  },
+  "func_80095A08": {
+    "source": "int func_80095A08(int arg0, u_short *arg1, u_short *arg2) {\n    short *last_id = D_8010FF3E;\n    EndSeqSlot *slot;\n    int slot_index;\n\n    slot = D_80114280[(u_char)arg0];\n    *last_id = arg0;\n    slot_index = (arg0 & 0xFF00) >> 8;\n    *arg1 = slot_index[slot].unk_74;\n    *arg2 = slot_index[slot].unk_76;\n    return *last_id;\n}",
+    "srcPath": "src/exe/end/end_80095A08.c",
+    "srcLine": 4
+  },
+  "func_80095A74": {
+    "source": "int func_80095A74(int arg0) {\n    EndSeqSlot *slot;\n\n    slot = D_80114280[(u_char)arg0];\n    D_8010FF3E[0] = arg0;\n    return slot[(arg0 & 0xFF00) >> 8].unk_74;\n}",
+    "srcPath": "src/exe/end/end_80095A74.c",
+    "srcLine": 4
+  },
+  "func_80095AC4": {
+    "source": "int func_80095AC4(short arg0) {\n    EndSeq172 *seq;\n\n    seq = D_80114280[arg0 & 0xFF];\n    D_8010FF3E[0] = arg0;\n    return seq[(arg0 & 0xFF00) >> 8].unk_76;\n}",
+    "srcPath": "src/exe/end/end_80095AC4.c",
+    "srcLine": 4
+  },
+  "func_80095CCC": {
+    "source": "int func_80095CCC(short arg0, short arg1) {\n    if (func_80091F50(arg0, arg1) != 0) {\n        return -1;\n    }\n    return D_80105E3C[arg1].unk_01;\n}",
+    "srcPath": "src/exe/end/end_80095CCC.c",
+    "srcLine": 4
+  },
+  "func_8009706C": {
+    "source": "int func_8009706C(u_short arg0, short arg1, short arg2) {\n    short index;\n    int offset;\n\n    if (arg0 < 24) {\n        index = arg0;\n        offset = 8 * index;\n        D_80103204[offset + 1] = arg2;\n        D_80103384[index] |= 3;\n        D_80103204[offset] = arg1;\n        return 0;\n    }\n    return -1;\n}",
+    "srcPath": "src/exe/end/end_8009706C.c",
+    "srcLine": 4
+  },
+  "func_80097244": {
+    "source": "int func_80097244(u_short arg0, short arg1, short arg2, short arg3) {\n    if (arg0 < 0x18) {\n        func_80093E58(arg0, arg1, arg2, arg3);\n        return 0;\n    }\n    return -1;\n}",
+    "srcPath": "src/exe/end/end_80097244.c",
+    "srcLine": 4
+  },
+  "func_80097474": {
+    "source": "int func_80097474(void) {\n    return func_80097494(0);\n}",
+    "srcPath": "src/exe/end/end_80097474.c",
+    "srcLine": 4
+  },
+  "func_800986E0": {
+    "source": "int func_800986E0(int arg0, int arg1) {\n    u_short value;\n\n    value = D_800ADB84[arg0];\n    if (arg1 == -1) {\n        return value;\n    }\n    return value << D_800ADBA8;\n}",
+    "srcPath": "src/exe/end/end_800986E0.c",
+    "srcLine": 4
+  },
+  "func_8009871C": {
+    "source": "int func_8009871C(int arg0) {\n    return func_8008CC18(4, arg0);\n}",
+    "srcPath": "src/exe/end/end_8009871C.c",
+    "srcLine": 4
+  },
+  "func_800987DC": {
+    "source": "int func_800987DC(int arg0) {\n    EndSpuRegs *spu;\n\n    switch (arg0) {\n    case 0:\n        spu = D_800ADB84;\n        spu->spu_cnt |= 0x4000;\n        break;\n    case 1:\n        spu = D_800ADB84;\n        spu->spu_cnt &= 0xBFFF;\n        break;\n    }\n    return arg0;\n}",
+    "srcPath": "src/exe/end/end_800987DC.c",
+    "srcLine": 4
+  },
+  "func_80098834": {
+    "source": "int func_80098834(int arg0, int *arg1) {\n    int shift;\n\n    if (arg0 > 0) {\n        shift = D_800ADBA8;\n        arg1[0] = 0x40001010;\n        D_800ADBE4 = arg1;\n        D_800ADBE0 = 0;\n        D_800ADBDC = arg0;\n        arg1[1] = (0x10000 << shift) - 0x1010;\n        return arg0;\n    }\n    return 0;\n}",
+    "srcPath": "src/exe/end/end_80098834.c",
+    "srcLine": 4
+  },
+  "func_800990E4": {
+    "source": "int func_800990E4(int arg0) {\n    u_int *entry;\n    u_int addr;\n    u_int header;\n    u_int base;\n\n    base = (u_int)arg0 << D_800ADBA8;\n    for (entry = D_800ADBE4;; entry += 2) {\n        header = *entry;\n        if ((header & 0x80000000) != 0) {\n            continue;\n        }\n        if ((header & 0x40000000) != 0) {\n            break;\n        }\n        addr = header & 0x0FFFFFFF;\n        if (addr >= base) {\n            return 1;\n        }\n        if (base < addr + entry[1]) {\n            return 1;\n        }\n    }\n    return 0;\n}",
+    "srcPath": "src/exe/end/end_800990E4.c",
+    "srcLine": 4
+  },
+  "func_80099CE8": {
+    "source": "u_int func_80099CE8(void *arg0, u_int arg1, u_int arg2) {\n    u_int size;\n    u_int result;\n\n    size = arg1;\n    if (size > 0x7F000) {\n        size = 0x7F000;\n    }\n    func_80098504(arg0, size, arg2);\n    result = size;\n    if (D_800ADBB8 == 0) {\n        D_800ADBB4 = 0;\n    }\n    return result;\n}",
+    "srcPath": "src/exe/end/end_80099CE8.c",
+    "srcLine": 4
+  },
+  "func_80099D84": {
+    "source": "int func_80099D84(int arg0) {\n    int result;\n\n    switch (arg0) {\n    case 0:\n        result = 0;\n        break;\n    case 1:\n        result = 1;\n        break;\n    default:\n        result = 0;\n        break;\n    }\n    D_800AD71C[0] = arg0;\n    D_800ADB9C[0] = result;\n    return result;\n}",
+    "srcPath": "src/exe/end/end_80099D84.c",
+    "srcLine": 4
+  },
+  "func_80099E9C": {
+    "source": "int func_80099E9C(void) {\n    return D_800ADBB4 == 0;\n}",
+    "srcPath": "src/exe/end/end_80099E9C.c",
+    "srcLine": 4
   }
 }

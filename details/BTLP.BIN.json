@@ -2513,5 +2513,45 @@
     "source": "int func_800C7778(void) {\n    int i;\n\n    for (i = 0; i < 14; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED98[i].actor->unk_D1 != 0) {\n            return 0;\n        }\n    }\n    return 1;\n}",
     "srcPath": "src/btlp/btlp_800C780C.c",
     "srcLine": 4
+  },
+  "func_80077F38": {
+    "source": "int func_80077F38(void) {\n    int *p;\n    int *q;\n    int value;\n\n    if (D_800CEE20 != 0) {\n        D_800CD910 = 0;\n        D_800CD914 = 0;\n    }\n    p = &D_800CD910;\n    value = *p - 0x200;\n    *p = value;\n    /* q += 1 stops constant folding of &D_800CD910 + 4 into a symbol reference. */\n    q = &D_800CD910;\n    q += 1;\n    *q = value;\n    if (value < 0) {\n        *p = 0;\n        *q = 0;\n        D_800CD918 = 0;\n        return 0;\n    }\n    return 1;\n}",
+    "srcPath": "src/btlp/btlp_80077F38.c",
+    "srcLine": 4
+  },
+  "func_8007CC30": {
+    "source": "u_char *func_8007CC30(char *arg0, u_short *arg1) {\n    u_char c;\n    u_short value;\n\n    c = (u_char)*arg0;\n    if (c < 0x80) {\n        value = c;\n    } else {\n        arg0++;\n        value = ((u_short)(c & 0x7F) << 8) | (u_char)*arg0;\n    }\n    *arg1 = value;\n    return (u_char *)(arg0 + 1);\n}",
+    "srcPath": "src/btlp/btlp_8007CC30.c",
+    "srcLine": 4
+  },
+  "func_8008F490": {
+    "source": "void func_8008F490(void) {\n    u_int value;\n    u_short prev0;\n    u_short prev1;\n    u_int high;\n    u_int mask;\n\n    value = func_80025600(0);\n    prev0 = D_800F85C0;\n    prev1 = D_800F85C4;\n    high = value >> 16;\n    D_800F85C0 = value;\n    D_800F85C4 = high;\n    mask = ~prev0;\n    D_800F85C8 = value & mask;\n    mask = ~prev1;\n    D_800F85CC = high & mask;\n}",
+    "srcPath": "src/btlp/btlp_8008F490.c",
+    "srcLine": 6
+  },
+  "func_80093CD8": {
+    "source": "void func_80093CD8(int arg0) {\n    /* Unused 0x18-byte frame is required to match the emitted prologue. */\n    u_char unused[0x18];\n\n    func_80093664(&D_80152400, D_800F6F58 + D_800DC3F0[arg0], D_800DC3F2[arg0] - D_800DC3F0[arg0]);\n    func_80093DA4();\n}",
+    "srcPath": "src/btlp/btlp_80093CD8.c",
+    "srcLine": 5
+  },
+  "func_80093D30": {
+    "source": "void func_80093D30(int wait, int index) {\n    int start;\n    int size;\n    /* Unused 8-byte frame is required to match the emitted prologue. */\n    u_char unused[8];\n\n    start = D_800F6F58 + D_800DC3F0[index];\n    size = D_800DC3F2[index] - D_800DC3F0[index];\n    if (wait) {\n        func_80093664(&D_80152400, start, size);\n        D_800F6CEC = 1;\n    } else {\n        func_800936E0(&D_80152400, start, size);\n    }\n}",
+    "srcPath": "src/btlp/btlp_80093D30.c",
+    "srcLine": 5
+  },
+  "func_8009498C": {
+    "source": "int func_8009498C(int arg0, int arg1) {\n    int value;\n\n    if (arg1 == 0) {\n        arg1 = 1;\n    }\n    value = arg0 * arg0 / (arg1 * 4);\n    if (value <= 0) {\n        value = 1;\n    }\n    return value;\n}",
+    "srcPath": "src/btlp/btlp_8009498C.c",
+    "srcLine": 4
+  },
+  "func_800AEBB8": {
+    "source": "void func_800AEBB8(BtlpNode *arg0) {\n    u_short field_72;\n    u_char field_D0;\n\n    field_D0 = arg0->unk_D0 | 1;\n    arg0->unk_D0 = field_D0;\n    field_72 = arg0->unk_72;\n    if ((field_72 & 0xFFF) == 0) {\n        arg0->unk_D0 = field_D0 & 0xFE;\n        arg0->unk_D1 = 0;\n        func_800C5D20(D_800F6EA8[0], 10);\n    } else {\n        u_short field_74;\n\n        field_74 = arg0->unk_74;\n        arg0->unk_72 = field_72 + 0x40;\n        arg0->unk_74 = field_74 + 0x80;\n    }\n}",
+    "srcPath": "src/btlp/btlp_800AEBB8.c",
+    "srcLine": 4
+  },
+  "func_800AEC20": {
+    "source": "void func_800AEC20(BtlpNode *node) {\n    u_short unk_72;\n\n    node->unk_D0 |= 1;\n    unk_72 = node->unk_72;\n    if ((unk_72 & 0xFFF) == 0xC00) {\n        func_80082670(node);\n        if (node->unk_58 != NULL) {\n            *node->unk_58 = NULL;\n        }\n    } else {\n        node->unk_72 = unk_72 - 0x40;\n        node->unk_74 -= 0x80;\n    }\n}",
+    "srcPath": "src/btlp/btlp_800AEC20.c",
+    "srcLine": 4
   }
 }
