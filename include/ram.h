@@ -471,7 +471,9 @@ typedef struct AdvUnk2C {
     /* 0x00 */ u_char pad_00[0x08];
     /* 0x08 */ int unk_08;
     /* 0x0C */ u_short unk_0C;
-    /* 0x0E */ u_char pad_0E[0x06];
+    /* 0x0E */ short unk_0E;
+    /* 0x10 */ short unk_10;
+    /* 0x12 */ short unk_12;
     /* 0x14 */ u_short unk_14;
     /* 0x16 */ u_char unk_16;
     /* 0x17 */ u_char unk_17;
