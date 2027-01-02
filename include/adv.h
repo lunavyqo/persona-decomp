@@ -303,6 +303,7 @@ extern AdvUnk10 D_800BDA24;
 extern AdvUnk10 D_800BDA34;
 extern AdvUnk10 D_800BDA44;
 extern AdvUnk10 D_800BDA54;
+extern short D_800BDA6C;
 extern u_char D_800BDA78[];
 extern u_short D_800BD872[];
 extern short D_800BD876;
@@ -680,6 +681,9 @@ void func_800AF8D4(u_char arg0, u_char arg1, u_char arg2, u_char arg3, u_char ar
 void func_800B1FE8(u_char bit);
 void func_800900FC(u_short *src, u_short *dst, u_short count);
 int func_80096070(u_char arg0);
+int func_80094B7C(int arg0, int arg1);
+void func_80095160(short slot, short type);
+int func_80095294(short slot, short type);
 u_char func_80095C58(int arg0, short arg1);
 u_char func_80095F30(int arg0, short arg1);
 u_char func_80095FBC(short arg0);
