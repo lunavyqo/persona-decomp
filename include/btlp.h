@@ -190,6 +190,7 @@ extern int D_800F7888[4];
 void func_8007DACC(void *arg0, int arg1);
 
 extern signed char D_800F6E38[];
+extern u_char D_800F6E50[];
 extern u_char D_800F6E64;
 extern u_char D_800F6E68;
 extern int D_800F6E6C;
@@ -879,6 +880,8 @@ void func_8009AEAC(void);
 void func_800ABAAC(void);
 void func_800AD220(void);
 void func_800AD288(void);
+int func_800B7BC4(void);
+int func_800B7CD0(void);
 void func_800B8450(BtlpNode *arg0);
 void func_800C166C(BtlpNode *arg0);
 
