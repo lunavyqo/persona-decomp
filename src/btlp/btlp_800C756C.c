@@ -47,7 +47,7 @@ void func_800C73C0(u_int mask) {
             !(D_8005ED9C[i].unk_00 & 0x4000)) {
             D_8005ED98[i].actor->unk_00 |= mask;
             *D_8005ED98[i].actor->unk_50 |= mask;
-            *D_8005ED98[i].actor->unk_5C |= mask;
+            D_8005ED98[i].actor->unk_5C->unk_00 |= mask;
         }
     }
 }
@@ -65,7 +65,7 @@ void func_800C7494(int arg0) {
             !(D_8005ED9C[i].unk_00 & 0x4000)) {
             D_8005ED98[i].actor->unk_00 &= mask;
             *D_8005ED98[i].actor->unk_50 &= mask;
-            *D_8005ED98[i].actor->unk_5C &= mask;
+            D_8005ED98[i].actor->unk_5C->unk_00 &= mask;
         }
     }
 }

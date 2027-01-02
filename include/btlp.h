@@ -344,7 +344,7 @@ typedef struct BtlpNode {
     /* 0x50 */ u_int *unk_50;
     /* 0x54 */ u_char pad_54[4];
     /* 0x58 */ void **unk_58;
-    /* 0x5C */ u_int *unk_5C;
+    /* 0x5C */ struct BtlpNode *unk_5C;
     /* 0x60 */ BtlUnk8 *unk_60;
     /* 0x64 */ BtlUnk8 *unk_64;
     /* 0x68 */ int unk_68;

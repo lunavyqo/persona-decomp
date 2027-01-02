@@ -291,6 +291,8 @@ src/btlp/btlp_800C5F68.c:
     .text start:0x800C5DD0 end:0x800C6280
 src/btlp/btlp_800C6280.c:
     .text start:0x800C6280 end:0x800C6418
+src/btlp/btlp_800C6DDC.c:
+    .text start:0x800C6DDC end:0x800C6F64
 src/btlp/btlp_800C756C.c:
     .text start:0x800C7228 end:0x800C7630
 src/btlp/btlp_800C780C.c:
