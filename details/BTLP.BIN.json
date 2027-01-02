@@ -791,13 +791,13 @@
   },
   "func_800AAE58": {
     "source": "void func_800AAE58(void) {\n    D_800F6E28 = func_800A96D4(D_800E22B8, D_800D248C);\n}",
-    "srcPath": "src/btlp/btlp_800AAE58.c",
-    "srcLine": 4
+    "srcPath": "src/btlp/btlp_800AAD3C.c",
+    "srcLine": 32
   },
   "func_800AAE90": {
     "source": "void func_800AAE90(void) {\n    func_800A985C(D_800F6E28);\n}",
-    "srcPath": "src/btlp/btlp_800AAE58.c",
-    "srcLine": 8
+    "srcPath": "src/btlp/btlp_800AAD3C.c",
+    "srcLine": 36
   },
   "func_800AB160": {
     "source": "void func_800AB160(void) {\n    func_800A985C(D_800F6E2C);\n}",
@@ -1452,72 +1452,72 @@
   "func_800C06A4": {
     "source": "void func_800C06A4(void) {\n    func_800C0428();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 4
+    "srcLine": 64
   },
   "func_800C06C4": {
     "source": "void func_800C06C4(void) {\n    func_800C0560();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 8
+    "srcLine": 68
   },
   "func_800C06E4": {
     "source": "void func_800C06E4(void) {\n    func_800C0428();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 12
+    "srcLine": 72
   },
   "func_800C0704": {
     "source": "void func_800C0704(void) {\n    func_800C0560();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 16
+    "srcLine": 76
   },
   "func_800C0724": {
     "source": "void func_800C0724(void) {\n    func_800C0428();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 20
+    "srcLine": 80
   },
   "func_800C0744": {
     "source": "void func_800C0744(void) {\n    func_800C0560();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 24
+    "srcLine": 84
   },
   "func_800C0764": {
     "source": "void func_800C0764(void) {\n    func_800C0428();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 28
+    "srcLine": 88
   },
   "func_800C0784": {
     "source": "void func_800C0784(void) {\n    func_800C0560();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 32
+    "srcLine": 92
   },
   "func_800C07A4": {
     "source": "void func_800C07A4(void) {\n    func_800C0428();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 36
+    "srcLine": 96
   },
   "func_800C07C4": {
     "source": "void func_800C07C4(void) {\n    func_800C0560();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 40
+    "srcLine": 100
   },
   "func_800C07E4": {
     "source": "void func_800C07E4(void) {\n    /* one pointer register. A direct D_800F732E store reloads the address. */\n    u_short *flags;\n\n    flags = &D_800F732E;\n    *flags = (*flags & 0xFF9F) | 0x40;\n    func_800C0428();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 44
+    "srcLine": 104
   },
   "func_800C081C": {
     "source": "void func_800C081C(void) {\n    u_short *flags;\n\n    /* Local pointer makes CC1PSX materialize &D_800F732E with lui/addiu and put sh\n     * in the jal delay slot. Direct D_800F732E = (D_800F732E & ~0x60) | 0x40 reloads via $at. */\n    flags = &D_800F732E;\n    *flags = (*flags & ~0x60) | 0x40;\n    func_800C0560();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 53
+    "srcLine": 113
   },
   "func_800C0854": {
     "source": "void func_800C0854(void) {\n    func_800C0428();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 63
+    "srcLine": 123
   },
   "func_800C0874": {
     "source": "void func_800C0874(void) {\n    func_800C0560();\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 67
+    "srcLine": 127
   },
   "func_800C0D28": {
     "source": "void func_800C0D28(void) {\n    func_800C19BC(D_800F6E68, 0);\n}",
@@ -1617,7 +1617,7 @@
   "func_800C1894": {
     "source": "void func_800C1894(void *arg0) {\n    char pad[16];\n\n    /* Unused 16-byte stack buffer. Clean func_800C26C0(arg0) is a 0x18 frame\n     * (ra at 0x10). Retail is 0x28 (ra at 0x20) with no other ops; CC1PSX -O2 keeps\n     * this slot only when the local is referenced. */\n    func_800C26C0(arg0);\n    (void)pad;\n}",
     "srcPath": "src/btlp/btlp_800C1894.c",
-    "srcLine": 4
+    "srcLine": 20
   },
   "func_800C5F68": {
     "source": "void func_800C5F68(BtlpNode *arg0, u_char arg1) {\n    arg0->unk_D2 = arg1;\n    if (arg0->unk_4C != NULL) {\n        func_800C5F68(arg0->unk_4C, arg1);\n    }\n}",
@@ -2262,7 +2262,7 @@
   "func_800C0894": {
     "source": "void func_800C0894(void) {\n    int pos[3];\n    BtlpNode *node;\n\n    if (D_800D1F04 < 5) {\n        pos[0] = 0;\n        pos[1] = -0x640000;\n        pos[2] = 0;\n    } else {\n        pos[0] = 0;\n        pos[1] = 0x640000;\n        pos[2] = 0;\n    }\n    D_800D272C.unk_04 = *D_800F83B0;\n    node = func_80082440(&D_800D272C, 2, 0, 5, 0, pos, 0x1D, 0xE);\n    node->unk_D2 = 0x10;\n    node->unk_C6 = 0x80;\n    node->unk_C8 = 0x80;\n    node->unk_CA = 0x80;\n    node->unk_C0.halves[0] = 0;\n    node->unk_C0.halves[1] = 0;\n    node->unk_C4 = 0;\n    node->unk_CC = 4;\n    node->unk_00 |= 3;\n}",
     "srcPath": "src/btlp/btlp_800C06A4.c",
-    "srcLine": 71
+    "srcLine": 131
   },
   "func_800C0D50": {
     "source": "void func_800C0D50(void) {\n    D_800D272C.unk_04 = *D_800F83B0;\n    func_80082440(&D_800D272C, 2, 0, 5, 0, D_800D3814, 0x1D, 0xE);\n}",
@@ -2287,7 +2287,7 @@
   "func_800C18B4": {
     "source": "void func_800C18B4(int arg0, int arg1, int arg2, int arg3) {\n    int i;\n    int mask;\n    int marker;\n\n    i = 0;\n    mask = 1;\n    marker = 0x11;\n    for (; i < 14; i++, mask <<= 1) {\n        if ((D_8005ED38[D_800D1F04].unk_80 & mask) && D_8005ED76[i].unk_00 != 0 &&\n            D_8005ED81[i].unk_00 != marker && !(D_8005ED9C[i].unk_00 & 0x4000)) {\n            D_8005ED98[i].actor->unk_C6 = arg1;\n            D_8005ED98[i].actor->unk_C8 = arg2;\n            D_8005ED98[i].actor->unk_CA = arg3;\n            D_8005ED98[i].actor->unk_CC = 2;\n        }\n    }\n}",
     "srcPath": "src/btlp/btlp_800C1894.c",
-    "srcLine": 14
+    "srcLine": 30
   },
   "func_800C5D20": {
     "source": "void func_800C5D20(BtlpNode *node, int arg1) {\n    node->unk_D1 = arg1;\n    arg1 &= 0xFF;\n    if (arg1 == 0) {\n        node->unk_D4 = 0;\n    }\n    if (node->unk_4C != NULL) {\n        func_800C5D20(node->unk_4C, arg1);\n    }\n}",
@@ -2300,7 +2300,7 @@
     "srcLine": 22
   },
   "func_800C7494": {
-    "source": "void func_800C7494(int arg0) {\n    int i;\n    int marker;\n    u_int mask;\n\n    i = 0;\n    marker = 0x11;\n    mask = ~arg0;\n    for (; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != marker &&\n            !(D_8005ED9C[i].unk_00 & 0x4000)) {\n            D_8005ED98[i].actor->unk_00 &= mask;\n            *D_8005ED98[i].actor->unk_50 &= mask;\n            *D_8005ED98[i].actor->unk_5C &= mask;\n        }\n    }\n}",
+    "source": "void func_800C7494(int arg0) {\n    int i;\n    int marker;\n    u_int mask;\n\n    i = 0;\n    marker = 0x11;\n    mask = ~arg0;\n    for (; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != marker &&\n            !(D_8005ED9C[i].unk_00 & 0x4000)) {\n            D_8005ED98[i].actor->unk_00 &= mask;\n            D_8005ED98[i].actor->unk_50->unk_00 &= mask;\n            D_8005ED98[i].actor->unk_5C->unk_00 &= mask;\n        }\n    }\n}",
     "srcPath": "src/btlp/btlp_800C756C.c",
     "srcLine": 55
   },
@@ -2487,7 +2487,7 @@
   "func_800C19BC": {
     "source": "BtlpNode *func_800C19BC(int index, int value) {\n    int pos[3];\n    BtlpNode *node;\n\n    pos[0] = D_8005ED98[index].actor->unk_08;\n    pos[1] = D_8005ED98[index].actor->unk_0C;\n    pos[2] = 0;\n    D_800D272C.unk_04 = D_800F83B0[0];\n    node = func_80082440(&D_800D272C, 2, NULL, 5, 0, pos, 29, 14);\n    node->unk_00 = 0x60000001;\n    node->unk_BE = value;\n    return node;\n}",
     "srcPath": "src/btlp/btlp_800C1894.c",
-    "srcLine": 33
+    "srcLine": 49
   },
   "func_800C7228": {
     "source": "void func_800C7228(void) {\n    int i;\n\n    for (i = 0; i < 9; i++) {\n        D_800CEDC8[i].unk_B7 = 0;\n        if (D_800CEDC8[i].unk_3E != 0 && D_800CEDC8[i].unk_49 != 19) {\n            D_800CEDC8[i].unk_B7 = 1;\n        }\n    }\n}",
@@ -2505,7 +2505,7 @@
     "srcLine": 28
   },
   "func_800C73C0": {
-    "source": "void func_800C73C0(u_int mask) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000)) {\n            D_8005ED98[i].actor->unk_00 |= mask;\n            *D_8005ED98[i].actor->unk_50 |= mask;\n            *D_8005ED98[i].actor->unk_5C |= mask;\n        }\n    }\n}",
+    "source": "void func_800C73C0(u_int mask) {\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000)) {\n            D_8005ED98[i].actor->unk_00 |= mask;\n            D_8005ED98[i].actor->unk_50->unk_00 |= mask;\n            D_8005ED98[i].actor->unk_5C->unk_00 |= mask;\n        }\n    }\n}",
     "srcPath": "src/btlp/btlp_800C756C.c",
     "srcLine": 42
   },
@@ -2536,8 +2536,8 @@
   },
   "func_80093D30": {
     "source": "void func_80093D30(int wait, int index) {\n    int start;\n    int size;\n    /* Unused 8-byte frame is required to match the emitted prologue. */\n    u_char unused[8];\n\n    start = D_800F6F58 + D_800DC3F0[index];\n    size = D_800DC3F2[index] - D_800DC3F0[index];\n    if (wait) {\n        func_80093664(&D_80152400, start, size);\n        D_800F6CEC = 1;\n    } else {\n        func_800936E0(&D_80152400, start, size);\n    }\n}",
-    "srcPath": "src/btlp/btlp_80093D30.c",
-    "srcLine": 5
+    "srcPath": "src/btlp/btlp_80093CD8.c",
+    "srcLine": 13
   },
   "func_8009498C": {
     "source": "int func_8009498C(int arg0, int arg1) {\n    int value;\n\n    if (arg1 == 0) {\n        arg1 = 1;\n    }\n    value = arg0 * arg0 / (arg1 * 4);\n    if (value <= 0) {\n        value = 1;\n    }\n    return value;\n}",
@@ -2553,5 +2553,195 @@
     "source": "void func_800AEC20(BtlpNode *node) {\n    u_short unk_72;\n\n    node->unk_D0 |= 1;\n    unk_72 = node->unk_72;\n    if ((unk_72 & 0xFFF) == 0xC00) {\n        func_80082670(node);\n        if (node->unk_58 != NULL) {\n            *node->unk_58 = NULL;\n        }\n    } else {\n        node->unk_72 = unk_72 - 0x40;\n        node->unk_74 -= 0x80;\n    }\n}",
     "srcPath": "src/btlp/btlp_800AEC20.c",
     "srcLine": 4
+  },
+  "func_8006FAB0": {
+    "source": "int func_8006FAB0(int index) {\n    BtlpRec48 *entry;\n    int i;\n\n    entry = &D_800EB358[index];\n    func_80075B20();\n    func_80075BB0();\n    for (i = 0; i < 8; i++) {\n        if (entry->unk_00 & (1 << i)) {\n            break;\n        }\n    }\n    if (i < 4) {\n        return 1;\n    }\n    if (i < 8) {\n        return 2;\n    }\n    return 0;\n}",
+    "srcPath": "src/btlp/btlp_8006FAB0.c",
+    "srcLine": 4
+  },
+  "func_80075B20": {
+    "source": "int func_80075B20(void) {\n    BtlpRec48 *entry;\n    short *value;\n    int count;\n    int i;\n    int j;\n\n    count = 0;\n    entry = D_800EB358;\n    for (i = 0; i < 3; i++, entry++) {\n        if (entry->unk_1C != 0) {\n            value = entry->unk_3E;\n            for (j = 0; j < 4; j++, value++) {\n                if (*value >= 95) {\n                    count++;\n                    entry->unk_00 |= 1 << j;\n                } else {\n                    entry->unk_00 &= ~(1 << j);\n                }\n            }\n        }\n    }\n    return count;\n}",
+    "srcPath": "src/btlp/btlp_80075B20.c",
+    "srcLine": 4
+  },
+  "func_80075BB0": {
+    "source": "int func_80075BB0(void) {\n    BtlpRec48 *entry;\n    short *value;\n    int count;\n    int i;\n    int j;\n\n    count = 0;\n    entry = D_800EB358;\n    for (i = 0; i < 3; i++, entry++) {\n        if (entry->unk_1C != 0) {\n            value = entry->unk_3E;\n            for (j = 0; j < 4; value++, j++) {\n                if (*value >= 70) {\n                    count++;\n                    entry->unk_00 |= 1 << (j + 4);\n                } else {\n                    entry->unk_00 &= ~(1 << (j + 4));\n                }\n            }\n        }\n    }\n    return count;\n}",
+    "srcPath": "src/btlp/btlp_80075B20.c",
+    "srcLine": 29
+  },
+  "func_80076678": {
+    "source": "int func_80076678(void) {\n    if (D_800CEE20) {\n        D_800EB700[0] = 0x1000;\n        D_800EB6E0[0] = 0;\n        D_800EB6E0[1] = 0;\n        D_800EB6E0[2] = 0;\n    }\n    D_800EB700[0] += 0x100;\n    D_800EB700[0] = D_800EB700[0] < 0x1000 ? D_800EB700[0] : 0x1000;\n    if (D_800EB700[0] == 0x1000) {\n        D_800EB6E0[0] -= 8;\n        D_800EB6E0[1] -= 8;\n        D_800EB6E0[2] -= 8;\n        if (D_800EB6E0[0] < 0) {\n            D_800EB6E0[0] = 0;\n            D_800EB6E0[1] = 0;\n            D_800EB6E0[2] = 0;\n            return 0;\n        }\n    }\n    return 1;\n}",
+    "srcPath": "src/btlp/btlp_80076678.c",
+    "srcLine": 4
+  },
+  "func_80076754": {
+    "source": "int func_80076754(void) {\n    if (D_800CEE20) {\n        D_800EB700[0] = 0;\n        D_800EB6E0[0] = 0xFF;\n        D_800EB6E0[1] = 0xFF;\n        D_800EB6E0[2] = 0xFF;\n    }\n    D_800EB700[0] -= 0x100;\n    if (D_800EB700[0] < 0) {\n        D_800EB6E0[0] = 0xFF;\n        D_800EB6E0[1] = 0xFF;\n        D_800EB6E0[2] = 0xFF;\n    }\n    return D_800EB700[0] >= 0;\n}",
+    "srcPath": "src/btlp/btlp_80076678.c",
+    "srcLine": 27
+  },
+  "func_8007ED18": {
+    "source": "void func_8007ED18(u_char **lines) {\n    int i;\n\n    D_800CEBB8 = 2;\n    D_800CEBA4 = 0;\n    D_800CEBA8 = 2;\n    for (i = 0; i < 2; i++) {\n        D_800F70F0[i].text = lines[i];\n        D_800F70F0[i].x = 12;\n        D_800F70F0[i].y = i * 24 + 4;\n        func_8007CC70(&D_800F70F0[i], D_800F70F0[i].text);\n    }\n    D_800CEBAC = 0;\n    D_800CEBB0 = 0;\n    func_80067DAC(896, 336, 64, 48, 0, 0, 0);\n    func_8007BB08();\n    func_8007BAD0(1);\n}",
+    "srcPath": "src/btlp/btlp_8007EC64.c",
+    "srcLine": 24
+  },
+  "func_8007EE30": {
+    "source": "void func_8007EE30(u_char **lines) {\n    int i;\n\n    D_800CEBB8 = 2;\n    D_800CEBA4 = 0;\n    D_800CEBA8 = 3;\n    for (i = 0; i < 3; i++) {\n        D_800F70F0[i].text = lines[i];\n        D_800F70F0[i].x = 12;\n        D_800F70F0[i].y = i * 16;\n        func_8007CC70(&D_800F70F0[i], D_800F70F0[i].text);\n    }\n    D_800CEBAC = 0;\n    D_800CEBB0 = 0;\n    func_80067DAC(896, 336, 64, 48, 0, 0, 0);\n    func_8007BB08();\n    func_8007BAD0(1);\n}",
+    "srcPath": "src/btlp/btlp_8007EC64.c",
+    "srcLine": 43
+  },
+  "func_80096B10": {
+    "source": "void func_80096B10(BtlpUnkEC *actor, u_char *action) {\n    if (D_800D0718[actor->unk_49] != NULL) {\n        D_800D0718[actor->unk_49](actor, action);\n    }\n    switch (*action) {\n    case 2:\n    case 12:\n        actor->unk_64 &= ~0x803A000;\n        break;\n    case 14:\n        actor->unk_64 &= ~0x802A000;\n        break;\n    case 4:\n        actor->unk_64 |= 0x2000;\n        break;\n    case 0:\n        actor->unk_64 |= 0x20000;\n        break;\n    }\n    D_800F85BC = 90;\n}",
+    "srcPath": "src/btlp/btlp_80096B10.c",
+    "srcLine": 6
+  },
+  "func_80096BE4": {
+    "source": "void func_80096BE4(BtlpUnkEC *actor, u_char *action) {\n    u_char roll;\n\n    roll = func_8004184C();\n    switch (actor->unk_4A) {\n    case 0:\n        if (roll < 128) {\n            *action = 0;\n        }\n        break;\n    case 1:\n        if (roll < 192) {\n            *action = 0;\n        }\n        break;\n    default:\n        *action = 0;\n        break;\n    }\n}",
+    "srcPath": "src/btlp/btlp_80096B10.c",
+    "srcLine": 28
+  },
+  "func_80097C1C": {
+    "source": "int func_80097C1C(int excluded) {\n    int i;\n    int count;\n    int selected;\n\n    i = 0;\n    count = 0;\n    for (; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED81[i].unk_00 != 18 &&\n            D_8005ED81[i].unk_00 != 19 && i != excluded) {\n            D_800F6CBC[count] = i;\n            count++;\n        }\n    }\n    if (count == 0) {\n        return -1;\n    }\n    i = func_8004184C() % count;\n    selected = D_800F6CBC[i];\n    if (selected == excluded) {\n        return -1;\n    }\n    return selected;\n}",
+    "srcPath": "src/btlp/btlp_80097C1C.c",
+    "srcLine": 5
+  },
+  "func_80097D3C": {
+    "source": "int func_80097D3C(int excluded) {\n    int i;\n    int count;\n    int selected;\n\n    i = 5;\n    count = 0;\n    for (; i < 14; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED81[i].unk_00 != 18 &&\n            D_8005ED81[i].unk_00 != 19 && i != excluded) {\n            D_800F6CC4[count] = i;\n            count++;\n        }\n    }\n    if (count == 0) {\n        return -1;\n    }\n    i = func_8004184C() % count;\n    selected = D_800F6CC4[i];\n    if (selected == excluded) {\n        return -1;\n    }\n    return selected;\n}",
+    "srcPath": "src/btlp/btlp_80097C1C.c",
+    "srcLine": 31
+  },
+  "func_800991F8": {
+    "source": "void func_800991F8(u_char value) {\n    int i;\n\n    i = D_800F6CE8;\n    while (--i > D_800F6CE4) {\n        D_800F6CF8[i + 1] = D_800F6CF8[i];\n    }\n    D_800F6CF8[D_800F6CE4 + 1] = value;\n    D_800F6CE8++;\n}",
+    "srcPath": "src/btlp/btlp_800991F8.c",
+    "srcLine": 4
+  },
+  "func_8009926C": {
+    "source": "void func_8009926C(void) {\n    D_800F7CB8 = D_800F7358;\n}",
+    "srcPath": "src/btlp/btlp_800991F8.c",
+    "srcLine": 15
+  },
+  "func_8009D2F4": {
+    "source": "int func_8009D2F4(void) {\n    int bestDistance;\n    int bestRow;\n    int result;\n    int x;\n    int i;\n    int distance;\n    int row;\n    BtlpNode *node;\n\n    bestDistance = 255;\n    bestRow = 0;\n    result = -1;\n    x = D_8005ED98[D_800D1F04].actor->unk_B0;\n\n    for (i = 0; i < 9; i++) {\n        if (D_800CEDC8[i].unk_3E != 0 && D_800CEDC8[i].unk_B7 != 0) {\n            node = D_800CEDC8[i].unk_60;\n            distance = node->unk_B0 - x;\n            row = node->unk_B1;\n            distance = distance >= 0 ? distance : -distance;\n            if (row >= bestRow && distance <= bestDistance) {\n                bestRow = row;\n                bestDistance = distance;\n                result = i;\n            }\n        }\n    }\n    return result;\n}",
+    "srcPath": "src/btlp/btlp_8009D2F4.c",
+    "srcLine": 4
+  },
+  "func_8009D3B0": {
+    "source": "int func_8009D3B0(BtlRoster *source) {\n    int bestDistance;\n    int bestRow;\n    int result;\n    int x;\n    int i;\n    int distance;\n    int row;\n    BtlpNode *node;\n\n    bestDistance = 255;\n    bestRow = 5;\n    result = -1;\n    x = source->unk_60->unk_B0;\n    for (i = 0; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED38[i].unk_B7 != 0) {\n            node = D_8005ED98[i].actor;\n            distance = node->unk_B0 - x;\n            row = node->unk_B1;\n            distance = distance >= 0 ? distance : -distance;\n            if (row <= bestRow && distance <= bestDistance) {\n                bestRow = row;\n                bestDistance = distance;\n                result = i;\n            }\n        }\n    }\n    return result;\n}",
+    "srcPath": "src/btlp/btlp_8009D2F4.c",
+    "srcLine": 35
+  },
+  "func_8009D61C": {
+    "source": "void func_8009D61C(void) {\n    int i;\n    u_char *slot;\n\n    /* The caller must provide at least one occupied slot. */\n    while (1) {\n        for (i = 0; i < 5; i++) {\n            if (D_8004F4F0[8][i] != 0xFF) {\n                return;\n            }\n        }\n        for (i = 0; i < 20; i++) {\n            D_8004F4F0[8][i] = D_8004F4F0[8][i + 5];\n        }\n        i = 4;\n        for (slot = &D_8004F4F0[8][24]; i >= 0; i--) {\n            *slot-- = 0xFF;\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_8009D61C.c",
+    "srcLine": 5
+  },
+  "func_8009D6A0": {
+    "source": "void func_8009D6A0(void) {\n    BtlRoster *actor;\n\n    actor = D_8005ED38;\n    for (D_800D1F04 = 0; D_800D1F04 < 5; D_800D1F04++, actor++) {\n        if (D_8005ED38[D_800D1F04].unk_3E != 0 && D_8005ED38[D_800D1F04].unk_49 != 17 &&\n            !(D_8005ED38[D_800D1F04].unk_64 & 0x4000) && D_8005ED38[D_800D1F04].unk_B8 < 2) {\n            actor->unk_B8 = 1;\n            func_8009DC48(actor, &D_800448C4[actor->unk_20[0]]);\n        }\n    }\n    D_800D1F08 = 1;\n}",
+    "srcPath": "src/btlp/btlp_8009D61C.c",
+    "srcLine": 26
+  },
+  "func_800A6014": {
+    "source": "void func_800A6014(int slot, short x, short y) {\n    BtlpNode *node;\n\n    node = D_8005ED98[slot].actor;\n    node->unk_08 = (x * 30 - 60) * 0x10000;\n    node->unk_18 = node->unk_08;\n    node->unk_0C = (y * 20 + 60) * 0x10000;\n    node->unk_1C = node->unk_0C;\n    node->unk_B0 = x * 2;\n    node->unk_B1 = y;\n\n    node = D_8005ED98[slot].actor->unk_50;\n    node->unk_08 = (x * 30 - 60) * 0x10000;\n    node->unk_18 = node->unk_08;\n    node->unk_0C = (y * 20 + 60) * 0x10000;\n    node->unk_1C = node->unk_0C;\n    node->unk_B0 = x * 2;\n    node->unk_B1 = y;\n}",
+    "srcPath": "src/btlp/btlp_800A6014.c",
+    "srcLine": 5
+  },
+  "func_800A60C0": {
+    "source": "int func_800A60C0(short x, short y) {\n    if (x > 0 && D_8004F4F0[8][y * 5 + x - 1] != 0xFF) {\n        return 0;\n    }\n    if (x < 4 && D_8004F4F0[8][y * 5 + x + 1] != 0xFF) {\n        return 0;\n    }\n    if (y > 0 && D_8004F4F0[8][(y - 1) * 5 + x] != 0xFF) {\n        return 0;\n    }\n    if (y < 4 && D_8004F4F0[8][(y + 1) * 5 + x] != 0xFF) {\n        return 0;\n    }\n    return 1;\n}",
+    "srcPath": "src/btlp/btlp_800A6014.c",
+    "srcLine": 25
+  },
+  "func_800A9BC0": {
+    "source": "void func_800A9BC0(void) {\n    int i;\n\n    func_800A9CA8();\n    for (i = 0; i < 6; i++) {\n        func_800C5DD0(D_800F6F1C[i], D_800D242C[i] * 2);\n        func_800C5D20(D_800F6F1C[i], 3);\n    }\n}",
+    "srcPath": "src/btlp/btlp_800A9BC0.c",
+    "srcLine": 4
+  },
+  "func_800A9C30": {
+    "source": "void func_800A9C30(void) {\n    int i;\n\n    for (i = 0; i < 6; i++) {\n        func_800C5DD0(D_800F6F1C[i], 0);\n        func_800C5E38(D_800F6F1C[i], 1);\n        func_800C5E08(D_800F6F1C[i], 0x80);\n        func_800C5D20(D_800F6F1C[i], 4);\n    }\n}",
+    "srcPath": "src/btlp/btlp_800A9BC0.c",
+    "srcLine": 14
+  },
+  "func_800AB418": {
+    "source": "void func_800AB418(void) {\n    int i;\n\n    for (i = 0; i < 6; i++) {\n        func_800C5DD0(D_800F6E70[i], 0);\n        func_800C5E38(D_800F6E70[i], 1);\n        func_800C5E08(D_800F6E70[i], 0x100);\n        func_800C5D20(D_800F6E70[i], 4);\n    }\n}",
+    "srcPath": "src/btlp/btlp_800AB418.c",
+    "srcLine": 4
+  },
+  "func_800AEC94": {
+    "source": "void func_800AEC94(BtlpNode *node) {\n    node->unk_C6 = 0x80;\n    node->unk_C8 = 0x80;\n    node->unk_CA = 0x80;\n    node->unk_D0 |= 1;\n    node->unk_78 += node->unk_78 / 8 + 8;\n    node->unk_7C += node->unk_7C / 8 + 8;\n    if (node->unk_78 >= 0x1000) {\n        node->unk_78 = 0x1000;\n        node->unk_D1 = 0;\n        node->unk_D0 &= ~1;\n    }\n}",
+    "srcPath": "src/btlp/btlp_800AEC20.c",
+    "srcLine": 20
+  },
+  "func_800AED14": {
+    "source": "void func_800AED14(BtlpNode *node) {\n    node->unk_C6 = 0x80;\n    node->unk_C8 = 0x80;\n    node->unk_CA = 0x80;\n    node->unk_D0 |= 1;\n    node->unk_78 -= node->unk_78 / 8;\n    node->unk_7C -= node->unk_7C / 8;\n    if (node->unk_78 <= 128) {\n        func_80082670(node);\n        func_800C5D20(D_800D2394, 9);\n    }\n}",
+    "srcPath": "src/btlp/btlp_800AEC20.c",
+    "srcLine": 34
+  },
+  "func_800B20C4": {
+    "source": "void func_800B20C4(BtlpNode *node) {\n    if (!(node->unk_00 & 0x100)) {\n        node->unk_D2 += 2;\n        if (node->unk_D2 == 64) {\n            node->unk_00 ^= 0x100;\n        }\n    } else {\n        node->unk_D2 -= 2;\n        if (node->unk_D2 == 0) {\n            func_80082670(node);\n        }\n    }\n    node->unk_08 = node->unk_18 + D_800E0E44[node->unk_B8 & 0x1FF] * (node->unk_D2 >> 2);\n    node->unk_0C = node->unk_1C + D_800E0644[node->unk_B8 & 0x1FF] * (node->unk_D2 >> 2);\n    node->unk_B8 += 8;\n}",
+    "srcPath": "src/btlp/btlp_800B20C4.c",
+    "srcLine": 4
+  },
+  "func_800B21C4": {
+    "source": "void func_800B21C4(BtlpNode *node) {\n    if (node->unk_D4 == 0) {\n        node->unk_08 += node->unk_28;\n        node->unk_0C += node->unk_2C;\n        if (--node->unk_BC == 0) {\n            func_80093FC4();\n            node->unk_D1 = 0;\n            node->unk_D4 = 0;\n            node->unk_18 = node->unk_08;\n            node->unk_1C = node->unk_0C;\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_800B20C4.c",
+    "srcLine": 21
+  },
+  "func_800B2A30": {
+    "source": "void func_800B2A30(BtlpNode *node) {\n    switch (node->unk_D4) {\n    case 0:\n        if (D_800D0675) {\n            D_800D0676 = 1;\n            break;\n        }\n        if (!(node->unk_00 & 0x400)) {\n            func_8001D98C(D_800F7F10[5], 0);\n        }\n        node->unk_C6 = 0;\n        node->unk_C8 = 0;\n        node->unk_CA = 0;\n        node->unk_CC = 4;\n        node->unk_D4++;\n        /* fall through */\n    case 1:\n        if (node->unk_C0.halves[0] == 0) {\n            if (node->unk_00 & 0x200) {\n                D_800F84F0 = 0;\n                func_80082670(node);\n            } else {\n                node->unk_D1 = 0;\n                node->unk_D4 = 0;\n            }\n        }\n        break;\n    }\n}",
+    "srcPath": "src/btlp/btlp_800B2A30.c",
+    "srcLine": 4
+  },
+  "func_800B2B20": {
+    "source": "void func_800B2B20(BtlpNode *node) {\n    int id;\n\n    if (D_800D2710) {\n        node->unk_00 &= ~0x20000000;\n        if (!(node->unk_00 & 0x400)) {\n            id = node->unk_6C->unk_BB;\n            if (id >= 163 && id != 219) {\n                func_800B2F88(node);\n            } else {\n                func_800B2B9C(node);\n            }\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_800B2A30.c",
+    "srcLine": 34
+  },
+  "func_800B7BC4": {
+    "source": "int func_800B7BC4(void) {\n    int i;\n    int count;\n\n    i = 0;\n    count = 0;\n    for (; i < 5; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED38[i].unk_B7 != 0 &&\n            D_8005ED81[i].unk_00 != 18) {\n            D_800F6E50[count++] = i;\n        }\n    }\n    if (count == 0) {\n        return 0;\n    }\n    return D_800F6E50[func_8004184C() % count];\n}",
+    "srcPath": "src/btlp/btlp_800B7BC4.c",
+    "srcLine": 5
+  },
+  "func_800B7CD0": {
+    "source": "int func_800B7CD0(void) {\n    int i;\n    int count;\n\n    i = 5;\n    count = 0;\n    for (; i < 14; i++) {\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000) && D_8005ED38[i].unk_B7 != 0) {\n            D_800F6E50[count++] = i;\n        }\n    }\n    if (count == 0) {\n        return 5;\n    }\n    return D_800F6E50[func_8004184C() % count];\n}",
+    "srcPath": "src/btlp/btlp_800B7BC4.c",
+    "srcLine": 24
+  },
+  "func_800B91C4": {
+    "source": "BtlpNode *func_800B91C4(int index, int delay) {\n    int pos[3];\n    BtlpNode *node;\n\n    D_800D272C.unk_04 = *D_800F83B0;\n    pos[0] = D_8005ED98[index].actor->unk_08;\n    pos[1] = D_8005ED98[index].actor->unk_0C;\n    pos[2] = 0;\n    node = func_80082440(&D_800D272C, 2, NULL, 5, 0, pos, 0x1D, 0xE);\n    node->unk_00 = 0x60000001;\n    node->unk_BE = delay;\n    return node;\n}",
+    "srcPath": "src/btlp/btlp_800B91C4.c",
+    "srcLine": 4
+  },
+  "func_800B9280": {
+    "source": "void func_800B9280(BtlpNode *node) {\n    switch (node->unk_D4) {\n    case 0:\n        if (node->unk_BE == 0) {\n            node->unk_00 &= ~0x60000000;\n            node->unk_00 |= 0x10000000;\n            node->unk_D4++;\n        }\n        return;\n    case 1:\n        if (node->unk_D2 == 0) {\n            if (!(node->unk_00 & 0x10000000)) {\n                node->unk_00 |= 0x40000000;\n                func_800C1814();\n                node->unk_D4 = 0x80;\n                node->unk_B4 = 2;\n            }\n        } else if (!(node->unk_00 & 0x10000000)) {\n            func_80082670(node);\n        }\n        break;\n    }\n    func_800C1894(node);\n}",
+    "srcPath": "src/btlp/btlp_800B91C4.c",
+    "srcLine": 18
+  },
+  "func_800C0428": {
+    "source": "BtlpNode *func_800C0428(void) {\n    int pos[3];\n    int i;\n    BtlpNode *actor;\n    BtlpNode *node;\n    BtlpNode *prev;\n\n    i = 4;\n    prev = NULL;\n    D_800D272C.unk_04 = *D_800F83B0;\n    actor = D_8005ED98[D_800F6E68].actor;\n    for (; i >= 0; i--) {\n        pos[0] = actor->unk_08 + D_800D37A4[i][0];\n        pos[1] = actor->unk_0C + D_800D37A4[i][1];\n        pos[2] = 0;\n        node = func_80082440(&D_800D272C, 2, NULL, 5, 0, pos, 0x1D, 0xE);\n        node->unk_00 |= 0x60000001;\n        if (i != 4) {\n            node->unk_BE = 6;\n        } else {\n            node->unk_BE = 0;\n        }\n        node->unk_4C = prev;\n        prev = node;\n        node->unk_D2 = i + 16;\n    }\n    return node;\n}",
+    "srcPath": "src/btlp/btlp_800C06A4.c",
+    "srcLine": 4
+  },
+  "func_800C0560": {
+    "source": "BtlpNode *func_800C0560(void) {\n    int pos[3];\n    int i;\n    BtlpNode *actor;\n    BtlpNode *node;\n    BtlpNode *prev;\n\n    i = 8;\n    prev = NULL;\n    D_800D272C.unk_04 = *D_800F83B0;\n    actor = D_8005ED98[D_800F6E68].actor;\n    for (; i >= 0; i--) {\n        pos[0] = actor->unk_08 + D_800D37CC[i][0];\n        pos[1] = actor->unk_0C + D_800D37CC[i][1];\n        pos[2] = 0;\n        node = func_80082440(&D_800D272C, 2, NULL, 5, 0, pos, 0x1D, 0xE);\n        node->unk_00 |= 0x60000001;\n        if (i == 8) {\n            node->unk_BE = 0;\n        } else if (i >= 4) {\n            node->unk_BE = 6;\n        } else {\n            node->unk_BE = 12;\n        }\n        node->unk_4C = prev;\n        prev = node;\n        node->unk_D2 = i + 16;\n    }\n    return node;\n}",
+    "srcPath": "src/btlp/btlp_800C06A4.c",
+    "srcLine": 33
+  },
+  "func_800C178C": {
+    "source": "void func_800C178C(void) {\n    D_800F7018 = D_8005ED38[D_800D1F04].unk_C2;\n    D_800F71D4 = 9;\n    D_800F6F64 = -1;\n    D_800F6F14 = 1;\n    D_8005ED38[D_800D1F04].unk_80 &= ~(1 << D_800F7018);\n}",
+    "srcPath": "src/btlp/btlp_800C1894.c",
+    "srcLine": 4
+  },
+  "func_800C1814": {
+    "source": "void func_800C1814(void) {\n    D_800F7018 = D_8005ED38[D_800D1F04].unk_C2;\n    D_800F71D4 = 1;\n    D_800F6F64 = -1;\n    D_800F6F14 = 1;\n    D_8005ED38[D_800D1F04].unk_80 &= ~(1 << D_800F7018);\n}",
+    "srcPath": "src/btlp/btlp_800C1894.c",
+    "srcLine": 12
+  },
+  "func_800C6DDC": {
+    "source": "void func_800C6DDC(void) {\n    BtlpNode *node;\n    int i;\n\n    for (i = 0; i < 5; i++) {\n        node = D_8005ED98[i].actor;\n        if (D_8005ED76[i].unk_00 != 0 && D_8005ED81[i].unk_00 != 17 &&\n            !(D_8005ED9C[i].unk_00 & 0x4000)) {\n            node->unk_D1 = 0;\n            node->unk_CC = 8;\n            node->unk_C6 = 32;\n            node->unk_C8 = 32;\n            node->unk_CA = 32;\n            node->unk_5C->unk_CC = 8;\n            node->unk_5C->unk_C6 = 32;\n            node->unk_5C->unk_C8 = 32;\n            node->unk_5C->unk_CA = 32;\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_800C6DDC.c",
+    "srcLine": 4
+  },
+  "func_800C6E9C": {
+    "source": "void func_800C6E9C(void) {\n    BtlpNode *node;\n    int i;\n\n    for (i = 0; i < 9; i++) {\n        node = D_800CEDC8[i].unk_60;\n        if (D_800CEDC8[i].unk_3E != 0) {\n            node->unk_D1 = 0;\n            node->unk_CC = 8;\n            func_800C5EA0(node, 32, 32, 32);\n            node->unk_5C->unk_CC = 8;\n            node->unk_5C->unk_C6 = 32;\n            node->unk_5C->unk_C8 = 32;\n            node->unk_5C->unk_CA = 32;\n        }\n    }\n}",
+    "srcPath": "src/btlp/btlp_800C6DDC.c",
+    "srcLine": 25
   }
 }

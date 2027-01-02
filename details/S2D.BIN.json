@@ -1075,7 +1075,7 @@
     "srcLine": 5
   },
   "func_80080DF0": {
-    "source": "u_char func_80080DF0(short arg0) {\n    int result;\n\n    result = 0;\n    switch (arg0) {\n    case 0x5F:\n    case 0x60:\n    case 0x61:\n    case 0x62:\n    case 0x63:\n    case 0x64:\n        result = func_80080F64(0);\n        break;\n    case 0x67:\n        result = func_80080EA4(0xD);\n        break;\n    case 0x6A:\n        result = func_80080EA4(0x10);\n        break;\n    case 0x6F:\n        if ((D_801F2B30 != 0) && (D_801F29A8 == 0)) {\n            result++;\n        }\n        break;\n    case 0x73:\n        if (D_801F29A9 == 0) {\n            result++;\n        }\n        break;\n    }\n    return result;\n}",
+    "source": "int func_80080DF0(short arg0) {\n    int result;\n\n    result = 0;\n    switch (arg0) {\n    case 0x5F:\n    case 0x60:\n    case 0x61:\n    case 0x62:\n    case 0x63:\n    case 0x64:\n        result = func_80080F64(0);\n        break;\n    case 0x67:\n        result = func_80080EA4(0xD);\n        break;\n    case 0x6A:\n        result = func_80080EA4(0x10);\n        break;\n    case 0x6F:\n        if ((D_801F2B30 != 0) && (D_801F29A8 == 0)) {\n            result++;\n        }\n        break;\n    case 0x73:\n        if (D_801F29A9 == 0) {\n            result++;\n        }\n        break;\n    }\n    return result & 0xFF;\n}",
     "srcPath": "src/s2d/s2d_80080D64.c",
     "srcLine": 25
   },
@@ -1488,5 +1488,25 @@
     "source": "void func_8007AFF8(u_char start, u_char count) {\n    u_char i;\n\n    /* Fixed work RAM records at 0x800FC10C (see ram.h). */\n    for (i = 0; i < count; i++) {\n        D_800FC10C[i + 56].unk_2F = ((start + i + 1) % 5) % 4 * 16;\n        D_800FC10C[i + 56].unk_30 = ((start + i + 1) % 5) / 4 * 16;\n    }\n}",
     "srcPath": "src/s2d/s2d_8007B24C.c",
     "srcLine": 5
+  },
+  "func_80080934": {
+    "source": "u_char func_80080934(short arg0) {\n    int result;\n\n    result = 0;\n    switch (arg0) {\n    case 1:\n    case 2:\n    case 3:\n    case 0x10:\n    case 0x67:\n        result = func_80080DF0(0x62);\n        break;\n    case 8:\n        result = func_80080DF0(0x67);\n        break;\n    case 9:\n        result = func_80080DF0(0x6A);\n        break;\n    case 0xF:\n        result = func_80080DF0(0x6F);\n        break;\n    case 0x12:\n        result = func_80080DF0(0x73);\n        break;\n    case 0x13:\n    case 0x14:\n    case 0x15:\n    case 0x16:\n    case 0x17:\n    case 0x18:\n        result = func_80080F64(0) + func_80080F64((u_char)(arg0 - 0xF));\n        break;\n    case 0x19:\n        result = func_80080F64(1) + func_80080F64(3);\n        break;\n    case 0x1A:\n        result = func_80080F64(9);\n        break;\n    case 0x66:\n    case 0x68:\n        result++;\n        break;\n    case 0x1B:\n    case 0x1C:\n        result = func_80080F64(0) + func_80080F64(1);\n        break;\n    case 0x1D: {\n        int first;\n        int second;\n        int third;\n        int fourth;\n\n        first = func_80080F64(0);\n        second = func_80080F64(1);\n        third = func_80080EA4(0xD);\n        fourth = func_80080EA4(0x10);\n        result = fourth + (third + (first + second));\n        break;\n    }\n    case 0x22:\n        result = func_80080F64(1);\n        break;\n    }\n    return result;\n}",
+    "srcPath": "src/s2d/s2d_80080934.c",
+    "srcLine": 4
+  },
+  "func_80080A8C": {
+    "source": "u_char func_80080A8C(int arg0, short arg1) {\n    int result;\n\n    result = 0;\n    switch (arg1) {\n    case 1:\n    case 2:\n    case 3:\n    case 16:\n        result = func_80080FE8(arg0, 0);\n        break;\n    case 8:\n        result = func_80080F28(arg0, 0xD);\n        break;\n    case 9:\n        result = func_80080F28(arg0, 0x10);\n        break;\n    case 19:\n    case 20:\n    case 21:\n    case 22:\n    case 23:\n    case 24:\n        result = func_80080FE8(arg0, 0) + func_80080FE8(arg0, (u_char)(arg1 - 15));\n        break;\n    case 25:\n        result = func_80080FE8(arg0, 1) + func_80080FE8(arg0, 3);\n        break;\n    case 26:\n        result = func_80080FE8(arg0, 9);\n        break;\n    case 27:\n    case 28:\n        result = func_80080FE8(arg0, 0) + func_80080FE8(arg0, 1);\n        break;\n    case 34:\n        result = func_80080FE8(arg0, 1);\n        break;\n    }\n    return result;\n}",
+    "srcPath": "src/s2d/s2d_80080934.c",
+    "srcLine": 70
+  },
+  "func_80082934": {
+    "source": "short func_80082934(u_char arg0) {\n    u_char *row;\n    u_char value;\n    short max;\n    short count;\n    short i;\n\n    max = 0;\n    count = -1;\n    row = D_801F2584 + (arg0 * 25);\n    for (i = 0; i < 25; i++) {\n        value = row[i];\n        if (value != 0xFF) {\n            count++;\n            if (max < value) {\n                max = value;\n            }\n        }\n    }\n    if (count == -1) {\n        return -1;\n    }\n    return count == D_800BA228;\n}",
+    "srcPath": "src/s2d/s2d_80082824.c",
+    "srcLine": 22
+  },
+  "func_8009B5E0": {
+    "source": "void func_8009B5E0(u_long *data, u_char *indices, u_int flags) {\n    S2dTmdObject *obj;\n    int count;\n    int i;\n\n    data++;\n    func_8003404C(data);\n    data++;\n    count = *data++;\n    obj = (S2dTmdObject *)data;\n    for (i = 0; i < count; i++) {\n        D_800BA2A0[*indices] = (u_long)obj & 0x3FFFFFFF;\n        D_800BA2A0[*indices] |= flags << 30;\n        *(u_long *)obj->prim_top.ptr &= 0xFF000000;\n        *(u_long *)obj->prim_top.ptr |= obj->nprim;\n        indices++;\n        obj++;\n    }\n}",
+    "srcPath": "src/s2d/s2d_8009B588.c",
+    "srcLine": 15
   }
 }

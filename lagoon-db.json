@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 16:45",
+  "generatedAt": "2027-01-02 11:46",
   "project": {
     "name": "persona-decomp",
     "github": "https://github.com/lunavyqo/persona-decomp",
@@ -8,9 +8,9 @@
   },
   "stats": {
     "totalFunctions": 5509,
-    "matchedFunctions": 2012,
+    "matchedFunctions": 2082,
     "totalBytes": 1950320,
-    "matchedBytes": 278024,
+    "matchedBytes": 294792,
     "moduleCount": 11,
     "dataSymbols": 18323,
     "dataBytes": 1065176
@@ -1768,7 +1768,12 @@
       "name": "func_8007BCE0",
       "addr": 2147990752,
       "size": 268,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007BBBC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x8007BDEC",
@@ -1776,7 +1781,12 @@
       "name": "func_8007BDEC",
       "addr": 2147991020,
       "size": 260,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8007BBBC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x8007BEF0",
@@ -2632,7 +2642,12 @@
       "name": "func_800833D0",
       "addr": 2148021200,
       "size": 352,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800837C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80083530",
@@ -2640,7 +2655,12 @@
       "name": "func_80083530",
       "addr": 2148021552,
       "size": 352,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800837C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80083690",
@@ -2888,7 +2908,12 @@
       "name": "func_80084998",
       "addr": 2148026776,
       "size": 164,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80084BE8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80084A3C",
@@ -2896,7 +2921,12 @@
       "name": "func_80084A3C",
       "addr": 2148026940,
       "size": 172,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80084BE8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80084AE8",
@@ -3212,7 +3242,12 @@
       "name": "func_80087FF0",
       "addr": 2148040688,
       "size": 384,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80087F00.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80088170",
@@ -3220,7 +3255,12 @@
       "name": "func_80088170",
       "addr": 2148041072,
       "size": 384,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80087F00.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x800882F0",
@@ -3244,7 +3284,12 @@
       "name": "func_800885FC",
       "addr": 2148042236,
       "size": 328,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800885FC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80088744",
@@ -3252,7 +3297,12 @@
       "name": "func_80088744",
       "addr": 2148042564,
       "size": 328,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800885FC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x8008888C",
@@ -4144,7 +4194,12 @@
       "name": "func_8008FC8C",
       "addr": 2148072588,
       "size": 340,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_8008FDE0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x8008FDE0",
@@ -4520,7 +4575,12 @@
       "name": "func_80091230",
       "addr": 2148078128,
       "size": 240,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_800911CC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80091320",
@@ -4624,7 +4684,12 @@
       "name": "func_80094A2C",
       "addr": 2148092460,
       "size": 336,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80094C50.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80094B7C",
@@ -4632,7 +4697,12 @@
       "name": "func_80094B7C",
       "addr": 2148092796,
       "size": 212,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80094C50.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80094C50",
@@ -4664,7 +4734,12 @@
       "name": "func_80095160",
       "addr": 2148094304,
       "size": 308,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80095160.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80095294",
@@ -4672,7 +4747,12 @@
       "name": "func_80095294",
       "addr": 2148094612,
       "size": 220,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/adv/adv_80095160.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "ADV.BIN:0x80095370",
@@ -11858,7 +11938,12 @@
       "name": "func_8006FAB0",
       "addr": 2147941040,
       "size": 132,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8006FAB0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x8006FB34",
@@ -12346,7 +12431,12 @@
       "name": "func_80075B20",
       "addr": 2147965728,
       "size": 144,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80075B20.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x80075BB0",
@@ -12354,7 +12444,12 @@
       "name": "func_80075BB0",
       "addr": 2147965872,
       "size": 152,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80075B20.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x80075C48",
@@ -12434,7 +12529,12 @@
       "name": "func_80076678",
       "addr": 2147968632,
       "size": 220,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80076678.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x80076754",
@@ -12442,7 +12542,12 @@
       "name": "func_80076754",
       "addr": 2147968852,
       "size": 128,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80076678.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800767D4",
@@ -13864,7 +13969,12 @@
       "name": "func_8007ED18",
       "addr": 2148003096,
       "size": 280,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8007EC64.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x8007EE30",
@@ -13872,7 +13982,12 @@
       "name": "func_8007EE30",
       "addr": 2148003376,
       "size": 272,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8007EC64.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x8007EF40",
@@ -15359,7 +15474,7 @@
       "addr": 2148089136,
       "size": 116,
       "matched": true,
-      "srcPath": "src/btlp/btlp_80093D30.c",
+      "srcPath": "src/btlp/btlp_80093CD8.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -15694,7 +15809,12 @@
       "name": "func_80096B10",
       "addr": 2148100880,
       "size": 212,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80096B10.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x80096BE4",
@@ -15702,7 +15822,12 @@
       "name": "func_80096BE4",
       "addr": 2148101092,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80096B10.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x80096C58",
@@ -16020,7 +16145,12 @@
       "name": "func_80097C1C",
       "addr": 2148105244,
       "size": 288,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80097C1C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x80097D3C",
@@ -16028,7 +16158,12 @@
       "name": "func_80097D3C",
       "addr": 2148105532,
       "size": 288,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_80097C1C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x80097E5C",
@@ -16156,7 +16291,12 @@
       "name": "func_800991F8",
       "addr": 2148110840,
       "size": 116,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800991F8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x8009926C",
@@ -16164,7 +16304,12 @@
       "name": "func_8009926C",
       "addr": 2148110956,
       "size": 220,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800991F8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x80099348",
@@ -16388,7 +16533,12 @@
       "name": "func_8009D2F4",
       "addr": 2148127476,
       "size": 188,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8009D2F4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x8009D3B0",
@@ -16396,7 +16546,12 @@
       "name": "func_8009D3B0",
       "addr": 2148127664,
       "size": 228,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8009D2F4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x8009D494",
@@ -16412,7 +16567,12 @@
       "name": "func_8009D61C",
       "addr": 2148128284,
       "size": 132,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8009D61C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x8009D6A0",
@@ -16420,7 +16580,12 @@
       "name": "func_8009D6A0",
       "addr": 2148128416,
       "size": 288,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_8009D61C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x8009D7C0",
@@ -16716,7 +16881,12 @@
       "name": "func_800A6014",
       "addr": 2148163604,
       "size": 172,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800A6014.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800A60C0",
@@ -16724,7 +16894,12 @@
       "name": "func_800A60C0",
       "addr": 2148163776,
       "size": 268,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800A6014.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800A61CC",
@@ -16892,7 +17067,12 @@
       "name": "func_800A9BC0",
       "addr": 2148178880,
       "size": 112,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800A9BC0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800A9C30",
@@ -16900,7 +17080,12 @@
       "name": "func_800A9C30",
       "addr": 2148178992,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800A9BC0.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800A9CA8",
@@ -17021,7 +17206,7 @@
       "addr": 2148183640,
       "size": 56,
       "matched": true,
-      "srcPath": "src/btlp/btlp_800AAE58.c",
+      "srcPath": "src/btlp/btlp_800AAD3C.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -17037,7 +17222,7 @@
       "addr": 2148183696,
       "size": 40,
       "matched": true,
-      "srcPath": "src/btlp/btlp_800AAE58.c",
+      "srcPath": "src/btlp/btlp_800AAD3C.c",
       "author": "lunavyqo",
       "matchProvenance": {
         "kind": "ai",
@@ -17092,7 +17277,12 @@
       "name": "func_800AB418",
       "addr": 2148185112,
       "size": 120,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800AB418.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800AB490",
@@ -18148,7 +18338,12 @@
       "name": "func_800AEC94",
       "addr": 2148199572,
       "size": 128,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800AEC20.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800AED14",
@@ -18156,7 +18351,12 @@
       "name": "func_800AED14",
       "addr": 2148199700,
       "size": 144,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800AEC20.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800AEDA4",
@@ -18260,7 +18460,12 @@
       "name": "func_800B20C4",
       "addr": 2148212932,
       "size": 256,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800B20C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800B21C4",
@@ -18268,7 +18473,12 @@
       "name": "func_800B21C4",
       "addr": 2148213188,
       "size": 136,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800B20C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800B224C",
@@ -18292,7 +18502,12 @@
       "name": "func_800B2A30",
       "addr": 2148215344,
       "size": 240,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800B2A30.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800B2B20",
@@ -18300,7 +18515,12 @@
       "name": "func_800B2B20",
       "addr": 2148215584,
       "size": 124,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800B2A30.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800B2B9C",
@@ -18436,7 +18656,12 @@
       "name": "func_800B7BC4",
       "addr": 2148236228,
       "size": 268,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800B7BC4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800B7CD0",
@@ -18444,7 +18669,12 @@
       "name": "func_800B7CD0",
       "addr": 2148236496,
       "size": 256,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800B7BC4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800B7DD0",
@@ -18674,7 +18904,12 @@
       "name": "func_800B91C4",
       "addr": 2148241860,
       "size": 188,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800B91C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800B9280",
@@ -18682,7 +18917,12 @@
       "name": "func_800B9280",
       "addr": 2148242048,
       "size": 228,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800B91C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800B9364",
@@ -20698,7 +20938,12 @@
       "name": "func_800C0428",
       "addr": 2148271144,
       "size": 312,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C06A4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800C0560",
@@ -20706,7 +20951,12 @@
       "name": "func_800C0560",
       "addr": 2148271456,
       "size": 324,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C06A4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800C06A4",
@@ -21354,7 +21604,12 @@
       "name": "func_800C178C",
       "addr": 2148276108,
       "size": 136,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C1894.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800C1814",
@@ -21362,7 +21617,12 @@
       "name": "func_800C1814",
       "addr": 2148276244,
       "size": 128,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C1894.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800C1894",
@@ -21882,7 +22142,12 @@
       "name": "func_800C6DDC",
       "addr": 2148298204,
       "size": 192,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C6DDC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800C6E9C",
@@ -21890,7 +22155,12 @@
       "name": "func_800C6E9C",
       "addr": 2148298396,
       "size": 200,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/btlp/btlp_800C6DDC.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "BTLP.BIN:0x800C6F64",
@@ -22604,7 +22874,12 @@
       "name": "func_80069540",
       "addr": 2147915072,
       "size": 344,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80069464.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "CASINO.BIN:0x80069698",
@@ -22612,7 +22887,12 @@
       "name": "func_80069698",
       "addr": 2147915416,
       "size": 312,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80069464.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "CASINO.BIN:0x800697D0",
@@ -25504,7 +25784,12 @@
       "name": "func_80080CEC",
       "addr": 2148011244,
       "size": 376,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80080C7C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "CASINO.BIN:0x80080E64",
@@ -25512,7 +25797,12 @@
       "name": "func_80080E64",
       "addr": 2148011620,
       "size": 368,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/casino/casino_80080C7C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "CASINO.BIN:0x80080FD4",
@@ -29548,7 +29838,12 @@
       "name": "func_8007867C",
       "addr": 2147976828,
       "size": 136,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8007867C.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "DNG.BIN:0x80078704",
@@ -30942,7 +31237,12 @@
       "name": "func_8008A7CC",
       "addr": 2148050892,
       "size": 268,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008A6A8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "DNG.BIN:0x8008A8D8",
@@ -30950,7 +31250,12 @@
       "name": "func_8008A8D8",
       "addr": 2148051160,
       "size": 260,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008A6A8.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "DNG.BIN:0x8008A9DC",
@@ -31262,7 +31567,12 @@
       "name": "func_8008B9A0",
       "addr": 2148055456,
       "size": 456,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008B724.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "DNG.BIN:0x8008BB68",
@@ -31270,7 +31580,12 @@
       "name": "func_8008BB68",
       "addr": 2148055912,
       "size": 380,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008B724.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "DNG.BIN:0x8008BCE4",
@@ -31542,7 +31857,12 @@
       "name": "func_8008F3F0",
       "addr": 2148070384,
       "size": 212,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_8008F4C4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "DNG.BIN:0x8008F4C4",
@@ -31630,7 +31950,12 @@
       "name": "func_8009042C",
       "addr": 2148074540,
       "size": 284,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_800902D4.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "DNG.BIN:0x80090548",
@@ -32814,7 +33139,12 @@
       "name": "func_8009517C",
       "addr": 2148094332,
       "size": 240,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/dng/dng_80095118.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "DNG.BIN:0x8009526C",
@@ -49336,7 +49666,12 @@
       "name": "func_80080934",
       "addr": 2148010292,
       "size": 344,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80080934.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "S2D.BIN:0x80080A8C",
@@ -49344,7 +49679,12 @@
       "name": "func_80080A8C",
       "addr": 2148010636,
       "size": 284,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80080934.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "S2D.BIN:0x80080BA8",
@@ -49884,7 +50224,12 @@
       "name": "func_80082934",
       "addr": 2148018484,
       "size": 168,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_80082824.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "S2D.BIN:0x800829DC",
@@ -52844,7 +53189,12 @@
       "name": "func_8009B5E0",
       "addr": 2148120032,
       "size": 232,
-      "matched": false
+      "matched": true,
+      "srcPath": "src/s2d/s2d_8009B588.c",
+      "author": "Gertvaaborta",
+      "matchProvenance": {
+        "kind": "human"
+      }
     },
     {
       "id": "S2D.BIN:0x8009B6C8",
@@ -63769,7 +64119,7 @@
     {
       "id": "ADV.BIN:0x800B39D4",
       "module": "ADV.BIN",
-      "name": "data_800B39D4",
+      "name": "D_800B39D4",
       "addr": 2148219348,
       "size": 64,
       "floor": "data"
@@ -63777,7 +64127,7 @@
     {
       "id": "ADV.BIN:0x800B3A14",
       "module": "ADV.BIN",
-      "name": "data_800B3A14",
+      "name": "D_800B3A14",
       "addr": 2148219412,
       "size": 212,
       "floor": "data"
@@ -72393,7 +72743,7 @@
     {
       "id": "ADV.BIN:0x800B6668",
       "module": "ADV.BIN",
-      "name": "data_800B6668",
+      "name": "D_800B6668",
       "addr": 2148230760,
       "size": 8,
       "floor": "data"
@@ -72409,7 +72759,7 @@
     {
       "id": "ADV.BIN:0x800B6688",
       "module": "ADV.BIN",
-      "name": "data_800B6688",
+      "name": "D_800B6688",
       "addr": 2148230792,
       "size": 8,
       "floor": "data"
@@ -84217,7 +84567,7 @@
     {
       "id": "ADV.BIN:0x800BCFD4",
       "module": "ADV.BIN",
-      "name": "data_800BCFD4",
+      "name": "D_800BCFD4",
       "addr": 2148257748,
       "size": 4,
       "floor": "data"
@@ -84225,7 +84575,7 @@
     {
       "id": "ADV.BIN:0x800BCFD8",
       "module": "ADV.BIN",
-      "name": "data_800BCFD8",
+      "name": "D_800BCFD8",
       "addr": 2148257752,
       "size": 4,
       "floor": "data"
@@ -85489,7 +85839,7 @@
     {
       "id": "ADV.BIN:0x800BDA6C",
       "module": "ADV.BIN",
-      "name": "data_800BDA6C",
+      "name": "D_800BDA6C",
       "addr": 2148260460,
       "size": 12,
       "floor": "data"
@@ -89177,7 +89527,7 @@
     {
       "id": "BTLP.BIN:0x800667DC",
       "module": "BTLP.BIN",
-      "name": "data_800667DC",
+      "name": "D_800667DC",
       "addr": 2147903452,
       "size": 64,
       "floor": "data"
@@ -100753,7 +101103,7 @@
     {
       "id": "BTLP.BIN:0x800CEBA4",
       "module": "BTLP.BIN",
-      "name": "data_800CEBA4",
+      "name": "D_800CEBA4",
       "addr": 2148330404,
       "size": 4,
       "floor": "data"
@@ -100761,7 +101111,7 @@
     {
       "id": "BTLP.BIN:0x800CEBA8",
       "module": "BTLP.BIN",
-      "name": "data_800CEBA8",
+      "name": "D_800CEBA8",
       "addr": 2148330408,
       "size": 4,
       "floor": "data"
@@ -100769,7 +101119,7 @@
     {
       "id": "BTLP.BIN:0x800CEBAC",
       "module": "BTLP.BIN",
-      "name": "data_800CEBAC",
+      "name": "D_800CEBAC",
       "addr": 2148330412,
       "size": 4,
       "floor": "data"
@@ -100777,7 +101127,7 @@
     {
       "id": "BTLP.BIN:0x800CEBB0",
       "module": "BTLP.BIN",
-      "name": "data_800CEBB0",
+      "name": "D_800CEBB0",
       "addr": 2148330416,
       "size": 4,
       "floor": "data"
@@ -105713,7 +106063,7 @@
     {
       "id": "BTLP.BIN:0x800D0675",
       "module": "BTLP.BIN",
-      "name": "data_800D0675",
+      "name": "D_800D0675",
       "addr": 2148337269,
       "size": 1,
       "floor": "data"
@@ -105721,7 +106071,7 @@
     {
       "id": "BTLP.BIN:0x800D0676",
       "module": "BTLP.BIN",
-      "name": "data_800D0676",
+      "name": "D_800D0676",
       "addr": 2148337270,
       "size": 1,
       "floor": "data"
@@ -108497,7 +108847,7 @@
     {
       "id": "BTLP.BIN:0x800D2394",
       "module": "BTLP.BIN",
-      "name": "data_800D2394",
+      "name": "D_800D2394",
       "addr": 2148344724,
       "size": 4,
       "floor": "data"
@@ -108889,7 +109239,7 @@
     {
       "id": "BTLP.BIN:0x800D2710",
       "module": "BTLP.BIN",
-      "name": "data_800D2710",
+      "name": "D_800D2710",
       "addr": 2148345616,
       "size": 8,
       "floor": "data"
@@ -124777,7 +125127,7 @@
     {
       "id": "BTLP.BIN:0x800E0644",
       "module": "BTLP.BIN",
-      "name": "data_800E0644",
+      "name": "D_800E0644",
       "addr": 2148402756,
       "size": 2048,
       "floor": "data"
@@ -124785,7 +125135,7 @@
     {
       "id": "BTLP.BIN:0x800E0E44",
       "module": "BTLP.BIN",
-      "name": "data_800E0E44",
+      "name": "D_800E0E44",
       "addr": 2148404804,
       "size": 1792,
       "floor": "data"
@@ -128817,7 +129167,7 @@
     {
       "id": "BTLP.BIN:0x800EB6E0",
       "module": "BTLP.BIN",
-      "name": "data_800EB6E0",
+      "name": "D_800EB6E0",
       "addr": 2148447968,
       "size": 2,
       "floor": "data"
@@ -128929,7 +129279,7 @@
     {
       "id": "BTLP.BIN:0x800EB700",
       "module": "BTLP.BIN",
-      "name": "data_800EB700",
+      "name": "D_800EB700",
       "addr": 2148448000,
       "size": 4,
       "floor": "data"
@@ -130057,7 +130407,7 @@
     {
       "id": "BTLP.BIN:0x800F6CE4",
       "module": "BTLP.BIN",
-      "name": "data_800F6CE4",
+      "name": "D_800F6CE4",
       "addr": 2148494564,
       "size": 4,
       "floor": "data"
@@ -130065,7 +130415,7 @@
     {
       "id": "BTLP.BIN:0x800F6CE8",
       "module": "BTLP.BIN",
-      "name": "data_800F6CE8",
+      "name": "D_800F6CE8",
       "addr": 2148494568,
       "size": 4,
       "floor": "data"
@@ -130097,7 +130447,7 @@
     {
       "id": "BTLP.BIN:0x800F6CF8",
       "module": "BTLP.BIN",
-      "name": "data_800F6CF8",
+      "name": "D_800F6CF8",
       "addr": 2148494584,
       "size": 60,
       "floor": "data"
@@ -130497,7 +130847,7 @@
     {
       "id": "BTLP.BIN:0x800F6E50",
       "module": "BTLP.BIN",
-      "name": "data_800F6E50",
+      "name": "D_800F6E50",
       "addr": 2148494928,
       "size": 8,
       "floor": "data"
@@ -130553,7 +130903,7 @@
     {
       "id": "BTLP.BIN:0x800F6E70",
       "module": "BTLP.BIN",
-      "name": "data_800F6E70",
+      "name": "D_800F6E70",
       "addr": 2148494960,
       "size": 24,
       "floor": "data"
@@ -130697,7 +131047,7 @@
     {
       "id": "BTLP.BIN:0x800F6F14",
       "module": "BTLP.BIN",
-      "name": "data_800F6F14",
+      "name": "D_800F6F14",
       "addr": 2148495124,
       "size": 4,
       "floor": "data"
@@ -130761,7 +131111,7 @@
     {
       "id": "BTLP.BIN:0x800F6F64",
       "module": "BTLP.BIN",
-      "name": "data_800F6F64",
+      "name": "D_800F6F64",
       "addr": 2148495204,
       "size": 4,
       "floor": "data"
@@ -130825,7 +131175,7 @@
     {
       "id": "BTLP.BIN:0x800F7018",
       "module": "BTLP.BIN",
-      "name": "data_800F7018",
+      "name": "D_800F7018",
       "addr": 2148495384,
       "size": 16,
       "floor": "data"
@@ -130985,7 +131335,7 @@
     {
       "id": "BTLP.BIN:0x800F70F0",
       "module": "BTLP.BIN",
-      "name": "data_800F70F0",
+      "name": "D_800F70F0",
       "addr": 2148495600,
       "size": 4,
       "floor": "data"
@@ -131137,7 +131487,7 @@
     {
       "id": "BTLP.BIN:0x800F71D4",
       "module": "BTLP.BIN",
-      "name": "data_800F71D4",
+      "name": "D_800F71D4",
       "addr": 2148495828,
       "size": 4,
       "floor": "data"
@@ -131329,7 +131679,7 @@
     {
       "id": "BTLP.BIN:0x800F7358",
       "module": "BTLP.BIN",
-      "name": "data_800F7358",
+      "name": "D_800F7358",
       "addr": 2148496216,
       "size": 76,
       "floor": "data"
@@ -131737,7 +132087,7 @@
     {
       "id": "BTLP.BIN:0x800F7CB8",
       "module": "BTLP.BIN",
-      "name": "data_800F7CB8",
+      "name": "D_800F7CB8",
       "addr": 2148498616,
       "size": 76,
       "floor": "data"
@@ -132673,7 +133023,7 @@
     {
       "id": "BTLP.BIN:0x800F84F0",
       "module": "BTLP.BIN",
-      "name": "data_800F84F0",
+      "name": "D_800F84F0",
       "addr": 2148500720,
       "size": 4,
       "floor": "data"
@@ -132865,7 +133215,7 @@
     {
       "id": "BTLP.BIN:0x800F85BC",
       "module": "BTLP.BIN",
-      "name": "data_800F85BC",
+      "name": "D_800F85BC",
       "addr": 2148500924,
       "size": 4,
       "floor": "data"
@@ -146609,7 +146959,7 @@
     {
       "id": "CASINO.BIN:0x800A9C60",
       "module": "CASINO.BIN",
-      "name": "data_800A9C60",
+      "name": "D_800A9C60",
       "addr": 2148179040,
       "size": 1,
       "floor": "data"
@@ -146617,7 +146967,7 @@
     {
       "id": "CASINO.BIN:0x800A9C61",
       "module": "CASINO.BIN",
-      "name": "data_800A9C61",
+      "name": "D_800A9C61",
       "addr": 2148179041,
       "size": 3,
       "floor": "data"
@@ -154089,7 +154439,7 @@
     {
       "id": "DNG.BIN:0x8009C6C0",
       "module": "DNG.BIN",
-      "name": "data_8009C6C0",
+      "name": "D_8009C6C0",
       "addr": 2148124352,
       "size": 64,
       "floor": "data"
@@ -154097,7 +154447,7 @@
     {
       "id": "DNG.BIN:0x8009C700",
       "module": "DNG.BIN",
-      "name": "data_8009C700",
+      "name": "D_8009C700",
       "addr": 2148124416,
       "size": 212,
       "floor": "data"
@@ -193241,7 +193591,7 @@
     {
       "id": "S2D.BIN:0x800BA2A0",
       "module": "S2D.BIN",
-      "name": "data_800BA2A0",
+      "name": "D_800BA2A0",
       "addr": 2148246176,
       "size": 1020,
       "floor": "data"

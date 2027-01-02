@@ -1248,5 +1248,25 @@
     "source": "void func_800796F4(void) {\n    if ((D_800B21B0 != 0) && ((u_int)D_800B21B0 < 100)) {\n        func_8006E740((u_short *)&D_800A9C66);\n    } else if (((u_int)D_800B21B0 >= 100) && ((u_int)D_800B21B0 < 1000)) {\n        func_8006E740((u_short *)&D_800A9C66);\n    } else if (((u_int)D_800B21B0 >= 1000) && ((u_int)D_800B21B0 <= 999999)) {\n        func_8006E740((u_short *)&D_800A9C66);\n    } else if ((u_int)D_800B21B0 > 999999) {\n        func_8006E740((u_short *)&D_800A9C66);\n    }\n}",
     "srcPath": "src/casino/casino_80079618.c",
     "srcLine": 17
+  },
+  "func_80069540": {
+    "source": "void func_80069540(void) {\n    func_8006B9C8(D_001432BC, 384, 256, 576, 499);\n    func_8006B9C8(D_0013EDFC, 416, 256, 592, 502);\n    func_8006B9C8(D_0013FA3C, 416, 320, 592, 498);\n    func_8006B9C8(D_0014009C, 416, 352, 576, 502);\n    func_8006B9C8(D_00146D1C, 416, 384, 576, 504);\n    func_8006B9C8(D_0013ECBC, 436, 352, 592, 504);\n    func_8006B9C8(D_0014E69C, 492, 256, 592, 506);\n    func_8006B9C8(D_0014F69C, 416, 416, 592, 509);\n    func_8006B9C8(D_0014FF9C, 416, 480, 592, 510);\n    func_8006B9C8(D_0015009C, 492, 336, 608, 496);\n}",
+    "srcPath": "src/casino/casino_80069464.c",
+    "srcLine": 14
+  },
+  "func_80069698": {
+    "source": "void func_80069698(void) {\n    func_8006B9C8(D_001471FC, 448, 256, 592, 507);\n    func_8006B9C8(D_0014EE5C, 448, 464, 592, 508);\n    func_8006B9C8(D_0013D19C, 576, 256, 320, 497);\n    func_8006B9C8(D_0014E1FC, 960, 256, 816, 496);\n    func_8006B9C8(D_0014E2BC, 964, 256, 816, 498);\n    func_8006B9C8(D_0014E37C, 968, 256, 816, 500);\n    func_8006B9C8(D_0014E43C, 972, 256, 816, 502);\n    func_8006B9C8(D_0014E4FC, 976, 256, 816, 504);\n    func_8006B9C8(D_0014E5BC, 980, 256, 816, 506);\n}",
+    "srcPath": "src/casino/casino_80069464.c",
+    "srcLine": 27
+  },
+  "func_80080CEC": {
+    "source": "void func_80080CEC(u_char mode) {\n    u_char shade;\n\n    shade = 0;\n    D_800A9C61 = mode;\n    if (mode == 1) {\n        shade = 0x80;\n    } else if (mode == 2) {\n        shade = 0x40;\n    }\n    func_8006D230(580, 20, shade, shade, shade, 8);\n    func_8006D230(520, 20, shade, shade, shade, 8);\n    if (D_800B20E1 > 2) {\n        func_8006D230(620 - (D_800B20E1 + D_800B20E0 + 1) * 20, (D_800B20E1 - 2) * 20, shade, shade,\n                      shade, 8);\n    }\n    func_8006D230(694, 3, shade, shade, shade, 8);\n    func_8006D230(727, 10, shade, shade, shade, 8);\n    if (D_800B1D05 != 1 && D_800B1D05 != 2) {\n        func_8006D230(891, 8, shade, shade, shade, 8);\n    } else if (D_800B1D05 == 2) {\n        func_8006D230(907, 4, shade, shade, shade, 8);\n    }\n}",
+    "srcPath": "src/casino/casino_80080C7C.c",
+    "srcLine": 42
+  },
+  "func_80080E64": {
+    "source": "void func_80080E64(u_char mode) {\n    u_char shade;\n\n    shade = 0;\n    D_800A9C60 = mode;\n    if (mode == 1) {\n        shade = 0x80;\n    } else if (mode == 2) {\n        shade = 0x40;\n    }\n    func_8006D230(620, 20, shade, shade, shade, 8);\n    func_8006D230(540, 20, shade, shade, shade, 8);\n    if (D_800B20E0 > 2) {\n        func_8006D230(620 - (D_800B20E0 + 3) * 20, (D_800B20E0 - 2) * 20, shade, shade, shade, 8);\n    }\n    func_8006D230(691, 3, shade, shade, shade, 8);\n    func_8006D230(717, 10, shade, shade, shade, 8);\n    if (D_800B1D04[0] != 1 && D_800B1D04[0] != 2) {\n        func_8006D230(883, 8, shade, shade, shade, 8);\n    } else if (D_800B1D04[0] == 2) {\n        func_8006D230(903, 4, shade, shade, shade, 8);\n    }\n}",
+    "srcPath": "src/casino/casino_80080C7C.c",
+    "srcLine": 67
   }
 }
