@@ -4,6 +4,12 @@
 #include "types.h"
 #include "ram.h"
 
+typedef struct AdvRow12 {
+    u_char unk_00[4];
+    short unk_04;
+    u_char unk_06[6];
+} AdvRow12;
+
 typedef struct AdvUnk20 {
     /* 0x00 */ int unk_00;
     /* 0x04 */ int unk_04;
@@ -112,7 +118,8 @@ extern u_char D_800B79E0[];
 extern u_char D_800B79F0[];
 extern u_char D_800B7A01[];
 extern u_char D_800B8054[];
-extern u_char D_800B8B90[];
+extern u_char D_800B8798[][16];
+extern AdvRow12 D_800B8B90[];
 extern AdvUnk24 D_800B9A14[];
 extern short D_800B9A98;
 extern short D_800B9A9A;

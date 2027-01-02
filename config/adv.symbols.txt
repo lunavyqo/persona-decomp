@@ -449,6 +449,7 @@ D_800B79D8 kind:data addr:0x800B79D8
 D_800B79E0 kind:data addr:0x800B79E0
 D_800B79F0 kind:data addr:0x800B79F0
 D_800B8054 kind:data addr:0x800B8054
+D_800B8798 kind:data addr:0x800B8798
 D_800B8B90 kind:data addr:0x800B8B90
 D_800B97CC kind:data(word[38]) addr:0x800B97CC
 D_800B9948 kind:data addr:0x800B9948

@@ -1070,6 +1070,38 @@ from:0x80087ED0 kind:jump to:0x80087E50 add:0xA0 module:adv
 from:0x80087ED8 kind:jump to:0x80088744 module:adv
 from:0x80087EE0 kind:jump to:0x80087E50 add:0xA0 module:adv
 from:0x80087EE8 kind:jump to:0x80088458 module:adv
+from:0x80088618 kind:hi to:0x800BCFBC module:adv
+from:0x8008861C kind:lo to:0x800BCFBC module:adv
+from:0x8008862C kind:hi to:0x800B8798 module:adv
+from:0x80088634 kind:lo to:0x800B8798 module:adv
+from:0x80088638 kind:hi to:0x800BCFBC module:adv
+from:0x8008863C kind:lo to:0x800BCFBC module:adv
+from:0x8008864C kind:jump to:0x80029338 module:slus
+from:0x80088654 kind:hi to:0x800BCFBC module:adv
+from:0x80088658 kind:lo to:0x800BCFBC module:adv
+from:0x80088668 kind:jump to:0x8002926C module:slus
+from:0x800886D4 kind:hi to:0x800B8B90 add:0x4 module:adv
+from:0x800886DC kind:lo to:0x800B8B90 add:0x4 module:adv
+from:0x800886F0 kind:hi to:0x800B8B90 add:0x4 module:adv
+from:0x800886F8 kind:lo to:0x800B8B90 add:0x4 module:adv
+from:0x8008870C kind:hi to:0x800B8B90 add:0x4 module:adv
+from:0x80088714 kind:lo to:0x800B8B90 add:0x4 module:adv
+from:0x80088760 kind:hi to:0x800BCFBC module:adv
+from:0x80088764 kind:lo to:0x800BCFBC module:adv
+from:0x80088774 kind:hi to:0x800B8798 module:adv
+from:0x8008877C kind:lo to:0x800B8798 module:adv
+from:0x80088780 kind:hi to:0x800BCFBC module:adv
+from:0x80088784 kind:lo to:0x800BCFBC module:adv
+from:0x80088794 kind:jump to:0x80029338 module:slus
+from:0x8008879C kind:hi to:0x800BCFBC module:adv
+from:0x800887A0 kind:lo to:0x800BCFBC module:adv
+from:0x800887B0 kind:jump to:0x8002926C module:slus
+from:0x8008881C kind:hi to:0x800B8B90 add:0x4 module:adv
+from:0x80088824 kind:lo to:0x800B8B90 add:0x4 module:adv
+from:0x80088838 kind:hi to:0x800B8B90 add:0x4 module:adv
+from:0x80088840 kind:lo to:0x800B8B90 add:0x4 module:adv
+from:0x80088854 kind:hi to:0x800B8B90 add:0x4 module:adv
+from:0x8008885C kind:lo to:0x800B8B90 add:0x4 module:adv
 from:0x80089DB4 kind:hi to:0x800B97CC module:adv
 from:0x80089DB8 kind:lo to:0x800B97CC module:adv
 from:0x80089E00 kind:hi to:0x800B97CC module:adv
