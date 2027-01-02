@@ -1726,6 +1726,19 @@ from:0x800A5014 kind:hi to:0x800D1F04 module:btlp
 from:0x800A5018 kind:lo to:0x800D1F04 module:btlp
 from:0x800A5034 kind:hi to:0x8005ED98 module:slus
 from:0x800A503C kind:lo to:0x8005ED98 module:slus
+from:0x800A6064 kind:hi to:0x8005ED98 module:slus
+from:0x800A606C kind:lo to:0x8005ED98 module:slus
+from:0x800A608C kind:hi to:0x8005ED98 module:slus
+from:0x800A6094 kind:lo to:0x8005ED98 module:slus
+from:0x800A60E8 kind:hi to:0x8004F4F0 add:0xC7 module:slus
+from:0x800A60F0 kind:lo to:0x8004F4F0 add:0xC7 module:slus
+from:0x800A6124 kind:hi to:0x8004F4F0 add:0xC9 module:slus
+from:0x800A612C kind:lo to:0x8004F4F0 add:0xC9 module:slus
+from:0x800A6150 kind:hi to:0x8004F4F0 add:0xC3 module:slus
+from:0x800A6154 kind:lo to:0x8004F4F0 add:0xC3 module:slus
+from:0x800A6178 kind:jump to:0x800A60C0 add:0x104 module:btlp
+from:0x800A619C kind:hi to:0x8004F4F0 add:0xCD module:slus
+from:0x800A61A0 kind:lo to:0x8004F4F0 add:0xCD module:slus
 from:0x800A7208 kind:hi to:0x800F6DAC module:btlp
 from:0x800A720C kind:lo to:0x800F6DAC module:btlp
 from:0x800A7210 kind:jump to:0x80081CFC module:btlp

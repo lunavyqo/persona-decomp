@@ -352,7 +352,7 @@ typedef struct BtlpNode {
     /* 0x44 */ struct BtlpNode *unk_44;
     /* 0x48 */ struct BtlpNode *unk_48;
     /* 0x4C */ struct BtlpNode *unk_4C;
-    /* 0x50 */ u_int *unk_50;
+    /* 0x50 */ struct BtlpNode *unk_50;
     /* 0x54 */ u_char pad_54[4];
     /* 0x58 */ void **unk_58;
     /* 0x5C */ struct BtlpNode *unk_5C;
@@ -1594,6 +1594,8 @@ typedef struct BtlpCursor {
     /* 0x0C */ int unk_0C;
 } BtlpCursor;
 
+void func_800A6014(int slot, short x, short y);
+int func_800A60C0(short x, short y);
 int func_800A71E0(BtlRoster *actor, int skill);
 
 typedef struct BtlpBlockB4 {
