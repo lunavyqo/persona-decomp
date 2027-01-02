@@ -1375,6 +1375,8 @@ typedef struct BtlpArchive {
 
 extern BtlpArchive *D_800EB460;
 
+int func_80075B20(void);
+int func_80075BB0(void);
 int func_80075950(u_char arg0);
 int func_800759E4(int arg0, int arg1);
 
