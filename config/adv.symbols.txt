@@ -437,6 +437,8 @@ D_800B3504 kind:data addr:0x800B3504
 D_800B37D4 kind:data addr:0x800B37D4
 D_800B397C kind:data addr:0x800B397C
 D_800B39BC kind:data addr:0x800B39BC
+D_800B39D4 kind:data addr:0x800B39D4
+D_800B3A14 kind:data addr:0x800B3A14
 D_800B3AE8 kind:data addr:0x800B3AE8
 D_800B3FC0 kind:data addr:0x800B3FC0
 D_800B4628 kind:data addr:0x800B4628
