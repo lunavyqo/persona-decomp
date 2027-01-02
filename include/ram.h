@@ -58,11 +58,18 @@ typedef struct Unk10 {
 
 /* ADV builds 240 scanlines at this fixed address using lui/ori. */
 typedef struct AdvScanline {
-    int flags;
-    short x0, y0;
-    short x1, y1;
-    u_char r0, g0, b0;
-    u_char r1, g1, b1;
+    /* 0x00 */ int flags;
+    /* 0x04 */ short x0;
+    /* 0x06 */ short y0;
+    /* 0x08 */ short x1;
+    /* 0x0A */ short y1;
+    /* 0x0C */ u_char r0;
+    /* 0x0D */ u_char g0;
+    /* 0x0E */ u_char b0;
+    /* 0x0F */ u_char r1;
+    /* 0x10 */ u_char g1;
+    /* 0x11 */ u_char b1;
+    /* 0x12 */ u_char pad_12[2];
 } AdvScanline;
 
 #define D_800ED180 ((AdvScanline *)0x800ED180)
