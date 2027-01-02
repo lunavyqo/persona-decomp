@@ -149,6 +149,7 @@ src/adv/adv_80094C50.c:
     .text start:0x80094C50 end:0x80094D10
 src/adv/adv_80095160.c:
     .text start:0x80095160 end:0x80095370
+    .text start:0x80094A2C end:0x80094D10
 src/adv/adv_80095C58.c:
     .rodata start:0x800665D0 end:0x80066658
     .text start:0x80095C58 end:0x80095D74
