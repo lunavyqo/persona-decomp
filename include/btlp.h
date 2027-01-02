@@ -1443,6 +1443,7 @@ void func_80087020(void *arg0);
 
 extern int D_800CD120[5];
 extern BtlpUnkEC *D_800CEDC8;
+extern u_char D_800D242C[6];
 extern BtlpNode *D_800F6F1C[];
 extern u_char D_800F6CAC[];
 extern short D_800F7E24[];
@@ -1478,6 +1479,7 @@ void func_800C6E9C(void);
 void func_800C6DDC(void);
 int func_8009CD8C(short *arg0);
 void func_800A9C30(void);
+void func_800A9CA8(void);
 void func_800AC57C(void);
 void func_800C6F64(int arg0);
 void func_800ABFB0(void);
