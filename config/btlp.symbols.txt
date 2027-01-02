@@ -831,6 +831,8 @@ D_800EBDAC kind:data(word[1]) addr:0x800EBDAC
 D_800EEAB4 kind:data(byte[1]) addr:0x800EEAB4
 D_800EEAB8 kind:data(byte[1]) addr:0x800EEAB8
 D_800EEABC kind:data(byte[80]) addr:0x800EEABC
+D_800F6CBC kind:data addr:0x800F6CBC
+D_800F6CC4 kind:data addr:0x800F6CC4
 D_800F6CAC kind:data addr:0x800F6CAC
 D_800F6CE4 kind:data(byte[1]) addr:0x800F6CE4
 D_800F6CE8 kind:data(byte[1]) addr:0x800F6CE8
