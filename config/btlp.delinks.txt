@@ -222,6 +222,8 @@ src/btlp/btlp_800AF1B4.c:
     .text start:0x800AF1B4 end:0x800AF278
 src/btlp/btlp_800B20C4.c:
     .text start:0x800B20C4 end:0x800B224C
+src/btlp/btlp_800B2A30.c:
+    .text start:0x800B2A30 end:0x800B2B9C
 src/btlp/btlp_800B7200.c:
     .text start:0x800B7200 end:0x800B7348
 src/btlp/btlp_800B7BC4.c:
