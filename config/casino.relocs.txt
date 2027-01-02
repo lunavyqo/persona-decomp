@@ -812,6 +812,25 @@ from:0x800694C8 kind:jump to:0x8006B9C8 module:casino
 from:0x800694E8 kind:jump to:0x8006B9C8 module:casino
 from:0x80069504 kind:jump to:0x8006B9C8 module:casino
 from:0x80069524 kind:jump to:0x8006B9C8 module:casino
+from:0x80069564 kind:jump to:0x8006B9C8 module:casino
+from:0x80069584 kind:jump to:0x8006B9C8 module:casino
+from:0x800695A4 kind:jump to:0x8006B9C8 module:casino
+from:0x800695C0 kind:jump to:0x8006B9C8 module:casino
+from:0x800695E0 kind:jump to:0x8006B9C8 module:casino
+from:0x800695FC kind:jump to:0x8006B9C8 module:casino
+from:0x8006961C kind:jump to:0x8006B9C8 module:casino
+from:0x8006963C kind:jump to:0x8006B9C8 module:casino
+from:0x8006965C kind:jump to:0x8006B9C8 module:casino
+from:0x8006967C kind:jump to:0x8006B9C8 module:casino
+from:0x800696B8 kind:jump to:0x8006B9C8 module:casino
+from:0x800696D8 kind:jump to:0x8006B9C8 module:casino
+from:0x800696F8 kind:jump to:0x8006B9C8 module:casino
+from:0x80069718 kind:jump to:0x8006B9C8 module:casino
+from:0x80069738 kind:jump to:0x8006B9C8 module:casino
+from:0x80069758 kind:jump to:0x8006B9C8 module:casino
+from:0x80069778 kind:jump to:0x8006B9C8 module:casino
+from:0x80069798 kind:jump to:0x8006B9C8 module:casino
+from:0x800697B8 kind:jump to:0x8006B9C8 module:casino
 from:0x800697D0 kind:hi to:0x800AAD88 module:casino
 from:0x800697D4 kind:lo to:0x800AAD88 module:casino
 from:0x800697D8 kind:hi to:0x800B5D58 add:0x12 module:casino
