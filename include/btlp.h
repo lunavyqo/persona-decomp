@@ -793,6 +793,8 @@ void func_800807EC(void);
 void func_80078FA0(int arg0, int arg1);
 void func_80069014(void);
 void func_800690CC(int arg0);
+int func_80076678(void);
+int func_80076754(void);
 void func_80076B48(short arg0, short arg1, short arg2, short arg3);
 void func_8006912C(int arg0, int arg1);
 void func_8006D57C(int arg0);
@@ -1473,6 +1475,8 @@ extern BtlpUnk8 D_800E20F0[];
 extern BtlpRec9 D_800F7F60[];
 
 extern BtlpBytes4 D_80065EE0;
+extern short D_800EB6E0[3];
+extern int D_800EB700[];
 extern POLY_G4 D_800EB828[2];
 extern DR_MODE D_800EB870;
 extern DR_MODE D_800EB87C;
