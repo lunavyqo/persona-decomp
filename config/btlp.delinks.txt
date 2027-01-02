@@ -55,6 +55,8 @@ src/btlp/btlp_8006DBD0.c:
     .text start:0x8006DBD0 end:0x8006DD08
 src/btlp/btlp_8006DEF4.c:
     .text start:0x8006DEF4 end:0x8006DF58
+src/btlp/btlp_8006FAB0.c:
+    .text start:0x8006FAB0 end:0x8006FB34
 src/btlp/btlp_80070944.c:
     .text start:0x800708C8 end:0x8007097C
 src/btlp/btlp_80071854.c:
@@ -144,9 +146,7 @@ src/btlp/btlp_80093664.c:
 src/btlp/btlp_80093990.c:
     .text start:0x800938AC end:0x80093AEC
 src/btlp/btlp_80093CD8.c:
-    .text start:0x80093CD8 end:0x80093D30
-src/btlp/btlp_80093D30.c:
-    .text start:0x80093D30 end:0x80093DA4
+    .text start:0x80093CD8 end:0x80093DA4
 src/btlp/btlp_80094718.c:
     .text start:0x800946C8 end:0x8009488C
 src/btlp/btlp_8009498C.c:
@@ -193,11 +193,11 @@ src/btlp/btlp_800A9BC0.c:
 src/btlp/btlp_800AA49C.c:
     .text start:0x800AA49C end:0x800AA4F4
 src/btlp/btlp_800AAD3C.c:
-    .text start:0x800AAD3C end:0x800AAE58
-src/btlp/btlp_800AAE58.c:
-    .text start:0x800AAE58 end:0x800AAEB8
+    .text start:0x800AAD3C end:0x800AAEB8
 src/btlp/btlp_800AB160.c:
     .text start:0x800AB160 end:0x800AB188
+src/btlp/btlp_800AB418.c:
+    .text start:0x800AB418 end:0x800AB490
 src/btlp/btlp_800AB8F8.c:
     .text start:0x800AB798 end:0x800ABA84
 src/btlp/btlp_800ABA84.c:
