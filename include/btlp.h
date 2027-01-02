@@ -5,9 +5,9 @@
 #include "slus.h"
 
 typedef struct BtlpTextRow {
-    u_char *text;
-    short x;
-    short y;
+    /* 0x00 */ u_char *text;
+    /* 0x04 */ short x;
+    /* 0x06 */ short y;
 } BtlpTextRow;
 
 typedef struct BtlpPrim28 {
