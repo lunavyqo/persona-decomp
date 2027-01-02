@@ -157,6 +157,9 @@ src/btlp/btlp_80096534.c:
     .text start:0x80096534 end:0x800967B4
 src/btlp/btlp_800968E8.c:
     .text start:0x80096848 end:0x80096944
+src/btlp/btlp_80096B10.c:
+    .rodata start:0x800667DC end:0x80066818
+    .text start:0x80096B10 end:0x80096C58
 src/btlp/btlp_80097274.c:
     .text start:0x800971B4 end:0x80097384
 src/btlp/btlp_80097384.c:

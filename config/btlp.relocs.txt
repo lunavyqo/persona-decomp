@@ -5,6 +5,21 @@ from:0x8006602C kind:word to:0x8007B6AC add:0xB8 module:btlp
 from:0x80066030 kind:word to:0x8007B6AC add:0xC0 module:btlp
 from:0x80066034 kind:word to:0x8007B6AC add:0xD4 module:btlp
 from:0x80066038 kind:word to:0x8007B6AC add:0xE8 module:btlp
+from:0x800667DC kind:word to:0x80096B10 add:0xA0 module:btlp
+from:0x800667E0 kind:word to:0x80096B10 add:0xB0 module:btlp
+from:0x800667E4 kind:word to:0x80096B10 add:0x6C module:btlp
+from:0x800667E8 kind:word to:0x80096B10 add:0xB0 module:btlp
+from:0x800667EC kind:word to:0x80096B10 add:0x94 module:btlp
+from:0x800667F0 kind:word to:0x80096B10 add:0xB0 module:btlp
+from:0x800667F4 kind:word to:0x80096B10 add:0xB0 module:btlp
+from:0x800667F8 kind:word to:0x80096B10 add:0xB0 module:btlp
+from:0x800667FC kind:word to:0x80096B10 add:0xB0 module:btlp
+from:0x80066800 kind:word to:0x80096B10 add:0xB0 module:btlp
+from:0x80066804 kind:word to:0x80096B10 add:0xB0 module:btlp
+from:0x80066808 kind:word to:0x80096B10 add:0xB0 module:btlp
+from:0x8006680C kind:word to:0x80096B10 add:0x6C module:btlp
+from:0x80066810 kind:word to:0x80096B10 add:0xB0 module:btlp
+from:0x80066814 kind:word to:0x80096B10 add:0x80 module:btlp
 from:0x80066AC0 kind:word to:0x800A71E0 add:0x398 module:btlp
 from:0x80066AC4 kind:word to:0x800A71E0 add:0xEB0 module:btlp
 from:0x80066AC8 kind:word to:0x800A71E0 add:0xEB0 module:btlp
@@ -1508,6 +1523,18 @@ from:0x8009678C kind:jump to:0x80096670 add:0x138 module:btlp
 from:0x8009687C kind:jump to:0x80096848 add:0x4C module:btlp
 from:0x800968C8 kind:jump to:0x80096848 add:0x98 module:btlp
 from:0x80096924 kind:jump to:0x800968E8 add:0x54 module:btlp
+from:0x80096B30 kind:hi to:0x800D0718 module:btlp
+from:0x80096B38 kind:lo to:0x800D0718 module:btlp
+from:0x80096B64 kind:hi to:0x800667DC module:btlp
+from:0x80096B6C kind:lo to:0x800667DC module:btlp
+from:0x80096B88 kind:jump to:0x80096B10 add:0xAC module:btlp
+from:0x80096B9C kind:jump to:0x80096B10 add:0xAC module:btlp
+from:0x80096BA8 kind:jump to:0x80096B10 add:0xAC module:btlp
+from:0x80096BC4 kind:hi to:0x800F85BC module:btlp
+from:0x80096BC8 kind:lo to:0x800F85BC module:btlp
+from:0x80096BF8 kind:jump to:0x8004184C module:slus
+from:0x80096C1C kind:jump to:0x80096BE4 add:0x5C module:btlp
+from:0x80096C28 kind:jump to:0x80096BE4 add:0x50 module:btlp
 from:0x800971E8 kind:jump to:0x80097C1C module:btlp
 from:0x8009720C kind:jump to:0x800971B4 add:0xA8 module:btlp
 from:0x80097218 kind:jump to:0x80097D3C module:btlp
