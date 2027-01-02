@@ -987,7 +987,7 @@ void func_80099030(int bit);
 void func_80099070(int bit);
 
 typedef struct BtlpBlock4B {
-    u_char data[0x4B];
+    /* 0x00 */ u_char data[0x4B];
 } BtlpBlock4B;
 
 extern signed char D_800F6CE4;
