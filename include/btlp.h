@@ -413,6 +413,8 @@ typedef struct BtlpUnk10 {
 
 extern BtlpUnk10 D_800D2784[];
 extern int D_800D3774[4];
+extern int D_800D37A4[5][2];
+extern int D_800D37CC[9][2];
 extern int D_800D3814[4];
 extern BtlUnkB8 *D_800F83A8[2];
 extern BtlpNode *D_800F8494[2];
@@ -1167,7 +1169,7 @@ void func_800718D0(int arg0, int arg1);
 void func_80071934(void);
 int func_80075648(BtlpRec48 *arg0);
 void func_8007629C(void);
-void func_800C0560(void);
+BtlpNode *func_800C0560(void);
 void func_800C081C(void);
 void func_800ABC58(void);
 void func_800ABCC4(void);
@@ -1313,7 +1315,7 @@ void func_800B9C08(void);
 void func_800B9C40(void);
 void func_800C07E4(void);
 
-void func_800C0428(void);
+BtlpNode *func_800C0428(void);
 
 typedef BtlpNode BtlActor;
 

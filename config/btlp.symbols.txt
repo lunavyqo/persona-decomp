@@ -738,6 +738,8 @@ D_800D272C kind:data(word[1]) addr:0x800D272C
 D_800D2754 kind:data(word[12]) addr:0x800D2754
 D_800D2784 kind:data addr:0x800D2784
 D_800D3774 kind:data addr:0x800D3774
+D_800D37A4 kind:data(word[10]) addr:0x800D37A4
+D_800D37CC kind:data(word[18]) addr:0x800D37CC
 D_800D3814 kind:data addr:0x800D3814
 D_800D3824 kind:data addr:0x800D3824
 D_800DBEAC kind:data(short[402]) addr:0x800DBEAC
