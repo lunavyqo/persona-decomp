@@ -39,6 +39,144 @@ from:0x80065BB4 kind:word to:0x80074F1C add:0x9C module:s2d
 from:0x80065BB8 kind:word to:0x80074F1C add:0xAC module:s2d
 from:0x80065BBC kind:word to:0x80074F1C add:0xBC module:s2d
 from:0x80065BC0 kind:word to:0x80074F1C add:0xCC module:s2d
+from:0x80065DA4 kind:word to:0x80080934 add:0x4C module:s2d
+from:0x80065DA8 kind:word to:0x80080934 add:0x4C module:s2d
+from:0x80065DAC kind:word to:0x80080934 add:0x4C module:s2d
+from:0x80065DB0 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065DB4 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065DB8 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065DBC kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065DC0 kind:word to:0x80080934 add:0x5C module:s2d
+from:0x80065DC4 kind:word to:0x80080934 add:0x6C module:s2d
+from:0x80065DC8 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065DCC kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065DD0 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065DD4 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065DD8 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065DDC kind:word to:0x80080934 add:0x7C module:s2d
+from:0x80065DE0 kind:word to:0x80080934 add:0x4C module:s2d
+from:0x80065DE4 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065DE8 kind:word to:0x80080934 add:0x8C module:s2d
+from:0x80065DEC kind:word to:0x80080934 add:0x9C module:s2d
+from:0x80065DF0 kind:word to:0x80080934 add:0x9C module:s2d
+from:0x80065DF4 kind:word to:0x80080934 add:0x9C module:s2d
+from:0x80065DF8 kind:word to:0x80080934 add:0x9C module:s2d
+from:0x80065DFC kind:word to:0x80080934 add:0x9C module:s2d
+from:0x80065E00 kind:word to:0x80080934 add:0x9C module:s2d
+from:0x80065E04 kind:word to:0x80080934 add:0xB0 module:s2d
+from:0x80065E08 kind:word to:0x80080934 add:0xC0 module:s2d
+from:0x80065E0C kind:word to:0x80080934 add:0xD0 module:s2d
+from:0x80065E10 kind:word to:0x80080934 add:0xD0 module:s2d
+from:0x80065E14 kind:word to:0x80080934 add:0xEC module:s2d
+from:0x80065E18 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E1C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E20 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E24 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E28 kind:word to:0x80080934 add:0x128 module:s2d
+from:0x80065E2C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E30 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E34 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E38 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E3C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E40 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E44 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E48 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E4C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E50 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E54 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E58 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E5C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E60 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E64 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E68 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E6C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E70 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E74 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E78 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E7C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E80 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E84 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E88 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E8C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E90 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E94 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E98 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065E9C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EA0 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EA4 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EA8 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EAC kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EB0 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EB4 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EB8 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EBC kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EC0 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EC4 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EC8 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065ECC kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065ED0 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065ED4 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065ED8 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EDC kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EE0 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EE4 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EE8 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EEC kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EF0 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EF4 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EF8 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065EFC kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F00 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F04 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F08 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F0C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F10 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F14 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F18 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F1C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F20 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F24 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F28 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F2C kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F30 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F34 kind:word to:0x80080934 add:0x138 module:s2d
+from:0x80065F38 kind:word to:0x80080934 add:0xC8 module:s2d
+from:0x80065F3C kind:word to:0x80080934 add:0x4C module:s2d
+from:0x80065F40 kind:word to:0x80080934 add:0xC8 module:s2d
+from:0x80065F44 kind:word to:0x80080A8C add:0x48 module:s2d
+from:0x80065F48 kind:word to:0x80080A8C add:0x48 module:s2d
+from:0x80065F4C kind:word to:0x80080A8C add:0x48 module:s2d
+from:0x80065F50 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F54 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F58 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F5C kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F60 kind:word to:0x80080A8C add:0x54 module:s2d
+from:0x80065F64 kind:word to:0x80080A8C add:0x68 module:s2d
+from:0x80065F68 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F6C kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F70 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F74 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F78 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F7C kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F80 kind:word to:0x80080A8C add:0x48 module:s2d
+from:0x80065F84 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F88 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065F8C kind:word to:0x80080A8C add:0x7C module:s2d
+from:0x80065F90 kind:word to:0x80080A8C add:0x7C module:s2d
+from:0x80065F94 kind:word to:0x80080A8C add:0x7C module:s2d
+from:0x80065F98 kind:word to:0x80080A8C add:0x7C module:s2d
+from:0x80065F9C kind:word to:0x80080A8C add:0x7C module:s2d
+from:0x80065FA0 kind:word to:0x80080A8C add:0x7C module:s2d
+from:0x80065FA4 kind:word to:0x80080A8C add:0x9C module:s2d
+from:0x80065FA8 kind:word to:0x80080A8C add:0xB8 module:s2d
+from:0x80065FAC kind:word to:0x80080A8C add:0xC4 module:s2d
+from:0x80065FB0 kind:word to:0x80080A8C add:0xC4 module:s2d
+from:0x80065FB4 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065FB8 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065FBC kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065FC0 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065FC4 kind:word to:0x80080A8C add:0x100 module:s2d
+from:0x80065FC8 kind:word to:0x80080A8C add:0xEC module:s2d
 from:0x80066024 kind:word to:0x80080DF0 add:0x3C module:s2d
 from:0x80066028 kind:word to:0x80080DF0 add:0x3C module:s2d
 from:0x8006602C kind:word to:0x80080DF0 add:0x3C module:s2d
@@ -864,6 +1002,49 @@ from:0x8007FBB4 kind:hi to:0x800BAEAC module:s2d
 from:0x8007FBB8 kind:lo to:0x800BAEAC module:s2d
 from:0x8007FBC8 kind:jump to:0x800676FC module:s2d
 from:0x8007FBDC kind:jump to:0x80068AC8 module:s2d
+from:0x80080968 kind:hi to:0x80065DA4 module:s2d
+from:0x80080970 kind:lo to:0x80065DA4 module:s2d
+from:0x80080980 kind:jump to:0x80080DF0 module:s2d
+from:0x80080988 kind:jump to:0x80080934 add:0x138 module:s2d
+from:0x80080990 kind:jump to:0x80080DF0 module:s2d
+from:0x80080998 kind:jump to:0x80080934 add:0x138 module:s2d
+from:0x800809A0 kind:jump to:0x80080DF0 module:s2d
+from:0x800809A8 kind:jump to:0x80080934 add:0x138 module:s2d
+from:0x800809B0 kind:jump to:0x80080DF0 module:s2d
+from:0x800809B8 kind:jump to:0x80080934 add:0x138 module:s2d
+from:0x800809C0 kind:jump to:0x80080DF0 module:s2d
+from:0x800809C8 kind:jump to:0x80080934 add:0x138 module:s2d
+from:0x800809D0 kind:jump to:0x80080F64 module:s2d
+from:0x800809DC kind:jump to:0x80080934 add:0xDC module:s2d
+from:0x800809E4 kind:jump to:0x80080F64 module:s2d
+from:0x800809EC kind:jump to:0x80080934 add:0xDC module:s2d
+from:0x800809F4 kind:jump to:0x80080934 add:0x12C module:s2d
+from:0x800809FC kind:jump to:0x80080934 add:0x138 module:s2d
+from:0x80080A04 kind:jump to:0x80080F64 module:s2d
+from:0x80080A10 kind:jump to:0x80080F64 module:s2d
+from:0x80080A18 kind:jump to:0x80080934 add:0x138 module:s2d
+from:0x80080A20 kind:jump to:0x80080F64 module:s2d
+from:0x80080A2C kind:jump to:0x80080F64 module:s2d
+from:0x80080A38 kind:jump to:0x80080EA4 module:s2d
+from:0x80080A44 kind:jump to:0x80080EA4 module:s2d
+from:0x80080A54 kind:jump to:0x80080934 add:0x138 module:s2d
+from:0x80080A60 kind:jump to:0x80080F64 module:s2d
+from:0x80080ABC kind:hi to:0x80065F44 module:s2d
+from:0x80080AC4 kind:lo to:0x80065F44 module:s2d
+from:0x80080AD8 kind:jump to:0x80080A8C add:0xF4 module:s2d
+from:0x80080AE4 kind:jump to:0x80080F28 module:s2d
+from:0x80080AEC kind:jump to:0x80080A8C add:0x100 module:s2d
+from:0x80080AF8 kind:jump to:0x80080F28 module:s2d
+from:0x80080B00 kind:jump to:0x80080A8C add:0x100 module:s2d
+from:0x80080B10 kind:jump to:0x80080FE8 module:s2d
+from:0x80080B20 kind:jump to:0x80080A8C add:0xDC module:s2d
+from:0x80080B30 kind:jump to:0x80080FE8 module:s2d
+from:0x80080B3C kind:jump to:0x80080A8C add:0xDC module:s2d
+from:0x80080B48 kind:jump to:0x80080A8C add:0xF4 module:s2d
+from:0x80080B58 kind:jump to:0x80080FE8 module:s2d
+from:0x80080B68 kind:jump to:0x80080FE8 module:s2d
+from:0x80080B70 kind:jump to:0x80080A8C add:0x100 module:s2d
+from:0x80080B80 kind:jump to:0x80080FE8 module:s2d
 from:0x80080D98 kind:jump to:0x80080D64 add:0x7C module:s2d
 from:0x80080DB4 kind:jump to:0x80080FE8 module:s2d
 from:0x80080DBC kind:jump to:0x80080D64 add:0x7C module:s2d

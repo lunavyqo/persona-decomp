@@ -22,7 +22,7 @@ u_char func_80080D64(int arg0, short arg1) {
     return result;
 }
 
-u_char func_80080DF0(short arg0) {
+int func_80080DF0(short arg0) {
     int result;
 
     result = 0;
@@ -52,5 +52,5 @@ u_char func_80080DF0(short arg0) {
         }
         break;
     }
-    return result;
+    return result & 0xFF;
 }
