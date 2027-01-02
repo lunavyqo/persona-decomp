@@ -2914,6 +2914,38 @@ from:0x800C1634 kind:hi to:0x8005ED98 module:slus
 from:0x800C163C kind:lo to:0x8005ED98 module:slus
 from:0x800C1650 kind:hi to:0x8005ED98 module:slus
 from:0x800C1658 kind:lo to:0x8005ED98 module:slus
+from:0x800C178C kind:hi to:0x800D1F04 module:btlp
+from:0x800C1790 kind:lo to:0x800D1F04 module:btlp
+from:0x800C17AC kind:hi to:0x8005ED38 add:0xC2 module:slus
+from:0x800C17B4 kind:lo to:0x8005ED38 add:0xC2 module:slus
+from:0x800C17BC kind:hi to:0x800F71D4 module:btlp
+from:0x800C17C0 kind:lo to:0x800F71D4 module:btlp
+from:0x800C17C8 kind:hi to:0x800F6F64 module:btlp
+from:0x800C17CC kind:lo to:0x800F6F64 module:btlp
+from:0x800C17D4 kind:hi to:0x800F6F14 module:btlp
+from:0x800C17D8 kind:lo to:0x800F6F14 module:btlp
+from:0x800C17E4 kind:hi to:0x800F7018 module:btlp
+from:0x800C17E8 kind:lo to:0x800F7018 module:btlp
+from:0x800C17EC kind:hi to:0x8005ED38 add:0x80 module:slus
+from:0x800C17F4 kind:lo to:0x8005ED38 add:0x80 module:slus
+from:0x800C1800 kind:hi to:0x8005ED38 add:0x80 module:slus
+from:0x800C1808 kind:lo to:0x8005ED38 add:0x80 module:slus
+from:0x800C1814 kind:hi to:0x800D1F04 module:btlp
+from:0x800C1818 kind:lo to:0x800D1F04 module:btlp
+from:0x800C1834 kind:hi to:0x8005ED38 add:0xC2 module:slus
+from:0x800C183C kind:lo to:0x8005ED38 add:0xC2 module:slus
+from:0x800C1844 kind:hi to:0x800F6F64 module:btlp
+from:0x800C1848 kind:lo to:0x800F6F64 module:btlp
+from:0x800C1850 kind:hi to:0x800F71D4 module:btlp
+from:0x800C1854 kind:lo to:0x800F71D4 module:btlp
+from:0x800C1858 kind:hi to:0x800F6F14 module:btlp
+from:0x800C185C kind:lo to:0x800F6F14 module:btlp
+from:0x800C1860 kind:hi to:0x8005ED38 add:0x80 module:slus
+from:0x800C1868 kind:lo to:0x8005ED38 add:0x80 module:slus
+from:0x800C1878 kind:hi to:0x800F7018 module:btlp
+from:0x800C187C kind:lo to:0x800F7018 module:btlp
+from:0x800C1880 kind:hi to:0x8005ED38 add:0x80 module:slus
+from:0x800C1888 kind:lo to:0x8005ED38 add:0x80 module:slus
 from:0x800C189C kind:jump to:0x800C26C0 module:btlp
 from:0x800C18C8 kind:hi to:0x800D1F04 module:btlp
 from:0x800C18CC kind:lo to:0x800D1F04 module:btlp

@@ -1,6 +1,22 @@
 #include "types.h"
 #include "btlp.h"
 
+void func_800C178C(void) {
+    D_800F7018 = D_8005ED38[D_800D1F04].unk_C2;
+    D_800F71D4 = 9;
+    D_800F6F64 = -1;
+    D_800F6F14 = 1;
+    D_8005ED38[D_800D1F04].unk_80 &= ~(1 << D_800F7018);
+}
+
+void func_800C1814(void) {
+    D_800F7018 = D_8005ED38[D_800D1F04].unk_C2;
+    D_800F71D4 = 1;
+    D_800F6F64 = -1;
+    D_800F6F14 = 1;
+    D_8005ED38[D_800D1F04].unk_80 &= ~(1 << D_800F7018);
+}
+
 void func_800C1894(void *arg0) {
     char pad[16];
 
