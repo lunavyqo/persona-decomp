@@ -4,6 +4,12 @@
 #include "types.h"
 #include "slus.h"
 
+typedef struct BtlpTextRow {
+    u_char *text;
+    short x;
+    short y;
+} BtlpTextRow;
+
 typedef struct BtlpPrim28 {
     /* 0x00 */ u_int tag;
     /* 0x04 */ u_char pad_04[4];
@@ -216,6 +222,10 @@ extern int D_800CEA00;
 extern int D_800CEA04;
 extern u_char D_800CEA10;
 extern u_char D_800CEA12;
+extern int D_800CEBA4;
+extern int D_800CEBA8;
+extern int D_800CEBAC;
+extern int D_800CEBB0;
 extern int D_800CEBB4;
 extern int D_800CEBB8;
 
@@ -810,12 +820,15 @@ int func_800790E8(BtlpEntry *arg0);
 int func_80079124(BtlpEntry *arg0);
 int func_80079160(BtlpEntry *arg0);
 void func_800796B4(UnkBtlp796B4 *arg0);
+void func_8007CC70(BtlpTextRow *row, u_char *text);
 u_char *func_8007CC30(char *arg0, u_short *arg1);
 void func_8007CDB0(int arg0);
 void func_8007D688(void);
 int func_8007E2B0(void);
 void func_8007EC64(void);
 void func_8007ECA4(void);
+void func_8007ED18(u_char **lines);
+void func_8007EE30(u_char **lines);
 void func_8007FA40(void);
 void func_8007B7B4(int arg0);
 void func_8007C05C(void);
@@ -1347,6 +1360,7 @@ extern u_short D_800F85C4;
 extern u_short D_800F85C8;
 extern u_short D_800F85CC;
 extern int D_800F6F18;
+extern BtlpTextRow D_800F70F0[];
 extern void *D_800F6F0C;
 extern void *D_800F7D5C;
 extern int D_800D256C[4];
