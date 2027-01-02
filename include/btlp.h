@@ -960,6 +960,19 @@ void func_80098FB0(int arg0);
 u_int func_80098FF4(int bit);
 void func_80099030(int bit);
 void func_80099070(int bit);
+
+typedef struct BtlpBlock4B {
+    u_char data[0x4B];
+} BtlpBlock4B;
+
+extern signed char D_800F6CE4;
+extern u_char D_800F6CE8;
+extern u_char D_800F6CF8[];
+extern BtlpBlock4B D_800F7358;
+extern BtlpBlock4B D_800F7CB8;
+
+void func_800991F8(u_char value);
+void func_8009926C(void);
 extern int D_800F7164[];
 int func_800A1270(void);
 void func_800C6418(void);
