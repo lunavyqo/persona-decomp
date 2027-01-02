@@ -297,6 +297,7 @@ void func_8001BAD8(short arg0, short arg1, short arg2);
 short func_8001BC6C(short arg0, short arg1);
 void func_8001BCB4(short arg0, short arg1, void (*fn)(int, int, short));
 void func_8001D1B0(short arg0);
+void func_8003276C(void *line, void *table, int depth);
 void func_80032874(int *arg0, u_long *arg1, int arg2);
 int func_8001C2DC(void);
 int func_8001CCDC(int arg0);

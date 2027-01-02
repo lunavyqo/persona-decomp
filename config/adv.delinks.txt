@@ -88,7 +88,7 @@ src/adv/adv_8008752C.c:
     .text start:0x8008752C end:0x8008760C
 src/adv/adv_80087F00.c:
     .rodata start:0x80065EB0 end:0x80065EE4
-    .text start:0x80087D6C end:0x80087FF0
+    .text start:0x80087D6C end:0x800882F0
 src/adv/adv_800885FC.c:
     .text start:0x800885FC end:0x8008888C
 src/adv/adv_80089DA0.c:

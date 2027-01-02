@@ -63,3 +63,71 @@ void func_80087F08(void) {
         D_800B848C[i].unk_04 = numer / ((denom / 100) + 200);
     }
 }
+
+void func_80087FF0(void) {
+    AdvScanline *line;
+    int i;
+    int intensity;
+
+    line = D_800ED180;
+    for (i = 0; i < 120; i++) {
+        line->flags = 0;
+        line->x0 = 0;
+        line->x1 = 320;
+        line->y0 = i;
+        line->y1 = i;
+        intensity = (120 - i) * D_800B9A14[0].unk_00 / 128;
+        line->r0 = line->r1 = intensity;
+        line->g0 = line->g1 = 0;
+        line->b0 = line->b1 = 0;
+        func_8003276C(line, &D_800BDE2C[D_800BD734], 0x400);
+        line++;
+    }
+    for (i = 0; i < 120; i++) {
+        line->flags = 0;
+        line->x0 = 0;
+        line->x1 = 320;
+        line->y0 = i + 128;
+        line->y1 = i + 128;
+        intensity = i * D_800B9A14[0].unk_00 / 128;
+        line->r0 = line->r1 = intensity;
+        line->g0 = line->g1 = 0;
+        line->b0 = line->b1 = 0;
+        func_8003276C(line, &D_800BDE2C[D_800BD734], 0x400);
+        line++;
+    }
+}
+
+void func_80088170(void) {
+    AdvScanline *line;
+    int i;
+    int intensity;
+
+    line = D_800ED180;
+    for (i = 0; i < 120; i++) {
+        line->flags = 0;
+        line->x0 = 0;
+        line->x1 = 320;
+        line->y0 = i;
+        line->y1 = i;
+        intensity = (120 - i) * D_800B9A14[0].unk_00 / 128;
+        line->r0 = line->r1 = 0;
+        line->g0 = line->g1 = intensity;
+        line->b0 = line->b1 = 0;
+        func_8003276C(line, &D_800BDE2C[D_800BD734], 0x400);
+        line++;
+    }
+    for (i = 0; i < 120; i++) {
+        line->flags = 0;
+        line->x0 = 0;
+        line->x1 = 320;
+        line->y0 = i + 128;
+        line->y1 = i + 128;
+        intensity = i * D_800B9A14[0].unk_00 / 128;
+        line->r0 = line->r1 = 0;
+        line->g0 = line->g1 = intensity;
+        line->b0 = line->b1 = 0;
+        func_8003276C(line, &D_800BDE2C[D_800BD734], 0x400);
+        line++;
+    }
+}
