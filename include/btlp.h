@@ -1169,6 +1169,8 @@ void func_80078EB4(int arg0);
 void func_80078F48(void);
 int func_80082670(BtlpNode *node);
 void func_800AEC20(BtlpNode *node);
+void func_800AEC94(BtlpNode *node);
+void func_800AED14(BtlpNode *node);
 int func_80096534(void);
 void func_8006A7D8(void);
 void func_8006AAA4(void);
@@ -1372,6 +1374,7 @@ extern BtlpArchive *D_800EB460;
 int func_80075950(u_char arg0);
 int func_800759E4(int arg0, int arg1);
 
+extern BtlpNode *D_800D2394;
 extern BtlpNode *D_800D2398[];
 extern int *D_800D250C[];
 extern u_char D_800DCC00[];

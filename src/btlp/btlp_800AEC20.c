@@ -16,3 +16,30 @@ void func_800AEC20(BtlpNode *node) {
         node->unk_74 -= 0x80;
     }
 }
+
+void func_800AEC94(BtlpNode *node) {
+    node->unk_C6 = 128;
+    node->unk_C8 = 128;
+    node->unk_CA = 128;
+    node->unk_D0 |= 1;
+    node->unk_78 += node->unk_78 / 8 + 8;
+    node->unk_7C += node->unk_7C / 8 + 8;
+    if (node->unk_78 >= 0x1000) {
+        node->unk_78 = 0x1000;
+        node->unk_D1 = 0;
+        node->unk_D0 &= ~1;
+    }
+}
+
+void func_800AED14(BtlpNode *node) {
+    node->unk_C6 = 128;
+    node->unk_C8 = 128;
+    node->unk_CA = 128;
+    node->unk_D0 |= 1;
+    node->unk_78 -= node->unk_78 / 8;
+    node->unk_7C -= node->unk_7C / 8;
+    if (node->unk_78 <= 128) {
+        func_80082670(node);
+        func_800C5D20(D_800D2394, 9);
+    }
+}

@@ -2357,6 +2357,10 @@ from:0x800AEBEC kind:jump to:0x800C5D20 module:btlp
 from:0x800AEBF4 kind:jump to:0x800AEBB8 add:0x58 module:btlp
 from:0x800AEC50 kind:jump to:0x80082670 module:btlp
 from:0x800AEC68 kind:jump to:0x800AEC20 add:0x60 module:btlp
+from:0x800AED7C kind:jump to:0x80082670 module:btlp
+from:0x800AED84 kind:hi to:0x800D2394 module:btlp
+from:0x800AED88 kind:lo to:0x800D2394 module:btlp
+from:0x800AED8C kind:jump to:0x800C5D20 module:btlp
 from:0x800AF1CC kind:jump to:0x800AF1B4 add:0x34 module:btlp
 from:0x800B7204 kind:hi to:0x800D1EE8 module:btlp
 from:0x800B7208 kind:lo to:0x800D1EE8 module:btlp
