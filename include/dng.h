@@ -488,6 +488,8 @@ void func_800870F4(void);
 void func_80087BD4(void);
 void func_80089218(short arg0);
 void func_8008B90C(void);
+void func_8008B9A0(void);
+void func_8008BB68(void);
 void func_8008BCE4(u_char arg0, short arg1);
 void func_800821BC(void);
 void func_80082254(void);
