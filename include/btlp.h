@@ -1501,6 +1501,7 @@ int func_800C6344(int arg0);
 int func_800C63B0(int arg0);
 
 int func_8009D2F4(void);
+int func_8009D3B0(BtlRoster *source);
 void func_80080B0C(int arg0, int arg1, u_char *arg2, int arg3, int arg4);
 int func_8009C598(short *arg0);
 void func_8008F200(int arg0, int arg1, int arg2, int arg3);
