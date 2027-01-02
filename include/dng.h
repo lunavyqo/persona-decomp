@@ -414,7 +414,16 @@ extern u_char D_8009CD68;
 extern u_char D_8009CD69;
 extern u_short D_8009CD6E;
 
+void func_8009517C(short arg0, u_short *arg1, u_short arg2, u_short arg3);
 void func_8009526C(int arg0);
+typedef struct DngItemRange {
+    short lo;
+    short hi;
+} DngItemRange;
+
+extern DngItemRange D_8009C8E8[];
+
+int func_8008F3F0(int arg0, short arg1);
 void func_8008F4C4(short index, u_short *dst);
 u_char func_800902D4(short arg0);
 u_char func_80090704(int arg0, short arg1);
