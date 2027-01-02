@@ -1385,7 +1385,8 @@ void func_800B8A98(BtlpNode *arg0);
 BtlpNode *func_800B8BF4(void);
 void func_800B8DB4(void);
 BtlpNode *func_800B8E64(void);
-BtlpNode *func_800B91C4(int arg0, int arg1);
+BtlpNode *func_800B91C4(int index, int delay);
+void func_800B9280(BtlpNode *node);
 void func_800C178C(void);
 void func_800C1814(void);
 
