@@ -384,14 +384,6 @@ void func_800698A8(void);
 void func_80069A38(RECT *rect, void *data);
 void func_80069AB0(void);
 
-typedef struct AdvUnk8 {
-    /* 0x00 */ u_char unk_00;
-    /* 0x01 */ u_char unk_01;
-    /* 0x02 */ u_short unk_02;
-    /* 0x04 */ u_short unk_04;
-    /* 0x06 */ u_short unk_06;
-} AdvUnk8;
-
 typedef struct AdvCopyRange {
     /* 0x00 */ u_char count;
     /* 0x01 */ u_char start;

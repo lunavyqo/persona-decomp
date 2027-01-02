@@ -798,7 +798,15 @@ typedef struct AdvDcd00 {
 #define D_800E1E54 (*(short *)0x800E1E54)
 #define D_800E1E56 (*(short *)0x800E1E56)
 #define D_800E1E58 (*(void **)0x800E1E58)
-#define D_800E224C ((void *)0x800E224C)
+/* Shared ADV/DNG work buffer at a fixed non-linked address, 8-byte records. */
+typedef struct AdvUnk8 {
+    /* 0x00 */ u_char unk_00;
+    /* 0x01 */ u_char unk_01;
+    /* 0x02 */ u_short unk_02;
+    /* 0x04 */ u_short unk_04;
+    /* 0x06 */ u_short unk_06;
+} AdvUnk8;
+#define D_800E224C ((AdvUnk8 *)0x800E224C)
 
 /* Fixed RAM outside DNG.BIN's linked image. */
 #define D_80180020 ((int *)0x80180020)
