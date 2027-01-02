@@ -5,9 +5,9 @@
 #include "ram.h"
 
 typedef struct AdvRow12 {
-    u_char unk_00[4];
-    short unk_04;
-    u_char unk_06[6];
+    /* 0x00 */ u_char unk_00[4];
+    /* 0x04 */ short unk_04;
+    /* 0x06 */ u_char unk_06[6];
 } AdvRow12;
 
 typedef struct AdvUnk20 {
