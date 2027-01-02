@@ -326,9 +326,12 @@ typedef struct BtlpNode {
     /* 0x08 */ int unk_08;
     /* 0x0C */ int unk_0C;
     /* 0x10 */ int unk_10;
-    /* 0x14 */ u_char pad_14[0x0C];
+    /* 0x14 */ u_char pad_14[4];
+    /* 0x18 */ int unk_18;
+    /* 0x1C */ int unk_1C;
     /* 0x20 */ int unk_20;
-    /* 0x24 */ u_char pad_24[8];
+    /* 0x24 */ u_char pad_24[4];
+    /* 0x28 */ int unk_28;
     /* 0x2C */ int unk_2C;
     /* 0x30 */ int unk_30;
     /* 0x34 */ u_char pad_34[4];
@@ -359,7 +362,7 @@ typedef struct BtlpNode {
     /* 0xB2 */ u_short unk_B2;
     /* 0xB4 */ short unk_B4;
     /* 0xB6 */ short unk_B6;
-    /* 0xB8 */ u_char pad_B8[2];
+    /* 0xB8 */ u_short unk_B8;
     /* 0xBA */ u_short unk_BA;
     /* 0xBC */ short unk_BC;
     /* 0xBE */ short unk_BE;
@@ -1180,6 +1183,11 @@ typedef struct BtlpLoadSlot {
 
 extern short D_800F852C[];
 extern BtlpLoadSlot D_800F7A48[];
+extern int D_800E0644[512];
+extern int D_800E0E44[512];
+
+void func_800B20C4(BtlpNode *node);
+void func_800B21C4(BtlpNode *node);
 void func_800B7200(void *arg0);
 void func_80078C9C(void);
 void func_80078EB4(int arg0);
