@@ -1,6 +1,26 @@
 #include "types.h"
 #include "adv.h"
 
+void func_80084998(short x, short y, Unk801F19F8 *obj) {
+    obj->unk_0E = D_800BCFD4 + x * 21 + y * 21 + y / 2;
+    obj->unk_10 = D_800BCFD8 + y * 7 - x * 7;
+    obj->unk_12 = 1088 - y - (32 - x) * 32;
+    obj->unk_1C = x;
+    obj->unk_1D = y;
+    obj->unk_19 = 0;
+}
+
+void func_80084A3C(short x, short y, u_char value, Unk801F19F8 *obj) {
+    obj->unk_0E = D_800BCFD4 + x * 21 + y * 21 + y / 2;
+    obj->unk_10 = D_800BCFD8 + y * 7 - x * 7;
+    obj->unk_12 = 1088 - y - (32 - x) * 32;
+    obj->unk_1C = x;
+    obj->unk_1D = y;
+    obj->unk_19 = 0;
+    obj->unk_17 = value;
+    obj->unk_18 = value;
+}
+
 void func_80084AE8(short *arg0, short *arg1, u_char arg2, u_char arg3, u_char arg4) {
     int sum0;
     int sum1;

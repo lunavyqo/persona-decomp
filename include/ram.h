@@ -569,6 +569,13 @@ typedef struct Unk801F19F8 {
     /* 0x0E */ short unk_0E;
     /* 0x10 */ u_short unk_10;
     /* 0x12 */ u_short unk_12;
+    /* 0x14 */ u_char pad_14[3];
+    /* 0x17 */ u_char unk_17;
+    /* 0x18 */ u_char unk_18;
+    /* 0x19 */ u_char unk_19;
+    /* 0x1A */ u_char pad_1A[2];
+    /* 0x1C */ u_char unk_1C;
+    /* 0x1D */ u_char unk_1D;
 } Unk801F19F8;
 
 #define D_801F19F8 ((Unk801F19F8 *)0x801F19F8)
